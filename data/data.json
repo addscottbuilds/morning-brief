@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T01:39:52.243Z",
+ "generatedAt": "2026-11-30T02:09:58.729Z",
  "markets": {
   "items": [
    {
@@ -7,64 +7,64 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 8925,
-    "chgPct": 1.0346902131266826,
+    "price": 8930.3,
+    "chgPct": 1.0946884045137413,
     "high52": 9296.7,
-    "off52": -3.998192907160613
+    "off52": -3.941183430679719
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 87.05,
-    "chgPct": 0.8223345983601629,
+    "price": 87.1,
+    "chgPct": 0.8802451868715668,
     "high52": 88.25,
-    "off52": -1.3597733711048192
+    "off52": -1.3031161473087882
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 149.49,
-    "chgPct": 0.9999361854551766,
+    "price": 149.5,
+    "chgPct": 1.0066924859559032,
     "high52": 155.03,
-    "off52": -3.5735019028575064
+    "off52": -3.567051538411921
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 59.21,
-    "chgPct": 1.5783137245200949,
+    "price": 59.15,
+    "chgPct": 1.4753801183138555,
     "high52": 65.18,
-    "off52": -9.159251304081014
+    "off52": -9.251304081006454
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 30.21,
-    "chgPct": 3.7075210104639678,
+    "price": 29.85,
+    "chgPct": 2.4716816339738332,
     "high52": 47.78,
-    "off52": -36.77270824612809
+    "off52": -37.52616157388029
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6634,
-    "chgPct": -0.029604028490742975,
+    "price": 0.6635,
+    "chgPct": -0.014534629037698322,
     "high52": 0.7277,
-    "off52": -8.836058815445929
+    "off52": -8.822316888827817
    }
   ],
   "failed": [],
-  "note": "SEMI is 37% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
+  "note": "SEMI is 38% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
    {
     "sym": "TSLA",
@@ -99,12 +99,20 @@
     "chgPct": 3.1267908792629044
    },
    {
-    "sym": "NFLX",
-    "name": "Netflix",
-    "market": "US",
-    "price": 60.93,
-    "currency": "USD",
-    "chgPct": 2.5584920998011103
+    "sym": "MQG.AX",
+    "name": "Macquarie",
+    "market": "ASX",
+    "price": 236.81,
+    "currency": "AUD",
+    "chgPct": 2.6173227090674587
+   },
+   {
+    "sym": "NAB.AX",
+    "name": "NAB",
+    "market": "ASX",
+    "price": 37.26,
+    "currency": "AUD",
+    "chgPct": 2.55986270870582
    }
   ]
  },
@@ -117,9 +125,79 @@
     "stories": [
      {
       "id": 0,
+      "headline": "Jess Wilson has been sworn in as Victorian premier. Her appointment has made history",
+      "summary": "Liberal leader Jess Wilson has made history as Victoria's first female Liberal premier.",
+      "ts": 1796004414000,
+      "img": "https://assets.sbs.com.au/dims4/default/bf2b069/2147483647/strip/false/crop/5552x2551+0+532/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F03%2Fe4%2F1901611d4418818aa8a33d874d45%2F20261130152448993663-original.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": true,
+      "sources": [
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Jess Wilson has been sworn in as Victorian premier. Her appointment has made history",
+        "desc": "Liberal leader Jess Wilson has made history as Victoria's first female Liberal premier.",
+        "link": "https://www.sbs.com.au/news/article/jess-wilson-sworn-in-victoria-premier/vdp50n1ls"
+       },
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Victoria's new Premier Jess Wilson already facing pressure over vow to rip up historic Indigenous Treaty within first 100 days - as she is official sworn in after stunning election victory",
+        "desc": "New Victoria premier Jess Wilson has pledged to introduce legislation repealing Australia's first statewide Indigenous treaty.",
+        "link": "https://www.dailymail.com/news/article-16331831/Victorias-new-premier-vows-rip-historic-Indigenous-Treaty-100-days-office.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "Crikey",
+        "lean": "left",
+        "title": "Blame games and euphoria: Jess Wilson’s Victoria victory resets the political map",
+        "desc": "All eyes are on what Jess Wilson does next following the Coalition's landslide victory in Victoria. Meanwhile, a surging One Nation looks set to hold the balance of power in the upper house and the Greens could become the formal opposition after voters comprehensively reject 12 years of Labor. The post Blame games and euphoria: Jess Wilson’s Victoria victory resets the political map appeared first",
+        "link": "https://www.crikey.com.au/2026/11/30/victoria-jess-wilson-coalition-victory-one-nation-senate-greens-oppositiom/"
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "headline": "Damning inquiry exposes failures before fatal Taipan crash",
+      "summary": "Four Army airmen lost their lives when their MRH-90 Taipan plunged into waters off the Whitsundays in 2023. An exhaustive inquiry has now revealed a series of organisational failures in the lead-up to the crash.",
+      "ts": 1796004081000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/2389d32c33e3e26b09ff8f73af40fbd4?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Damning inquiry exposes failures before fatal Taipan crash",
+        "desc": "Four Army airmen lost their lives when their MRH-90 Taipan plunged into waters off the Whitsundays in 2023. An exhaustive inquiry has now revealed a series of organisational failures in the lead-up to the crash.",
+        "link": "https://www.abc.net.au/news/2026-11-30/taipan-crash-report-exposes-failures/107442318"
+       },
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Suspect in fatal Thanksgiving crash that killed Florida detective received green card during Obama, DHS says",
+        "desc": "Raul Jonathan Espinoza Martinez, a green card holder with prior DUI arrests, faces charges after allegedly driving the wrong way and killing Detective Alan Smith on Thanksgiving.",
+        "link": "https://www.foxnews.com/us/suspect-fatal-thanksgiving-crash-killed-florida-detective-received-green-card-during-obama-dhs-says"
+       },
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Four teens killed in horror Queensland crash identified as tragic new details emerge of 18th birthday celebration",
+        "desc": "A Mitsubishi Outlander SUV travelling north left the road on a bend, crashed through a chain-link fence and struck a concrete power pole inside the substation.",
+        "link": "https://www.dailymail.com/news/article-16331645/four-teens-killed-lockyer-valley-crash-victims-identified.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 2,
       "headline": "The Beach Boys co-founder Mike Love dies aged 85",
       "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-      "ts": 1796001244000,
+      "ts": 1796003623000,
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg",
       "divergent": null,
       "left_view": null,
@@ -128,11 +206,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Daily Mail Australia",
+        "outlet": "Fox News",
         "lean": "right",
-        "title": "Trump pays tribute to 'good friend' Mike Love as dispatch audio reveals Beach Boy co-founder's final moments",
-        "desc": "On Sunday, Trump sent his condolences to Love's family in a post honoring the star who 'helped lead the group to great fame and fortune.'",
-        "link": "https://www.dailymail.com/tvshowbiz/article-16331193/beach-boys-mike-love-cardiac-arrest-los-angeles.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Beach Boys co-founder Mike Love went into cardiac arrest before his death at 85",
+        "desc": "Mike Love suffered cardiac arrest before his death in Malibu at 85, with dispatch audio capturing CPR in progress as rescuers rushed to the scene.",
+        "link": "https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-love-cardiac-arrest-death-85"
        },
        {
         "outlet": "BBC World",
@@ -151,7 +229,7 @@
       ]
      },
      {
-      "id": 1,
+      "id": 3,
       "headline": "US boxing star Charlo labels long-awaited Tszyu fight 'washed and dead'",
       "summary": "Jermell Charlo doesn't think Tim Tszyu will earn a meeting with him by getting past his next opponent, Erislandy Lara.",
       "ts": 1795999306000,
@@ -186,7 +264,7 @@
       ]
      },
      {
-      "id": 2,
+      "id": 4,
       "headline": "High street hero H&M joins forces with cult British brand Laura Ashley - and it features all the iconic prints you’d expect",
       "summary": "There’s a range of dresses, separates, swimwear and accessories for babies and kids.",
       "ts": 1795995534000,
@@ -221,7 +299,7 @@
       ]
      },
      {
-      "id": 3,
+      "id": 5,
       "headline": "Myanmar military bombs wedding, schools and residential areas killing at least 70 people, opposition groups say",
       "summary": "The attacks were the latest in a series of frequent and deadly air strikes targeting anti-government armed groups and ethnic armed organisations.",
       "ts": 1795990562000,
@@ -256,86 +334,30 @@
       ]
      },
      {
-      "id": 4,
-      "headline": "One Nation's election success an 'important warning' for NSW, state premier says",
-      "summary": "While One Nation is yet to secure any seats in Victoria's lower house, it could succeed in NSW due to the state's voting system.",
-      "ts": 1796002548000,
-      "img": "https://assets.sbs.com.au/dims4/default/f63316e/2147483647/strip/false/crop/3000x1378+0+311/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdc%2F82%2Fbd23701c45f9b14f8eb5eecfcd26%2F20261106194112124418-original.jpg",
+      "id": 6,
+      "headline": "Harry Styles fan injured after falling from balcony at concert",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "ts": 1796002898000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
       "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "One Nation's election success an 'important warning' for NSW, state premier says",
-        "desc": "While One Nation is yet to secure any seats in Victoria's lower house, it could succeed in NSW due to the state's voting system.",
-        "link": "https://www.sbs.com.au/news/article/one-nation-success-nsw-chris-minns-warning/ea3uzkadf"
-       },
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Why Spain's election is so important",
-        "desc": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-        "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
-      "id": 5,
-      "headline": "How social media landlords are cashing in on Victoria’s housing crisis",
-      "summary": "From a Bali villa, this online creator is earning thousands of dollars on Victorian real estate through a “blind spot” in the state’s regulations – and encouraging thousands of followers to do the same.",
-      "ts": 1796002481000,
-      "img": "https://static.ffx.io/images/$zoom_0.9805555555555555%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/c187d9a3a26521b563cbc8d29a929573b5a93279",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
       "sources": [
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Moment child rapist who used social media to target and exploit girl is arrested on train: Police launch appeal for more victims to come forward as paedophile is jailed",
-        "desc": "Paedophile Nicholas Sinclair-Yee of Thornton Heath was handcuffed by police officers on a train 16 days after he raped a 14-year-old girl at her home address in Brent.",
-        "link": "https://www.dailymail.com/news/article-16331077/Moment-child-rapist-social-media-target-exploit-girl-arrested-train.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "How social media landlords are cashing in on Victoria’s housing crisis",
-        "desc": "From a Bali villa, this online creator is earning thousands of dollars on Victorian real estate through a “blind spot” in the state’s regulations – and encouraging thousands of followers to do the same.",
-        "link": "https://www.theage.com.au/national/victoria/how-social-media-landlords-are-cashing-in-on-victoria-s-housing-crisis-20261130-p61bs8.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 6,
-      "headline": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "ts": 1796001764000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "'Rocky Horror' star mocks MAGA 'outrage spiral' after Thanksgiving Parade performance",
-        "desc": "Actor Kevin McHale mocked backlash to \"The Rocky Horror Show\" Macy's Thanksgiving Day Parade performance on X, inviting critics to see the Broadway show.",
-        "link": "https://www.foxnews.com/media/rocky-horror-star-mocks-maga-outrage-spiral-after-thanksgiving-parade-performance"
+        "title": "Harry Styles is joined by fiancée Zoë Kravitz in Australia as the couple enjoy a low-key beach date in Melbourne during his sold-out tour",
+        "desc": "Harry Styles may be one of the biggest pop stars on the planet, but the British singer has been doing his best to blend in with the locals during his time Down Under.",
+        "link": "https://www.dailymail.com/tvshowbiz/article-16331375/Harry-Styles-joined-fiance-Zoe-Kravitz.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
         "outlet": "BBC World",
         "lean": "centre",
-        "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-        "desc": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-        "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
+        "title": "Harry Styles fan injured after falling from balcony at concert",
+        "desc": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+        "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
        }
       ]
      }
@@ -646,8 +668,92 @@
      },
      {
       "id": 20,
-      "headline": "Codan sees first-half profit topping full-year 2026 on drone boom",
-      "summary": "Surging military demand has driven a second earnings guidance hike in two months, though management warned of limited visibility into the second half.",
+      "headline": "Sustainability chiefs go out of fashion just as green action is needed",
+      "summary": "Many of the world’s best-known businesses have watered down, ditched or abandoned green goals that many once insisted were central.",
+      "ts": 1796004486000,
+      "img": "https://static.ffx.io/images/$zoom_0.7849064258604895%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_713%2C$y_178/t_crop_custom/q_86%2Cf_auto/57cb11bf9eb96ad66bec340a74ce47aef78e8d7e",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Sustainability chiefs go out of fashion just as green action is needed",
+        "desc": "Many of the world’s best-known businesses have watered down, ditched or abandoned green goals that many once insisted were central.",
+        "link": "https://www.afr.com/work-and-careers/management/sustainability-chiefs-go-out-of-fashion-just-as-green-action-is-needed-20261130-p61iac?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 21,
+      "headline": "NDIS overhaul sparks M&A spree as under-pressure NIB shores up defence",
+      "summary": "NDIS plan management providers – big and small – are looking for safety in numbers as the government wields the axe over the 1500-strong industry.",
+      "ts": 1796003809000,
+      "img": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_jpg/ad56c35d3e064115b6179bd24e17d205a59a16a8",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "NDIS overhaul sparks M&A spree as under-pressure NIB shores up defence",
+        "desc": "NDIS plan management providers – big and small – are looking for safety in numbers as the government wields the axe over the 1500-strong industry.",
+        "link": "https://www.afr.com/street-talk/ndis-overhaul-sparks-m-and-a-spree-as-under-pressure-nib-shores-up-defence-20261130-p61ica?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 22,
+      "headline": "Forrestania lifts WA gold resource as Johnson Range mining begins",
+      "summary": "Forrestania Resources has upgraded its WA Johnson Range gold resource to 145,320 ounces and started mining. The company has also inked a 2Mt ore deal with Riversgold.",
+      "ts": 1796003442000,
+      "img": "https://static.ffx.io/images/$zoom_0.7354%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_40/t_crop_custom/q_86%2Cf_auto/71833197bfe15258a66f5a9fac602be729d29198a54dfa53084ba730005651c7",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Forrestania lifts WA gold resource as Johnson Range mining begins",
+        "desc": "Forrestania Resources has upgraded its WA Johnson Range gold resource to 145,320 ounces and started mining. The company has also inked a 2Mt ore deal with Riversgold.",
+        "link": "https://www.theage.com.au/business/companies/forrestania-lifts-wa-gold-resource-as-johnson-range-mining-begins-20261130-p61ifk.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+       }
+      ]
+     },
+     {
+      "id": 23,
+      "headline": "ASX rallies; Maas sinks as Aerotropolis deal fails",
+      "summary": "Shares rise on miners; October household spending rises just 0.1pc; TAL Daiichi sweetens Challenger offer; Codan rallies after lifting guidance; Peet, Ingenia deal clears ACCC hurdle. Follow live.",
+      "ts": 1796003207000,
+      "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5c79b9132269374b0341740df62b5c023b64edef69398c1d8980244a04850808",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "ASX rallies; Maas sinks as Aerotropolis deal fails",
+        "desc": "Shares rise on miners; October household spending rises just 0.1pc; TAL Daiichi sweetens Challenger offer; Codan rallies after lifting guidance; Peet, Ingenia deal clears ACCC hurdle. Follow live.",
+        "link": "https://www.afr.com/markets/equity-markets/asx-to-rise-on-wall-street-copper-rebounds-bhp-rallies-20261130-p61i7v?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 24,
+      "headline": "Codan tips first-half profit to top full-year 2026 on drone boom",
+      "summary": "Surging military demand has driven a second earnings guidance increase in two months, though management warned of limited visibility into the second half.",
       "ts": 1796002505000,
       "img": "https://static.ffx.io/images/$zoom_0.4168%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_625%2C$y_40/t_crop_custom/q_86%2Cf_auto/5ba06a952d4f87687390e146e1905e4408833b03",
       "divergent": null,
@@ -659,93 +765,9 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Codan sees first-half profit topping full-year 2026 on drone boom",
-        "desc": "Surging military demand has driven a second earnings guidance hike in two months, though management warned of limited visibility into the second half.",
+        "title": "Codan tips first-half profit to top full-year 2026 on drone boom",
+        "desc": "Surging military demand has driven a second earnings guidance increase in two months, though management warned of limited visibility into the second half.",
         "link": "https://www.afr.com/companies/manufacturing/codan-sees-first-half-profit-topping-full-year-2026-on-drone-boom-20261130-p61ie5?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 21,
-      "headline": "ASX rallies; Maas sinks as Aerotropolis deal fails; NAB to block Muse AI agent",
-      "summary": "Shares rise on miners; October household spending rises just 0.1pc; TAL Daiichi sweetens Challenger offer; Codan rallies after lifting guidance; Peet, Ingenia deal clears ACCC hurdle. Follow live.",
-      "ts": 1796001172000,
-      "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5c79b9132269374b0341740df62b5c023b64edef69398c1d8980244a04850808",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "ASX rallies; Maas sinks as Aerotropolis deal fails; NAB to block Muse AI agent",
-        "desc": "Shares rise on miners; October household spending rises just 0.1pc; TAL Daiichi sweetens Challenger offer; Codan rallies after lifting guidance; Peet, Ingenia deal clears ACCC hurdle. Follow live.",
-        "link": "https://www.afr.com/markets/equity-markets/asx-to-rise-on-wall-street-copper-rebounds-bhp-rallies-20261130-p61i7v?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 22,
-      "headline": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ tower",
-      "summary": "The prize-winning author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on a Canadian island.",
-      "ts": 1796000915000,
-      "img": "https://static.ffx.io/images/$zoom_0.6061851851851852%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_58%2C$y_9/t_crop_custom/q_86%2Cf_auto/d8362090a22b3e523060f77d3429d80d5e3ad2d808402b8e9122e283cf319bc2",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ tower",
-        "desc": "The prize-winning author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on a Canadian island.",
-        "link": "https://www.afr.com/world/north-america/margaret-atwood-takes-on-trading-titan-in-flap-over-bird-sushi-tower-20261130-p61ia8?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 23,
-      "headline": "New Premier Jess Wilson must think bigger; Liberal defector to lead One Nation Victoria; The three rules for using debt to build wealth",
-      "summary": "Read everything that’s happened in the news so far today.",
-      "ts": 1796000643000,
-      "img": "https://static.ffx.io/images/$zoom_0.6623%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/76090a246e2ff263ffaedcf5fec97f4631c3c53b",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "New Premier Jess Wilson must think bigger; Liberal defector to lead One Nation Victoria; The three rules for using debt to build wealth",
-        "desc": "Read everything that’s happened in the news so far today.",
-        "link": "https://www.afr.com/markets/equity-markets/new-premier-jess-wilson-must-think-bigger-liberal-defector-to-lead-one-nation-victoria-the-three-rules-for-using-debt-to-build-wealth-20261130-p61ien?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 24,
-      "headline": "Lightning Minerals unearths a tale of two Queensland treasures",
-      "summary": "Lightning Minerals is chasing a potential million-ounce gold prize beneath historic pits in Queensland, with high-grade tungsten hits nearby adding another string to its bow.",
-      "ts": 1796000495000,
-      "img": "https://static.ffx.io/images/$zoom_0.7354%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/bafad34d90b510e750a2c286fe79048dcbdbb719840b7ae6f5164d6a9ed64441",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "Lightning Minerals unearths a tale of two Queensland treasures",
-        "desc": "Lightning Minerals is chasing a potential million-ounce gold prize beneath historic pits in Queensland, with high-grade tungsten hits nearby adding another string to its bow.",
-        "link": "https://www.theage.com.au/business/companies/lightning-minerals-unearths-a-tale-of-two-queensland-treasures-20261130-p61iev.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        }
       ]
      }
@@ -1057,10 +1079,10 @@
      },
      {
       "id": 35,
-      "headline": "Netflix’s 7-Season Historical Fantasy Series Deliver A Masterclass In Blending Genres",
-      "summary": "For viewers seeking a title that pushes boundaries, this genre-blending fantasy series from the 2000s with nearly 200 episodes is an excellent option.",
-      "ts": 1796002218000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/netflix-official-logo-2026.jpg",
+      "headline": "27 Years Later, Buffy's Return Officially Rewrites The Show's Best Villain",
+      "summary": "Disney revives Buffy in print with a dark, intimate reimagining that reframes Spike's path from villain to conflicted savior.",
+      "ts": 1796004018000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/07/sarah-michelle-gellar-as-buffy-summers-looking-surprised-in-buffy-the-vampire-slayer-season-4.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1070,18 +1092,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Netflix’s 7-Season Historical Fantasy Series Deliver A Masterclass In Blending Genres",
-        "desc": "For viewers seeking a title that pushes boundaries, this genre-blending fantasy series from the 2000s with nearly 200 episodes is an excellent option.",
-        "link": "https://screenrant.com/netflix-historical-fantasy-inuyasha/"
+        "title": "27 Years Later, Buffy's Return Officially Rewrites The Show's Best Villain",
+        "desc": "Disney revives Buffy in print with a dark, intimate reimagining that reframes Spike's path from villain to conflicted savior.",
+        "link": "https://screenrant.com/buffy-the-vampire-return-spike-rewrite/"
        }
       ]
      },
      {
       "id": 36,
-      "headline": "37 Years Later, Calvin And Hobbes’ Best Snowman Comic Is Simply Undefeated",
-      "summary": "Bill Watterson uses Calvin’s snow sculptures to reveal a dark comedic logic that has rewritten comic strip gags ever since.",
-      "ts": 1796002218000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/calvin-and-hobbes-walking-in-the-snow.jpg",
+      "headline": "CBS Is Setting Up Its Yellowstone Reunion By Sidelining A Major Marshals Character",
+      "summary": "Marshals may be sidelining a key character to make way for a Yellowstone reunion, which would impact the storyline for everyone involved.",
+      "ts": 1796004018000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/3220767_ymar_s2_5009bc.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1091,9 +1113,9 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "37 Years Later, Calvin And Hobbes’ Best Snowman Comic Is Simply Undefeated",
-        "desc": "Bill Watterson uses Calvin’s snow sculptures to reveal a dark comedic logic that has rewritten comic strip gags ever since.",
-        "link": "https://screenrant.com/calvin-hobbes-best-snowman-comic/"
+        "title": "CBS Is Setting Up Its Yellowstone Reunion By Sidelining A Major Marshals Character",
+        "desc": "Marshals may be sidelining a key character to make way for a Yellowstone reunion, which would impact the storyline for everyone involved.",
+        "link": "https://screenrant.com/marshals-season-2-episode-8-jimmy-return-cal-sideline/"
        }
       ]
      }
@@ -1101,30 +1123,30 @@
    }
   ],
   "sourcesOk": [
-   "Crikey",
    "The Age",
-   "BBC World",
+   "Crikey",
    "ABC News",
+   "BBC World",
+   "7News",
    "Fox News",
    "Fox News Politics",
-   "BBC Tech",
-   "Ars Technica",
-   "The Age Federal Politics",
    "The Conversation",
-   "The Verge",
-   "ABC Business",
+   "The Age Federal Politics",
+   "BBC Tech",
    "AFR",
-   "Variety",
+   "Ars Technica",
    "The Age Business",
    "Fox Business",
-   "Deadline",
+   "Variety",
+   "The Verge",
    "BBC Sport",
-   "Screen Rant",
+   "Deadline",
    "Anime News Network",
-   "ABC Sport",
+   "Screen Rant",
    "SBS News",
+   "ABC Business",
+   "ABC Sport",
    "Daily Mail Australia",
-   "7News",
    "7News Sport"
   ],
   "sourcesFailed": [
@@ -1343,7 +1365,7 @@
   {
    "title": "Gerni 3100 2030PSI 1800W High Pressure Washer $99 C&C/Delivered @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/986415",
-   "votes": 101,
+   "votes": 103,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1795929832000
@@ -1351,7 +1373,7 @@
   {
    "title": "Impact Whey Protein 1kg (Strawberry or Choc Orange) $33.49 + $9.95 Delivery ($0 with $150 Order/ $7.99 C&C) @ MYPROTEIN",
    "link": "https://www.ozbargain.com.au/node/986459",
-   "votes": 89,
+   "votes": 91,
    "neg": 0,
    "category": "Groceries",
    "ts": 1795950755000
@@ -1359,7 +1381,7 @@
   {
    "title": "Quilton 3-Ply Toilet Tissue 48 Rolls $22.65 ($20.38 Subscribe & Save) + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/986486",
-   "votes": 86,
+   "votes": 87,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1795978851000
@@ -1367,7 +1389,7 @@
   {
    "title": "Samsung Galaxy Tab A11+ 128GB/6GB Wi-Fi $239 (via Price Check) + Delivery ($0 C&C) @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/986491",
-   "votes": 78,
+   "votes": 82,
    "neg": 0,
    "category": "Computing",
    "ts": 1795982060000
@@ -1381,9 +1403,9 @@
    "ts": 1795926297000
   },
   {
-   "title": "Infinity X1 2500 Lumen Rechargeable Work Light 3 Piece Set $24.98 Delivered @ Costco Wholesale",
+   "title": "Infinity X1 2500 Lumen Rechargeable Work Light 3 Piece Set $24.98 Delivered @ Costco Wholesale (Membership Required)",
    "link": "https://www.ozbargain.com.au/node/986407",
-   "votes": 73,
+   "votes": 74,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1795927438000
@@ -1399,7 +1421,7 @@
   {
    "title": "Join Optus NBN & Stay Connected for 90 Days, Get $300 Cashback (New Optus Customers) @ ShopBack AU",
    "link": "https://www.ozbargain.com.au/node/986492",
-   "votes": 67,
+   "votes": 70,
    "neg": 0,
    "category": "Internet",
    "ts": 1795982434000
@@ -1421,6 +1443,14 @@
    "ts": 1795932690000
   },
   {
+   "title": "Bambu Lab A1 Mini 3D Printer - $259 + Delivery ($0 C&C) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/986532",
+   "votes": 53,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1795996255000
+  },
+  {
    "title": "Team T-Force Delta RGB 16GB (2x8GB) 5200MHz CL40 DDR5 RAM $269 Delivered / C&C / in-Store @ Scorptec",
    "link": "https://www.ozbargain.com.au/node/986425",
    "votes": 52,
@@ -1435,14 +1465,6 @@
    "neg": 0,
    "category": "Internet",
    "ts": 1795925958000
-  },
-  {
-   "title": "$40 off $250-$399 Spend, $60 off $400+ Spend (e.g. Breville Barista Express $458) + Delivery ($0 C&C) @ The Good Guys",
-   "link": "https://www.ozbargain.com.au/node/986471",
-   "votes": 51,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1795957940000
   }
  ],
  "carried": {}
