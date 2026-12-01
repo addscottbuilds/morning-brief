@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T00:00:27.838Z",
+ "generatedAt": "2026-12-01T08:44:46.560Z",
  "markets": {
   "items": [
    {
@@ -7,64 +7,64 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 8949.2,
-    "chgPct": 1.3086442190827319,
+    "price": 8998.2,
+    "chgPct": 0.7750027998656146,
     "high52": 9296.7,
-    "off52": -3.7378854862478077
+    "off52": -3.2108167414243765
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 87.5,
-    "chgPct": 0.4707815815247577,
+    "price": 87.17,
+    "chgPct": 0.09186320527443767,
     "high52": 88.25,
-    "off52": -0.84985835694051
+    "off52": -1.2237960339943323
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 150,
-    "chgPct": 0.29419794636855917,
+    "price": 150.77,
+    "chgPct": 0.8090414958265911,
     "high52": 155.03,
-    "off52": -3.244533316132362
+    "off52": -2.747855253821835
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 59.56,
-    "chgPct": 0.5401727084175993,
+    "price": 59.34,
+    "chgPct": 0.16880202346374176,
     "high52": 65.18,
-    "off52": -8.622276772015962
+    "off52": -8.959803620742564
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 30.78,
-    "chgPct": 1.584160973681991,
+    "price": 30.9,
+    "chgPct": 1.9802005876144662,
     "high52": 47.78,
-    "off52": -35.5797404771871
+    "off52": -35.32858936793638
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6616,
-    "chgPct": -0.30085321864558023,
+    "price": 0.6654,
+    "chgPct": 0.09478649488370162,
     "high52": 0.7277,
-    "off52": -9.083413494571946
+    "off52": -8.56122028308369
    }
   ],
   "failed": [],
-  "note": "SEMI is 36% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
+  "note": "SEMI is 35% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
    {
     "sym": "GOOGL",
@@ -75,6 +75,14 @@
     "chgPct": 7.346526466641275
    },
    {
+    "sym": "WDS.AX",
+    "name": "Woodside",
+    "market": "ASX",
+    "price": 32.75,
+    "currency": "AUD",
+    "chgPct": 3.8693285340498624
+   },
+   {
     "sym": "AVGO",
     "name": "Broadcom",
     "market": "US",
@@ -83,12 +91,28 @@
     "chgPct": 3.8291617475627446
    },
    {
+    "sym": "STO.AX",
+    "name": "Santos",
+    "market": "ASX",
+    "price": 8.98,
+    "currency": "AUD",
+    "chgPct": 3.8150334800338124
+   },
+   {
     "sym": "TSLA",
     "name": "Tesla",
     "market": "US",
     "price": 413.73,
     "currency": "USD",
     "chgPct": 3.432500000000004
+   },
+   {
+    "sym": "XRO.AX",
+    "name": "Xero",
+    "market": "ASX",
+    "price": 77.07,
+    "currency": "AUD",
+    "chgPct": 2.7462975671274217
    }
   ]
  },
@@ -101,45 +125,52 @@
     "stories": [
      {
       "id": 0,
-      "headline": "Eight people arrested across Australia in relation to Dezi Freeman’s escape from Porepunkah",
-      "summary": "Freeman evaded police for months before being shot dead by officers.",
-      "ts": 1796081791000,
-      "img": "https://images.7news.com.au/publication/C-23234461/69f32a7cde7abe73c2c5d3f6a3fbd3e43f3d3919-16x9-x0y0w1280h720.png",
+      "headline": "Bunnings to roll out facial recognition tech to combat store crime",
+      "summary": "Australia's largest hardware retailer will begin scanning shoppers' faces early in the new year in a bid to crack down on violence and store crime.",
+      "ts": 1796110583000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/9bb6f5d283dba8d838c08c01e9f3e3ce?impolicy=wcms_crop_resize&cropH=1971&cropW=3504&xPos=0&yPos=183&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
-      "hasBothSides": false,
+      "hasBothSides": true,
       "sources": [
        {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Eight arrested for allegedly helping Dezi Freeman escape as police mount huge swoop across three states",
-        "desc": "Police have arrested eight people across three states over allegations they helped Dezi Freeman evade capture after he murdered two police officers.",
-        "link": "https://www.dailymail.com/news/article-16334361/dezi-freeman-eight-arrested-victoria-police-taskforce-summit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Eight people arrested across Australia in relation to Dezi Freeman’s escape from Porepunkah",
-        "desc": "Freeman evaded police for months before being shot dead by officers.",
-        "link": "https://7news.com.au/news/eight-people-arrested-across-australia-in-relation-to-dezi-freemans-escape-from-porepunkah-c-23234461"
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Bunnings to roll out facial recognition across Australian stores",
+        "desc": "Bunnings Warehouse stores will begin to roll out facial recognition technology nationwide in 2027.",
+        "link": "https://www.theage.com.au/national/bunnings-to-roll-out-facial-recognition-across-australian-stores-20261201-p61ix9.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
         "outlet": "ABC News",
         "lean": "centre",
-        "title": "Breaking: Police arrest eight people accused of helping police killer Dezi Freeman",
-        "desc": "Police arrest eight people across Victoria, New South Wales and Western Australia over alleged assistance they provided to Dezi Freeman.",
-        "link": "https://www.abc.net.au/news/2026-12-01/dezi-freeman-police-investigation-eight-arrested-assistance/107445800"
+        "title": "Bunnings to roll out facial recognition tech to combat store crime",
+        "desc": "Australia's largest hardware retailer will begin scanning shoppers' faces early in the new year in a bid to crack down on violence and store crime.",
+        "link": "https://www.abc.net.au/news/2026-12-01/bunnings-to-scan-customers-with-facial-recognition-technology/107447818"
+       },
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Bunnings to roll out controversial facial recognition technology that scans shoppers' faces as they enter stores",
+        "desc": "A national rollout of the controversial technology will begin in February.",
+        "link": "https://www.dailymail.com/news/article-16334697/Bunnings-facial-recognition-technology-rollout-crime-crackdown.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Alabama city's program to help Black men enter workforce faces scrutiny over discrimination concerns",
+        "desc": "Birmingham, Alabama's workforce accelerator offers job training and an IBM SkillsBuild credential, but Judicial Watch says it may investigate the program.",
+        "link": "https://www.foxnews.com/media/alabama-citys-program-help-black-men-enter-workforce-faces-scrutiny-over-discrimination-concerns"
        }
       ]
      },
      {
       "id": 1,
-      "headline": "‘It was like therapy in a way’: How footy helped Lachie Neale in a tumultuous year",
-      "summary": "Lachie Neale says the hardest part of a turbulent year, in which he very publicly split from wife Jules and spent much of the season considering his football future, was spending time away from his two children.",
-      "ts": 1796082276000,
-      "img": "https://static.ffx.io/images/$zoom_0.43890000000000007%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_330/t_crop_custom/q_86%2Cf_auto/50674a88fe52f42d5a15f1aad9fdacee84177ffc",
+      "headline": "Jess Wilson has been sworn in as Victorian premier. Her appointment has made history",
+      "summary": "Liberal leader Jess Wilson has made history as Victoria's first female Liberal premier.",
+      "ts": 1796111917000,
+      "img": "https://assets.sbs.com.au/dims4/default/bf2b069/2147483647/strip/false/crop/5552x2551+0+532/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F03%2Fe4%2F1901611d4418818aa8a33d874d45%2F20261130152448993663-original.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -149,53 +180,67 @@
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Lachie Neale reveals co-parenting agreement with ex-wife Jules after choosing Collingwood over West Coast despite children living in Perth",
-        "desc": "Lachie Neale has revealed he has struck an agreement with ex-wife Jules that will allow him to see their children 'quite often' while living in Melbourne.",
-        "link": "https://www.dailymail.com/tvshowbiz/article-16334147/lachie-neale-jules-neale-coparenting-deal-collingwood-perth.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Jess Wilson removes Aboriginal flag from parliament after vow to scrap historic Indigenous Treaty within her first 100 days",
+        "desc": "Wilson said the Aboriginal and Torres Strait Islander flags will remain outside the government building.",
+        "link": "https://www.dailymail.com/news/article-16334903/victoria-premier-jess-wilson-removes-aboriginal-flag.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
-        "outlet": "The Age",
+        "outlet": "Crikey",
         "lean": "left",
-        "title": "‘It was like therapy in a way’: How footy helped Lachie Neale in a tumultuous year",
-        "desc": "Lachie Neale says the hardest part of a turbulent year, in which he very publicly split from wife Jules and spent much of the season considering his football future, was spending time away from his two children.",
-        "link": "https://www.theage.com.au/sport/afl/it-was-like-therapy-in-a-way-how-footy-helped-lachie-neale-in-a-tumultuous-year-20261201-p61i74.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Jess Wilson in a hurry to reform Victoria after historic election win",
+        "desc": "New Victorian premier Jess Wilson has a laundry list of legislation she wants her Coalition government to get through parliament before Christmas. Meanwhile, Labor is trying to reflect on its disastrous result and stem the bleeding. The post Jess Wilson in a hurry to reform Victoria after historic election win appeared first on Crikey.",
+        "link": "https://www.crikey.com.au/2026/12/01/jess-wilson-reform-victoria-election-win-anthony-albanese-jim-chalmers-labor-coalition/"
+       },
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Jess Wilson has been sworn in as Victorian premier. Her appointment has made history",
+        "desc": "Liberal leader Jess Wilson has made history as Victoria's first female Liberal premier.",
+        "link": "https://www.sbs.com.au/news/article/jess-wilson-sworn-in-victoria-premier/vdp50n1ls"
        }
       ]
      },
      {
       "id": 2,
-      "headline": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-      "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
-      "ts": 1796081873000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+      "headline": "Ellen Sandell makes Greens history as party forms Victoria's opposition",
+      "summary": "Victoria's new opposition leader Ellen Sandell entered parliament in 2014 as the first Greens MP in the lower house.",
+      "ts": 1796110646000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/2f9eec1c5c92d80bfefa9f5c8643c492?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
-      "hasBothSides": false,
+      "hasBothSides": true,
       "sources": [
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Greens likely to be Victoria’s official opposition",
+        "desc": "The Greens are on track to become Victoria’s official opposition after securing the seat of Williamstown.",
+        "link": "https://www.theage.com.au/national/greens-likely-to-be-victoria-s-official-opposition-20261201-p61iy2.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Ellen Sandell makes Greens history as party forms Victoria's opposition",
+        "desc": "Victoria's new opposition leader Ellen Sandell entered parliament in 2014 as the first Greens MP in the lower house.",
+        "link": "https://www.abc.net.au/news/2026-12-01/ellen-sandell-victorian-greens-opposition-leader/107447104"
+       },
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Woman who accused Russell Brand of rape speaks out for the first time as she claims he 'took years of my life' and attacks his lawyers for perpetuating 'rape myths' in trial",
-        "desc": "Saima Afzal accused Brand of raping her in a bedsit in 1999 after she met the comic at a Labour party conference in Bournemouth.",
-        "link": "https://www.dailymail.com/crime-desk/article-16333647/Woman-accused-Brand-rape-speaks.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-        "desc": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
-        "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss"
+        "title": "Billionaire socialite Laura Hazzouri makes a tone-deaf comment about killing an animal for her $120K Hermès handbag as she turns her husband's Christmas party into a red carpet event",
+        "desc": "Socialite Laura Hazzouri has courted controversy after making a rather tone-deaf remark about the animal feathers adorning her extraordinarily expensive designer handbag.",
+        "link": "https://www.dailymail.com/tvshowbiz/article-16334119/laura-hazzouri-hermes-handbag-christmas-party-red-carpet.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        }
       ]
      },
      {
       "id": 3,
-      "headline": "US judge puts firing squad execution on hold for Fort Hood mass shooter",
-      "summary": "The judge ruled Monday that Nidal Hasan should have more time to seek to stop the execution in Texas and he must file paperwork by June of 2027.",
-      "ts": 1796080748000,
-      "img": "https://images.7news.com.au/publication/C-23234335/02e41ad247692f3298e81d6c4e1ae37af5cc7e06-16x9-x0y0w1280h720.png",
+      "headline": "Police killer Dezi Freeman's alleged helpers unmasked",
+      "summary": "Police have accused a Victorian couple of housing police killer Dezi Freeman for more than a month, as more details emerge about eight people accused of helping the sovereign citizen while he was on the run.",
+      "ts": 1796107731000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/b6877977759cfba94583ecd28ea46550?impolicy=wcms_crop_resize&cropH=536&cropW=953&xPos=0&yPos=212&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -203,27 +248,97 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Fort Hood shooter's firing squad execution is halted after Army declared it would be live streamed - then Trump backtracked",
-        "desc": "A federal judge has granted a stay of execution for Fort Hood shooter Nidal Hasan, just three days before he was scheduled to face a military firing squad.",
-        "link": "https://www.dailymail.com/news/article-16332857/Fort-Hood-shooter-execution-delay-hearing-decision-live-stream-backtrack-Nidal-Hasan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Police killer Dezi Freeman's alleged helpers unmasked",
+        "desc": "Police have accused a Victorian couple of housing police killer Dezi Freeman for more than a month, as more details emerge about eight people accused of helping the sovereign citizen while he was on the run.",
+        "link": "https://www.abc.net.au/news/2026-12-01/dezi-freeman-police-arrests-alleged-sympathisers-court-hearing/107447686"
        },
        {
-        "outlet": "7News",
+        "outlet": "SBS News",
         "lean": "centre",
-        "title": "US judge puts firing squad execution on hold for Fort Hood mass shooter",
-        "desc": "The judge ruled Monday that Nidal Hasan should have more time to seek to stop the execution in Texas and he must file paperwork by June of 2027.",
-        "link": "https://7news.com.au/news/united-states/us-judge-puts-firing-squad-execution-on-hold-for-fort-hood-mass-shooter-c-23234335"
+        "title": "Dezi Freeman's alleged helpers 'associated' with sovereign citizen movement, police say",
+        "desc": "Eight people have been charged for allegedly providing assistance to Dezi Freeman while he was on the run from police.",
+        "link": "https://www.sbs.com.au/news/article/dezi-freeman-alleged-associates-arrested/ayox5yxqo"
+       },
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Dezi Freeman's alleged accomplice stuns court with sovereign citizen rant after he was accused of housing the double cop killer while on the run",
+        "desc": "A man accused of housing double cop killer Dezi Freeman has launched an extraordinary courtroom rant opposing his extradition from NSW to face charges in Victoria.",
+        "link": "https://www.dailymail.com/news/article-16334679/mark-mahony-extradition-dezi-freeman-greenwich-park-court.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        }
       ]
      },
      {
       "id": 4,
-      "headline": "Cruel dog poisoner caught on camera targeting beloved pet in Melbourne's north",
-      "summary": "Police are hunting the culprit, who left behind threatening notes and tainted food.",
-      "ts": 1796080067000,
-      "img": "https://images.7news.com.au/publication/C-23233246/9a6aa10dfb950748d9e9199ec3a9e5d0d415ba27-16x9-x0y0w1280h720.png",
+      "headline": "Researchers capture Great Barrier Reef coral spawn data ahead of Super El Niño",
+      "summary": "Conservationists, scientists and traditional owners are gathering data during the reef's annual coral spawn ahead of an expected El Niño-driven decline.",
+      "ts": 1796106669000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/8ab61ca7e510f2ea4eaf5ef1050c8317?impolicy=wcms_crop_resize&cropH=933&cropW=1658&xPos=0&yPos=54&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Researchers capture Great Barrier Reef coral spawn data ahead of Super El Niño",
+        "desc": "Conservationists, scientists and traditional owners are gathering data during the reef's annual coral spawn ahead of an expected El Niño-driven decline.",
+        "link": "https://www.abc.net.au/news/2026-12-01/scientists-monitor-great-barrier-reef-coral-spawn/107448024"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "NFL great and Super Bowl hero Haloti Ngata dies suddenly aged 42: ‘Heartbroken’",
+        "desc": "‘Words cannot adequately express the love and respect we have for him.’",
+        "link": "https://7news.com.au/sport/nfl/nfl-great-and-super-bowl-hero-haloti-ngata-dies-suddenly-aged-42-heartbroken-c-23236281"
+       },
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42",
+        "desc": "Haloti Ngata, the Oregon star who anchored the Baltimore Ravens' Super Bowl XLVII defense, has died at 42, his agent and a Utah lawmaker confirmed.",
+        "link": "https://www.foxnews.com/outkick-sports/haloti-ngata-nfl-legend-baltimore-ravens-super-bowl-xlvii-champion-dead-age-42"
+       }
+      ]
+     },
+     {
+      "id": 5,
+      "headline": "Mum Noemi Kondacs guilty of murder for allowing bashing of baby son Rhuan Immanuel Bosch",
+      "summary": "A jury found she did not stop her husband inflicting injuries and abuse she knew could be fatal.",
+      "ts": 1796114177000,
+      "img": "https://images.7news.com.au/publication/C-23238929/4b348ca7c72d2b786e66537910eb0e05ca18f942-16x9-x0y126w912h513.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Mum Noemi Kondacs guilty of murder for allowing bashing of baby son Rhuan Immanuel Bosch",
+        "desc": "A jury found she did not stop her husband inflicting injuries and abuse she knew could be fatal.",
+        "link": "https://7news.com.au/news/crime/mum-noemi-kondacs-guilty-of-murder-for-allowing-bashing-of-baby-son-rhuan-immanuel-bosch--c-23238929"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Man pleads guilty to bashing an elderly grandfather",
+        "desc": "A 31-year-old man who bashed an elderly grandfather to death in Noosa on Queensland’s Sunshine Coast has pleaded guilty to the brutal crime.",
+        "link": "https://www.theage.com.au/national/man-pleads-guilty-to-bashing-an-elderly-grandfather-20261201-p61iy8.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 6,
+      "headline": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+      "ts": 1796112201000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -233,72 +348,16 @@
        {
         "outlet": "The Age",
         "lean": "left",
-        "title": "School locked down in Melbourne’s outer north after major police operation",
-        "desc": "A school in Melbourne’s north was reportedly placed in lockdown on Tuesday during school drop off, with a major police operation underway in the area.",
-        "link": "https://www.theage.com.au/national/victoria/school-locked-down-in-melbourne-s-outer-north-after-major-police-operation-20261201-p61inr.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Kim Jong-un in no rush to meet Trump as he deepens ties with Beijing",
+        "desc": "The North Korean leader is making his first state visit to China, just weeks after the US president was in town, and is happy to keep giving Donald Trump the cold shoulder.",
+        "link": "https://www.theage.com.au/world/asia/kim-jong-un-in-no-rush-to-meet-trump-as-he-deepens-ties-with-beijing-20261201-p61irr.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
-        "outlet": "7News",
+        "outlet": "BBC World",
         "lean": "centre",
-        "title": "Cruel dog poisoner caught on camera targeting beloved pet in Melbourne's north",
-        "desc": "Police are hunting the culprit, who left behind threatening notes and tainted food.",
-        "link": "https://7news.com.au/news/crime/cruel-dog-poisoner-caught-on-camera-targeting-beloved-pet-in-melbournes-north-c-23233246"
-       }
-      ]
-     },
-     {
-      "id": 5,
-      "headline": "Manhunt continues as elderly priest recovers from surgery after brutal attack by e-bike rider",
-      "summary": "Police are still hunting the suspect, who allegedly kicked and stomped on the priest’s head.",
-      "ts": 1796079360000,
-      "img": "https://images.7news.com.au/publication/C-23233967/2fa8bb06545f0ea2a843d9665819d8e1c7a1a6ae-16x9-x0y0w1280h720.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Manhunt continues as elderly priest recovers from surgery after brutal attack by e-bike rider",
-        "desc": "Police are still hunting the suspect, who allegedly kicked and stomped on the priest’s head.",
-        "link": "https://7news.com.au/sunrise/manhunt-continues-as-elderly-priest-recovers-from-surgery-after-brutal-attack-by-e-bike-rider-c-23233967"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Sydney priest seriously injured in 'unprovoked' attack",
-        "desc": "Police say Father Huy Viet Nguyen was stomped on up to 15 times during the incident in Western Sydney's Mount Druitt.",
-        "link": "https://www.abc.net.au/news/2026-12-01/sydney-priest-huy-viet-nguyen-seriously-injured-after-attack/107444670"
-       }
-      ]
-     },
-     {
-      "id": 6,
-      "headline": "NFL world in mourning over sudden death of much-loved Denver Broncos assistant coach Jamar Cain",
-      "summary": "Tributes are pouring in for the 46-year-old father.",
-      "ts": 1796077360000,
-      "img": "https://images.7news.com.au/publication/C-23234234/0b79e6ddce11f2de53be2679efdcaaebfecb2fc6-16x9-x0y2w1280h720.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "NFL world in mourning over sudden death of much-loved Denver Broncos assistant coach Jamar Cain",
-        "desc": "Tributes are pouring in for the 46-year-old father.",
-        "link": "https://7news.com.au/sport/nfl/nfl-world-in-mourning-over-sudden-death-of-much-loved-denver-broncos-assistant-coach-jamar-cain-c-23234234"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Denver Broncos coach Jamar Cain dead at 46: NFL team left 'shocked and devastated' by his 'sudden' passing",
-        "desc": "The married, father-of-two was on the sideline during the Broncos' loss to the Pittsburgh Steelers on Friday. A cause of death has not been announced.",
-        "link": "https://www.dailymail.com/sport/nfl/article-16333877/denver-broncos-jamar-cain-death.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+        "desc": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+        "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss"
        }
       ]
      }
@@ -310,10 +369,10 @@
     "stories": [
      {
       "id": 7,
-      "headline": "Dem Senate challenger Ahmed Moor calls Israel 'apartheid,' says Fetterman has 'no future' in the party",
-      "summary": "Ahmed Moor claims John Fetterman has alienated Pennsylvania voters and \"has no future\" in the Democratic Party as he launches an early 2028 primary bid.",
-      "ts": 1796082566000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/ahmed-moor-john-fetterman2.jpg?ve=1&tl=1",
+      "headline": "Labor courts corporate leaders on red tape but holds firm on tax reforms",
+      "summary": "The prime minister distanced himself from Saturday’s state election result as outspoken backbenchers question the government’s direction after the Victorian wipeout.",
+      "ts": 1796107390000,
+      "img": "https://static.ffx.io/images/$zoom_0.20742018518518518%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_40%2C$y_81/t_crop_custom/q_86%2Cf_auto/a95a713ab9e06ecef16c08e2084fe1f09fb2a4a5",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -321,20 +380,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Dem Senate challenger Ahmed Moor calls Israel 'apartheid,' says Fetterman has 'no future' in the party",
-        "desc": "Ahmed Moor claims John Fetterman has alienated Pennsylvania voters and \"has no future\" in the Democratic Party as he launches an early 2028 primary bid.",
-        "link": "https://www.foxnews.com/politics/dem-senate-challenger-ahmed-moor-calls-israel-apartheid-says-fetterman-has-no-future-party"
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "Labor courts corporate leaders on red tape but holds firm on tax reforms",
+        "desc": "The prime minister distanced himself from Saturday’s state election result as outspoken backbenchers question the government’s direction after the Victorian wipeout.",
+        "link": "https://www.theage.com.au/politics/federal/albanese-distances-himself-from-victorian-labor-wipeout-20261201-p61ipc.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
        }
       ]
      },
      {
       "id": 8,
-      "headline": "Trump allies clash over hemp crackdown that could yank THC gummies and drinks off shelves",
-      "summary": "President Donald Trump faces a GOP split over hemp as Sen. Tim Sheehy warns Montana farmers and veterans using CBD for PTSD could lose access Dec. 11.",
-      "ts": 1796078721000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/10/931/523/intoxicating-hemp-products-banned-ohio.jpg?ve=1&tl=1",
+      "headline": "Ed Husic tells ministers to pull their heads in",
+      "summary": "Outspoken Labor backbencher Ed Husic has delivered a sharp rebuke to those ministers who bluntly rejected criticisms from Victorian Labor Senator Michelle Ananda-Rajah. Speaking in the wake of the Victorian rout of Labor, Ananda-Rajah called for this month’s budget update to make extensive policy changes, including means testing some measures, criticised the budget for hitting business, and declar",
+      "ts": 1796107237000,
+      "img": null,
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -342,20 +401,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Trump allies clash over hemp crackdown that could yank THC gummies and drinks off shelves",
-        "desc": "President Donald Trump faces a GOP split over hemp as Sen. Tim Sheehy warns Montana farmers and veterans using CBD for PTSD could lose access Dec. 11.",
-        "link": "https://www.foxnews.com/politics/trump-allies-clash-hemp-crackdown-yank-thc-gummies-drinks-shelves"
+        "outlet": "The Conversation",
+        "lean": "centre",
+        "title": "Ed Husic tells ministers to pull their heads in",
+        "desc": "Outspoken Labor backbencher Ed Husic has delivered a sharp rebuke to those ministers who bluntly rejected criticisms from Victorian Labor Senator Michelle Ananda-Rajah. Speaking in the wake of the Victorian rout of Labor, Ananda-Rajah called for this month’s budget update to make extensive policy changes, including means testing some measures, criticised the budget for hitting business, and declar",
+        "link": "https://theconversation.com/ed-husic-tells-ministers-to-pull-their-heads-in-297524"
        }
       ]
      },
      {
       "id": 9,
-      "headline": "Reporter’s Notebook: Duffy’s $50B FAA plan faces Senate turbulence before Democrats take control",
-      "summary": "Transportation Secretary Sean Duffy seeks $50 billion for FAA modernization, but Senate Republicans lack the 51 votes needed to pass a reconciliation bill.",
-      "ts": 1796076256000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/sean-duffy-faa-fox-news.png?ve=1&tl=1",
+      "headline": "House values are tumbling $4 billion a day – with further falls to come",
+      "summary": "Experts believe that once the property market settles towards the end of next year, it will be affordable for many Australians previously priced out of buying a home.",
+      "ts": 1796105349000,
+      "img": "https://static.ffx.io/images/$zoom_0.2349%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_96/t_crop_custom/q_86%2Cf_auto/6fad418e2590ba492366062842ffec186ba93a08",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -363,19 +422,19 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Reporter’s Notebook: Duffy’s $50B FAA plan faces Senate turbulence before Democrats take control",
-        "desc": "Transportation Secretary Sean Duffy seeks $50 billion for FAA modernization, but Senate Republicans lack the 51 votes needed to pass a reconciliation bill.",
-        "link": "https://www.foxnews.com/politics/reporters-notebook-duffys-50b-faa-plan-faces-senate-turbulence-democrats-take-control"
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "House values are tumbling $4 billion a day – with further falls to come",
+        "desc": "Experts believe that once the property market settles towards the end of next year, it will be affordable for many Australians previously priced out of buying a home.",
+        "link": "https://www.theage.com.au/politics/federal/house-values-are-tumbling-4-billion-a-day-with-further-falls-to-come-20261201-p61isj.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
        }
       ]
      },
      {
       "id": 10,
       "headline": "Coalition sidelined: Greens agree to wave through EU free trade deal",
-      "summary": "The free trade agreement, worth about $10 billion a year to the Australian economy, previously faced an impasse in the Senate.",
-      "ts": 1796072416000,
+      "summary": "The free trade agreement, worth about $10 billion a year, will ease tariffs and allow Australian producers to use names such as prosecco, feta and halloumi.",
+      "ts": 1796102635000,
       "img": "https://static.ffx.io/images/$zoom_0.2676%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_333%2C$y_0/t_crop_custom/q_86%2Cf_auto/9e2fa7493e875b9263e41038ae796f0367c7f662",
       "divergent": null,
       "left_view": null,
@@ -387,38 +446,17 @@
         "outlet": "The Age Federal Politics",
         "lean": "left",
         "title": "Coalition sidelined: Greens agree to wave through EU free trade deal",
-        "desc": "The free trade agreement, worth about $10 billion a year to the Australian economy, previously faced an impasse in the Senate.",
+        "desc": "The free trade agreement, worth about $10 billion a year, will ease tariffs and allow Australian producers to use names such as prosecco, feta and halloumi.",
         "link": "https://www.theage.com.au/politics/federal/coalition-sidelined-greens-agree-to-wave-through-eu-free-trade-deal-20261201-p61imc.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
        }
       ]
      },
      {
       "id": 11,
-      "headline": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
-      "summary": "Hagen Hopkins/Getty Images Barring something unexpected from Winston Peters – which has happened before – New Zealanders appear to be looking at either another right-leaning government, or another election. After the release of the final results of the 2026 election last Friday, there is no plausible centre-left path to government. That’s unless Peters reprises his kingmaker role and decides New Z",
-      "ts": 1796071928000,
-      "img": null,
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Conversation",
-        "lean": "centre",
-        "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
-        "desc": "Hagen Hopkins/Getty Images Barring something unexpected from Winston Peters – which has happened before – New Zealanders appear to be looking at either another right-leaning government, or another election. After the release of the final results of the 2026 election last Friday, there is no plausible centre-left path to government. That’s unless Peters reprises his kingmaker role and decides New Z",
-        "link": "https://theconversation.com/balance-of-power-why-qiulae-wongs-golden-opportunity-also-carries-real-risk-297729"
-       }
-      ]
-     },
-     {
-      "id": 12,
-      "headline": "Spanish socialism's fall credited to Rubio's foreign aid cuts as Republicans hail rejection of far-left rule",
-      "summary": "House Republicans claim USAID money propped up Spain's socialist government before election defeat, citing funds for leftist programs in El Salvador.",
-      "ts": 1796070482000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/931/523/rubio-white-house-fox-news.jpeg?ve=1&tl=1",
+      "headline": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
+      "summary": "White House Chief of Staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda.",
+      "ts": 1796101618000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/05/931/523/miller-wh-briefing-2.jpg?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -428,9 +466,30 @@
        {
         "outlet": "Fox News Politics",
         "lean": "right",
-        "title": "Spanish socialism's fall credited to Rubio's foreign aid cuts as Republicans hail rejection of far-left rule",
-        "desc": "House Republicans claim USAID money propped up Spain's socialist government before election defeat, citing funds for leftist programs in El Salvador.",
-        "link": "https://www.foxnews.com/politics/spanish-socialism-fall-credited-rubio-foreign-aid-cuts-republicans-hail-rejection-far-left-rule"
+        "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
+        "desc": "White House Chief of Staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda.",
+        "link": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year"
+       }
+      ]
+     },
+     {
+      "id": 12,
+      "headline": "Labor is brawling over Victoria’s drubbing while Albanese avoids the tough questions",
+      "summary": "There is serious dissent in Labor ranks, and it isn’t just confined to NSW Premier Chris Minns. Ducking questions on Labor’s collapse in Victoria is a luxury Albanese no longer has.",
+      "ts": 1796100534000,
+      "img": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/b206f0786a6b63aae1d70b6403386f48c717b380",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "Labor is brawling over Victoria’s drubbing while Albanese avoids the tough questions",
+        "desc": "There is serious dissent in Labor ranks, and it isn’t just confined to NSW Premier Chris Minns. Ducking questions on Labor’s collapse in Victoria is a luxury Albanese no longer has.",
+        "link": "https://www.theage.com.au/politics/federal/labor-is-brawling-over-victoria-s-drubbing-while-albanese-avoids-the-tough-questions-20261201-p61iso.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
        }
       ]
      }
@@ -442,10 +501,10 @@
     "stories": [
      {
       "id": 13,
-      "headline": "The best Cyber Monday deals we’ve found so far",
-      "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still do. This is, quite possibly, your last chance to save on the wishlist items that you’re looking to buy ahead ",
-      "ts": 1796075929000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "ts": 1796114434000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -453,51 +512,23 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Verge",
+        "outlet": "BBC Tech",
         "lean": "centre",
-        "title": "The best Cyber Monday deals we’ve found so far",
-        "desc": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still do. This is, quite possibly, your last chance to save on the wishlist items that you’re looking to buy ahead ",
-        "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+        "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+        "desc": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
        },
        {
-        "outlet": "Ars Technica",
+        "outlet": "The Verge",
         "lean": "centre",
-        "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-        "desc": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
-        "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
+        "title": "Anthropic says its AI hasn’t broken current encryption standards",
+        "desc": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" i",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
        }
       ]
      },
      {
       "id": 14,
-      "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining s",
-      "ts": 1796066047000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-        "desc": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining s",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
-       },
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-        "desc": "The former AI partners are trading accusations as they prepare to compete in hardware.",
-        "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
-       }
-      ]
-     },
-     {
-      "id": 15,
       "headline": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
       "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
       "ts": 1796063289000,
@@ -525,11 +556,11 @@
       ]
      },
      {
-      "id": 16,
-      "headline": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-      "summary": "\"We made our accounting folks extremely ecstatic.\"",
-      "ts": 1796081366000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg",
+      "id": 15,
+      "headline": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+      "summary": "During Cyber Monday, you can get the award-winning Sony Bravia 8 II OLED for over 30 percent off. | Photo by John Higgins / The Verge Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has ",
+      "ts": 1796105317000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -537,20 +568,41 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Ars Technica",
+        "outlet": "The Verge",
         "lean": "centre",
-        "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-        "desc": "\"We made our accounting folks extremely ecstatic.\"",
-        "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
+        "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+        "desc": "During Cyber Monday, you can get the award-winning Sony Bravia 8 II OLED for over 30 percent off. | Photo by John Higgins / The Verge Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has ",
+        "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026"
+       }
+      ]
+     },
+     {
+      "id": 16,
+      "headline": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+      "summary": "The Bose QuietComfort Gen 2 in eye-catching rosewood mauve. | Photo: John Higgins / The Verge Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several exclusive shades. Specifically, the mint (Amazon, Best Buy), green (Amazon, Best Buy),",
+      "ts": 1796094776000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268702_Bose_QuietComfort_Headphones_Gen_2_review_JHIGGINS_716A9403.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+        "desc": "The Bose QuietComfort Gen 2 in eye-catching rosewood mauve. | Photo: John Higgins / The Verge Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several exclusive shades. Specifically, the mint (Amazon, Best Buy), green (Amazon, Best Buy),",
+        "link": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale"
        }
       ]
      },
      {
       "id": 17,
-      "headline": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
-      "summary": "In the rain or in the snow, I got the funky Flow. I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey Windows tablet built for gaming, and it uses a specialized AMD APU with integrated graphics. The concept sounds ridiculous — like it sh",
-      "ts": 1796080239000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/257597_Asus_ROG_Flow_Z13_2025_ADiBenedetto_0003.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
+      "summary": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario Kart World for $50 off, which is a rare discount and a particularly welcome one given the hybrid console received a $50 price hike in May. If you already own a Switch 2, though, there ar",
+      "ts": 1796093213000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0175_f1b8d7.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -560,18 +612,18 @@
        {
         "outlet": "The Verge",
         "lean": "centre",
-        "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
-        "desc": "In the rain or in the snow, I got the funky Flow. I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey Windows tablet built for gaming, and it uses a specialized AMD APU with integrated graphics. The concept sounds ridiculous — like it sh",
-        "link": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale"
+        "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
+        "desc": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario Kart World for $50 off, which is a rare discount and a particularly welcome one given the hybrid console received a $50 price hike in May. If you already own a Switch 2, though, there ar",
+        "link": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale"
        }
       ]
      },
      {
       "id": 18,
-      "headline": "A mystery cybersecurity paper is sowing panic in the AI world",
-      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" i",
-      "ts": 1796079988000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
+      "summary": "Amazon’s Alexa Photo Frame just received its first discount. | Photo: Jennifer Pattison Tuohy / The Verge Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while. Luckily for you, we’ve revisited our past holiday gift guides and rounded up the best discounts on the litany of presents we’ve recommended over the p",
+      "ts": 1796086800000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6928.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -581,9 +633,9 @@
        {
         "outlet": "The Verge",
         "lean": "centre",
-        "title": "A mystery cybersecurity paper is sowing panic in the AI world",
-        "desc": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" i",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
+        "desc": "Amazon’s Alexa Photo Frame just received its first discount. | Photo: Jennifer Pattison Tuohy / The Verge Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while. Luckily for you, we’ve revisited our past holiday gift guides and rounded up the best discounts on the litany of presents we’ve recommended over the p",
+        "link": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026"
        }
       ]
      }
@@ -595,10 +647,10 @@
     "stories": [
      {
       "id": 19,
-      "headline": "Queensland orders pause on Anthropic data centre decision",
-      "summary": "The Queensland government has directed local planning authorities to pause a decision on the Western Downs Digital Park for two months.",
-      "ts": 1796082831000,
-      "img": "https://static.ffx.io/images/$zoom_0.6228%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/a76a75cdada5caf2ccb8e0000bfdeffd9ff7f46876874a24ad2299e47b3d7ce3",
+      "headline": "Dalby delay proves politics of data centres are always local",
+      "summary": "Not even the world’s most valuable artificial intelligence company has cracked the solution for the controversial facilities’ PR problem.",
+      "ts": 1796109200000,
+      "img": "https://static.ffx.io/images/$zoom_0.9858046698872786%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_1118%2C$y_286/t_crop_custom/q_86%2Cf_auto/84735a9d7fa61061e19f3685b268560be8693e0c",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -608,9 +660,37 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Queensland orders pause on Anthropic data centre decision",
-        "desc": "The Queensland government has directed local planning authorities to pause a decision on the Western Downs Digital Park for two months.",
-        "link": "https://www.afr.com/companies/infrastructure/queensland-orders-pause-on-anthropic-data-centre-decision-20261201-p61inz?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Dalby delay proves politics of data centres are always local",
+        "desc": "Not even the world’s most valuable artificial intelligence company has cracked the solution for the controversial facilities’ PR problem.",
+        "link": "https://www.afr.com/technology/dalby-delay-proves-politics-of-data-centres-are-always-local-20261201-p61iwe?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Sea monsters: The race to make giant floating data centres heats up",
+        "desc": "Hate the thought of having a data centre next door? This one is going on a river.",
+        "link": "https://www.theage.com.au/business/companies/the-race-to-build-the-world-s-first-large-floating-data-centre-heats-up-20261201-p61imy.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+       }
+      ]
+     },
+     {
+      "id": 20,
+      "headline": "Data centre imports shave nearly a percentage point off GDP growth",
+      "summary": "Spending on imported chips and servers has hit a fresh record, but economists anticipate it will be offset by growth in public demand and business investment.",
+      "ts": 1796105918000,
+      "img": "https://static.ffx.io/images/$zoom_0.13191330343796712%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_52/t_crop_custom/q_86%2Cf_auto/96895d27dc535582d015a12749ba0212d37cac01",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Data centre imports shave nearly a percentage point off GDP growth",
+        "desc": "Spending on imported chips and servers has hit a fresh record, but economists anticipate it will be offset by growth in public demand and business investment.",
+        "link": "https://www.afr.com/policy/economy/data-centre-imports-shave-nearly-a-percentage-point-off-gdp-growth-20261201-p61inc?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
         "outlet": "ABC Business",
@@ -622,67 +702,39 @@
       ]
      },
      {
-      "id": 20,
-      "headline": "Maas’ future hinges on Firmus securing funding, analysts warn",
-      "summary": "If Firmus cannot raise money to build new data centres in Asia and Australia, Maas Group’s electrical manufacturing business is at risk, Macquarie analysts say.",
-      "ts": 1796081309000,
-      "img": "https://static.ffx.io/images/$zoom_0.6269065914771436%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_1018%2C$y_1749/t_crop_custom/q_86%2Cf_auto/fde540c30122a56c831c8382fd7ff21f0e9f744ca2fd9fafec17a449b8009577",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Maas’ future hinges on Firmus securing funding, analysts warn",
-        "desc": "If Firmus cannot raise money to build new data centres in Asia and Australia, Maas Group’s electrical manufacturing business is at risk, Macquarie analysts say.",
-        "link": "https://www.afr.com/technology/maas-future-hinges-on-firmus-securing-funding-warn-analysts-20261201-p61inx?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "‘Perfect storm’ for property developers threatens housing supply, analysts warn",
-        "desc": "As house prices fall, analysts say it is harming pre-sales and making it harder for new construction projects to get off the ground.",
-        "link": "https://www.theage.com.au/business/companies/perfect-storm-for-property-developers-threatens-housing-supply-analysts-warn-20261130-p61hys.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       }
-      ]
-     },
-     {
       "id": 21,
-      "headline": "House prices suffer worst slump since the 1950s",
-      "summary": "Sydney’s housing market has tumbled more than ever on record, but Perth and Brisbane are catching up.",
-      "ts": 1796073947000,
-      "img": "https://static.ffx.io/images/$zoom_1.1767%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_67/t_crop_custom/q_86%2Cf_auto/30f49ce60270d5a00de3b0e86b15c510df673dfe202c25dd5e7a56d4c08aca4a",
+      "headline": "Intelligence Committee excluded from Jensen Huang's Congress grilling",
+      "summary": "Leaders of the House Intelligence Committee say their exclusion \"may delay getting to the truth\" of the Nvidia chief's potential national security risk.",
+      "ts": 1796104357000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/fea482c9525110a8377e8823f48d515f?impolicy=wcms_crop_resize&cropH=2475&cropW=4400&xPos=396&yPos=242&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
       "hasBothSides": false,
       "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "House prices suffer worst slump since the 1950s",
-        "desc": "Sydney’s housing market has tumbled more than ever on record, but Perth and Brisbane are catching up.",
-        "link": "https://www.afr.com/property/residential/record-downturn-strips-156-000-from-sydney-homes-perth-brisbane-tank-20261201-p61hor?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
        {
         "outlet": "ABC Business",
         "lean": "centre",
-        "title": "Forced house sales a 'realistic scenario' in biggest price slump in 40 years",
-        "desc": "Australia's biggest downturn in property prices in records dating back to the 1980s has hit, and economists and real estate agents expect further house price falls into next year.",
-        "link": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
+        "title": "Intelligence Committee excluded from Jensen Huang's Congress grilling",
+        "desc": "Leaders of the House Intelligence Committee say their exclusion \"may delay getting to the truth\" of the Nvidia chief's potential national security risk.",
+        "link": "https://www.abc.net.au/news/2026-12-01/nvidia-jensen-huang-committee-hearing-latest/107447468"
+       },
+       {
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "Nvidia CEO Jensen Huang heads to Capitol Hill as chipmaker faces scrutiny over China",
+        "desc": "Nvidia CEO Jensen Huang heads to Capitol Hill for House interviews and a public Senate hearing on AI export controls following a tumultuous leadership shakeup.",
+        "link": "https://www.foxbusiness.com/fox-news-tech/nvidia-ceo-jensen-huang-heads-capitol-hill-chipmaker-faces-scrutiny-over-china"
        }
       ]
      },
      {
       "id": 22,
-      "headline": "James Hardie to pay $91.5m to settle investor class action",
-      "summary": "The building materials giant denied liability as it struck an in-principle deal to settle the class action lodged over a 2022 profit downgrade.",
-      "ts": 1796083078000,
-      "img": "https://static.ffx.io/images/$zoom_0.5689837037037038%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_899%2C$y_219/t_crop_custom/q_86%2Cf_auto/b961e64af520a3dcab23bd86666c1d2f39ed5824",
+      "headline": "$289m venue makeover to help bring international shows to Sydney's west",
+      "summary": "Final designs for the $288.9 million upgrade in Parramatta have been given the green light this week.",
+      "ts": 1796110117000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/fc4b96839f62af11bd1967b629ea5e42?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=248&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -690,20 +742,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "AFR",
+        "outlet": "ABC Business",
         "lean": "centre",
-        "title": "James Hardie to pay $91.5m to settle investor class action",
-        "desc": "The building materials giant denied liability as it struck an in-principle deal to settle the class action lodged over a 2022 profit downgrade.",
-        "link": "https://www.afr.com/companies/manufacturing/james-hardie-to-pay-91-5m-to-settle-investor-class-action-20261201-p61inp?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "$289m venue makeover to help bring international shows to Sydney's west",
+        "desc": "Final designs for the $288.9 million upgrade in Parramatta have been given the green light this week.",
+        "link": "https://www.abc.net.au/news/2026-12-01/nsw-riverside-theatres-redevelopment-announced-parramatta/107448208"
        }
       ]
      },
      {
       "id": 23,
-      "headline": "BHP farewells ex-CEO Mike Henry with $60m package",
-      "summary": "Former BHP chief Mike Henry ended a 25-year stint at the miner on Monday, and will walk away with $31 million of shares and almost as much again in potential bonuses.",
-      "ts": 1796082083000,
-      "img": "https://static.ffx.io/images/$zoom_0.49339999999999995%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_672%2C$y_239/t_crop_custom/q_86%2Cf_auto/cb7594a0d76d2d8f52ecf32d5afafab86d9665b6",
+      "headline": "Premier, ministerial staff slashed as Wilson wields public service axe",
+      "summary": "Jess Wilson has ousted Victoria’s top mandarins in an overhaul aimed at unwinding of what she claimed as Labor’s politicisation of the government workforce.",
+      "ts": 1796110107000,
+      "img": "https://static.ffx.io/images/$zoom_0.3825%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_186%2C$y_391/t_crop_custom/q_86%2Cf_auto/4c9525a284039fb32ce348d8aa77d57fd8525b42",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -713,18 +765,18 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "BHP farewells ex-CEO Mike Henry with $60m package",
-        "desc": "Former BHP chief Mike Henry ended a 25-year stint at the miner on Monday, and will walk away with $31 million of shares and almost as much again in potential bonuses.",
-        "link": "https://www.afr.com/companies/mining/bhp-farewells-ex-ceo-mike-henry-with-60m-package-20261201-p61ifz?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Premier, ministerial staff slashed as Wilson wields public service axe",
+        "desc": "Jess Wilson has ousted Victoria’s top mandarins in an overhaul aimed at unwinding of what she claimed as Labor’s politicisation of the government workforce.",
+        "link": "https://www.afr.com/politics/ey-partner-ex-pc-boss-to-lead-key-victorian-departments-as-axe-falls-20261201-p61io0?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 24,
-      "headline": "EY partner, ex-PC boss to lead key Victorian departments as axe falls",
-      "summary": "Premier Jess Wilson has ousted Victoria’s top mandarins in a major overhaul aimed at unwinding Labor’s politicisation of the public service.",
-      "ts": 1796080161000,
-      "img": "https://static.ffx.io/images/$zoom_0.3502%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_264%2C$y_307/t_crop_custom/q_86%2Cf_auto/cf2662b9bb11ebef04a4a707d1397d023af2c164",
+      "headline": "Woolies hit by surge in supplier complaints, board notified",
+      "summary": "The Australian Food and Grocery Council confirmed the supplier concerns raised over Woolworths’ cost-cutting program was a “widespread issue”.",
+      "ts": 1796109818000,
+      "img": "https://static.ffx.io/images/$zoom_0.6622%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_583%2C$y_332/t_crop_custom/q_86%2Cf_auto/2dbc2238a0401d40d2fe8c558e8e25f2414a22cd",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -734,9 +786,9 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "EY partner, ex-PC boss to lead key Victorian departments as axe falls",
-        "desc": "Premier Jess Wilson has ousted Victoria’s top mandarins in a major overhaul aimed at unwinding Labor’s politicisation of the public service.",
-        "link": "https://www.afr.com/politics/ey-partner-ex-pc-boss-to-lead-key-victorian-departments-as-axe-falls-20261201-p61io0?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Woolies hit by surge in supplier complaints, board notified",
+        "desc": "The Australian Food and Grocery Council confirmed the supplier concerns raised over Woolworths’ cost-cutting program was a “widespread issue”.",
+        "link": "https://www.afr.com/companies/retail/woolies-hit-by-surge-in-supplier-complaints-board-notified-20261201-p61iur?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      }
@@ -748,10 +800,10 @@
     "stories": [
      {
       "id": 25,
-      "headline": "NFL world in mourning over sudden death of much-loved Denver Broncos assistant coach Jamar Cain",
-      "summary": "Tributes are pouring in for the 46-year-old father.",
-      "ts": 1796077360000,
-      "img": "https://images.7news.com.au/publication/C-23234234/0b79e6ddce11f2de53be2679efdcaaebfecb2fc6-16x9-x0y2w1280h720.jpg",
+      "headline": "Premiership Women's Rugby plans league expansion",
+      "summary": "Premiership Women's Rugby will expand the league from nine to 10 sides in the near future.",
+      "ts": 1796106655000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f898/live/d0faec90-ed53-11f1-9331-5f10f19f68d9.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -759,23 +811,51 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "NFL world in mourning over sudden death of much-loved Denver Broncos assistant coach Jamar Cain",
-        "desc": "Tributes are pouring in for the 46-year-old father.",
-        "link": "https://7news.com.au/sport/nfl/nfl-world-in-mourning-over-sudden-death-of-much-loved-denver-broncos-assistant-coach-jamar-cain-c-23234234"
-       },
-       {
         "outlet": "BBC Sport",
         "lean": "centre",
-        "title": "Broncos 'shocked' by death of defensive coach Cain",
-        "desc": "The Denver Broncos are in mourning after the \"sudden\" death of defensive line coach Jamar Cain aged 46.",
-        "link": "https://www.bbc.co.uk/sport/american-football/articles/crp3ed8qq32vo?at_medium=RSS&at_campaign=rss"
+        "title": "Premiership Women's Rugby plans league expansion",
+        "desc": "Premiership Women's Rugby will expand the league from nine to 10 sides in the near future.",
+        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4gnkw4wj9jo?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "After 49 years, wheelchair rugby has its first Women's World Championship",
+        "desc": "Almost a half century on from the invention of the popular Paralympic sport, Australian wheelchair rugby trailblazer Shae Graham will lead her nation at the inaugural Women's World Championship in Paris.",
+        "link": "https://www.abc.net.au/news/2026-12-01/graham-leads-aus-at-first-wheelchair-rugby-womens-world-champs/107438468"
        }
       ]
      },
      {
       "id": 26,
+      "headline": "Why Lachie Neale chose Collingwood for blockbuster move",
+      "summary": "Lachie Neale is adamant he can play his best football for Collingwood despite living on the opposite side of the country to his young family.",
+      "ts": 1796105551000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/419ccb08de190fc8a84cdaa9925f39b9?impolicy=wcms_crop_resize&cropH=864&cropW=1536&xPos=0&yPos=0&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Why Lachie Neale chose Collingwood for blockbuster move",
+        "desc": "Lachie Neale is adamant he can play his best football for Collingwood despite living on the opposite side of the country to his young family.",
+        "link": "https://www.abc.net.au/news/2026-12-01/lachie-neale-collingwood-brisbane-lions/107448234"
+       },
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "Collingwood make rare move as sign of respect for departed icons Scott Pendlebury and Steele Sidebottom",
+        "desc": "The decision comes as the club embarks on a new era without the two all-time greats.",
+        "link": "https://7news.com.au/sport/afl/collingwood-make-rare-move-as-sign-of-respect-for-departed-icons-scott-pendlebury-and-steele-sidebottom-c-23235847"
+       }
+      ]
+     },
+     {
+      "id": 27,
       "headline": "'Ongoing complications' see Butters undergo fresh ankle surgery",
       "summary": "Zak Butters's career as a Western Bulldogs player receives an early setback as is he was forced to go under the knife once more.",
       "ts": 1796067672000,
@@ -803,7 +883,7 @@
       ]
      },
      {
-      "id": 27,
+      "id": 28,
       "headline": "Nathan Lyon to play on following Test axing",
       "summary": "After missing his first Test squad in 15 years, Nathan Lyon is keen to play for New South Wales in the Sheffield Shield in an effort to save his international career.",
       "ts": 1796023732000,
@@ -831,39 +911,11 @@
       ]
      },
      {
-      "id": 28,
-      "headline": "Carlton’s senior group put through fitness test as full group returns for first day of pre-season",
-      "summary": "An unheralded Blues youngster caught the eye as Josh Fraser kicked off his first pre-season as coach.",
-      "ts": 1796009089000,
-      "img": "https://images.7news.com.au/publication/C-23230612/1e05915cda34972aa05aeb92576d463f23313d50-16x9-x0y2w1280h720.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Carlton’s senior group put through fitness test as full group returns for first day of pre-season",
-        "desc": "An unheralded Blues youngster caught the eye as Josh Fraser kicked off his first pre-season as coach.",
-        "link": "https://7news.com.au/sport/afl/carltons-senior-group-put-through-fitness-test-as-full-group-returns-for-first-day-of-pre-season-c-23230612"
-       },
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "France scores after full-time to win epic Test rugby final over Springboks",
-        "desc": "France defeats South Africa to win the inaugural Nations Championship, claiming victory in an epic final 40–34.",
-        "link": "https://www.abc.net.au/news/2026-11-30/france-defeat-south-africa-springboks-nations-championship-final/107439860"
-       }
-      ]
-     },
-     {
       "id": 29,
-      "headline": "Runner-up George Russell’s blunt one-word rejection of rare Formula 1 offer as Oscar Piastri earns Qatar podium",
-      "summary": "Oscar Piastri got the ‘absolute maximum’ to earn back-to-back podiums alongside one disappointed rival.",
-      "ts": 1795987188000,
-      "img": "https://images.7news.com.au/publication/C-23229166/9fd54fd2a4b1f01dc785f3ce5495852b586a98f3-16x9-x0y0w1280h720.jpg",
+      "headline": "Rew debut start of something special - Banton",
+      "summary": "Stand-in England captain Tom Banton predicts \"the start of something special\" when Thomas Rew makes his international debut against Australia on Wednesday.",
+      "ts": 1796111669000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cea1/live/d945c8d0-ed4d-11f1-a6a2-d3c601b5b4c2.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -871,27 +923,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "7News Sport",
+        "outlet": "BBC Sport",
         "lean": "centre",
-        "title": "Runner-up George Russell’s blunt one-word rejection of rare Formula 1 offer as Oscar Piastri earns Qatar podium",
-        "desc": "Oscar Piastri got the ‘absolute maximum’ to earn back-to-back podiums alongside one disappointed rival.",
-        "link": "https://7news.com.au/sport/motorsport/runner-up-george-russells-blunt-one-word-rejection-of-rare-formula-1-offer-as-oscar-piastri-earns-qatar-podium-c-23229166"
-       },
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Piastri provides trademark humour as he claims another F1 podium in Qatar",
-        "desc": "Oscar Piastri has finished third in the F1 Qatar Grand Prix, as world champion Kimi Antonelli claimed his 10th win of the season.",
-        "link": "https://www.abc.net.au/news/2026-11-30/f1-live-qatar-grand-prix-oscar-piastri-george-russell/106998758"
+        "title": "Rew debut start of something special - Banton",
+        "desc": "Stand-in England captain Tom Banton predicts \"the start of something special\" when Thomas Rew makes his international debut against Australia on Wednesday.",
+        "link": "https://www.bbc.co.uk/sport/cricket/articles/c98r70zr38xno?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
       "id": 30,
-      "headline": "Emotional toll clear as centurion Mitch Marsh skips media after Australia’s T20 loss to England",
-      "summary": "If ever there was a sign of Sandpapergate’s impact, this was it.",
-      "ts": 1795984456000,
-      "img": "https://images.7news.com.au/publication/C-23229074/b9dc4ec5238ce24bafac3d7470f0567b54def619-16x9-x0y0w1280h720.jpg",
+      "headline": "Mike Hussey hits back at Allan Border critique of T20 team: ‘Can’t fully agree’",
+      "summary": "‘I don’t think we are devaluing it.’",
+      "ts": 1796110586000,
+      "img": "https://images.7news.com.au/publication/C-23238374/bb8085d0ab168f1fd94aed14264c303a30e76c0c-16x9-x0y2w1304h733.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -901,16 +946,9 @@
        {
         "outlet": "7News Sport",
         "lean": "centre",
-        "title": "Emotional toll clear as centurion Mitch Marsh skips media after Australia’s T20 loss to England",
-        "desc": "If ever there was a sign of Sandpapergate’s impact, this was it.",
-        "link": "https://7news.com.au/sport/cricket/emotional-toll-clear-as-centurion-mitch-marsh-skips-media-after-australias-t20-loss-to-england-c-23229074"
-       },
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Marsh century not enough as England seal T20 series with seven-run victory",
-        "desc": "Mitch Marsh took three weeks of frustration out on England's bowlers with a 49-ball century, but it still was not enough to save Australia from a seven-run loss and T20 series defeat at the SCG.",
-        "link": "https://www.abc.net.au/news/2026-11-30/england-defeats-australia-by-seven-runs-in-fourth-t20/107440840"
+        "title": "Mike Hussey hits back at Allan Border critique of T20 team: ‘Can’t fully agree’",
+        "desc": "‘I don’t think we are devaluing it.’",
+        "link": "https://7news.com.au/sport/cricket/mike-hussey-hits-back-at-allan-border-critique-of-t20-team-cant-fully-agree-c-23238374"
        }
       ]
      }
@@ -922,10 +960,10 @@
     "stories": [
      {
       "id": 31,
-      "headline": "Apple’s Top Podcasts Of 2026: ‘Crime Junkie’ Topples Joe Rogan While Paige DeSorbo & Hannah Berner’s ‘Giggly Squad’ Takes Video Show Crown",
-      "summary": "Apple has released its list of top podcasts of the year, and Joe Rogan has lost his crown to the true-crime podcast Crime Junkie. Rogan, who hosts The Joe Rogan Experience, topped the list in 2025 but fell to third place this year as the Ashley Flowers-hosted show took the top spot and The Daily by The New […]",
-      "ts": 1796080291000,
-      "img": "https://deadline.com/wp-content/uploads/2026/11/apple-podcasts-2026-top-charts.jpg",
+      "headline": "Cannes Marché du Film Set to Launch Creator Economy Forum",
+      "summary": "Cannes’ Marché du Film is set to launch the Creator Economy Forum, a two-day program linking creators with producers, distributors, brands and investors. The Forum will unspool May 16-17 in Cannes, building on the success of the 2026 Creator Economy Summit, the Marché announced Tuesday. It will combine talks led by industry leaders and creators […]",
+      "ts": 1796112056000,
+      "img": "https://variety.com/wp-content/uploads/2026/11/Creator-Economy-Summit.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -933,27 +971,27 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Deadline",
+        "outlet": "Variety",
         "lean": "centre",
-        "title": "Apple’s Top Podcasts Of 2026: ‘Crime Junkie’ Topples Joe Rogan While Paige DeSorbo & Hannah Berner’s ‘Giggly Squad’ Takes Video Show Crown",
-        "desc": "Apple has released its list of top podcasts of the year, and Joe Rogan has lost his crown to the true-crime podcast Crime Junkie. Rogan, who hosts The Joe Rogan Experience, topped the list in 2025 but fell to third place this year as the Ashley Flowers-hosted show took the top spot and The Daily by The New […]",
-        "link": "https://deadline.com/2026/11/apple-top-podcasts-2026-crime-junkie-joe-rogan-giggly-squad-1237235829/"
+        "title": "Cannes Marché du Film Set to Launch Creator Economy Forum",
+        "desc": "Cannes’ Marché du Film is set to launch the Creator Economy Forum, a two-day program linking creators with producers, distributors, brands and investors. The Forum will unspool May 16-17 in Cannes, building on the success of the 2026 Creator Economy Summit, the Marché announced Tuesday. It will combine talks led by industry leaders and creators […]",
+        "link": "https://variety.com/2026/film/global/cannes-marche-du-film-launch-creator-economy-forum-may-2027-1236961696/"
        },
        {
-        "outlet": "Screen Rant",
+        "outlet": "Deadline",
         "lean": "centre",
-        "title": "Apple TV’s Hit Crime Series Officially Confirms Season 3 Fate",
-        "desc": "Apple TV's hit crime series has officially confirmed the fate of its third season ahead of its upcoming season 2 premiere on December 2.",
-        "link": "https://screenrant.com/bad-monkey-season-3-renewed-apple-tv/"
+        "title": "Cannes Market Jumps On ‘Obsession’ & ‘Backrooms’ Wave To Launch First Creator Economy Forum For 2027 Edition",
+        "desc": "The Cannes Film Festival’s Marché du Film is expanding its activities devoted to creator-led films, to launch the inaugural Creator Economy Forum at its 2027 edition next May. The new two-day program will build on the 2026 Creator Economy Summit piloted by the market at this year’s edition. Activities will include project presentations, market screenings […]",
+        "link": "https://deadline.com/2026/12/cannes-market-first-creator-economy-forum-2027-1237236707/"
        }
       ]
      },
      {
       "id": 32,
-      "headline": "‘Demon Slayer,’ ‘Cyberpunk: Edgerunners 2’ Top Netflix’s New Monthly Anime Chart as ‘Home of Anime’ Hub Launches",
-      "summary": "Netflix is giving anime its own front-of-house destination. Starting Dec. 1, the streamer is rolling out “Home of Anime” worldwide, a dedicated hub placed prominently on members’ homepages across TV, web and mobile. The move follows audience behavior on the platform. Close to half of Netflix members watched anime during the past year, and “anime” […]",
-      "ts": 1796078424000,
-      "img": "https://variety.com/wp-content/uploads/2025/09/Demon-Slayer-Infinity-Castle1.jpg",
+      "headline": "Microdrama Gets an AI Script Doctor as Singapore’s Gengis AI Opens Writer’s Room Beta",
+      "summary": "An AI script tool aimed squarely at microdrama writers has gone into private beta in Singapore, the first piece of a platform designed to turn a screenplay into a finished AI film. Gengis AI, a Singapore company that builds AI tools for film and TV producers, launched YAM Writer’s Room on Dec. 1, as the […]",
+      "ts": 1796113175000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -963,25 +1001,18 @@
        {
         "outlet": "Variety",
         "lean": "centre",
-        "title": "‘Demon Slayer,’ ‘Cyberpunk: Edgerunners 2’ Top Netflix’s New Monthly Anime Chart as ‘Home of Anime’ Hub Launches",
-        "desc": "Netflix is giving anime its own front-of-house destination. Starting Dec. 1, the streamer is rolling out “Home of Anime” worldwide, a dedicated hub placed prominently on members’ homepages across TV, web and mobile. The move follows audience behavior on the platform. Close to half of Netflix members watched anime during the past year, and “anime” […]",
-        "link": "https://variety.com/2026/tv/news/demon-slayer-edgerunners-2-top-netflix-new-monthly-anime-chart-1236961370/"
-       },
-       {
-        "outlet": "Anime News Network",
-        "lean": "centre",
-        "title": "Netflix to Stream 4 Evangelion Anime Films Worldwide From December 18",
-        "desc": "Netflix to stream Evangelion: 1.11 You Are (Not) Alone, Evangelion: 2.22 You Can (Not) Advance, Evangelion: 3.33 You Can (Not) Redo, Evangelion: 3.0+1.01: Thrice Upon A Time",
-        "link": "https://www.animenewsnetwork.com/news/2026-11-30/netflix-to-stream-4-evangelion-anime-films-worldwide-from-december-18/.244331"
+        "title": "Microdrama Gets an AI Script Doctor as Singapore’s Gengis AI Opens Writer’s Room Beta",
+        "desc": "An AI script tool aimed squarely at microdrama writers has gone into private beta in Singapore, the first piece of a platform designed to turn a screenplay into a finished AI film. Gengis AI, a Singapore company that builds AI tools for film and TV producers, launched YAM Writer’s Room on Dec. 1, as the […]",
+        "link": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/"
        }
       ]
      },
      {
       "id": 33,
-      "headline": "Thomas Noguchi, ‘Coroner to the Stars’ Including Marilyn Monroe and Sharon Tate, Dies at 99",
-      "summary": "Thomas Noguchi, the longtime chief medical examiner who determined the causes of death for stars including Marilyn Monroe, Natalie Wood and Sharon Tate, died on Sunday. He was 99. Noguchi died in his home in Los Angeles, the New York Times confirmed. Known as the “coroner to the stars,” Noguchi conducted hundreds of autopsies on […]",
-      "ts": 1796077249000,
-      "img": "https://variety.com/wp-content/uploads/2026/06/NoguchiLead.png",
+      "headline": "Russell Brand Accuser Waives Anonymity To Recount “Horrific” Court Experience: “I Felt Like I Was The One On Trial”",
+      "summary": "A woman who accused Russell Brand of rape has said that giving evidence against the Forgetting Sarah Marshall star in court was a “horrific” experience. Saima Afzal, who has spent her career campaigning to end violence against women and girls, waived her legal right to anonymity to tell Channel 4 News that she felt like […]",
+      "ts": 1796112727000,
+      "img": "https://deadline.com/wp-content/uploads/2026/11/Screenshot-2026-12-01-at-07.16.19-e1796109607689.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -989,76 +1020,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Thomas Noguchi, ‘Coroner to the Stars’ Including Marilyn Monroe and Sharon Tate, Dies at 99",
-        "desc": "Thomas Noguchi, the longtime chief medical examiner who determined the causes of death for stars including Marilyn Monroe, Natalie Wood and Sharon Tate, died on Sunday. He was 99. Noguchi died in his home in Los Angeles, the New York Times confirmed. Known as the “coroner to the stars,” Noguchi conducted hundreds of autopsies on […]",
-        "link": "https://variety.com/2026/film/people-news/thomas-noguchi-dead-coroner-to-stars-1236961286/"
-       },
-       {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "Thomas Noguchi Dies: L.A.’s “Coroner To The Stars” Who Investigated Deaths Of Monroe, RFK, Belushi & More Was 99",
-        "desc": "Dr. Thomas Noguchi, the longtime Los Angeles County medical examiner known as “Coroner to the Stars” who did death investigations on Marilyn Monroe, Janis Joplin, Natalie Wood, John Belushi and many other celebrities, died Sunday. He was 99. No cause of death or other details were immediately available. Noguchi joined the Los Angeles County Coroner’s […]",
-        "link": "https://deadline.com/2026/11/thomas-noguchi-dead-coroner-to-the-stars-1237235711/"
+        "title": "Russell Brand Accuser Waives Anonymity To Recount “Horrific” Court Experience: “I Felt Like I Was The One On Trial”",
+        "desc": "A woman who accused Russell Brand of rape has said that giving evidence against the Forgetting Sarah Marshall star in court was a “horrific” experience. Saima Afzal, who has spent her career campaigning to end violence against women and girls, waived her legal right to anonymity to tell Channel 4 News that she felt like […]",
+        "link": "https://deadline.com/2026/12/russell-brand-accuser-saima-afzal-horrific-court-experience-1237236689/"
        }
       ]
      },
      {
       "id": 34,
-      "headline": "‘Bad Monkey’ Renewed for Season 3 at Apple TV Ahead of Season 2 Premiere",
-      "summary": "“Bad Monkey” has scored an early Season 3 renewal at Apple TV, Variety has learned. The renewal news comes just two days before Season 2 of the comedy series is set to debut. Episodes will air weekly on Wednesdays on Apple TV through Feb. 3, 2027. The show, based on the Carl Hiaasen novel of […]",
-      "ts": 1796076900000,
-      "img": "https://variety.com/wp-content/uploads/2026/11/Bad_Monkey_Photo_020201.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "‘Bad Monkey’ Renewed for Season 3 at Apple TV Ahead of Season 2 Premiere",
-        "desc": "“Bad Monkey” has scored an early Season 3 renewal at Apple TV, Variety has learned. The renewal news comes just two days before Season 2 of the comedy series is set to debut. Episodes will air weekly on Wednesdays on Apple TV through Feb. 3, 2027. The show, based on the Carl Hiaasen novel of […]",
-        "link": "https://variety.com/2026/tv/news/bad-monkey-renewed-season-3-apple-tv-season-2-premiere-1236961225/"
-       },
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "‘Bad Monkey’ Lands Early Season 3 Renewal At Apple",
-        "desc": "Apple TV has renewed Bad Monkey for a third season, just days ahead of its upcoming second season premiere on December 2. The comedy’s Season 2 will air one episode at premiere with new episodes dropping Wednesdays until February 3. The series is executive produced and led by Vince Vaughn in the role of Andrew […]",
-        "link": "https://deadline.com/2026/11/bad-monkey-season-3-renewal-apple-tv-1237235655/"
-       }
-      ]
-     },
-     {
-      "id": 35,
-      "headline": "AI Dominates Asia TV Forum 2026 Program as Angel, YouTube and CJ ENM Executives Head to Singapore",
-      "summary": "Artificial intelligence will run through much of the conference lineup at this year’s Asia TV Forum & Market (ATF), which takes place Dec. 1–4 at Singapore’s Marina Bay Sands. Sessions will cover AI-native studios, likeness rights, library licensing and data-led greenlight decisions. The event opens Dec. 1 with the ATF Leaders Dialogue, organized around the […]",
-      "ts": 1796083200000,
-      "img": "https://variety.com/wp-content/uploads/2026/11/ATF.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "AI Dominates Asia TV Forum 2026 Program as Angel, YouTube and CJ ENM Executives Head to Singapore",
-        "desc": "Artificial intelligence will run through much of the conference lineup at this year’s Asia TV Forum & Market (ATF), which takes place Dec. 1–4 at Singapore’s Marina Bay Sands. Sessions will cover AI-native studios, likeness rights, library licensing and data-led greenlight decisions. The event opens Dec. 1 with the ATF Leaders Dialogue, organized around the […]",
-        "link": "https://variety.com/2026/tv/markets-festivals/ai-asia-tv-forum-2026-program-angel-youtube-cj-enm-1236959196/"
-       }
-      ]
-     },
-     {
-      "id": 36,
-      "headline": "15 Darkest Garfield Minus Garfield Strips (So Far)",
-      "summary": "Garfield Minus Garfield removes the iconic cat from the cartoon, turning Jon Arbuckle’s life into a nightmare. Here are the webcomic’s best strips.",
-      "ts": 1796082318000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/jon-with-a-disintegrating-garfield.jpg",
+      "headline": "Netflix Finds Its Most Bingeable Political Thriller Of 2026 With Trinity | Review",
+      "summary": "Creator Jed Mercurio builds up Netflix's Trinity to be the perfect binge for political thriller lovers, though he sacrifices some in the process.",
+      "ts": 1796112079000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/richard-madden-in-trinity-2026.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1068,9 +1043,51 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "15 Darkest Garfield Minus Garfield Strips (So Far)",
-        "desc": "Garfield Minus Garfield removes the iconic cat from the cartoon, turning Jon Arbuckle’s life into a nightmare. Here are the webcomic’s best strips.",
-        "link": "https://screenrant.com/dark-garfield-minus-strips-jon-arbuckle-depressing/"
+        "title": "Netflix Finds Its Most Bingeable Political Thriller Of 2026 With Trinity | Review",
+        "desc": "Creator Jed Mercurio builds up Netflix's Trinity to be the perfect binge for political thriller lovers, though he sacrifices some in the process.",
+        "link": "https://screenrant.com/trinity-season-1-review/"
+       }
+      ]
+     },
+     {
+      "id": 35,
+      "headline": "Final Fantasy 7 Remake: Traces Of Two Pasts Releases March 2027",
+      "summary": "If you're looking for a companion for Final Fantasy 7: Revelation, Final Fantasy 7 Remake: Traces Of Two Pasts is a great shout.",
+      "ts": 1796112079000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/final-fantasy-7-revelation-dlc-release-2028-vincent-valentine.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "Final Fantasy 7 Remake: Traces Of Two Pasts Releases March 2027",
+        "desc": "If you're looking for a companion for Final Fantasy 7: Revelation, Final Fantasy 7 Remake: Traces Of Two Pasts is a great shout.",
+        "link": "https://screenrant.com/final-fantasy-7-remake-traces-two-pasts-march-2027/"
+       }
+      ]
+     },
+     {
+      "id": 36,
+      "headline": "‘Trinity’ Review: Richard Madden and Gugu Mbatha-Raw Deliver a Tense Conspiracy Thriller",
+      "summary": "In the new Netflix series “Trinity,” creator Jed Mercurio reteams with Richard Madden, who starred in his 2018 limited series “Bodyguard” and won a Golden Globe for the role. Here, Madden plays Secretary of Defense Webb Preston, who becomes enamored of reserved naval commander Katherine Decker (Gugu Mbatha-Raw). Career-driven, Katherine finds her life becoming complicated […]",
+      "ts": 1796112060000,
+      "img": "https://variety.com/wp-content/uploads/2026/11/TRINITY_n_S1_E4_00_26_26_12ra.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "‘Trinity’ Review: Richard Madden and Gugu Mbatha-Raw Deliver a Tense Conspiracy Thriller",
+        "desc": "In the new Netflix series “Trinity,” creator Jed Mercurio reteams with Richard Madden, who starred in his 2018 limited series “Bodyguard” and won a Golden Globe for the role. Here, Madden plays Secretary of Defense Webb Preston, who becomes enamored of reserved naval commander Katherine Decker (Gugu Mbatha-Raw). Career-driven, Katherine finds her life becoming complicated […]",
+        "link": "https://variety.com/2026/tv/reviews/trinity-review-richard-madden-netflix-1236957288/"
        }
       ]
      }
@@ -1079,29 +1096,29 @@
   ],
   "sourcesOk": [
    "Crikey",
-   "The Age",
    "ABC News",
-   "BBC World",
-   "7News",
-   "The Age Federal Politics",
-   "Fox News Politics",
+   "The Age",
    "Fox News",
-   "The Conversation",
-   "BBC Tech",
+   "BBC World",
+   "Fox News Politics",
    "Ars Technica",
-   "The Age Business",
-   "ABC Business",
+   "The Conversation",
    "The Verge",
-   "AFR",
-   "ABC Sport",
-   "Variety",
+   "The Age Federal Politics",
    "Fox Business",
+   "ABC Sport",
+   "BBC Tech",
+   "Variety",
    "Deadline",
-   "Screen Rant",
-   "SBS News",
+   "The Age Business",
+   "AFR",
+   "ABC Business",
    "Anime News Network",
-   "Daily Mail Australia",
+   "SBS News",
    "BBC Sport",
+   "Screen Rant",
+   "Daily Mail Australia",
+   "7News",
    "7News Sport"
   ],
   "sourcesFailed": [
@@ -1126,6 +1143,18 @@
     ],
     "overview": "John Madden's remarkable journey-from a Super Bowl-winning partnership with Al Davis and the Raiders, to creating Madden NFL, and becoming one of the most iconic voices in football history.",
     "released": "2026-11-26"
+   },
+   {
+    "title": "Way of the Warrior Kid",
+    "year": "2026",
+    "rating": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy"
+    ],
+    "overview": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
+    "released": "2026-11-25"
    },
    {
     "title": "Clashing Through the Snow",
@@ -1160,18 +1189,6 @@
      "Fantasy"
     ],
     "overview": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-    "released": "2026-11-20"
-   },
-   {
-    "title": "Paper Tiger",
-    "year": "2026",
-    "rating": 7,
-    "genres": [
-     "Crime",
-     "Drama",
-     "Thriller"
-    ],
-    "overview": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
     "released": "2026-11-20"
    }
   ],
@@ -1302,124 +1319,124 @@
  "commGames": null,
  "deals": [
   {
-   "title": "30% Off 1-Time Payments: Torbox Essential Plan 1yr US$25.20, Standard 1yr US$42, Pro 1yr US$84 @ Torbox",
-   "link": "https://www.ozbargain.com.au/node/986558",
-   "votes": 129,
-   "neg": 0,
-   "category": "Internet",
-   "ts": 1796004393000
-  },
-  {
-   "title": "[Pre Order] My27 Zeekr 7GT Free Colour + Charger + 2 Services + Gift from $55,900 + on-Roads @ Zeekr Australia",
+   "title": "[Pre Order] MY27 Zeekr 7GT from $55,900 + On-Roads & Get Free Premium Colour, Charger, 2 Services, Gift Pack @ Zeekr Australia",
    "link": "https://www.ozbargain.com.au/node/986706",
-   "votes": 118,
-   "neg": 3,
+   "votes": 179,
+   "neg": 6,
    "category": "Automotive",
    "ts": 1796062427000
   },
   {
-   "title": "SanDisk MicroSD Express Card for Nintendo Switch 2 256GB $59 C&C / in-Store @ Officeworks",
-   "link": "https://www.ozbargain.com.au/node/986668",
-   "votes": 105,
+   "title": "$5 Standard Movie Tickets @ Toyota Go",
+   "link": "https://www.ozbargain.com.au/node/986835",
+   "votes": 171,
    "neg": 0,
-   "category": "Gaming",
-   "ts": 1796030966000
-  },
-  {
-   "title": "AmEx Statement Credit: Spend $20 or More via Square Payment Systems, Get $5 Back (Up to 2 Times) @ American Express",
-   "link": "https://www.ozbargain.com.au/node/986713",
-   "votes": 96,
-   "neg": 0,
-   "category": "Other",
-   "ts": 1796068573000
+   "category": "Entertainment",
+   "ts": 1796098197000
   },
   {
    "title": "AmEx Statement Credit: Spend $100 or More at United Petroleum, Get $15 Back @ American Express",
    "link": "https://www.ozbargain.com.au/node/986715",
-   "votes": 94,
+   "votes": 139,
    "neg": 0,
    "category": "Automotive",
    "ts": 1796069493000
   },
   {
-   "title": "Free 3-4 Months of Amazon Music Unlimited @ Amazon Music",
-   "link": "https://www.ozbargain.com.au/node/937866",
-   "votes": 93,
+   "title": "AmEx Statement Credit: Spend $20 or More via Square Payment Systems, Get $5 Back (Up to 2 Times) @ American Express",
+   "link": "https://www.ozbargain.com.au/node/986713",
+   "votes": 135,
    "neg": 0,
-   "category": "Entertainment",
-   "ts": 1764570910000
+   "category": "Other",
+   "ts": 1796068573000
   },
   {
-   "title": "Free Large Frozen Coke at McDonald's via MyMacca's App",
+   "title": "Free Large Frozen Coke @ McDonald's via MyMacca's App",
    "link": "https://www.ozbargain.com.au/node/986708",
-   "votes": 79,
+   "votes": 134,
    "neg": 0,
    "category": "Dining & Takeaway",
    "ts": 1796065717000
   },
   {
-   "title": "Anker EverFrost Powered Cooler 30 (Battery Included) $399 Delivered @ Anker Solix AU",
-   "link": "https://www.ozbargain.com.au/node/986577",
-   "votes": 74,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1796008617000
+   "title": "Google Pixel 11 Pro 256GB $848.88 on Repayment Plan + $15/Month off SIM Plan for 12 Months + $500 Trade-in Credit @ Telstra",
+   "link": "https://www.ozbargain.com.au/node/986792",
+   "votes": 109,
+   "neg": 1,
+   "category": "Mobile",
+   "ts": 1796085245000
   },
   {
-   "title": "½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths",
-   "link": "https://www.ozbargain.com.au/node/986633",
-   "votes": 41,
+   "title": "10 Pieces Wicked Boneless for $10.95 Pickup @ KFC (Online/App Order Required)",
+   "link": "https://www.ozbargain.com.au/node/986812",
+   "votes": 87,
    "neg": 0,
-   "category": "Groceries",
-   "ts": 1796021414000
+   "category": "Dining & Takeaway",
+   "ts": 1796090499000
+  },
+  {
+   "title": "AliExpress: 25% Cashback on Affiliated Products, 1% Cashback on Unaffiliated Products ($50 Cap Per Transaction) @ TopCashback AU",
+   "link": "https://www.ozbargain.com.au/node/986879",
+   "votes": 74,
+   "neg": 0,
+   "category": "Other",
+   "ts": 1796111280000
+  },
+  {
+   "title": "Dyson OnTrac ANC Over-Ear Wireless Headphones $99 + Delivery @ BIG W Online via BIG W Market",
+   "link": "https://www.ozbargain.com.au/node/986685",
+   "votes": 65,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1796037077000
+  },
+  {
+   "title": "Bottomless Churros (for 2-Hour Sitting) Every Tuesdays from 6pm $14.95 Per Person @ San Churro",
+   "link": "https://www.ozbargain.com.au/node/986845",
+   "votes": 51,
+   "neg": 0,
+   "category": "Dining & Takeaway",
+   "ts": 1796100381000
+  },
+  {
+   "title": "Flashforge Creator 5 Pro 3D Printer $879.20 Delivered @ Flashforge 3D ebay",
+   "link": "https://www.ozbargain.com.au/node/986802",
+   "votes": 51,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1796088074000
+  },
+  {
+   "title": "[PC, Steam] Free - A Lost Man @ Steam",
+   "link": "https://www.ozbargain.com.au/node/986867",
+   "votes": 50,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796108605000
+  },
+  {
+   "title": "10% off $50+ Spend in 1 Transaction on Eligible Items with ubank Visa Debit Card ($10 Max Discount) @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/986850",
+   "votes": 49,
+   "neg": 0,
+   "category": "Other",
+   "ts": 1796103052000
   },
   {
    "title": "DJI Osmo Pocket 4P Standard Combo & Vlog Combo from $744.19 Delivered @ Amazon Germany via Amazon AU",
    "link": "https://www.ozbargain.com.au/node/986699",
-   "votes": 35,
+   "votes": 41,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1796045999000
   },
   {
-   "title": "Discount Vouchers Valid from 1st December 2026 to 26th January 2027 (Excludes TAS, NT & ACT) @ Hungry Jack's",
-   "link": "https://www.ozbargain.com.au/node/986655",
-   "votes": 35,
+   "title": "Coles Dry Roasted or Roasted & Salted Cashews 750g Pack $10 (Was $16) (Excl. VIC, QLD) @ Coles",
+   "link": "https://www.ozbargain.com.au/node/986704",
+   "votes": 40,
    "neg": 0,
-   "category": "Dining & Takeaway",
-   "ts": 1796027200000
-  },
-  {
-   "title": "GL.iNet Flint 2 (GL-MT6000) Wi-Fi 6 Router US$75.75 (~A$114.34) AU Stock Delivered @ GL-iNet Overseas Store AliExpress",
-   "link": "https://www.ozbargain.com.au/node/986707",
-   "votes": 31,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1796062575000
-  },
-  {
-   "title": "[macOS, Linux, ChromeOS] Crossover with 12 Months Support (1-Year Subscription) US$18.50 /A$28 (was US$74)",
-   "link": "https://www.ozbargain.com.au/node/986680",
-   "votes": 29,
-   "neg": 0,
-   "category": "Computing",
-   "ts": 1796035827000
-  },
-  {
-   "title": "Shark MessMaster Portable Wet/Dry Vacuum, $63.99 with Coupon + Delivery ($0 with Prime/ $59 Spend) RRP $299 @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/986737",
-   "votes": 27,
-   "neg": 0,
-   "category": "Home & Garden",
-   "ts": 1796078595000
-  },
-  {
-   "title": "LG 42L 1200W Neochef Smart Inverter Glass Black Microwave $153 via Pay Less Button + Delivery ($0 C&C) @ The Good Guys",
-   "link": "https://www.ozbargain.com.au/node/986631",
-   "votes": 27,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1796021301000
+   "category": "Groceries",
+   "ts": 1796054288000
   }
  ],
  "carried": {}
