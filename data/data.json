@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T23:00:38.244Z",
+ "generatedAt": "2026-12-02T00:00:29.984Z",
  "markets": {
   "items": [
    {
@@ -7,65 +7,73 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 8998.2,
-    "chgPct": 1.8633444790763687,
+    "price": 9072.4,
+    "chgPct": 1.6060029118602266,
     "high52": 9296.7,
-    "off52": -3.2108167414243765
+    "off52": -2.4126840706917627
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 87.17,
-    "chgPct": 0.09186320527443767,
+    "price": 87.81,
+    "chgPct": 0.7341996610052622,
     "high52": 88.25,
-    "off52": -1.2237960339943323
+    "off52": -0.4985835694050966
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 150.77,
-    "chgPct": 0.8090414958265911,
+    "price": 152,
+    "chgPct": 0.8158093073449151,
     "high52": 155.03,
-    "off52": -2.747855253821835
+    "off52": -1.954460427014127
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 59.34,
-    "chgPct": 0.16880202346374176,
+    "price": 60.27,
+    "chgPct": 1.5672393748242248,
     "high52": 65.18,
-    "off52": -8.959803620742564
+    "off52": -7.532985578398287
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 30.9,
-    "chgPct": 1.9802005876144662,
+    "price": 31.63,
+    "chgPct": 2.3624608106207066,
     "high52": 47.78,
-    "off52": -35.32858936793638
+    "off52": -33.80075345332775
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6623,
-    "chgPct": -0.3715402831958575,
+    "price": 0.6625,
+    "chgPct": -0.3414546846100827,
     "high52": 0.7277,
-    "off52": -8.987220008245158
+    "off52": -8.959736155008937
    }
   ],
   "failed": [],
-  "note": "SEMI is 35% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
+  "note": "SEMI is 34% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
+   {
+    "sym": "STO.AX",
+    "name": "Santos",
+    "market": "ASX",
+    "price": 10.3,
+    "currency": "AUD",
+    "chgPct": 14.699337695455464
+   },
    {
     "sym": "AVGO",
     "name": "Broadcom",
@@ -78,25 +86,9 @@
     "sym": "WDS.AX",
     "name": "Woodside",
     "market": "ASX",
-    "price": 32.75,
+    "price": 34.38,
     "currency": "AUD",
-    "chgPct": 3.8693285340498624
-   },
-   {
-    "sym": "STO.AX",
-    "name": "Santos",
-    "market": "ASX",
-    "price": 8.98,
-    "currency": "AUD",
-    "chgPct": 3.8150334800338124
-   },
-   {
-    "sym": "XRO.AX",
-    "name": "Xero",
-    "market": "ASX",
-    "price": 77.07,
-    "currency": "AUD",
-    "chgPct": 2.7462975671274217
+    "chgPct": 4.977099236641229
    },
    {
     "sym": "NVDA",
@@ -125,10 +117,45 @@
     "stories": [
      {
       "id": 0,
-      "headline": "Aussie star Lani Pallister wins hearts with selfless act after ‘incredible’ 400m freestyle world record swim",
-      "summary": "‘That was her moment.’",
-      "ts": 1796159542000,
-      "img": "https://images.7news.com.au/publication/C-23240095/27ed94fa67ffc9fcc8bb5db85039f372056ef3bc-16x9-x0y0w1280h720.jpg",
+      "headline": "American investor and billionaire Warren Buffett dies aged 96",
+      "summary": "He was dubbed an ‘oracle’ for his ability to predict financial markets.",
+      "ts": 1796169281000,
+      "img": "https://images.7news.com.au/publication/C-23240415/d538f18d7cd692ce10db7bb34dbc68868a4ac067-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": true,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Warren Buffett, billionaire investor and 'Oracle of Omaha,' dies at 96",
+        "desc": "The so-called Oracle of Omaha's death was announced on Tuesday by his firm, Berkshire Hathaway.",
+        "link": "https://www.dailymail.com/news/article-16337567/Warren-Buffett-dead.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Australia news LIVE: Billionaire investor Warren Buffett dies aged 96, House values tumbling by $4 billion a day",
+        "desc": "Follow along as we bring you the latest live news updates from Australia and around the world.",
+        "link": "https://www.theage.com.au/national/australia-news-live-house-values-tumbling-by-4-billion-a-day-greens-set-to-become-next-victorian-opposition-eisenkot-moves-closer-to-ousting-netanyahu-in-israel-20261202-p61izu.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "American investor and billionaire Warren Buffett dies aged 96",
+        "desc": "He was dubbed an ‘oracle’ for his ability to predict financial markets.",
+        "link": "https://7news.com.au/news/world/american-investor-and-billionaire-warren-buffett-dies-aged-96-c-23240415"
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "headline": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments",
+      "summary": "The late Hollywood legend has also been denied a place in a hall of fame.",
+      "ts": 1796167938000,
+      "img": "https://images.7news.com.au/publication/C-23240416/d55eeb961052e34b06c223c363ef7b6b9e47c881-16x9-x0y0w1280h720.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -136,30 +163,30 @@
       "hasBothSides": false,
       "sources": [
        {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Woke Californians remove iconic cowboy actor John Wayne's name from airport over his 'controversial legacy'",
+        "desc": "The iconic cowboy actor will no longer be memorialized at the airport after leaders in Orange County voted 3-2 on Tuesday to revert the name to its original name - the Orange County Airport.",
+        "link": "https://www.dailymail.com/news/article-16337391/john-wayne-removed-orange-county-california-airport.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
         "outlet": "7News",
         "lean": "centre",
-        "title": "Aussie star Lani Pallister wins hearts with selfless act after ‘incredible’ 400m freestyle world record swim",
-        "desc": "‘That was her moment.’",
-        "link": "https://7news.com.au/sport/swimming/aussie-star-lani-pallister-wins-hearts-with-selfless-act-after-incredible-400m-freestyle-world-record-swim-c-23240095"
+        "title": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments",
+        "desc": "The late Hollywood legend has also been denied a place in a hall of fame.",
+        "link": "https://7news.com.au/news/world/officials-vote-to-strip-john-waynes-name-from-california-airport-over-actors-racist-comments-c-23240416"
        },
        {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Pallister breaks McIntosh's world record to claim blistering 400m gold",
-        "desc": "Lani Pallister is one of two gold medallists for Australia as the short course championships get underway in Beijing.",
-        "link": "https://www.abc.net.au/news/2026-12-02/swimming-pallister-sets-400m-record-short-course-champs/107449886"
-       },
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Aussie Pallister breaks world record",
-        "desc": "Aussie swim superstar Lani Pallister breaks the 400m freestyle world record at the world aquatic championships.",
-        "link": "https://www.theage.com.au/sport/swimming/aussie-pallister-breaks-world-record-20261202-p61j05.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "John Wayne Airport to be renamed after Orange County board vote",
+        "desc": "On Tuesday, the Orange County Board of Supervisors approved a motion to remove John Wayne's name from John Wayne Airport, concluding a contentious push to rebrand the facility.",
+        "link": "https://www.foxnews.com/entertainment/john-wayne-airport-renamed-after-orange-county-board-vote"
        }
       ]
      },
      {
-      "id": 1,
+      "id": 2,
       "headline": "Israeli settlers attack Catholic churches, Orthodox monastery in West Bank",
       "summary": "Two churches, a priest's car and a monastery are attacked by militant Israeli settlers in West Bank communities, in violence condemned by the IDF and political leaders in Israel.",
       "ts": 1796156535000,
@@ -194,39 +221,11 @@
       ]
      },
      {
-      "id": 2,
-      "headline": "Haloti Ngata's cause of death under investigation, though wife's 911 call points to a heart attack",
-      "summary": "Haloti Ngata's wife reported a heart attack in a 911 call as the Utah Office of Medical Examiner works to determine the Ravens legend's official cause of death.",
-      "ts": 1796165721000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/haloti-ngata-ring-of-honor-baltimore-ravens.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Haloti Ngata's cause of death under investigation, though wife's 911 call points to a heart attack",
-        "desc": "Haloti Ngata's wife reported a heart attack in a 911 call as the Utah Office of Medical Examiner works to determine the Ravens legend's official cause of death.",
-        "link": "https://www.foxnews.com/outkick-sports/haloti-ngata-cause-death-investigation-wife-911-call-points-heart-attack"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Haloti Ngata's cause of death revealed in 911 dispatch audio as NFL world bids farewell to 42-year-old Ravens great",
-        "desc": "Haloti Ngata passed away at 42, leaving behind a wife and children. The legendary defensive tackle was among the best in football for more than a decade.",
-        "link": "https://www.dailymail.com/sport/nfl/article-16337081/Haloti-Ngatas-cause-death-revealed-911-dispatch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
       "id": 3,
-      "headline": "Sir Michael Caine: Italian Job and Batman actor dies aged 93",
-      "summary": "The award-winning star is best known for his roles in Zulu, The Italian Job and Batman.",
-      "ts": 1796165716000,
-      "img": "https://images.7news.com.au/publication/C-23239832/d8eb148c67fdd9d6a5a9d49d771837f526e94732-16x9-x0y0w1280h720.png",
+      "headline": "Breaking: US House passes bill to force release of more Epstein files",
+      "summary": "The US House of Representatives has passed legislation to compel the release of more files related to late convicted sex offender Jeffrey Epstein.",
+      "ts": 1796168916000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/2f13454ddf3beac44da3e3289b6513b3?impolicy=wcms_crop_resize&cropH=2694&cropW=4790&xPos=0&yPos=232&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -236,25 +235,25 @@
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Succession star Brian Cox leads celebrity tributes to Sir Michael Caine following his death aged 93",
-        "desc": "The Oscar winner, who had a career spanning nearly 70 years, passed away on Tuesday, his family confirmed via his agent.",
-        "link": "https://www.dailymail.com/tvshowbiz/article-16336709/Piers-Morgan-leads-tributes-time-great-movie-star-Sir-Michael-Caine-following-death-aged-93.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "House overwhelmingly passes bill to force Justice Department to release more Epstein files",
+        "desc": "The bill, which passed by a 419-4 vote, gives state attorneys general and victims of Epstein the ability to sue the federal government.",
+        "link": "https://www.dailymail.com/news/article-16337635/House-overwhelmingly-passes-bill-Epstein-files-release.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
-        "outlet": "7News",
+        "outlet": "ABC News",
         "lean": "centre",
-        "title": "Sir Michael Caine: Italian Job and Batman actor dies aged 93",
-        "desc": "The award-winning star is best known for his roles in Zulu, The Italian Job and Batman.",
-        "link": "https://7news.com.au/entertainment/celebrity/sir-michael-caine-italian-job-and-batman-actor-dies-aged-93-c-23239832"
+        "title": "Breaking: US House passes bill to force release of more Epstein files",
+        "desc": "The US House of Representatives has passed legislation to compel the release of more files related to late convicted sex offender Jeffrey Epstein.",
+        "link": "https://www.abc.net.au/news/2026-12-02/epstein-files-release-transparency-act-2-passes/107450530"
        }
       ]
      },
      {
       "id": 4,
-      "headline": "Sydney Sweeney stuns in red lace and bridal veil for sultry holiday lingerie shoot",
-      "summary": "Sydney Sweeney poses in red lace lingerie and a sheer bridal veil for her new SYRN holiday shoot while expanding her Hollywood empire with new projects.",
-      "ts": 1796165129000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/931/523/sydney-sweeney-26.jpg?ve=1&tl=1",
+      "headline": "Israeli settler attacks on West Bank churches spark global outrage",
+      "summary": "A parish priest says he woke up to find three masked men trying to set fire to a church's entrance.",
+      "ts": 1796167138000,
+      "img": "https://assets.sbs.com.au/dims4/default/0ed3c00/2147483647/strip/false/crop/6000x2757+0+622/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F46%2F07%2Fa7775b3e4df7a1e78bfaedf8d9b0%2Fafp-20261201-d94y8qn-v1-highres-palestinianisraelconflictreligion.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -262,27 +261,27 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Sydney Sweeney stuns in red lace and bridal veil for sultry holiday lingerie shoot",
-        "desc": "Sydney Sweeney poses in red lace lingerie and a sheer bridal veil for her new SYRN holiday shoot while expanding her Hollywood empire with new projects.",
-        "link": "https://www.foxnews.com/entertainment/sydney-sweeney-stuns-red-lace-bridal-veil-sultry-holiday-lingerie-shoot"
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Israeli settler attacks on West Bank churches spark global outrage",
+        "desc": "A parish priest says he woke up to find three masked men trying to set fire to a church's entrance.",
+        "link": "https://www.sbs.com.au/news/article/israeli-settler-attacks-on-west-bank-churches-spark-global-outrage/fs9tp23v7"
        },
        {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Is Natalie Portman married? New mom, 45, sports wedding ring after giving birth to baby with Tanguy Destable",
-        "desc": "The star, 45, who recently gave birth to a child with partner Tanguy Destable, showcased a golden band on her left ring finger while appearing on Today.",
-        "link": "https://www.dailymail.com/tvshowbiz/article-16336753/natalie-portman-tanguy-destable-wedding-rumors.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+        "desc": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+        "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
       "id": 5,
-      "headline": "John Wayne Airport to be renamed after Orange County board vote",
-      "summary": "On Tuesday, the Orange County Board of Supervisors approved a motion to remove John Wayne's name from John Wayne Airport, concluding a contentious push to rebrand the facility.",
-      "ts": 1796164589000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/john-wayne-4.jpg?ve=1&tl=1",
+      "headline": "Rory McIlroy revels in return to Kingston Heath, one of his favourite courses, after 21 years for Australian Open",
+      "summary": "The golf great was just 16 when he first visited Melbourne and fell in love.",
+      "ts": 1796166151000,
+      "img": "https://images.7news.com.au/publication/C-23237699/69c663fbbb1899ec35d97051d8aa1254e012130b-16x9-x0y0w1280h720.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -290,18 +289,18 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Woke Californians remove iconic cowboy actor John Wayne's name from airport over his 'controversial legacy'",
-        "desc": "The iconic cowboy actor will no longer be memorialized at the airport after leaders in Orange County voted 3-2 on Tuesday to revert the name to its original name - the Orange County Airport.",
-        "link": "https://www.dailymail.com/news/article-16337391/john-wayne-removed-orange-county-california-airport.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Rory McIlroy revels in return to Kingston Heath, one of his favourite courses, after 21 years for Australian Open",
+        "desc": "The golf great was just 16 when he first visited Melbourne and fell in love.",
+        "link": "https://7news.com.au/sport/golf/rory-mcilroy-revels-in-return-to-kingston-heath-one-of-his-favourite-courses-after-21-years-for-australian-open-c-23237699"
        },
        {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "John Wayne Airport to be renamed after Orange County board vote",
-        "desc": "On Tuesday, the Orange County Board of Supervisors approved a motion to remove John Wayne's name from John Wayne Airport, concluding a contentious push to rebrand the facility.",
-        "link": "https://www.foxnews.com/entertainment/john-wayne-airport-renamed-after-orange-county-board-vote"
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Rory eyeing another Australian Open title",
+        "desc": "Rory McIlroy is back on Australian shores and has high hopes of lifting the Stonehaven Cup for a second time.",
+        "link": "https://www.theage.com.au/sport/golf/rory-eyeing-another-australian-open-title-20261202-p61j2r.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
@@ -341,6 +340,27 @@
     "stories": [
      {
       "id": 7,
+      "headline": "Zohran Mamdani's wife Rama Duwaji starts paid newsletter after he defended her as a 'private person'",
+      "summary": "Rama Duwaji, wife of NYC Mayor Zohran Mamdani, is launching a paid Substack newsletter for her art, reportedly charging readers for exclusive content.",
+      "ts": 1796167634000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/new-york-mayor-zohran-mamdani-and-his-wife-rama-duwaji-2.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "Zohran Mamdani's wife Rama Duwaji starts paid newsletter after he defended her as a 'private person'",
+        "desc": "Rama Duwaji, wife of NYC Mayor Zohran Mamdani, is launching a paid Substack newsletter for her art, reportedly charging readers for exclusive content.",
+        "link": "https://www.foxnews.com/politics/zohran-mamdani-wife-rama-duwaji-starts-paid-newsletter-defended-private-person"
+       }
+      ]
+     },
+     {
+      "id": 8,
       "headline": "Trump should be at center of Huang probe, House Dem insists as party prepares strategy for majority",
       "summary": "Nvidia CEO Jensen Huang faced closed-door questions over whether Blackwell chips reached Chinese data centers, as Democrats pushed probes into Trump.",
       "ts": 1796164479000,
@@ -361,7 +381,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 9,
       "headline": "Newsom's bid to spare 548 death row inmates faces court hearing as White House fires back",
       "summary": "The White House condemned California Gov. Gavin Newsom's plan to spare 548 death row inmates as the state Supreme Court weighs his clemency proposal.",
       "ts": 1796161398000,
@@ -382,7 +402,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 10,
       "headline": "Vance accuses AI developers of pushing 'extremely' progressive and secular views on chatbot users",
       "summary": "Vice President JD Vance claims AI creators embed progressive views into every search and chat, warning the tech threatens Americans' free speech rights.",
       "ts": 1796160211000,
@@ -403,7 +423,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 11,
       "headline": "Transgender sex offender beats decades-old assault charge ahead of girls' locker room trial",
       "summary": "A Northern Virginia judge dismissed a 1988 sexual assault charge against Richard Cox, ruling the state's old law covered only inanimate objects.",
       "ts": 1796157122000,
@@ -424,7 +444,7 @@
       ]
      },
      {
-      "id": 11,
+      "id": 12,
       "headline": "Vance declares GOP lawmakers 'should have listened to the American people' on key issue",
       "summary": "Vice President JD Vance said the midterms \"smacked\" Republicans upside the head, urging the GOP to stop dismissing healthcare as a \"Democrat issue.\"",
       "ts": 1796156120000,
@@ -441,27 +461,6 @@
         "title": "Vance declares GOP lawmakers 'should have listened to the American people' on key issue",
         "desc": "Vice President JD Vance said the midterms \"smacked\" Republicans upside the head, urging the GOP to stop dismissing healthcare as a \"Democrat issue.\"",
         "link": "https://www.foxnews.com/politics/vance-declares-gop-lawmakers-should-have-listened-american-people-key-issue"
-       }
-      ]
-     },
-     {
-      "id": 12,
-      "headline": "Kagan invokes deadly risks of beer as pilot fights to reclaim plane seized by state: 'Even a drop'",
-      "summary": "Elena Kagan voiced skepticism as the Supreme Court weighed Alaska's seizure of Kenneth Jouppi's $95,000 Cessna over a six-pack of beer in a dry village.",
-      "ts": 1796154051000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/10/931/523/alaska-pilot-beer-plane-supreme-court-fox-news-002.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Kagan invokes deadly risks of beer as pilot fights to reclaim plane seized by state: 'Even a drop'",
-        "desc": "Elena Kagan voiced skepticism as the Supreme Court weighed Alaska's seizure of Kenneth Jouppi's $95,000 Cessna over a six-pack of beer in a dry village.",
-        "link": "https://www.foxnews.com/politics/kagan-invokes-deadly-risks-beer-pilot-fights-reclaim-plane-seized-state-even-drop"
        }
       ]
      }
@@ -599,7 +598,7 @@
      },
      {
       "id": 18,
-      "headline": "US plan to fix root cause of air traffic ground stop misses need for oversight",
+      "headline": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
       "summary": "The FAA head flagged a tech issue without committing to a better process.",
       "ts": 1796165468000,
       "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg",
@@ -612,7 +611,7 @@
        {
         "outlet": "Ars Technica",
         "lean": "centre",
-        "title": "US plan to fix root cause of air traffic ground stop misses need for oversight",
+        "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
         "desc": "The FAA head flagged a tech issue without committing to a better process.",
         "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/"
        }
@@ -626,10 +625,10 @@
     "stories": [
      {
       "id": 19,
-      "headline": "Jensen Huang says he did not share secrets with Chinese lover spy",
-      "summary": "Nvidia’s chief executive told US lawmakers the chipmaker broke no national security laws, as he faces congressional questioning over his affair with the alleged spy.",
-      "ts": 1796154277000,
-      "img": "https://static.ffx.io/images/$zoom_0.5624%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/0ccaadcd9c1056f150994d9a1fffdb92ca2be60c",
+      "headline": "How Warren Buffett built a $1 trillion empire from Omaha",
+      "summary": "Buffett’s mathematical mind, voracious reading habits and disciplined approach to work and play wrote one of the great capitalist success stories.",
+      "ts": 1796169448000,
+      "img": "https://static.ffx.io/images/$zoom_1.5129%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/a1b1050b32cdd6339e66944a847d449625934055eab5daada19e3c2c7621e86b",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -639,16 +638,23 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Jensen Huang says he did not share secrets with Chinese lover spy",
-        "desc": "Nvidia’s chief executive told US lawmakers the chipmaker broke no national security laws, as he faces congressional questioning over his affair with the alleged spy.",
-        "link": "https://www.afr.com/world/north-america/nvidia-ceo-says-he-did-not-believe-his-lover-was-a-spy-20261202-p61iz4?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "How Warren Buffett built a $1 trillion empire from Omaha",
+        "desc": "Buffett’s mathematical mind, voracious reading habits and disciplined approach to work and play wrote one of the great capitalist success stories.",
+        "link": "https://www.afr.com/world/north-america/how-warren-buffett-built-a-1-trillion-empire-from-omaha-20261202-p61j4g?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "Breaking: Legendary investor Warren Buffett dies aged 96",
+        "desc": "Warren Buffett, a US philanthropist and one of the best known-investors in the world, has died aged 96.",
+        "link": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556"
        },
        {
         "outlet": "Fox Business",
         "lean": "right",
-        "title": "Nvidia CEO says he 'did not believe' Alice Huang was Chinese spy",
-        "desc": "Nvidia CEO Jensen Huang said in prepared remarks that he did not believe Megaspeed executive Alice Huang was a Chinese spy during their \"interactions.\"",
-        "link": "https://www.foxbusiness.com/business-leaders/nvidia-ceo-says-he-did-not-believe-alice-huang-chinese-spy"
+        "title": "Warren Buffett, billionaire investor who built Berkshire Hathaway, dies at 96",
+        "desc": "Warren Buffett, the billionaire investor who built Berkshire Hathaway into a conglomerate spanning insurance, energy and freight rail, has died at 96.",
+        "link": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
        }
       ]
      },
@@ -682,10 +688,10 @@
      },
      {
       "id": 21,
-      "headline": "Zip to split Australian and US operations with Nasdaq listing",
-      "summary": "The buy now, pay later company is increasingly focused on its US business, where growth has overshadowed the more established local unit.",
-      "ts": 1796165925000,
-      "img": "https://static.ffx.io/images/$zoom_0.3069653897267002%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_395%2C$y_137/t_crop_custom/q_86%2Cf_jpg/e6d3bcc41bae29c3fcfe0a7a479c76f1f0856b81",
+      "headline": "Federated, but not fragmented: the right formula for enterprise AI",
+      "summary": "As the adoption of enterprise AI continues at pace, boards and shareholders alike are expecting a demonstrable return on investment.",
+      "ts": 1796169296000,
+      "img": "https://static.ffx.io/images/$zoom_0.776%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/0c78b0407e70a16abafe28ac647bf34d70f7cf1a3359a438585bd2c8707ec547",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -695,18 +701,18 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Zip to split Australian and US operations with Nasdaq listing",
-        "desc": "The buy now, pay later company is increasingly focused on its US business, where growth has overshadowed the more established local unit.",
-        "link": "https://www.afr.com/companies/financial-services/zip-to-split-australian-and-us-operations-with-nasdaq-listing-20261202-p61j21?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Federated, but not fragmented: the right formula for enterprise AI",
+        "desc": "As the adoption of enterprise AI continues at pace, boards and shareholders alike are expecting a demonstrable return on investment.",
+        "link": "https://www.afr.com/technology/federated-but-not-fragmented-the-right-formula-for-enterprise-ai-20261202-p61em8?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 22,
-      "headline": "ASX to open flat; ACCC investigates Tabcorp’s $267m BetMakers deal",
-      "summary": "Shares set for muted open after Wall Street extended AI rebound; Monadelphous wins $200m contract extension; Zip proposes demerger; oil jumps. Follow live updates.",
-      "ts": 1796164923000,
-      "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5c79b9132269374b0341740df62b5c023b64edef69398c1d8980244a04850808",
+      "headline": "Victorian Greens tentatively claim opposition status",
+      "summary": "Party leader Ellen Sandell says Labor is “very unlikely” to claw back; US House passes bill to compel release of more Epstein files. Follow live updates.",
+      "ts": 1796169269000,
+      "img": "https://static.ffx.io/images/$zoom_0.45086878306878303%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_308%2C$y_33/t_crop_custom/q_86%2Cf_auto/4959f8fae4a1df34ab8e7a1b02b5569cd9a3d273",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -716,39 +722,18 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "ASX to open flat; ACCC investigates Tabcorp’s $267m BetMakers deal",
-        "desc": "Shares set for muted open after Wall Street extended AI rebound; Monadelphous wins $200m contract extension; Zip proposes demerger; oil jumps. Follow live updates.",
-        "link": "https://www.afr.com/markets/equity-markets/asx-live-updates-asx-to-open-nearly-flat-wall-street-extends-rebound-20261202-p61iz6?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Victorian Greens tentatively claim opposition status",
+        "desc": "Party leader Ellen Sandell says Labor is “very unlikely” to claw back; US House passes bill to compel release of more Epstein files. Follow live updates.",
+        "link": "https://www.afr.com/politics/federal/australia-news-live-updates-huang-denies-sharing-info-with-lover-israeli-parties-close-to-ousting-netanyahu-20261202-p61iz1?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 23,
-      "headline": "Burger King launches Peanuts holiday menu with Snoopy beanies and collectible toys",
-      "summary": "Burger King is celebrating the holidays with a limited-time Peanuts-themed menu featuring new seasonal items and collectible Snoopy knit beanies and toys.",
-      "ts": 1796164898000,
-      "img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/bk-snoopy-.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox Business",
-        "lean": "right",
-        "title": "Burger King launches Peanuts holiday menu with Snoopy beanies and collectible toys",
-        "desc": "Burger King is celebrating the holidays with a limited-time Peanuts-themed menu featuring new seasonal items and collectible Snoopy knit beanies and toys.",
-        "link": "https://www.foxbusiness.com/lifestyle/burger-king-launches-peanuts-holiday-menu-snoopy-beanies-collectible-toys"
-       }
-      ]
-     },
-     {
-      "id": 24,
-      "headline": "‘True giant of the screen’: Oscar-winner Michael Caine dies",
-      "summary": "With his distinctive Cockney accent, Michael Caine built a prolific 70-year career in films as diverse as Zulu, Batman and Miss Congeniality.",
-      "ts": 1796163904000,
-      "img": "https://static.ffx.io/images/$zoom_1.5129%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/15f09fa02d2fe186ac3be819066e3fafcc208bba6222701668386ef86f84a448",
+      "headline": "Warren Buffett, the ‘Oracle of Omaha’, dead at 96",
+      "summary": "Buffett transformed Berkshire from a failing New England textile company into a $1.7 trillion conglomerate.",
+      "ts": 1796169128000,
+      "img": "https://static.ffx.io/images/$zoom_0.21333601933924254%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/a8c833791815510ec40813032ee5b725b2961641ed16988b9fde032b22d5cf45",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -758,9 +743,30 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "‘True giant of the screen’: Oscar-winner Michael Caine dies",
-        "desc": "With his distinctive Cockney accent, Michael Caine built a prolific 70-year career in films as diverse as Zulu, Batman and Miss Congeniality.",
-        "link": "https://www.afr.com/world/europe/oscar-winning-actor-michael-caine-dies-20261202-p61iz9?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Warren Buffett, the ‘Oracle of Omaha’, dead at 96",
+        "desc": "Buffett transformed Berkshire from a failing New England textile company into a $1.7 trillion conglomerate.",
+        "link": "https://www.afr.com/markets/equity-markets/berkshire-hathaway-says-warren-buffett-has-passed-away-at-96-20261202-p61j43?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 24,
+      "headline": "Michael Caine embodied a Britain that has lost its way",
+      "summary": "One of the many reasons why Caine was a landmark of British culture was that he profoundly believed in his country in a way that too many younger people simply did not.",
+      "ts": 1796168854000,
+      "img": "https://static.ffx.io/images/$zoom_0.8825%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_48/t_crop_custom/q_86%2Cf_auto/ad5f8a7406e3e86cec85986d308e6e16fd8f58507df390d6005aa3d99715626c",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Michael Caine embodied a Britain that has lost its way",
+        "desc": "One of the many reasons why Caine was a landmark of British culture was that he profoundly believed in his country in a way that too many younger people simply did not.",
+        "link": "https://www.afr.com/life-and-luxury/arts-and-culture/michael-caine-embodied-a-britain-that-has-lost-its-way-20261202-p61j0a?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      }
@@ -801,7 +807,7 @@
      {
       "id": 26,
       "headline": "Hussey hits back after Border's claim Aussie selections 'defied belief'",
-      "summary": "Mike Hussey doesn't believe Australia has cheapened the value of the international cap by blooding several youngsters during the recent white-ball series against England.",
+      "summary": "Mike Hussey does not believe Australia has cheapened the value of the international cap by blooding several youngsters during the recent white-ball series against England.",
       "ts": 1796158935000,
       "img": "https://live-production.wcms.abc-cdn.net.au/5fc47b4de1982c5f1346a123eb12c512?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=139&width=862&height=485",
       "divergent": null,
@@ -814,7 +820,7 @@
         "outlet": "ABC Sport",
         "lean": "centre",
         "title": "Hussey hits back after Border's claim Aussie selections 'defied belief'",
-        "desc": "Mike Hussey doesn't believe Australia has cheapened the value of the international cap by blooding several youngsters during the recent white-ball series against England.",
+        "desc": "Mike Hussey does not believe Australia has cheapened the value of the international cap by blooding several youngsters during the recent white-ball series against England.",
         "link": "https://www.abc.net.au/news/2026-12-02/cricket-mike-hussey-rejects-allan-border-aus-selection-criticism/107449986"
        },
        {
@@ -884,10 +890,10 @@
      },
      {
       "id": 29,
-      "headline": "Thomas-Asante double earns Coventry win over relegation rivals Ipswich",
-      "summary": "Brandon Thomas-Asante's double secures a vital win for Coventry City over relegation rivals Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory.",
-      "ts": 1796165652000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4724/live/8ef8fd30-edd7-11f1-99b6-a35a62fa4264.jpg",
+      "headline": "Marathon runner Anthony Ellis dies from rare condition two days after Philadelphia event aged 25",
+      "summary": "The 25-year-old was feeling good during the race then experienced a rare health ‘event’. Two days later he was gone.",
+      "ts": 1796169456000,
+      "img": "https://images.7news.com.au/publication/C-23240354/1f477a51ec7b699d055c0660eb9d6bca86d484af-16x9-x0y2w1304h733.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -895,20 +901,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "BBC Sport",
+        "outlet": "7News Sport",
         "lean": "centre",
-        "title": "Thomas-Asante double earns Coventry win over relegation rivals Ipswich",
-        "desc": "Brandon Thomas-Asante's double secures a vital win for Coventry City over relegation rivals Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory.",
-        "link": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss"
+        "title": "Marathon runner Anthony Ellis dies from rare condition two days after Philadelphia event aged 25",
+        "desc": "The 25-year-old was feeling good during the race then experienced a rare health ‘event’. Two days later he was gone.",
+        "link": "https://7news.com.au/sport/athletics/marathon-runner-anthony-ellis-dies-from-rare-condition-two-days-after-philadelphia-event-aged-25-c-23240354"
        }
       ]
      },
      {
       "id": 30,
-      "headline": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
-      "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
-      "ts": 1796164545000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa68/live/ffd7c520-edcf-11f1-a750-ab88967d5025.jpg",
+      "headline": "Nathan Lyon’s NSW Sheffield Shield return confirmed after ‘challenging few days’ since Test axe",
+      "summary": "Teammates have vowed to support the Aussie veteran through his ‘pretty tough’ time.",
+      "ts": 1796169420000,
+      "img": "https://images.7news.com.au/publication/C-23240626/018977dedf74a2333219476dc54bcc8c494a2f8e-16x9-x0y0w1280h720.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -916,11 +922,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "BBC Sport",
+        "outlet": "7News Sport",
         "lean": "centre",
-        "title": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
-        "desc": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss"
+        "title": "Nathan Lyon’s NSW Sheffield Shield return confirmed after ‘challenging few days’ since Test axe",
+        "desc": "Teammates have vowed to support the Aussie veteran through his ‘pretty tough’ time.",
+        "link": "https://7news.com.au/sport/cricket/nathan-lyons-nsw-sheffield-shield-return-confirmed-after-challenging-few-days-since-test-axe-c-23240626"
        }
       ]
      }
@@ -932,16 +938,23 @@
     "stories": [
      {
       "id": 31,
-      "headline": "Christopher Nolan Highly Praises Warner Bros. & Tom Cruise's $51 Million Box-Office Flop",
-      "summary": "Although Warner Bros. and Tom Cruise's new satire movie was a box-office flop, many defend the film, and Christopher Nolan shares that view.",
-      "ts": 1796165421000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/christopher-nolan-giving-direction-on-the-odyssey.jpg",
+      "headline": "Where to Stream Michael Caine’s Best Films: From ‘Zulu’ and ‘Alfie’ to ‘The Dark Knight’",
+      "summary": "Few actors have enjoyed the career longevity of Caine, who died Tuesday at the age of 93. The beloved actor parlayed his distinctive Cockney accent and effortless charisma into some of the most memorable characters in British and American cinema. After his breakout role in 1964’s “Zulu,” Caine became a defining figure of Swinging London, […]",
+      "ts": 1796166000000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/MBDALFI_EC027.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
       "hasBothSides": false,
       "sources": [
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "Where to Stream Michael Caine’s Best Films: From ‘Zulu’ and ‘Alfie’ to ‘The Dark Knight’",
+        "desc": "Few actors have enjoyed the career longevity of Caine, who died Tuesday at the age of 93. The beloved actor parlayed his distinctive Cockney accent and effortless charisma into some of the most memorable characters in British and American cinema. After his breakout role in 1964’s “Zulu,” Caine became a defining figure of Swinging London, […]",
+        "link": "https://variety.com/2026/film/news/michael-caine-best-films-stream-online-1236962207/"
+       },
        {
         "outlet": "Screen Rant",
         "lean": "centre",
@@ -960,10 +973,38 @@
      },
      {
       "id": 32,
-      "headline": "David Harbour Officially Returns To Netflix With New Crime Thriller",
-      "summary": "After five seasons of playing Jim Hopper in Stranger Things, David Harbour is officially returning to Netflix, this time for a crime thriller.",
-      "ts": 1796163971000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/david-harbour.jpg",
+      "headline": "Warren Buffett Dies: Billionaire Investor, Philanthropist, Former Berkshire Hathaway CEO Was 96",
+      "summary": "Warren Buffet, the Oracle of Omaha who made one of modern America’s great investment fortunes and became a renowned philanthropist, died Tuesday at his home in Nebraska Pledging to give away almost all of his more than $152 billion net worth, Buffet was 96. Coming just over two months after he retired from his Berkshire […]",
+      "ts": 1796169001000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Warren-Buffett.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "Warren Buffett Dies: Billionaire Investor, Philanthropist, Former Berkshire Hathaway CEO Was 96",
+        "desc": "Warren Buffet, the Oracle of Omaha who made one of modern America’s great investment fortunes and became a renowned philanthropist, died Tuesday at his home in Nebraska Pledging to give away almost all of his more than $152 billion net worth, Buffet was 96. Coming just over two months after he retired from his Berkshire […]",
+        "link": "https://deadline.com/2026/12/warren-buffett-dead-1237237831/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "Warren Buffett, Billionaire Investor and Longtime Berkshire Hathaway Chairman, Dies at 96",
+        "desc": "Warren Buffett, the legendary billionaire investor and former Berkshire Hathaway chairman, died Tuesday. He was 96. Buffett’s death was announced by his company, Berkshire Hathaway. No cause of death was given. “Today, our family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped our lives in ways that extend far beyond […]",
+        "link": "https://variety.com/2026/biz/people-news/warren-buffett-dead-billionaire-berkshire-hathaway-1236962710/"
+       }
+      ]
+     },
+     {
+      "id": 33,
+      "headline": "TMNT Confirms 2027 Release Will Deliver Lost Episodes Of The Original Show",
+      "summary": "Now, nearly 30 years after the series aired its final episode, this legendary era is officially set to return in 2027 with a batch of “lost episodes.”",
+      "ts": 1796169439000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/teenage-mutant-ninja-turtles-original-cartoon-1987.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -973,53 +1014,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "David Harbour Officially Returns To Netflix With New Crime Thriller",
-        "desc": "After five seasons of playing Jim Hopper in Stranger Things, David Harbour is officially returning to Netflix, this time for a crime thriller.",
-        "link": "https://screenrant.com/david-harbour-evil-genius-movie-netflix-acquisition/"
-       },
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Netflix Lands Courteney Cox’s True Crime Thriller ‘Evil Genius’ Starring Patricia Arquette And David Harbour",
-        "desc": "EXCLUSIVE: Following its world premiere at the Toronto Film Festival, Netflix has come on to the true crime thriller pic Evil Genius from director Courteney Cox. Patricia Arquette and David Harbour star in the pic from a script by Courtenay Miles. The remaining cast includes David-Michael Chernus, Garret Dillahunt, Ryan Eggold, Tom McCarthy, Danielle MacDonald, […]",
-        "link": "https://deadline.com/2026/12/netflix-courtney-cox-evil-genius-1237237420/"
-       }
-      ]
-     },
-     {
-      "id": 33,
-      "headline": "Supervisors Vote To Move Forward With Removing John Wayne’s Name From Orange County Airport",
-      "summary": "UPDATED with vote results: The Orange County Board of Supervisors chose today to change the name of the region’s John Wayne Airport back to “Orange County Airport.” The switch was approved by a vote of 3-2. Here is the language of the agenda item that passed today: “Approve name change of John Wayne Airport back […]",
-      "ts": 1796162001000,
-      "img": "https://deadline.com/wp-content/uploads/2026/11/John-Wayne-Airpost.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Supervisors Vote To Move Forward With Removing John Wayne’s Name From Orange County Airport",
-        "desc": "UPDATED with vote results: The Orange County Board of Supervisors chose today to change the name of the region’s John Wayne Airport back to “Orange County Airport.” The switch was approved by a vote of 3-2. Here is the language of the agenda item that passed today: “Approve name change of John Wayne Airport back […]",
-        "link": "https://deadline.com/2026/12/john-wayne-name-removed-from-airport-1237234999/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "John Wayne’s Name Will Be Removed From Orange County Airport After Vote",
-        "desc": "John Wayne’s name will be removed from the Orange County airport, the county’s board of supervisors voted 3-2 Tuesday. The California county was considering whether to remove the name of the iconic Western star and former resident of Newport Beach from the airport due to comments Wayne made in a 1971 Playboy magazine interview about […]",
-        "link": "https://variety.com/2026/film/news/john-wayne-name-to-be-removed-from-orange-county-airport-1236962263/"
+        "title": "TMNT Confirms 2027 Release Will Deliver Lost Episodes Of The Original Show",
+        "desc": "Now, nearly 30 years after the series aired its final episode, this legendary era is officially set to return in 2027 with a batch of “lost episodes.”",
+        "link": "https://screenrant.com/teenage-mutant-ninja-turtles-saturday-morning-adventures-2027/"
        }
       ]
      },
      {
       "id": 34,
-      "headline": "‘Power: Legacy’ Adds Chloe Bailey, Alice Hewkin, Alexander Hodge and More to Cast",
-      "summary": "The next chapter of Starz’s “Power” franchise is in production, and a handful of new players have joined the cast of the crime drama starring Michael Rainey, Jr. and Joseph Sikora as Tariq St. Patrick and Tommy Egan. Chloe Bailey (“The Julia Set,” “Grown-ish”) will play Mimi, Alice Hewkin (“Brothers Son,” “The Amateur”) is Bang […]",
-      "ts": 1796160600000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-7.jpg",
+      "headline": "Ryan Gosling’s Star Wars: Starfighter Breaks All-Time Lucasfilm Record",
+      "summary": "The next era for a galaxy far, far away is kicking off with an all-time Lucasfilm record being shattered by the upcoming Star Wars: Starfighter.",
+      "ts": 1796168847000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/ryan-gosling-as-kade-auberon-in-star-wars-starfighter.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1027,27 +1033,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Variety",
+        "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "‘Power: Legacy’ Adds Chloe Bailey, Alice Hewkin, Alexander Hodge and More to Cast",
-        "desc": "The next chapter of Starz’s “Power” franchise is in production, and a handful of new players have joined the cast of the crime drama starring Michael Rainey, Jr. and Joseph Sikora as Tariq St. Patrick and Tommy Egan. Chloe Bailey (“The Julia Set,” “Grown-ish”) will play Mimi, Alice Hewkin (“Brothers Son,” “The Amateur”) is Bang […]",
-        "link": "https://variety.com/2026/tv/news/power-legacy-cast-chloe-bailey-alice-hewkin-alexander-hodge-1236962475/"
-       },
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "‘Power: Legacy’ Sets Return Of Carmela Zumbado As Series Regular Alongside Chloe Bailey, Alexander Hodge, Alice Hewkin & Anthony Lee Medina",
-        "desc": "Production is officially underway in New York on Power: Legacy, the latest installment of the Starz Power franchise series from Gary Lennon (Power Book IV: Force, Hightown), which will follow the main timeline following the events of the Power Book IV: Force series finale. Carmela Zumbado will return as Mireya from Force in a series […]",
-        "link": "https://deadline.com/2026/12/power-legacy-series-regulars-carmela-zumbado-chloe-bailey-1237237615/"
+        "title": "Ryan Gosling’s Star Wars: Starfighter Breaks All-Time Lucasfilm Record",
+        "desc": "The next era for a galaxy far, far away is kicking off with an all-time Lucasfilm record being shattered by the upcoming Star Wars: Starfighter.",
+        "link": "https://screenrant.com/star-wars-starfighter-trailer-lucasfilm-most-watched-record/"
        }
       ]
      },
      {
       "id": 35,
-      "headline": "Christopher Nolan Pens Tribute to Michael Caine After Directing Him in 8 Movies: ‘Not Once in 20 Years Did He Ask for a Second Take’",
-      "summary": "Christopher Nolan is paying tribute to his longtime collaborator Sir Michael Caine. “‘How lucky were we to work with Michael Caine?’ A simple question from Emma that brought tears as only the right word can,” Nolan wrote in a statement. “Everything about knowing and working with Michael was drenched in luck — his extraordinary blend […]",
-      "ts": 1796159385000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/GettyImages-148002429.jpg",
+      "headline": "TBS, CJ ENM Survival Show ‘Infinite Loop’ Gets Spanish Remake at TelevisaUnivision",
+      "summary": "“Infinite Loop,” the survival game show format co-developed by Japan’s TBS and Korea’s CJ ENM, has been picked up by TelevisaUnivision for its first international adaptation, a Spanish-language version headed for Mexico, the U.S. and Latin America. Titled “La Colmena: El Juego Infinito” (“The Hive: Infinite Game”), the remake will run 40 episodes in its […]",
+      "ts": 1796168821000,
+      "img": "https://variety.com/wp-content/uploads/2025/10/Infinite-Loop_Still-1.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1057,25 +1056,18 @@
        {
         "outlet": "Variety",
         "lean": "centre",
-        "title": "Christopher Nolan Pens Tribute to Michael Caine After Directing Him in 8 Movies: ‘Not Once in 20 Years Did He Ask for a Second Take’",
-        "desc": "Christopher Nolan is paying tribute to his longtime collaborator Sir Michael Caine. “‘How lucky were we to work with Michael Caine?’ A simple question from Emma that brought tears as only the right word can,” Nolan wrote in a statement. “Everything about knowing and working with Michael was drenched in luck — his extraordinary blend […]",
-        "link": "https://variety.com/2026/film/news/christopher-nolan-tribute-michael-caine-batman-1236962181/"
-       },
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Christopher Nolan Pays Tribute To Michael Caine: “He Was My Lucky Charm”",
-        "desc": "Christopher Nolan paid tribute today to his longtime friend and collaborator Michael Caine, who died Tuesday at 93, exclaiming to work with the Oscar winner “was to bask in the glow of good fortune, to live in a world of possibility and curiosity and creativity.” “‘How lucky were we to work with Michael Caine?’ A […]",
-        "link": "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/"
+        "title": "TBS, CJ ENM Survival Show ‘Infinite Loop’ Gets Spanish Remake at TelevisaUnivision",
+        "desc": "“Infinite Loop,” the survival game show format co-developed by Japan’s TBS and Korea’s CJ ENM, has been picked up by TelevisaUnivision for its first international adaptation, a Spanish-language version headed for Mexico, the U.S. and Latin America. Titled “La Colmena: El Juego Infinito” (“The Hive: Infinite Game”), the remake will run 40 episodes in its […]",
+        "link": "https://variety.com/2026/tv/markets-festivals/tbs-cj-enm-infinite-loop-spanish-remake-televisaunivision-1236962720/"
        }
       ]
      },
      {
       "id": 36,
-      "headline": "‘Snowfall’ Spinoff ‘The Drop’ Renewed for Season 2 at FX, Hulu",
-      "summary": "“The Drop: A Snowfall Saga” has been renewed for Season 2 at FX and Hulu, Variety has learned. The series, which serves as a spinoff to the hit FX show “Snowfall,” originally debuted in September. The second season will consist of eight episodes. “‘The Drop’ is enjoying the same momentum that made ‘Snowfall’ a hit, […]",
-      "ts": 1796158800000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/The-Drop-FX.jpg",
+      "headline": "Simon Pegg & Edgar Wright’s Cornetto Trilogy Return Officially Confirmed 13 Years Later",
+      "summary": "Simon Pegg confirms that he and Edgar Wright are returning to their Cornetto trilogy roots as they enter develop on a fourth movie 13 years later.",
+      "ts": 1796168573000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/untitled-design-2026-09-07t180629-435.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1083,18 +1075,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Variety",
+        "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "‘Snowfall’ Spinoff ‘The Drop’ Renewed for Season 2 at FX, Hulu",
-        "desc": "“The Drop: A Snowfall Saga” has been renewed for Season 2 at FX and Hulu, Variety has learned. The series, which serves as a spinoff to the hit FX show “Snowfall,” originally debuted in September. The second season will consist of eight episodes. “‘The Drop’ is enjoying the same momentum that made ‘Snowfall’ a hit, […]",
-        "link": "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404/"
-       },
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "‘The Drop: A Snowfall Saga’ Renewed For Season 2 At FX",
-        "desc": "FX has renewed The Drop: A Snowfall Saga for an eight-episode second season, the network announced Tuesday. Season 2 of the Snowfall spinoff is set to premiere next year on FX and Hulu. Created by Malcolm Spellman, The Drop: A Snowfall Saga follows Snowfall characters Wanda Bell (Gail Bean) and Leon Simmons (Isaiah John) into […]",
-        "link": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585/"
+        "title": "Simon Pegg & Edgar Wright’s Cornetto Trilogy Return Officially Confirmed 13 Years Later",
+        "desc": "Simon Pegg confirms that he and Edgar Wright are returning to their Cornetto trilogy roots as they enter develop on a fourth movie 13 years later.",
+        "link": "https://screenrant.com/three-flavors-cornetto-trilogy-return-fourth-movie-confirmed-simon-pegg/"
        }
       ]
      }
@@ -1102,37 +1087,37 @@
    }
   ],
   "sourcesOk": [
-   "The Age",
    "Crikey",
-   "Ars Technica",
    "ABC News",
-   "The Verge",
-   "The Age Business",
-   "Variety",
-   "The Conversation",
-   "Deadline",
-   "AFR",
-   "ABC Business",
-   "Fox Business",
-   "ABC Sport",
-   "The Age Federal Politics",
    "Fox News",
    "Fox News Politics",
-   "BBC World",
-   "Anime News Network",
+   "The Age Federal Politics",
+   "The Age",
    "BBC Tech",
+   "BBC World",
+   "Ars Technica",
+   "The Age Business",
+   "The Verge",
+   "The Conversation",
+   "AFR",
+   "Fox Business",
+   "Deadline",
+   "ABC Business",
+   "Variety",
+   "ABC Sport",
    "BBC Sport",
-   "7News Sport",
-   "Screen Rant",
    "SBS News",
+   "Screen Rant",
+   "Anime News Network",
    "Daily Mail Australia",
+   "7News Sport",
    "7News"
   ],
   "sourcesFailed": [
    "Guardian Australia",
    "Guardian AU Politics",
-   "Guardian AU Business",
    "Guardian Tech",
+   "Guardian AU Business",
    "Guardian AU Sport",
    "Guardian Film"
   ]
@@ -1328,7 +1313,7 @@
   {
    "title": "AliExpress: 25% Cashback on Affiliated Products, 1% Cashback on Unaffiliated Products ($50 Cap Per Transaction) @ TopCashback AU",
    "link": "https://www.ozbargain.com.au/node/986879",
-   "votes": 283,
+   "votes": 290,
    "neg": 0,
    "category": "Other",
    "ts": 1796111280000
@@ -1336,26 +1321,26 @@
   {
    "title": "Open New AMP Bank GO Everyday Account (App Req), Keep $2,000 for 31 Days for $150 Bonus, Keep $10,000 for 31 Days for $300 Bonus",
    "link": "https://www.ozbargain.com.au/node/986877",
-   "votes": 182,
+   "votes": 193,
    "neg": 0,
    "category": "Financial",
    "ts": 1796110717000
   },
   {
-   "title": "[PC, Steam] Free - A Lost Man @ Steam",
-   "link": "https://www.ozbargain.com.au/node/986867",
-   "votes": 145,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796108605000
-  },
-  {
    "title": "Bundaberg Diet Ginger Beer 12 x 375ml $14.99 ($12.84 Sub & Save EXPIRED) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
    "link": "https://www.ozbargain.com.au/node/986901",
-   "votes": 144,
+   "votes": 151,
    "neg": 0,
    "category": "Groceries",
    "ts": 1796123613000
+  },
+  {
+   "title": "[PC, Steam] Free - A Lost Man @ Steam",
+   "link": "https://www.ozbargain.com.au/node/986867",
+   "votes": 149,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796108605000
   },
   {
    "title": "10 Pieces Wicked Boneless for $10.95 Pickup @ KFC (Online/App Order Required)",
@@ -1368,7 +1353,7 @@
   {
    "title": "10% off $50+ Spend in 1 Transaction on Eligible Items with ubank Visa Debit Card ($10 Max Discount) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/986850",
-   "votes": 96,
+   "votes": 100,
    "neg": 0,
    "category": "Other",
    "ts": 1796103052000
@@ -1376,7 +1361,7 @@
   {
    "title": "Belkin 8 Outlet Surge Protector Powerboard 2 USB 2m Lead $35.16 (RRP $69.95) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/986859",
-   "votes": 79,
+   "votes": 81,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1796105803000
@@ -1384,34 +1369,50 @@
   {
    "title": "Bottomless Churros (for 2-Hour Sitting) Every Tuesdays from 6pm $14.95 Per Person @ San Churro",
    "link": "https://www.ozbargain.com.au/node/986845",
-   "votes": 73,
+   "votes": 74,
    "neg": 0,
    "category": "Dining & Takeaway",
    "ts": 1796100381000
   },
   {
-   "title": "Flashforge Creator 5 Pro 3D Printer $879.20 Delivered @ Flashforge 3D ebay",
-   "link": "https://www.ozbargain.com.au/node/986802",
-   "votes": 68,
+   "title": "[eBook] Free - The Last Horizon Books 1-4 by Will Wight @ Amazon AU & US",
+   "link": "https://www.ozbargain.com.au/node/986921",
+   "votes": 67,
    "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1796088074000
+   "category": "Books & Magazines",
+   "ts": 1796132042000
+  },
+  {
+   "title": "Exploding Kittens Original Edition Card Game $17 + Delivery ($0 with OnePass/C&C/in store) @ Target / Amazon AU (Backorder)",
+   "link": "https://www.ozbargain.com.au/node/986933",
+   "votes": 65,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796156837000
   },
   {
    "title": "Free Christmas Family Event, Booking Required @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/986852",
-   "votes": 61,
+   "votes": 63,
    "neg": 0,
    "category": "Entertainment",
    "ts": 1796103558000
   },
   {
-   "title": "[eBook] Free - The Last Horizon Books 1-4 by Will Wight @ Amazon AU & US",
-   "link": "https://www.ozbargain.com.au/node/986921",
-   "votes": 59,
+   "title": "Earn 10 Qantas Points Per $1 on Apple Digital Gift Cards @ Qantas Marketplace",
+   "link": "https://www.ozbargain.com.au/node/986924",
+   "votes": 56,
    "neg": 0,
-   "category": "Books & Magazines",
-   "ts": 1796132042000
+   "category": "Electrical & Electronics",
+   "ts": 1796136119000
+  },
+  {
+   "title": "[PS5] Death Stranding 2: On The Beach $32.98 + Delivery ($0 with Prime/$59 Spend) @ Amazon Germany via AU",
+   "link": "https://www.ozbargain.com.au/node/986930",
+   "votes": 53,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796156225000
   },
   {
    "title": "Tidal Hifi Family (6 Users) US$3.85 Per Month (~A$5.80) - New Account Only, VPN to Nigeria Required for Sign-up @ Tidal",
@@ -1422,28 +1423,12 @@
    "ts": 1717502816000
   },
   {
-   "title": "Earn 10 Qantas Points Per $1 on Apple Digital Gift Cards @ Qantas Marketplace",
-   "link": "https://www.ozbargain.com.au/node/986924",
-   "votes": 49,
+   "title": "Fanxiang S101Q 4TB 2.5\" SATA III SSD $383.99 Delivered @ fanxiang-online-store (eBay)",
+   "link": "https://www.ozbargain.com.au/node/986895",
+   "votes": 39,
    "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1796136119000
-  },
-  {
-   "title": "Exploding Kittens Original Edition Card Game $17 + Delivery ($0 with OnePass/C&C/in store) @ Target / Amazon AU (Backorder)",
-   "link": "https://www.ozbargain.com.au/node/986933",
-   "votes": 47,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796156837000
-  },
-  {
-   "title": "[PS5] Death Stranding 2: On The Beach $32.98 + Delivery ($0 with Prime/$59 Spend) @ Amazon Germany via AU",
-   "link": "https://www.ozbargain.com.au/node/986930",
-   "votes": 46,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796156225000
+   "category": "Computing",
+   "ts": 1796121148000
   }
  ],
  "carried": {}
