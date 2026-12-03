@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:19:55.671Z",
+ "generatedAt": "2026-12-03T20:41:50.981Z",
  "markets": {
   "items": [
    {
@@ -57,15 +57,24 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6627,
-    "chgPct": 0.06173877803527439,
+    "price": 0.6626,
+    "chgPct": 0.04663967757080716,
     "high52": 0.7277,
-    "off52": -8.932252301772717
+    "off52": -8.945994228390827
    }
   ],
   "failed": [],
   "note": "SEMI is 33% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
-  "movers": []
+  "movers": [
+   {
+    "sym": "META",
+    "name": "Meta",
+    "market": "US",
+    "price": 630.13,
+    "currency": "USD",
+    "chgPct": -2.501932244836826
+   }
+  ]
  },
  "news": {
   "mode": "basic",
@@ -76,6 +85,41 @@
     "stories": [
      {
       "id": 0,
+      "headline": "Live: Nvidia shares down as Huang faces grilling, bitcoin slides",
+      "summary": "Nvidia shares are down as Jensen Huang is questioned by a US Senate committee. The Australian share market is likely to open flat. Follow live.",
+      "ts": 1796330036000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/0e44dd919c3a50918723babb7d14bed2?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=0&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": true,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Nvidia CEO Jensen Huang throws Trump under the bus after making bombshell 'sex' admission with suspected spy during public Senate grilling",
+        "desc": "NVIDIA CEO Jensen Huang appeared to throw President Donald Trump under the bus while speaking to lawmakers on Capitol Hill.",
+        "link": "https://www.dailymail.com/news/article-16342595/Trump-Tim-Scott-Nvidia-CEO-Jensen-Huang-national-security.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Live: Nvidia shares down as Huang faces grilling, bitcoin slides",
+        "desc": "Nvidia shares are down as Jensen Huang is questioned by a US Senate committee. The Australian share market is likely to open flat. Follow live.",
+        "link": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "ASX set to edge up, Wall Street swings on Nvidia; Bitcoin plunges after encryption warning",
+        "desc": "The US stock market is swinging with Nvidia as its CEO faces tough questions from senators on Capitol Hill while bitcoin slumped after an encryption warning.",
+        "link": "https://www.theage.com.au/business/markets/asx-set-to-edge-up-wall-street-swings-bitcoin-falls-sharply-after-warning-20261204-p61jqj.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 1,
       "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
       "ts": 1796328517000,
@@ -110,7 +154,7 @@
       ]
      },
      {
-      "id": 1,
+      "id": 2,
       "headline": "Tech companies issue urgent call for advanced security over AI threat",
       "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
       "ts": 1796323652000,
@@ -145,7 +189,63 @@
       ]
      },
      {
-      "id": 2,
+      "id": 3,
+      "headline": "Live: Minister backs Labor culture after backbenchers raise concerns",
+      "summary": "Jenny McAllister backs the PM after backbenchers raise concerns about Labor culture. Follow live.",
+      "ts": 1796329289000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/ddc743981489796fa76f9972644feafd?impolicy=wcms_crop_resize&cropH=900&cropW=1600&xPos=0&yPos=0&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Live: Minister backs Labor culture after backbenchers raise concerns",
+        "desc": "Jenny McAllister backs the PM after backbenchers raise concerns about Labor culture. Follow live.",
+        "link": "https://www.abc.net.au/news/2026-12-04/federal-politics-live-blog-december-4/107460020"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+        "desc": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+        "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 4,
+      "headline": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+      "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+      "ts": 1796328717000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+        "desc": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Married Nvidia executive who allegedly had affair with loverat Jensen Huang is nowhere to be seen at work",
+        "desc": "Healthcare vice president Kimberly Powell, one of Nvidia CEO Jensen Huang's direct reports, hasn't been active in the company's Slack channels in recent weeks.",
+        "link": "https://www.dailymail.com/news/article-16339457/Married-Nvidia-executive-Jensen-Huang-affair.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 5,
       "headline": "Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests",
       "summary": "Libby Carter, whose newlywed son died in an Oregon truck crash, joined Homeland Security as it announced 5,188 arrests over illegally issued CDLs.",
       "ts": 1796328296000,
@@ -169,90 +269,6 @@
         "title": "Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests",
         "desc": "Libby Carter, whose newlywed son died in an Oregon truck crash, joined Homeland Security as it announced 5,188 arrests over illegally issued CDLs.",
         "link": "https://www.foxnews.com/politics/angel-mom-blames-newsom-cdl-policies-newlyweds-deaths-dhs-announces-5188-illegal-trucker-arrests"
-       }
-      ]
-     },
-     {
-      "id": 3,
-      "headline": "Key takeaways from Jensen Huang's questioning by US Senate committee",
-      "summary": "From the suspected smuggling of AI chips, to whether he noticed any \"red flags\" about a suspected Chinese spy, here is what Jensen Huang was questioned about.",
-      "ts": 1796328272000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/b6b2f646829ee53a58e6dd0bcf9bdb8a?impolicy=wcms_crop_resize&cropH=2106&cropW=3744&xPos=0&yPos=129&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Nvidia CEO Jensen Huang throws Trump under the bus after making bombshell 'sex' admission with suspected spy during public Senate grilling",
-        "desc": "NVIDIA CEO Jensen Huang appeared to throw President Donald Trump under the bus while speaking to lawmakers on Capitol Hill.",
-        "link": "https://www.dailymail.com/news/article-16342595/Trump-Tim-Scott-Nvidia-CEO-Jensen-Huang-national-security.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Key takeaways from Jensen Huang's questioning by US Senate committee",
-        "desc": "From the suspected smuggling of AI chips, to whether he noticed any \"red flags\" about a suspected Chinese spy, here is what Jensen Huang was questioned about.",
-        "link": "https://www.abc.net.au/news/2026-12-04/jensen-huang-testimony-key-takeaways/107460002"
-       }
-      ]
-     },
-     {
-      "id": 4,
-      "headline": "A $1 billion taxpayer liability: Why NSW could finally axe native forest logging",
-      "summary": "Climate campaigners cheer the historic 2030 phase-out, but forestry leaders warn of a blow to domestic supply.",
-      "ts": 1796328241000,
-      "img": "https://assets.sbs.com.au/dims4/default/9d4a9e3/2147483647/strip/false/crop/1620x744+0+83/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9e%2F4b%2F54ca1d1d4e99936cf1d2f3fd25d7%2F20250907147700260755-original.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "A $1 billion taxpayer liability: Why NSW could finally axe native forest logging",
-        "desc": "Climate campaigners cheer the historic 2030 phase-out, but forestry leaders warn of a blow to domestic supply.",
-        "link": "https://www.sbs.com.au/news/article/nsw-end-public-native-forest-logging-2030-chris-minns-forestry-corporation/eih3t7pzr"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Strings attached to plan to end public native forest logging in NSW by 2030",
-        "desc": "A re-elected NSW Labor government would commit $500 million to expand timber plantations while bringing native forest logging to an end within the next term of government.",
-        "link": "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852"
-       }
-      ]
-     },
-     {
-      "id": 5,
-      "headline": "Nvidia boss accused of lying over alleged Chinese spy affair",
-      "summary": "Jensen Huang has appeared before the US Senate Banking Committee in his first public hearing since he was reinstated as Nvidia chief executive.",
-      "ts": 1796327075000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/42e3d81706f1fac67957eb133f30c234?impolicy=wcms_crop_resize&cropH=2025&cropW=3600&xPos=0&yPos=188&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Huang continued affair with suspected Chinese spy after blacklisting her company",
-        "desc": "Nvidia chief executive Jensen Huang was repeatedly accused of lying in a combative three-hour grilling by US senators over his infidelity and his company’s compliance with export controls over advanced chips.",
-        "link": "https://www.theage.com.au/world/north-america/huang-continued-affair-with-suspected-chinese-spy-after-blacklisting-her-company-20261204-p61jqe.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Nvidia boss accused of lying over alleged Chinese spy affair",
-        "desc": "Jensen Huang has appeared before the US Senate Banking Committee in his first public hearing since he was reinstated as Nvidia chief executive.",
-        "link": "https://www.abc.net.au/news/2026-12-04/nvidia-ceo-jensen-huang-in-public-testimony/107459830"
        }
       ]
      },
@@ -295,7 +311,7 @@
       "headline": "Politics with Michelle Grattan: Angus Taylor promises not to break election commitments",
       "summary": "After a tough year for the federal Liberals, Angus Taylor, who became leader in a February coup, is buoyed by the lesson from Victoria – that a party can come back from near death. But he also knows every circumstance is different, and the federal Liberals have a mountain to climb to pull off a win at the 2028 election - despite the Albanese government being in a slump currently. The opposition le",
       "ts": 1796290193000,
-      "img": "https://static.ffx.io/images/$zoom_0.2715%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_376%2C$y_0/t_crop_custom/q_86%2Cf_auto/7efe98d8ad8d97008998a0c2f06d387bff977f98",
+      "img": "https://static.ffx.io/images/$zoom_0.1948%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/e63fd16b7c274c02b71c46c618a640e343fddfd0",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -312,14 +328,35 @@
        {
         "outlet": "The Age Federal Politics",
         "lean": "left",
-        "title": "‘Civil war’: Taylor seizes on Labor divisions as Chalmers doubles down on election result",
-        "desc": "Treasurer Jim Chalmers on Thursday stood by his Victorian election remarks, but insisted he and the prime minister were on the same page.",
-        "link": "https://www.theage.com.au/politics/federal/civil-war-taylor-seizes-on-labor-divisions-as-chalmers-doubles-down-on-election-result-20261203-p61jee.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+        "title": "‘Every government is on notice’: Chalmers diverges from PM on Labor drubbing",
+        "desc": "The treasurer said the Victorian wipeout sent a clear message to Canberra, a day after the prime minister said the result was mostly about state issues.",
+        "link": "https://www.theage.com.au/politics/federal/every-government-is-on-notice-chalmers-diverges-from-pm-on-labor-drubbing-20261202-p61j61.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
        }
       ]
      },
      {
       "id": 8,
+      "headline": "One Nation’s embattled general manager quits after weeks of turmoil",
+      "summary": "Longtime Pauline Hanson confidant James Ashby says One Nation will review the general manager role to ensure it meets that party’s “future needs”.",
+      "ts": 1796329850000,
+      "img": "https://static.ffx.io/images/$zoom_0.5649%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_25%2C$y_0/t_crop_custom/q_86%2Cf_auto/287da9dc20d6f97c42999a2717e0f75f18ed70fc",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "One Nation’s embattled general manager quits after weeks of turmoil",
+        "desc": "Longtime Pauline Hanson confidant James Ashby says One Nation will review the general manager role to ensure it meets that party’s “future needs”.",
+        "link": "https://www.theage.com.au/politics/federal/one-nation-s-embattled-general-manager-quits-after-weeks-of-turmoil-20261204-p61jq2.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+       }
+      ]
+     },
+     {
+      "id": 9,
       "headline": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
       "summary": "Fairfax County Commonwealth's Attorney Steve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure, while Democrats call the reports cherry-picked.",
       "ts": 1796327404000,
@@ -340,7 +377,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 10,
       "headline": "ICE 'weakened officer readiness' for thousands of recruits in deportation wing by reducing training: watchdog",
       "summary": "A DHS watchdog says ICE weakened officer readiness by cutting basic training up to 45 percent for over 2,200 deportation officers before field deployment.",
       "ts": 1796325322000,
@@ -361,7 +398,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 11,
       "headline": "Under Australia’s ‘secret laws’, you can be found guilty for breaking rules you didn’t know existed",
       "summary": "The federal government’s new defence legislation, passed right at the end of the parliamentary year, has been criticised for allowing “secret laws”. The phrase sounds conspiratorial, but secret laws are a real thing. A secret law is a law that is not published anywhere. This means there is no way for the public or lawyers to know what it says. But unpublished laws are still binding. People have ev",
       "ts": 1796325262000,
@@ -382,7 +419,7 @@
       ]
      },
      {
-      "id": 11,
+      "id": 12,
       "headline": "Jeffries, Trump phone call focused on ‘healthcare and immigration’ ahead of new Congress taking office",
       "summary": "House Speaker-designate Hakeem Jeffries and President Donald Trump spoke Thursday for the first time since the midterm elections, Jeffries' office said.",
       "ts": 1796324828000,
@@ -401,27 +438,6 @@
         "link": "https://www.foxnews.com/politics/jeffries-trump-phone-call-focused-healthcare-immigration-ahead-new-congress-taking-office"
        }
       ]
-     },
-     {
-      "id": 12,
-      "headline": "Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests",
-      "summary": "Libby Carter, whose newlywed son died in an Oregon truck crash, joined Homeland Security as it announced 5,188 arrests over illegally issued CDLs.",
-      "ts": 1796324112000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/libby-carter-presser-1.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests",
-        "desc": "Libby Carter, whose newlywed son died in an Oregon truck crash, joined Homeland Security as it announced 5,188 arrests over illegally issued CDLs.",
-        "link": "https://www.foxnews.com/politics/angel-mom-blames-newsom-cdl-policies-newlyweds-deaths-dhs-announces-5188-illegal-trucker-arrests"
-       }
-      ]
      }
     ]
    },
@@ -431,6 +447,69 @@
     "stories": [
      {
       "id": 13,
+      "headline": "Two intact royal tombs discovered in Guatemalan jungle",
+      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+      "ts": 1796330100000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "Two intact royal tombs discovered in Guatemalan jungle",
+        "desc": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+        "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
+       }
+      ]
+     },
+     {
+      "id": 14,
+      "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" ",
+      "ts": 1796329366000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "desc": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" ",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+       }
+      ]
+     },
+     {
+      "id": 15,
+      "headline": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "summary": "Happy Rocky Day!",
+      "ts": 1796329352000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+        "desc": "Happy Rocky Day!",
+        "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/"
+       }
+      ]
+     },
+     {
+      "id": 16,
       "headline": "Sony is selling preorders for refurbished PS5s — this is where we’re at",
       "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must be kidding…unless? Sony is currently accepting preorders for refurbished PlayStation 5 slim consoles — both ",
       "ts": 1796328803000,
@@ -451,7 +530,7 @@
       ]
      },
      {
-      "id": 14,
+      "id": 17,
       "headline": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
       "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
       "ts": 1796328717000,
@@ -472,7 +551,7 @@
       ]
      },
      {
-      "id": 15,
+      "id": 18,
       "headline": "Google gives Googlebook OS some much-needed attention in big December update",
       "summary": "Google is addressing several notable pain points in its new laptop OS.",
       "ts": 1796328102000,
@@ -491,69 +570,6 @@
         "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/"
        }
       ]
-     },
-     {
-      "id": 16,
-      "headline": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-      "ts": 1796327434000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-        "desc": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-        "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/"
-       }
-      ]
-     },
-     {
-      "id": 17,
-      "headline": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "ts": 1796326082000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-        "desc": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-        "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
-       }
-      ]
-     },
-     {
-      "id": 18,
-      "headline": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
-      "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
-      "ts": 1796325466000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/thom-tillis-1152x648-1796323710.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
-        "desc": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
-        "link": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/"
-       }
-      ]
      }
     ]
    },
@@ -565,7 +581,7 @@
       "id": 19,
       "headline": "ASX to open flat; Wall St churns amid bitcoin rout",
       "summary": "A joint warning from tech giants about an imminent threat to cybersecurity triggered a selloff in crypto, sending bitcoin plunging to $US50,000. Follow live updates.",
-      "ts": 1796328429000,
+      "ts": 1796330154000,
       "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/58e04edaf697ca035322f928d0a7caeac1442af28f7e445bb4496439310a2058",
       "divergent": null,
       "left_view": null,
@@ -591,34 +607,6 @@
      },
      {
       "id": 20,
-      "headline": "Strings attached to plan to end public native forest logging in NSW by 2030",
-      "summary": "A re-elected NSW Labor government would commit $500 million to expand timber plantations while bringing native forest logging to an end within the next term of government.",
-      "ts": 1796324840000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/8d2d43a8dc18317d093b54ec28ff490c?impolicy=wcms_crop_resize&cropH=515&cropW=915&xPos=0&yPos=86&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Strings attached to plan to end public native forest logging in NSW by 2030",
-        "desc": "A re-elected NSW Labor government would commit $500 million to expand timber plantations while bringing native forest logging to an end within the next term of government.",
-        "link": "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852"
-       },
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "NSW to join Vic, WA ban on native forest logging by 2030",
-        "desc": "Faced with $1b in forecast Forestry Corporation losses, Premier Chris Minns will phase out state native logging by 2030 and invest $500m in softwood plantations.",
-        "link": "https://www.afr.com/companies/manufacturing/nsw-to-join-vic-wa-ban-on-native-forest-logging-by-2030-20261204-p61jkl?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 21,
       "headline": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
       "summary": "US officials who have grilled Nvidia CEO Jensen Huang in an 11-hour marathon of congressional hearings say he has conceded advanced AI computer chips are being smuggled to China.",
       "ts": 1796324231000,
@@ -646,7 +634,7 @@
       ]
      },
      {
-      "id": 22,
+      "id": 21,
       "headline": "Who’s who at Lachlan Murdoch’s Christmas party",
       "summary": "The media mogul and wife Sarah Murdoch welcomed politicians, executives and journalists on the up. That included a certain red-headed populist.",
       "ts": 1796320860000,
@@ -674,7 +662,7 @@
       ]
      },
      {
-      "id": 23,
+      "id": 22,
       "headline": "Taxes soar to near record high, but Chalmers warns of downturn",
       "summary": "The treasurer will reveal an $8 billion revenue boost in the mid-year economic and fiscal outlook but says this will fall sharply as unemployment bites.",
       "ts": 1796320800000,
@@ -702,9 +690,30 @@
       ]
      },
      {
+      "id": 23,
+      "headline": "Live: Nvidia shares down as Huang faces grilling, bitcoin slides",
+      "summary": "Nvidia shares are down as Jensen Huang is questioned by a US Senate committee. The Australian share market is likely to open flat. Follow live.",
+      "ts": 1796329800000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/0e44dd919c3a50918723babb7d14bed2?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=0&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "Live: Nvidia shares down as Huang faces grilling, bitcoin slides",
+        "desc": "Nvidia shares are down as Jensen Huang is questioned by a US Senate committee. The Australian share market is likely to open flat. Follow live.",
+        "link": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098"
+       }
+      ]
+     },
+     {
       "id": 24,
       "headline": "Huang admits affair continued after Megaspeed was blacklisted",
-      "summary": "US lawmakers attacked the billionaire CEO for “blindness” and “incompetence” in a bruising appearance before a Senate committee. Follow live.",
+      "summary": "US lawmakers attacked the billionaire CEO for “blindness” and “incompetence” in a bruising appearance before a Senate committee; ASIO warns of Bondi shooting copycats. Follow live.",
       "ts": 1796329150000,
       "img": "https://static.ffx.io/images/$zoom_0.2317%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_29%2C$y_0/t_crop_custom/q_86%2Cf_auto/2113c03d0515738f8423b11bffeaae768baca1dd",
       "divergent": null,
@@ -717,7 +726,7 @@
         "outlet": "AFR",
         "lean": "centre",
         "title": "Huang admits affair continued after Megaspeed was blacklisted",
-        "desc": "US lawmakers attacked the billionaire CEO for “blindness” and “incompetence” in a bruising appearance before a Senate committee. Follow live.",
+        "desc": "US lawmakers attacked the billionaire CEO for “blindness” and “incompetence” in a bruising appearance before a Senate committee; ASIO warns of Bondi shooting copycats. Follow live.",
         "link": "https://www.afr.com/world/north-america/jensen-huang-public-hearing-live-updates-what-to-expect-from-the-nvidia-ceo-20261204-p61jkh?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
@@ -877,10 +886,10 @@
      },
      {
       "id": 30,
-      "headline": "Perth Scorchers sink Brisbane Heat in wild WBBL preliminary final",
-      "summary": "It was cricket at its best in ‘a match we will never forget’.",
-      "ts": 1796327241000,
-      "img": "https://images.7news.com.au/publication/C-23250400/2a8381c36c22173031d86ef662394b13b3adf7d1-16x9-x0y0w1304h734.jpg",
+      "headline": "Short's national best not enough as Chinese star shatters 14-year record",
+      "summary": "Sam Short sets a new national record but is still forced to settle for a bronze behind the hometown hero in Beijing.",
+      "ts": 1796329570000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/d8e0906164146ccc5cd3de0ed18c711f?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=32&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -888,11 +897,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "7News Sport",
+        "outlet": "ABC Sport",
         "lean": "centre",
-        "title": "Perth Scorchers sink Brisbane Heat in wild WBBL preliminary final",
-        "desc": "It was cricket at its best in ‘a match we will never forget’.",
-        "link": "https://7news.com.au/sport/cricket/perth-scorchers-sink-brisbane-heat-in-wild-wbbl-preliminary-final--c-23250400"
+        "title": "Short's national best not enough as Chinese star shatters 14-year record",
+        "desc": "Sam Short sets a new national record but is still forced to settle for a bronze behind the hometown hero in Beijing.",
+        "link": "https://www.abc.net.au/news/2026-12-04/swimming-sam-short-national-record-zhang-wins-400m-final/107460094"
        }
       ]
      }
@@ -904,6 +913,34 @@
     "stories": [
      {
       "id": 31,
+      "headline": "J.K. Rowling’s Hit 6-Part Crime Series Officially Unveils First Look At New Episodes",
+      "summary": "J.K. Rowling's hit six-part crime series officially unveils a first look at its new episodes ahead of its upcoming premiere on December 6.",
+      "ts": 1796329020000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/close-up-photo-of-jk-rowling-with-the-background-out-of-focus.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "J.K. Rowling’s Hit 6-Part Crime Series Officially Unveils First Look At New Episodes",
+        "desc": "J.K. Rowling's hit six-part crime series officially unveils a first look at its new episodes ahead of its upcoming premiere on December 6.",
+        "link": "https://screenrant.com/jk-rowling-cb-strike-running-grave-hbo-trailer/"
+       },
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘Kennedy’ Drama Series Gets Netflix Release Date; First-Look Photos",
+        "desc": "Netflix has set March 25, 2027 for the premiere of Kennedy, its upcoming drama series that explores the lives, loves, rivalries and tragedies of the Kennedy family. The streamer also released several first-look photos which you can see above and below. From showrunner Sam Shaw and director Thomas Vinterberg, Kennedy begins in the 1930s. The […]",
+        "link": "https://deadline.com/2026/12/kennedy-netflix-series-release-date-photos-1237239887/"
+       }
+      ]
+     },
+     {
+      "id": 32,
       "headline": "‘The Gilded Age’ Hits New Series Viewership High With Bertha-Agnes Presidential Dinner Showdown",
       "summary": "Tensions ran high in Episode 405 of The Gilded Age, “Dinner Is Served” — and so did ratings. The episode set a new series viewership record for the HBO period drama, logging 5.2 million U.S. cross-platform viewers in its first three days of availability, surpassing the previous high of 5 million set by the Season […]",
       "ts": 1796328678000,
@@ -931,7 +968,7 @@
       ]
      },
      {
-      "id": 32,
+      "id": 33,
       "headline": "AFI Awards Movies Top 10: ‘Odyssey’, ‘Dune 3’, ‘I Play Rocky’, ‘Cliff Booth’ And A Spielberg Surprise On List",
       "summary": "The prestigious AFI Awards list of the American Film Institute’s choices for the Top 10 movies of 2026 is out, with a surprise or two included Thursday among the more predictable expected epic entries like Christopher Nolan’s The Odyssey, Denis Villeneuve’s Dune: Part Three and Phil Lord and Chris Miller’s Project Hail Mary. No surprise […]",
       "ts": 1796328004000,
@@ -959,7 +996,7 @@
       ]
      },
      {
-      "id": 33,
+      "id": 34,
       "headline": "All 93 Episodes Of Netflix's Genre-Bending Fantasy Series Are Worth Watching",
       "summary": "Netflix houses a 93-episode genre-bending fantasy TV show that is worth every minute, and it got even better after Netflix picked it up.",
       "ts": 1796327121000,
@@ -987,11 +1024,11 @@
       ]
      },
      {
-      "id": 34,
-      "headline": "Dragon Ball Super: Beerus Episode 9 Release Date & Time",
-      "summary": "After episode 8's cliffhanger, Earth's defenders face Frieza alone as Dragon Ball Super: Beerus builds toward Goku's rematch.",
-      "ts": 1796326281000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dragon-ball-super-beerus-super-saiyan-blue-goku.jpg",
+      "id": 35,
+      "headline": "GTA 6: Should You Give Andy's Package Or Decline In \"Climbing The Cellerichain\"",
+      "summary": "Running Andy's errands comes with some moral complications in Grand Theft Auto 6, but one choice involved in a delivery is even more surprising.",
+      "ts": 1796330182000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/grand-theft-auto-vi_20261203005154.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1001,53 +1038,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Dragon Ball Super: Beerus Episode 9 Release Date & Time",
-        "desc": "After episode 8's cliffhanger, Earth's defenders face Frieza alone as Dragon Ball Super: Beerus builds toward Goku's rematch.",
-        "link": "https://screenrant.com/dragon-ball-super-beerus-episode-9-release-date-time/"
-       },
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "‘Kennedy’ Drama Series Gets Netflix Release Date; First-Look Photos",
-        "desc": "Netflix has set March 25, 2027 for the premiere of Kennedy, its upcoming drama series that explores the lives, loves, rivalries and tragedies of the Kennedy family. The streamer also released several first-look photos which you can see above and below. From showrunner Sam Shaw and director Thomas Vinterberg, Kennedy begins in the 1930s. The […]",
-        "link": "https://deadline.com/2026/12/kennedy-netflix-series-release-date-photos-1237239887/"
-       }
-      ]
-     },
-     {
-      "id": 35,
-      "headline": "Richard Jenkins To Headline Netflix Series ‘So Far Gone’",
-      "summary": "Emmy winner Richard Jenkins (DTF: St Louis, and Monster: The Jeffrey Dahmer Story) will lead the cast of So Far Gone, Netflix’s upcoming series from writer/showrunner Mark Bomback and Tomorrow Studios, which is based on the novel by Jess Walter. So Far Gone follows Rhys Kinnick (Jenkins), a reclusive journalist whose self-imposed exile in the […]",
-      "ts": 1796324400000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/RichardJenkins1.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Richard Jenkins To Headline Netflix Series ‘So Far Gone’",
-        "desc": "Emmy winner Richard Jenkins (DTF: St Louis, and Monster: The Jeffrey Dahmer Story) will lead the cast of So Far Gone, Netflix’s upcoming series from writer/showrunner Mark Bomback and Tomorrow Studios, which is based on the novel by Jess Walter. So Far Gone follows Rhys Kinnick (Jenkins), a reclusive journalist whose self-imposed exile in the […]",
-        "link": "https://deadline.com/2026/12/richard-jenkins-cast-netflix-series-so-far-gone-1237239278/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Richard Jenkins to Lead ‘So Far Gone’ Series Adaptation at Netflix",
-        "desc": "Richard Jenkins has been cast in the lead role of the Netflix series adaptation of “So Far Gone,” Variety has learned. The series, based on the novel of the same name by Jess Walter, was originally picked up with a straight-to-series order the streamer back in December 2025. In addition to Jenkins casting, it was […]",
-        "link": "https://variety.com/2026/tv/news/richard-jenkins-so-far-gone-series-netflix-1236964575/"
+        "title": "GTA 6: Should You Give Andy's Package Or Decline In \"Climbing The Cellerichain\"",
+        "desc": "Running Andy's errands comes with some moral complications in Grand Theft Auto 6, but one choice involved in a delivery is even more surprising.",
+        "link": "https://screenrant.com/gta-6-give-decline-cellerica-package-andy/"
        }
       ]
      },
      {
       "id": 36,
-      "headline": "‘Angry Birds’ Sets New Games, Platform Expansions Ahead of Third Film Debut (Gaming News Roundup)",
-      "summary": "The Angry Birds franchise is expanding to new experiences across mobile, Fortnite, NEX Playground, Roblox and Imagine Island. The expansion comes ahead of the release of “The Angry Birds Movie 3,” which hits theaters Dec. 23. Angry Birds: Egg Wars launches in Fortnite on Dec. 16. Rovio and Team Unite team up on the franchise’s […]",
-      "ts": 1796329140000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/The-Angry-Birds-Movie-3-Trailer-001.jpg",
+      "headline": "Eternal Return Review: Naomi Scott & Kit Harington Shine In Otherwise Shaky Romance",
+      "summary": "Though the chemistry between its stars gives the movie a real heart, Eternal Return gets too caught up trying to be grander than it is.",
+      "ts": 1796330135000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/naomi-scott-as-cass-looking-at-something-above-the-camera-in-eternal-return.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1055,11 +1057,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Variety",
+        "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "‘Angry Birds’ Sets New Games, Platform Expansions Ahead of Third Film Debut (Gaming News Roundup)",
-        "desc": "The Angry Birds franchise is expanding to new experiences across mobile, Fortnite, NEX Playground, Roblox and Imagine Island. The expansion comes ahead of the release of “The Angry Birds Movie 3,” which hits theaters Dec. 23. Angry Birds: Egg Wars launches in Fortnite on Dec. 16. Rovio and Team Unite team up on the franchise’s […]",
-        "link": "https://variety.com/2026/gaming/news/gaming-news-roundup-november-30-1236962075/"
+        "title": "Eternal Return Review: Naomi Scott & Kit Harington Shine In Otherwise Shaky Romance",
+        "desc": "Though the chemistry between its stars gives the movie a real heart, Eternal Return gets too caught up trying to be grander than it is.",
+        "link": "https://screenrant.com/eternal-return-movie-review/"
        }
       ]
      }
@@ -1068,30 +1070,30 @@
   ],
   "sourcesOk": [
    "Crikey",
-   "The Age",
    "BBC World",
-   "ABC News",
-   "Fox News",
-   "Fox News Politics",
-   "The Conversation",
+   "The Age",
    "BBC Tech",
-   "The Verge",
-   "The Age Federal Politics",
+   "Fox News Politics",
+   "Fox News",
    "Ars Technica",
-   "ABC Business",
+   "The Age Federal Politics",
+   "The Verge",
+   "The Conversation",
    "Fox Business",
-   "ABC Sport",
-   "The Age Business",
    "BBC Sport",
-   "AFR",
-   "SBS News",
-   "Screen Rant",
-   "Anime News Network",
-   "Daily Mail Australia",
-   "7News Sport",
    "Deadline",
+   "AFR",
    "Variety",
-   "7News"
+   "Anime News Network",
+   "7News",
+   "The Age Business",
+   "Screen Rant",
+   "7News Sport",
+   "Daily Mail Australia",
+   "SBS News",
+   "ABC News",
+   "ABC Sport",
+   "ABC Business"
   ],
   "sourcesFailed": [
    "Guardian Australia",
@@ -1290,7 +1292,7 @@
   {
    "title": "IKEA up to 60% off Hundreds of Items",
    "link": "https://www.ozbargain.com.au/node/987122",
-   "votes": 120,
+   "votes": 122,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1796255512000
@@ -1298,7 +1300,7 @@
   {
    "title": "Kettle Ridge Cut Potato Chips 165g $3 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/987208",
-   "votes": 107,
+   "votes": 110,
    "neg": 0,
    "category": "Groceries",
    "ts": 1796283486000
@@ -1306,7 +1308,7 @@
   {
    "title": "Hot Wheels Basic Car Assorted $1 (Was $2) + Delivery ($0 OnePass/C&C/in-Store) @ Kmart",
    "link": "https://www.ozbargain.com.au/node/987151",
-   "votes": 86,
+   "votes": 87,
    "neg": 0,
    "category": "Toys & Kids",
    "ts": 1796263949000
@@ -1314,7 +1316,7 @@
   {
    "title": "[Switch, Switch 2, PS5] Bluey’s Happy Snaps (Activity Book or Deluxe Edition) $34 + Delivery ($0 with Prime/$59 Spend) @ Amazon",
    "link": "https://www.ozbargain.com.au/node/987139",
-   "votes": 86,
+   "votes": 87,
    "neg": 0,
    "category": "Gaming",
    "ts": 1796259998000
@@ -1344,28 +1346,20 @@
    "ts": 1796260604000
   },
   {
+   "title": "[PC, Epic] Free - MAFIA HOTEL @ Epic Games",
+   "link": "https://www.ozbargain.com.au/node/987198",
+   "votes": 55,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796279015000
+  },
+  {
    "title": "[Switch 2] Bluey’s Happy Snaps $29 + Delivery ($0 C&C/In-Store) @ BIG W",
    "link": "https://www.ozbargain.com.au/node/987128",
    "votes": 54,
    "neg": 0,
    "category": "Gaming",
    "ts": 1796256573000
-  },
-  {
-   "title": "[PC, Epic] Free - MAFIA HOTEL @ Epic Games",
-   "link": "https://www.ozbargain.com.au/node/987198",
-   "votes": 52,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796279015000
-  },
-  {
-   "title": "Doritos Original/Cheese 380g, Smiths Original/S&V 380g $4.25 ($3.82 S&S / [Prime] 2 for $7.22) + Delivery ($0 Prime) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/987109",
-   "votes": 51,
-   "neg": 0,
-   "category": "Groceries",
-   "ts": 1796250677000
   },
   {
    "title": "Boost Mobile $300 295GB 365-Day Plan $249.99 + $30 Costco Gift Card (in-Store Only) @ Costco (Membership Required)",
@@ -1384,9 +1378,17 @@
    "ts": 1796282483000
   },
   {
+   "title": "Arctic 5 Pack 120mm Case Fans: P12 $30 / P12 Pro PST LN $37.99 + Delivery ($0 Prime/ $59 Spend) @ Arctic HK via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/987247",
+   "votes": 46,
+   "neg": 0,
+   "category": "Computing",
+   "ts": 1796298157000
+  },
+  {
    "title": "Motorola Moto G86 Power 5G 8GB/128GB $267.30, Moto G06 4G 4GB/64GB $114.30 + 10% off All Motorola & Free Delivery @ Mobileciti",
    "link": "https://www.ozbargain.com.au/node/987204",
-   "votes": 46,
+   "votes": 47,
    "neg": 1,
    "category": "Mobile",
    "ts": 1796281422000
@@ -1400,12 +1402,12 @@
    "ts": 1796269683000
   },
   {
-   "title": "Arctic 5 Pack 120mm Case Fans: P12 $30 / P12 Pro PST LN $37.99 + Delivery ($0 Prime/ $59 Spend) @ Arctic HK via Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/987247",
-   "votes": 43,
+   "title": "Tesla Accessories: MENNEKES 22kW Charging Cable 7.5m $248 + $10 Delivery @ Tesla",
+   "link": "https://www.ozbargain.com.au/node/987221",
+   "votes": 40,
    "neg": 0,
-   "category": "Computing",
-   "ts": 1796298157000
+   "category": "Automotive",
+   "ts": 1796287273000
   }
  ],
  "carried": {}
