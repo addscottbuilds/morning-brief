@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T21:00:29.548Z",
+ "generatedAt": "2026-12-04T22:00:44.971Z",
  "markets": {
   "items": [
    {
@@ -18,7 +18,7 @@
     "name": "Global Shares ETF",
     "fmt": "aud",
     "price": 87.68,
-    "chgPct": -0.5670223445740072,
+    "chgPct": -3.4805631086519864e-7,
     "high52": 88.31,
     "off52": -0.7133959913939479
    },
@@ -28,7 +28,7 @@
     "name": "Australia 200 ETF",
     "fmt": "aud",
     "price": 153.51,
-    "chgPct": 0.4252252957301185,
+    "chgPct": 0.000003578375512977064,
     "high52": 155.03,
     "off52": -0.9804553957298654
    },
@@ -38,7 +38,7 @@
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
     "price": 59.59,
-    "chgPct": -1.4878519647771404,
+    "chgPct": -2.56062907910176e-7,
     "high52": 65.18,
     "off52": -8.57625038355324
    },
@@ -48,7 +48,7 @@
     "name": "Semiconductor ETF",
     "fmt": "aud",
     "price": 31.1,
-    "chgPct": -2.293433633225901,
+    "chgPct": -0.00000122659074103647,
     "high52": 47.78,
     "off52": -34.91000418585182
    },
@@ -57,23 +57,15 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6585,
-    "chgPct": -0.7655712713558291,
+    "price": 0.6586,
+    "chgPct": -0.7505015023765378,
     "high52": 0.7277,
-    "off52": -9.509413219733412
+    "off52": -9.4956712931153
    }
   ],
   "failed": [],
   "note": "SEMI is 35% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
-   {
-    "sym": "NVDA",
-    "name": "Nvidia",
-    "market": "US",
-    "price": 138.62,
-    "currency": "USD",
-    "chgPct": -7.936512414777987
-   },
    {
     "sym": "AVGO",
     "name": "Broadcom",
@@ -83,28 +75,36 @@
     "chgPct": -7.817945716705012
    },
    {
+    "sym": "NVDA",
+    "name": "Nvidia",
+    "market": "US",
+    "price": 138.81,
+    "currency": "USD",
+    "chgPct": -7.810325265440287
+   },
+   {
     "sym": "MSFT",
     "name": "Microsoft",
     "market": "US",
-    "price": 450.01,
+    "price": 450,
     "currency": "USD",
-    "chgPct": -3.660804925566404
+    "chgPct": -3.6629457489942023
    },
    {
     "sym": "TSLA",
     "name": "Tesla",
     "market": "US",
-    "price": 410.51,
+    "price": 410.65,
     "currency": "USD",
-    "chgPct": -3.3548378938704495
+    "chgPct": -3.3218781055708786
    },
    {
     "sym": "NFLX",
     "name": "Netflix",
     "market": "US",
-    "price": 57.99,
+    "price": 57.98,
     "currency": "USD",
-    "chgPct": -2.994310498241075
+    "chgPct": -3.011038501259149
    }
   ]
  },
@@ -117,6 +117,41 @@
     "stories": [
      {
       "id": 0,
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "ts": 1796420192000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
+        "desc": "Video captures Sen. Elizabeth Warren waving off a handshake from Nvidia CEO Jensen Huang after his Senate Banking Committee testimony on AI chips.",
+        "link": "https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "desc": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Espionage, an affair and smuggled chips: Inside Jensen Huang's US Senate grilling",
+        "desc": "The Nvidia CEO admitted chips are smuggled to China, yet insists the AI giant complied with export laws.",
+        "link": "https://www.sbs.com.au/news/article/nvidia-ceo-jensen-huang-senate-testimony-ai-chips-smuggled-china/0cabvddh0"
+       }
+      ]
+     },
+     {
+      "id": 1,
       "headline": "Ex-Trump adviser John Bolton sentenced to prison",
       "summary": "The former national security adviser-turned-critic of the US president has been sentenced to six months in federal prison for illegally retaining classified information.",
       "ts": 1796415471000,
@@ -151,46 +186,11 @@
       ]
      },
      {
-      "id": 1,
-      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "ts": 1796408650000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "desc": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Trump defends Huang after Nvidia CEO's bruising Congress grilling",
-        "desc": "Donald Trump has again thrown his support behind Jensen Huang, the day after the Nvidia boss was publicly grilled for jeopardising US national security.",
-        "link": "https://www.abc.net.au/news/2026-12-05/trump-defends-jensen-huang-as-nvidia-stocks-tumble/107464998"
-       },
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "Espionage, an affair and smuggled chips: Inside Jensen Huang's US Senate grilling",
-        "desc": "The Nvidia CEO admitted chips are smuggled to China, yet insists the AI giant complied with export laws.",
-        "link": "https://www.sbs.com.au/news/article/nvidia-ceo-jensen-huang-senate-testimony-ai-chips-smuggled-china/0cabvddh0"
-       }
-      ]
-     },
-     {
       "id": 2,
-      "headline": "A visual guide to how Woolworths misled shoppers",
-      "summary": "Charts of the pricing patterns of these six products show how Woolworths duped consumers through its Prices Dropped marketing program.",
-      "ts": 1796407200000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/6b927f6b1febb810634f6ee273ec703e?impolicy=wcms_crop_resize&cropH=1823&cropW=3240&xPos=0&yPos=169&width=862&height=485",
+      "headline": "Why one of Pauline Hanson's top staffers resigned days after One Nation's historic vote surge",
+      "summary": "The party's managing director has quit for \"personal reasons\" after numerous allegations were made against him.",
+      "ts": 1796420022000,
+      "img": "https://assets.sbs.com.au/dims4/default/f5d1109/2147483647/strip/false/crop/5701x2620+0+294/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F80%2F4f%2F818a6ff44959b99ee19078ce336c%2F20261130168332160555-original.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -198,34 +198,27 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "A visual guide to how Woolworths misled shoppers",
-        "desc": "Charts of the pricing patterns of these six products show how Woolworths duped consumers through its Prices Dropped marketing program.",
-        "link": "https://www.abc.net.au/news/2026-12-05/how-woolworths-misled-shoppers-accc-federal-court-decision/106692042"
-       },
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-        "desc": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-        "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss"
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "US warns Americans of murder, tourist scams and extortion in historic nation",
+        "desc": "The State Department has kept Guatemala at Level 3 \"Reconsider Travel\" over gang and cartel violence plus terrorism risks, with Level 4 warnings for four areas.",
+        "link": "https://www.foxnews.com/travel/us-warns-americans-murder-tourist-scams-extortion-historic-nation"
        },
        {
         "outlet": "SBS News",
         "lean": "centre",
-        "title": "Woolworths facing severe penalties as court rules it fooled shoppers with fake discounts",
-        "desc": "The supermarket giant had pointed the finger at suppliers amid rising inflation and post-pandemic supply chain disruptions.",
-        "link": "https://www.sbs.com.au/news/article/woolworths-misled-shoppers-fake-prices-dropped-discounts-federal-court/l4x411oq1"
+        "title": "Why one of Pauline Hanson's top staffers resigned days after One Nation's historic vote surge",
+        "desc": "The party's managing director has quit for \"personal reasons\" after numerous allegations were made against him.",
+        "link": "https://www.sbs.com.au/news/article/one-nation-managing-director-kelvin-morton-resigns-resume-scandal/rqwcotykm"
        }
       ]
      },
      {
       "id": 3,
-      "headline": "Man who lunged at Chris Hemsworth charged with public nuisance",
-      "summary": "A man has been charged with causing public nuisance after allegedly lunging at Australian actor Chris Hemsworth during a red carpet film event on the Gold Coast.",
-      "ts": 1796404949000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/8f280f994e6735ff11b7384f3cc18ef9?impolicy=wcms_crop_resize&cropH=240&cropW=427&xPos=0&yPos=44&width=862&height=485",
+      "headline": "Youngest Bondi attack victim's father embraces police officer amid anniversary",
+      "summary": "Commemoration events include a special Hanukkah morning tea to honour four Jewish seniors' group volunteers killed in the terror attack.",
+      "ts": 1796419674000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/f901d3d545a239f6baeee663d23bdccd?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -233,30 +226,51 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Chris Hemsworth is rushed at by a man while doing an interview at Avengers Doomsday event - as he dramatically shields reporter",
-        "desc": "The A-list celebrity was being interviewed by Channel 10 journalist Angela Bishop when the incident unfolded on the Gold Coast on Friday.",
-        "link": "https://www.dailymail.com/tvshowbiz/article-16344945/Chris-Hemsworth-rushed-man-Avengers-Doomsday.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
         "outlet": "ABC News",
         "lean": "centre",
-        "title": "Man who lunged at Chris Hemsworth charged with public nuisance",
-        "desc": "A man has been charged with causing public nuisance after allegedly lunging at Australian actor Chris Hemsworth during a red carpet film event on the Gold Coast.",
-        "link": "https://www.abc.net.au/news/2026-12-04/man-charged-over-allegedly-jumping-at-chris-hemsworth/107464626"
+        "title": "Youngest Bondi attack victim's father embraces police officer amid anniversary",
+        "desc": "Commemoration events include a special Hanukkah morning tea to honour four Jewish seniors' group volunteers killed in the terror attack.",
+        "link": "https://www.abc.net.au/news/2026-12-05/young-and-old-honoured-during-bondi-terror-attack-anniversary/107399288"
        },
        {
-        "outlet": "7News",
+        "outlet": "SBS News",
         "lean": "centre",
-        "title": "Fan charged after rushing at Chris Hemsworth during Gold Coast Avengers event",
-        "desc": "The alleged serial pest will face court in January.",
-        "link": "https://7news.com.au/entertainment/wild-moment-fan-rushes-chris-hemsworth-at-gold-coast-avengers-event-c-23254334"
+        "title": "'It's all different this year': Light in the shadow of Bondi attack on the first night of Hanukkah",
+        "desc": "Australia's Jewish community enters Hanukkah this year with a mix of defiance, grief and anxiety, community leaders have said.",
+        "link": "https://www.sbs.com.au/news/article/how-australian-jews-are-celebrating-hanukkah-one-year-from-the-bondi-attack/un6gehpkr"
        }
       ]
      },
      {
       "id": 4,
+      "headline": "Lani Pallister not satisfied after 1500m gold at world short course championships in Beijing",
+      "summary": "When the 24-year-old hit the line, it was there in plain sight for everyone to see.",
+      "ts": 1796419407000,
+      "img": "https://images.7news.com.au/publication/C-23255407/3e0506ea80d463fbced5552defcd4c17180f1096-16x9-x0y2w1304h733.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Lani Pallister not satisfied after 1500m gold at world short course championships in Beijing",
+        "desc": "When the 24-year-old hit the line, it was there in plain sight for everyone to see.",
+        "link": "https://7news.com.au/sport/swimming/lani-pallister-not-satisfied-after-1500m-gold-at-world-short-course-championships-in-beijing-c-23255407"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Pallister makes it a hat-trick of short course golds",
+        "desc": "Australia's Lani Pallister has repeated her 2022 treble, completing the 400m, 800m and 1,500m hat-trick at the World Short Course Championships in Beijing.",
+        "link": "https://www.abc.net.au/news/2026-12-05/lani-pallister-wins-1500m-free-in-beijing/107465106"
+       }
+      ]
+     },
+     {
+      "id": 5,
       "headline": "NSW social housing waiting list hits record high of 73,000 households",
       "summary": "Sarah Macrae spent three years rebuilding her life in a western NSW rental. Now she lives under a 9pm curfew, without her dogs, as the state's social housing queue set a record in October.",
       "ts": 1796416350000,
@@ -284,7 +298,7 @@
       ]
      },
      {
-      "id": 5,
+      "id": 6,
       "headline": "Why a Bizarre Fabricated Phone Call Prompted Moscow to Summon Top British and French Envoys",
       "summary": "Moscow insisted the crude text was genuine, while Western capitals mocked it as a bid to derail peace talks.",
       "ts": 1796415932000,
@@ -310,34 +324,6 @@
         "link": "https://www.abc.net.au/news/2026-12-05/urgency-to-end-ukraine-war-grows/107463552"
        }
       ]
-     },
-     {
-      "id": 6,
-      "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
-      "ts": 1796415839000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-        "desc": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
-        "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Supreme Court denies Nidal Hasan's bid to stay execution",
-        "desc": "The U.S. Supreme Court on Friday rejected Fort Hood shooter Nidal Hasan's emergency bid to pause his execution, leaving the convicted mass killer set to face a military firing squad on Saturday.",
-        "link": "https://www.foxnews.com/us/supreme-court-denies-nidal-hasans-bid-stay-execution"
-       }
-      ]
      }
     ]
    },
@@ -347,6 +333,69 @@
     "stories": [
      {
       "id": 7,
+      "headline": "EXCLUSIVE: DOJ Second Amendment chief Barry Arrington to step down Dec. 15, return to Texas",
+      "summary": "Barry Arrington, who built the Second Amendment Section, plans a Texas litigation firm and insists his exit is unrelated to Harmeet Dhillon's resignation.",
+      "ts": 1796420205000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/barry-arrington-leaving-doj-display.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "EXCLUSIVE: DOJ Second Amendment chief Barry Arrington to step down Dec. 15, return to Texas",
+        "desc": "Barry Arrington, who built the Second Amendment Section, plans a Texas litigation firm and insists his exit is unrelated to Harmeet Dhillon's resignation.",
+        "link": "https://www.foxnews.com/politics/exclusive-doj-second-amendment-chief-barry-arrington-step-dec-15-return-texas"
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "headline": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
+      "summary": "Video captures Sen. Elizabeth Warren waving off a handshake from Nvidia CEO Jensen Huang after his Senate Banking Committee testimony on AI chips.",
+      "ts": 1796420192000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/elizabeth-warren-jensen-huang-split-2-1.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
+        "desc": "Video captures Sen. Elizabeth Warren waving off a handshake from Nvidia CEO Jensen Huang after his Senate Banking Committee testimony on AI chips.",
+        "link": "https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing"
+       }
+      ]
+     },
+     {
+      "id": 9,
+      "headline": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
+      "summary": "The ABA rated Texas Supreme Court Justice James Sullivan \"Not Qualified\" over judicial temperament, citing an altercation and drinking allegations.",
+      "ts": 1796419283000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Judge-Sullivan-1.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
+        "desc": "The ABA rated Texas Supreme Court Justice James Sullivan \"Not Qualified\" over judicial temperament, citing an altercation and drinking allegations.",
+        "link": "https://www.foxnews.com/politics/wrestling-matches-lion-king-moments-take-center-stage-trump-nominees-confirmation-fight"
+       }
+      ]
+     },
+     {
+      "id": 10,
       "headline": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
       "summary": "Dan Holler, Marco Rubio's trusted State Department counselor since 2018, leaves the Trump administration after helping lead Israel-Lebanon negotiations.",
       "ts": 1796415413000,
@@ -367,7 +416,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 11,
       "headline": "WHAT DO YOU THINK? The true cost of immigrant welfare",
       "summary": "A Center for Immigration Studies report finds immigrant-headed households have received 76% more means-tested welfare benefits on average than native-headed households. Give us your thoughts.",
       "ts": 1796412287000,
@@ -388,7 +437,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 12,
       "headline": "GOP rep-elect threatens to go on warpath against Sens. Hawley and Kennedy by targeting 'their reputations'",
       "summary": "Rep.-elect Anthony Constantino threatened to \"harm\" the \"reputations\" of senators Josh Hawley of Missouri and John Kennedy of Louisiana.",
       "ts": 1796411830000,
@@ -407,69 +456,6 @@
         "link": "https://www.foxnews.com/politics/gop-rep-elect-threatens-warpath-against-sens-hawley-kennedy-targeting-reputations"
        }
       ]
-     },
-     {
-      "id": 10,
-      "headline": "How ‘gas station weed gummies’ could trigger the next government shutdown",
-      "summary": "Sen. Tim Sheehy says the fight over a looming hemp ban and THC gummies could topple Congress' push to keep the government funded past Dec. 11.",
-      "ts": 1796411540000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/thc-products-bahama-mama-houston-1.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "How ‘gas station weed gummies’ could trigger the next government shutdown",
-        "desc": "Sen. Tim Sheehy says the fight over a looming hemp ban and THC gummies could topple Congress' push to keep the government funded past Dec. 11.",
-        "link": "https://www.foxnews.com/politics/gas-station-weed-gummies-trigger-next-government-shutdown"
-       }
-      ]
-     },
-     {
-      "id": 11,
-      "headline": "John Bolton sentenced to six months in prison for mishandling classified information",
-      "summary": "John Bolton was sentenced to six months in prison and fined $2.25 million after pleading guilty to retaining classified records while writing a book.",
-      "ts": 1796409225000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/john-bolton-arrives-court-12-4.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "John Bolton sentenced to six months in prison for mishandling classified information",
-        "desc": "John Bolton was sentenced to six months in prison and fined $2.25 million after pleading guilty to retaining classified records while writing a book.",
-        "link": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking"
-       }
-      ]
-     },
-     {
-      "id": 12,
-      "headline": "Orange County supervisor Janet Nguyen defends John Wayne after airport renaming vote",
-      "summary": "Orange County Supervisor Janet Nguyen says the John Wayne Airport rename carries deep weight for Vietnamese Americans and military families.",
-      "ts": 1796409020000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/john-wayne-airport_001-1.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Orange County supervisor Janet Nguyen defends John Wayne after airport renaming vote",
-        "desc": "Orange County Supervisor Janet Nguyen says the John Wayne Airport rename carries deep weight for Vietnamese Americans and military families.",
-        "link": "https://www.foxnews.com/politics/orange-county-supervisor-janet-nguyen-defends-john-wayne-after-airport-renaming-vote"
-       }
-      ]
      }
     ]
    },
@@ -479,6 +465,76 @@
     "stories": [
      {
       "id": 13,
+      "headline": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "ts": 1796418727000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+        "desc": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+        "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+       },
+       {
+        "outlet": "BBC Tech",
+        "lean": "centre",
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "desc": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 14,
+      "headline": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and other resources in the Moon's South Pol",
+      "ts": 1796420556000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+        "desc": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and other resources in the Moon's South Pol",
+        "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
+       }
+      ]
+     },
+     {
+      "id": 15,
+      "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "ts": 1796418882000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Tech",
+        "lean": "centre",
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "desc": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 16,
       "headline": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
       "ts": 1796416669000,
@@ -499,7 +555,7 @@
       ]
      },
      {
-      "id": 14,
+      "id": 17,
       "headline": "Chrome will stop trusting popular HTTPS certificates in March",
       "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
       "ts": 1796414960000,
@@ -520,7 +576,7 @@
       ]
      },
      {
-      "id": 15,
+      "id": 18,
       "headline": "Ars Live: How to make sure AI benefits society",
       "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
       "ts": 1796413719000,
@@ -539,69 +595,6 @@
         "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
        }
       ]
-     },
-     {
-      "id": 16,
-      "headline": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-      "ts": 1796413163000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-        "desc": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-        "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"
-       }
-      ]
-     },
-     {
-      "id": 17,
-      "headline": "The Verge’s 2026 holiday gift guide",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. This year, we spent hours collecting our favorites to help you get ahead of your holiday sho",
-      "ts": 1796412427000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "The Verge’s 2026 holiday gift guide",
-        "desc": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. This year, we spent hours collecting our favorites to help you get ahead of your holiday sho",
-        "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
-       }
-      ]
-     },
-     {
-      "id": 18,
-      "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing crimina",
-      "ts": 1796409903000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-        "desc": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing crimina",
-        "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
-       }
-      ]
      }
     ]
    },
@@ -613,7 +606,7 @@
       "id": 19,
       "headline": "Former Trump adviser turned critic John Bolton jailed",
       "summary": "US President Donald Trump attacked his former security adviser John Bolton, who was sentenced to six months’ jail for mishandling classified information. Follow live updates.",
-      "ts": 1796417729000,
+      "ts": 1796420267000,
       "img": "https://static.ffx.io/images/$zoom_1.1408002897936103%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_597%2C$y_235/t_crop_custom/q_86%2Cf_auto/1ef759208da99fe4fb616a0f8324fd175875bed6",
       "divergent": null,
       "left_view": null,
@@ -639,10 +632,10 @@
      },
      {
       "id": 20,
-      "headline": "Warren Buffett's extraordinary life a lesson in keeping it simple",
+      "headline": "Warren Buffett's painfully simple investment strategy worked",
       "summary": "The \"Oracle of Omaha\", who died this week, had an investment strategy that transformed markets, attracted a cult-like following and made him billions.",
       "ts": 1796409648000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/d6d537c19fa5680f43cdeb60e476af45?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485",
+      "img": "https://live-production.wcms.abc-cdn.net.au/d6d537c19fa5680f43cdeb60e476af45?impolicy=wcms_crop_resize&cropH=1043&cropW=1854&xPos=1141&yPos=838&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -652,7 +645,7 @@
        {
         "outlet": "ABC Business",
         "lean": "centre",
-        "title": "Warren Buffett's extraordinary life a lesson in keeping it simple",
+        "title": "Warren Buffett's painfully simple investment strategy worked",
         "desc": "The \"Oracle of Omaha\", who died this week, had an investment strategy that transformed markets, attracted a cult-like following and made him billions.",
         "link": "https://www.abc.net.au/news/2026-12-05/warren-buffet-simple-investment-strategy/107461590"
        },
@@ -785,6 +778,34 @@
     "stories": [
      {
       "id": 25,
+      "headline": "Lani Pallister not satisfied after 1500m gold at world short course championships in Beijing",
+      "summary": "When the 24-year-old hit the line, it was there in plain sight for everyone to see.",
+      "ts": 1796419407000,
+      "img": "https://images.7news.com.au/publication/C-23255407/3e0506ea80d463fbced5552defcd4c17180f1096-16x9-x0y2w1304h733.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "Lani Pallister not satisfied after 1500m gold at world short course championships in Beijing",
+        "desc": "When the 24-year-old hit the line, it was there in plain sight for everyone to see.",
+        "link": "https://7news.com.au/sport/swimming/lani-pallister-not-satisfied-after-1500m-gold-at-world-short-course-championships-in-beijing-c-23255407"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Pallister makes it a hat-trick of short course golds",
+        "desc": "Australia's Lani Pallister has repeated her 2022 treble, completing the 400m, 800m and 1,500m hat-trick at the World Short Course Championships in Beijing.",
+        "link": "https://www.abc.net.au/news/2026-12-05/lani-pallister-wins-1500m-free-in-beijing/107465106"
+       }
+      ]
+     },
+     {
+      "id": 26,
       "headline": "Perth teen breaks 58-year-old Australian under-20 record",
       "summary": "Teenage sprinter Charlotte Ehioghae has scorched her way into the record books, breaking an Australian mark that had stood for nearly 60 years.",
       "ts": 1796415131000,
@@ -805,14 +826,14 @@
        {
         "outlet": "7News Sport",
         "lean": "centre",
-        "title": "Aussie sprint prodigy Charlotte Ehioghae takes down Raelene Boyle’s 58-year-old national under-20 200m record",
-        "desc": "The rising star only turned 15 two weeks ago and ‘the world is watching’.",
-        "link": "https://7news.com.au/sport/athletics/aussie-sprint-prodigy-charlotte-ehioghae-takes-down-raelene-boyles-58-year-old-national-under-20-200m-record-c-23254426"
+        "title": "Sam Short breaks another Grant Hackett record but settles for 400m freestyle bronze at world short course championship",
+        "desc": "A second gold medal may have eluded him in Beijing but he was far from disappointed.",
+        "link": "https://7news.com.au/sport/swimming/sam-short-breaks-another-grant-hackett-record-but-settles-for-400m-freestyle-bronze-at-world-short-course-championship-c-23250178"
        }
       ]
      },
      {
-      "id": 26,
+      "id": 27,
       "headline": "'I need to fix it' - Woods admits mistakes after rusty return to golf",
       "summary": "Tiger Woods says he has \"a lot to fix\" but physically felt \"fine\" after shooting a five-over-par 77 in the first round of the Hero World Challenge - a round which marked the American's return to competitive golf for the first time in two years.",
       "ts": 1796384161000,
@@ -840,7 +861,35 @@
       ]
      },
      {
-      "id": 27,
+      "id": 28,
+      "headline": "Aussie sprint prodigy Charlotte Ehioghae takes down Raelene Boyle’s 58-year-old national under-20 200m record",
+      "summary": "The rising star only turned 15 two weeks ago and ‘the world is watching’.",
+      "ts": 1796377737000,
+      "img": "https://images.7news.com.au/publication/C-23254426/3eaac5dd5a1ded88ce12f6ba4a6ca0854ec7e2f7-16x9-x0y0w1280h720.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "Aussie sprint prodigy Charlotte Ehioghae takes down Raelene Boyle’s 58-year-old national under-20 200m record",
+        "desc": "The rising star only turned 15 two weeks ago and ‘the world is watching’.",
+        "link": "https://7news.com.au/sport/athletics/aussie-sprint-prodigy-charlotte-ehioghae-takes-down-raelene-boyles-58-year-old-national-under-20-200m-record-c-23254426"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Short's national best not enough as Chinese star shatters 14-year record",
+        "desc": "Sam Short sets a new national record but is still forced to settle for a bronze behind the hometown hero in Beijing.",
+        "link": "https://www.abc.net.au/news/2026-12-04/swimming-sam-short-national-record-zhang-wins-400m-final/107460094"
+       }
+      ]
+     },
+     {
+      "id": 29,
       "headline": "Cam Bancroft peels off Shield ton in tense battle with Nathan Lyon",
       "summary": "Cameron Bancroft has scored his second ton of the season and had a tense exchange with Nathan Lyon on an eventful day of Sheffield Shield action.",
       "ts": 1796376354000,
@@ -868,7 +917,7 @@
       ]
      },
      {
-      "id": 28,
+      "id": 30,
       "headline": "Rory McIlroy adamant he can overcome six-shot deficit to win Australian Open",
       "summary": "The superstar is a way off the leader in a crowded chase featuring home hope Marc Leishman.",
       "ts": 1796372038000,
@@ -894,62 +943,6 @@
         "link": "https://www.abc.net.au/news/2026-12-04/australian-open-round-two-rory-mcilroy-kingston-heath/107460018"
        }
       ]
-     },
-     {
-      "id": 29,
-      "headline": "After 11 years, Josh Addo-Carr returns to Wests Tigers",
-      "summary": "Josh Addo-Carr has been released by Parramatta and will return to Wests Tigers, where he made his NRL debut in 2016, on a two-year deal.",
-      "ts": 1796347066000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/c2fc85d07eaeba460f2829acf9d45e9c?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=108&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "After 11 years, Josh Addo-Carr returns to Wests Tigers",
-        "desc": "Josh Addo-Carr has been released by Parramatta and will return to Wests Tigers, where he made his NRL debut in 2016, on a two-year deal.",
-        "link": "https://www.abc.net.au/news/2026-12-04/josh-addo-carr-signs-with-wests-tigers/107461540"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "NRL veteran Josh Addo-Carr returns to Wests Tigers after Eels grant release",
-        "desc": "‘I’ve had honest conversations with him.’",
-        "link": "https://7news.com.au/sport/rugby-league/nrl-veteran-josh-addo-carr-returns-to-wests-tigers-after-eels-grant-release-c-23251586"
-       }
-      ]
-     },
-     {
-      "id": 30,
-      "headline": "Scorchers survive epic 23-run over to book spot in WBBL final",
-      "summary": "Sophie Devine goes from hero to villain and back again as the Scorchers prevail against the Heat in an all-time WBBL classic.",
-      "ts": 1796331165000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/3e57cdf7072a6ce936f752eee82b964b?impolicy=wcms_crop_resize&cropH=1209&cropW=2149&xPos=0&yPos=264&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Scorchers survive epic 23-run over to book spot in WBBL final",
-        "desc": "Sophie Devine goes from hero to villain and back again as the Scorchers prevail against the Heat in an all-time WBBL classic.",
-        "link": "https://www.abc.net.au/news/2026-12-04/cricket-scorchers-into-wbbl-final-beat-heat-super-over-thriller/107460146"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Perth Scorchers sink Brisbane Heat in wild WBBL preliminary final",
-        "desc": "It was cricket at its best in ‘a match we will never forget’.",
-        "link": "https://7news.com.au/sport/cricket/perth-scorchers-sink-brisbane-heat-in-wild-wbbl-preliminary-final--c-23250400"
-       }
-      ]
      }
     ]
    },
@@ -959,10 +952,10 @@
     "stories": [
      {
       "id": 31,
-      "headline": "Courteney Cox To Star In & Exec Produce Limited Series ‘Dorothea’ In The Works At Netflix From Jenny Bicks & Susan Rovner",
-      "summary": "EXCLUSIVE: Courteney Cox is set to play serial killer and fraudster Dorothea Puente in a new limited drama series. Netflix is developing Dorothea, which comes from Sex and the City exec producer Jenny Bicks and former NBCUniversal TV chief Susan Rovner. Cox will also exec produce. The limited series comes from Paramount Television Studios, which […]",
-      "ts": 1796417100000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/split-image-1500-1.jpg",
+      "headline": "Matt Damon Talks Hollywood Mergers & Questions Whether Skydance’s 30-Film-A-Year Pledge Is Realistic Or Productive At BAFTA Q&A",
+      "summary": "Matt Damon raised a sharp eyebrow this evening when discussing the topic of Hollywood mergers and questioned how productive or realistic Skydance’s 30-film-a-year promise could be during a fascinating Q&A session at BAFTA in London. Damon spoke for just under 90 minutes on stage at BAFTA headquarters alongside his Bourne director Paul Greengrass. The veteran […]",
+      "ts": 1796420347000,
+      "img": "https://deadline.com/wp-content/uploads/2026/07/GettyImages-2285254759.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -972,25 +965,25 @@
        {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "Courteney Cox To Star In & Exec Produce Limited Series ‘Dorothea’ In The Works At Netflix From Jenny Bicks & Susan Rovner",
-        "desc": "EXCLUSIVE: Courteney Cox is set to play serial killer and fraudster Dorothea Puente in a new limited drama series. Netflix is developing Dorothea, which comes from Sex and the City exec producer Jenny Bicks and former NBCUniversal TV chief Susan Rovner. Cox will also exec produce. The limited series comes from Paramount Television Studios, which […]",
-        "link": "https://deadline.com/2026/12/courteney-cox-dorothea-puente-netflix-jenny-bicks-1237241024/"
+        "title": "Matt Damon Talks Hollywood Mergers & Questions Whether Skydance’s 30-Film-A-Year Pledge Is Realistic Or Productive At BAFTA Q&A",
+        "desc": "Matt Damon raised a sharp eyebrow this evening when discussing the topic of Hollywood mergers and questioned how productive or realistic Skydance’s 30-film-a-year promise could be during a fascinating Q&A session at BAFTA in London. Damon spoke for just under 90 minutes on stage at BAFTA headquarters alongside his Bourne director Paul Greengrass. The veteran […]",
+        "link": "https://deadline.com/2026/12/matt-damon-hollywood-merger-skydance-1237241077/"
        },
        {
         "outlet": "Variety",
         "lean": "centre",
-        "title": "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
-        "desc": "In a competitive situation, Netflix has won the rights to develop a series based on the upcoming Catriona Stewart novel “Smokeshow” with Meghann Fahy attached to star. The project was first reported to be going out to the market back in September when it landed at SK Global. The novel on which it is based […]",
-        "link": "https://variety.com/2026/tv/news/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1236965972/"
+        "title": "Matt Damon Says He’s ‘Not Worried’ About AI ‘Replacing’ Actors or Directors: It ‘Will Be a Tool We Use’",
+        "desc": "Matt Damon isn’t worried about AI replacing actors or directors anytime soon. During a “BAFTA: Life in Pictures” event in London on Friday night, Damon was asked by Paul Greengrass — who has directed him in four movies, including three from the Jason Bourne franchise — what he thinks AI means for the future of […]",
+        "link": "https://variety.com/2026/film/global/matt-damon-not-worried-ai-replacing-actors-slop-1236966116/"
        }
       ]
      },
      {
       "id": 32,
-      "headline": "Captain Marvel’s Avengers: Doomsday Role Is Finally Confirmed",
-      "summary": "Captain Marvel's role in Avengers: Doomsday has finally been confirmed, with the MCU changing what to expect from Brie Larson's Carol Danvers.",
-      "ts": 1796414419000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/brie-larson-as-captain-marvel.jpg",
+      "headline": "Bernadette Peters Joins ‘NCIS: New York’ As Guest Star",
+      "summary": "Bernadette Peters will join the cast of CBS’ LL Cool J-led series NCIS: New York as a guest star. She will portray Kelly Schaeffer, Special Agent Nick Schaeffer’s (Scott Caan) mom. NCIS: New York airs Tuesdays at 9 PM ET/PT on CBS and was recently renewed for a second season. In NCIS: New York, LL […]",
+      "ts": 1796420122000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Bernadette-Peters.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -998,27 +991,27 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "Captain Marvel’s Avengers: Doomsday Role Is Finally Confirmed",
-        "desc": "Captain Marvel's role in Avengers: Doomsday has finally been confirmed, with the MCU changing what to expect from Brie Larson's Carol Danvers.",
-        "link": "https://screenrant.com/avengers-doomsday-captain-marvel-role-confirmed/"
-       },
-       {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "‘Dunesday’: Denis Villeneuve Hopes ‘Dune: Part Three’ & ‘Avengers: Doomsday’ Releases “Will Be A Celebration Of Cinema”",
-        "desc": "The world of cinema is about to experience what many are already calling “Dunesday,” as Dune: Part Three and Avengers: Doomsday are both set to open in theaters on the same day, December 18. This is drawing parallels to 2023’s “Barbenheimer,” when Greta Gerwig’s Barbie and Christopher Nolan’s Oppenheimer were released on the same day. […]",
-        "link": "https://deadline.com/2026/12/dunesday-denis-villeneuve-dune-part-three-avengers-doomsday-releases-1237240958/"
+        "title": "Bernadette Peters Joins ‘NCIS: New York’ As Guest Star",
+        "desc": "Bernadette Peters will join the cast of CBS’ LL Cool J-led series NCIS: New York as a guest star. She will portray Kelly Schaeffer, Special Agent Nick Schaeffer’s (Scott Caan) mom. NCIS: New York airs Tuesdays at 9 PM ET/PT on CBS and was recently renewed for a second season. In NCIS: New York, LL […]",
+        "link": "https://deadline.com/2026/12/bernadette-peters-cast-ncis-new-york-1237241072/"
+       },
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "NCIS: New York Casts Bernadette Peters As Scott Caan's Mother",
+        "desc": "One of the stars of the hit series, The Good Fight, just joined the star-studded cast of NCIS: New York in a very important role.",
+        "link": "https://screenrant.com/ncis-new-york-bernadette-peters-cast-scott-caan-mother/"
        }
       ]
      },
      {
       "id": 33,
-      "headline": "‘Premonition’ TV Series Based On Sandra Bullock Film In Works At ABC From ‘Clarice’ Showrunner Elizabeth Klaviter",
-      "summary": "EXCLUSIVE: ABC is developing Premonition, a series based on Sony’s 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter. No stranger to IP-based fare, Klaviter previously served as showrunner for CBS’ Clarice, the sequel series to Oscar winner The Silence of the Lambs. Alongside her, Ashok Amritraj and Priya Amritraj will executive produce […]",
-      "ts": 1796409000000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/Elizabeth-Klaviter-Sandra-Bullock-in-Premonition.jpg",
+      "headline": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series",
+      "summary": "Courteney Cox has found her next role in Dorothea Puente. The “Friends” and “Scream” star will play the notorious California serial killer in a Netflix series in the works titled “Dorothea,” Variety has confirmed. The limited drama series hails from “Sex and the City” executive producer Jenny Bicks and former NBCUniversal TV chief Susan Rovner, […]",
+      "ts": 1796420040000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/P1082OCU-e1796419956894.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1026,69 +1019,27 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Deadline",
+        "outlet": "Variety",
         "lean": "centre",
-        "title": "‘Premonition’ TV Series Based On Sandra Bullock Film In Works At ABC From ‘Clarice’ Showrunner Elizabeth Klaviter",
-        "desc": "EXCLUSIVE: ABC is developing Premonition, a series based on Sony’s 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter. No stranger to IP-based fare, Klaviter previously served as showrunner for CBS’ Clarice, the sequel series to Oscar winner The Silence of the Lambs. Alongside her, Ashok Amritraj and Priya Amritraj will executive produce […]",
-        "link": "https://deadline.com/2026/12/premonition-tv-series-abc-elizabeth-klaviter-1237240739/"
+        "title": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series",
+        "desc": "Courteney Cox has found her next role in Dorothea Puente. The “Friends” and “Scream” star will play the notorious California serial killer in a Netflix series in the works titled “Dorothea,” Variety has confirmed. The limited drama series hails from “Sex and the City” executive producer Jenny Bicks and former NBCUniversal TV chief Susan Rovner, […]",
+        "link": "https://variety.com/2026/tv/news/courteney-cox-dorothea-puente-netflix-show-1236966177/"
        },
        {
-        "outlet": "Anime News Network",
+        "outlet": "Deadline",
         "lean": "centre",
-        "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
-        "desc": "Gō Kurosaki directs series at Sublimation; video game adaptation also announced",
-        "link": "https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435"
+        "title": "Courteney Cox To Star In & Exec Produce Limited Series ‘Dorothea’ In The Works At Netflix From Jenny Bicks, Susan Rovner & Rachel Kaplan",
+        "desc": "EXCLUSIVE: Courteney Cox is set to play serial killer and fraudster Dorothea Puente in a new limited drama series. Netflix is developing Dorothea, which comes from Sex and the City exec producer Jenny Bicks, former NBCUniversal TV chief Susan Rovner and Rachel Kaplan. Cox will also exec produce. The limited series comes from Paramount Television […]",
+        "link": "https://deadline.com/2026/12/courteney-cox-dorothea-puente-netflix-jenny-bicks-1237241024/"
        }
       ]
      },
      {
       "id": 34,
-      "headline": "Black Mirror Returns February 2027 With Big New Adaptation Of Beloved Episode",
-      "summary": "Before it joined Netflix, Black Mirror stunned audiences with this particular episode's twist ending. Now it's coming back for collectors worldwide.",
-      "ts": 1796418020000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/black-mirror-white-bear-return.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "Black Mirror Returns February 2027 With Big New Adaptation Of Beloved Episode",
-        "desc": "Before it joined Netflix, Black Mirror stunned audiences with this particular episode's twist ending. Now it's coming back for collectors worldwide.",
-        "link": "https://screenrant.com/black-mirror-white-bear-twisted-return/"
-       }
-      ]
-     },
-     {
-      "id": 35,
-      "headline": "Harry Potter's Darkest Book Is A Top Ten Audible Title In 2026",
-      "summary": "Though Harry Potter has remained a consistent performer in end-of-year rankings, the series most painful installment reigned supreme in 2026.",
-      "ts": 1796418020000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/daniel-radcliffe-looking-up-and-worried-in-a-dutch-angle-with-ron-and-hermione-behind-him-in-harry-potter-and-the-deathly-hallows-part-2.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "Harry Potter's Darkest Book Is A Top Ten Audible Title In 2026",
-        "desc": "Though Harry Potter has remained a consistent performer in end-of-year rankings, the series most painful installment reigned supreme in 2026.",
-        "link": "https://screenrant.com/harry-potter-order-phoenix-audible-top-10-2026/"
-       }
-      ]
-     },
-     {
-      "id": 36,
-      "headline": "‘You Can See Everything’ Breaks The Documentary Mold, But Can It Win Over Oscar Voters?",
-      "summary": "As night fell on September 6, Telluride Film Festival director Julie Huntsinger stepped into the spotlight at the Werner Herzog Theatre to unveil the festival’s super-secret screening, an annual Telluride tradition. “Digger!,” shouted someone in the packed audience. No, Huntsinger said, it wasn’t going to be the Tom Cruise satirical drama. Instead, the crowd would […]",
-      "ts": 1796418000000,
-      "img": "https://deadline.com/wp-content/uploads/2026/11/You-Can-See-Everything-01.jpg",
+      "headline": "Tomi Adeyemi Praises ‘Children of Blood & Bone’ Adaptation, Apologizes For “Detracting From The Power Of This Moment”",
+      "summary": "Months after publicly vowing not to watch Children of Blood & Bone, Tomi Adeyemi has come around to the adaptation of her 2018 YA fantasy novel. On Friday, the Nigerian-American author praised Gina Prince-Bythewood’s big screen take, which premieres Jan. 15 in theaters, and apologized “for detracting from the power of this moment” when she […]",
+      "ts": 1796419527000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Children-Blood-Bone-Tomi-Adeyemi.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1098,9 +1049,58 @@
        {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "‘You Can See Everything’ Breaks The Documentary Mold, But Can It Win Over Oscar Voters?",
-        "desc": "As night fell on September 6, Telluride Film Festival director Julie Huntsinger stepped into the spotlight at the Werner Herzog Theatre to unveil the festival’s super-secret screening, an annual Telluride tradition. “Digger!,” shouted someone in the packed audience. No, Huntsinger said, it wasn’t going to be the Tom Cruise satirical drama. Instead, the crowd would […]",
-        "link": "https://deadline.com/2026/12/top-oscar-documentary-contenders-you-can-see-everything-and-more-1237234280/"
+        "title": "Tomi Adeyemi Praises ‘Children of Blood & Bone’ Adaptation, Apologizes For “Detracting From The Power Of This Moment”",
+        "desc": "Months after publicly vowing not to watch Children of Blood & Bone, Tomi Adeyemi has come around to the adaptation of her 2018 YA fantasy novel. On Friday, the Nigerian-American author praised Gina Prince-Bythewood’s big screen take, which premieres Jan. 15 in theaters, and apologized “for detracting from the power of this moment” when she […]",
+        "link": "https://deadline.com/2026/12/tomi-adeyemi-praises-children-of-blood-bone-adaptation-apologizes-1237241059/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "Tomi Adeyemi Apologizes After Speaking Out Against ‘Children of Blood and Bone’ Movie and Now Plans to Support It: ‘Sorry for Distracting From the Power of This Moment’",
+        "desc": "“Children of Blood and Bone” author Tomi Adeyemi is walking back her staunch opposition to Paramount Pictures’ upcoming film adaptation of her 2018 fantasy novel. Adeyemi spoke out against the movie several times this year, claiming the movie’s production was such a disastrous experience for her that she no longer wanted any of her books […]",
+        "link": "https://variety.com/2026/film/news/tomi-adeyemi-apologizes-children-of-blood-and-bone-movie-criticisms-1236965976/"
+       }
+      ]
+     },
+     {
+      "id": 35,
+      "headline": "‘Toy Story 5’: Read The Screenplay That Pits Pixar’s Toys Against The Digital Age",
+      "summary": "Deadline’s Read the Screenplay series continues with Disney and Pixar’s Toy Story 5, the fifth installment in the groundbreaking animated franchise that, more than 30 years after its inception, finds its beloved ensemble of toys navigating an increasingly digital world. Directed by Andrew Stanton and co-directed by Kenna Harris, from a screenplay penned by the […]",
+      "ts": 1796421600000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Toy-story-5.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘Toy Story 5’: Read The Screenplay That Pits Pixar’s Toys Against The Digital Age",
+        "desc": "Deadline’s Read the Screenplay series continues with Disney and Pixar’s Toy Story 5, the fifth installment in the groundbreaking animated franchise that, more than 30 years after its inception, finds its beloved ensemble of toys navigating an increasingly digital world. Directed by Andrew Stanton and co-directed by Kenna Harris, from a screenplay penned by the […]",
+        "link": "https://deadline.com/2026/12/toy-story-5-script-read-the-screenplay-1237239559/"
+       }
+      ]
+     },
+     {
+      "id": 36,
+      "headline": "Golden Globes Honoring Sylvester Stallone With Cecil B. DeMille Award During ‘Golden Eve’ Special",
+      "summary": "As Hollywood gears up for the 84th Golden Globe Awards, the Golden Eve primetime special is returning for its second year, this time honoring Sylvester Stallone. On Friday, the Golden Globes announced Stallone as the recipient of the 2027 Cecil B. DeMille Award, to be presented during the upcoming special, celebrating his extraordinary and enduring […]",
+      "ts": 1796421511000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Sylvester-Stallone-Golden-Eve.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "Golden Globes Honoring Sylvester Stallone With Cecil B. DeMille Award During ‘Golden Eve’ Special",
+        "desc": "As Hollywood gears up for the 84th Golden Globe Awards, the Golden Eve primetime special is returning for its second year, this time honoring Sylvester Stallone. On Friday, the Golden Globes announced Stallone as the recipient of the 2027 Cecil B. DeMille Award, to be presented during the upcoming special, celebrating his extraordinary and enduring […]",
+        "link": "https://deadline.com/2026/12/golden-globes-honor-sylvester-stallone-cecil-b-demille-award-1237241098/"
        }
       ]
      }
@@ -1108,37 +1108,37 @@
    }
   ],
   "sourcesOk": [
-   "Crikey",
-   "ABC News",
-   "BBC World",
    "The Age",
-   "The Age Federal Politics",
-   "Fox News",
-   "The Conversation",
-   "Fox News Politics",
-   "Ars Technica",
-   "The Age Business",
+   "ABC News",
    "The Verge",
-   "BBC Tech",
-   "SBS News",
-   "7News",
+   "Ars Technica",
+   "The Age Federal Politics",
+   "Crikey",
+   "The Age Business",
+   "Fox News",
+   "BBC World",
    "AFR",
+   "7News",
+   "Variety",
+   "Deadline",
+   "Fox Business",
+   "The Conversation",
+   "BBC Tech",
+   "ABC Sport",
+   "Fox News Politics",
    "BBC Sport",
    "ABC Business",
-   "ABC Sport",
-   "Variety",
-   "Fox Business",
    "Anime News Network",
    "Screen Rant",
    "Daily Mail Australia",
-   "Deadline",
+   "SBS News",
    "7News Sport"
   ],
   "sourcesFailed": [
    "Guardian Australia",
+   "Guardian AU Business",
    "Guardian AU Politics",
    "Guardian Tech",
-   "Guardian AU Business",
    "Guardian AU Sport",
    "Guardian Film"
   ]
@@ -1339,7 +1339,7 @@
   {
    "title": "eGift Cards: 10% off Uber, 15% off The Gift of Fun, $10 Promo Credit on $100 Apple eGift Card Spend in 1 Transaction @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/987441",
-   "votes": 82,
+   "votes": 90,
    "neg": 0,
    "category": "Other",
    "ts": 1796389884000
@@ -1347,7 +1347,7 @@
   {
    "title": "NBN 100/20 or 500/50 $59/Month, 1000/100 $75/Month for 6 Months (New and Existing Customers) @ Belong",
    "link": "https://www.ozbargain.com.au/node/987336",
-   "votes": 76,
+   "votes": 77,
    "neg": 0,
    "category": "Internet",
    "ts": 1796342743000
@@ -1355,7 +1355,7 @@
   {
    "title": "Lenovo Legion 27\" $109 (Was $129), 23.8\" $74 (Was $94) FHD 144Hz 1ms IPS Monitors + Delivery ($0 C&C) @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/987428",
-   "votes": 74,
+   "votes": 75,
    "neg": 0,
    "category": "Computing",
    "ts": 1796379729000
@@ -1363,15 +1363,15 @@
   {
    "title": "[NSW, ACT, VIC] RIBBENÅS 516L French Door Fridge $749 + Delivery ($5 C&C, $0 C&C for Members / In-Store) @ IKEA",
    "link": "https://www.ozbargain.com.au/node/987432",
-   "votes": 69,
+   "votes": 74,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1796383865000
   },
   {
-   "title": "Bundaberg Ginger Beer 375ml 24pk $30 ($25.69 S&S) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
+   "title": "Bundaberg Ginger Beer 375ml 24pk $30 ($25.69 S&S - EXPIRED) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
    "link": "https://www.ozbargain.com.au/node/987424",
-   "votes": 67,
+   "votes": 68,
    "neg": 0,
    "category": "Groceries",
    "ts": 1796375783000
@@ -1379,7 +1379,7 @@
   {
    "title": "$2 off $15, $4 off $30, $8 off $65, $15 off $120, $28 off $229, $42 off $339, $55 off $449 (in USD) @ AliExpress",
    "link": "https://www.ozbargain.com.au/node/987437",
-   "votes": 52,
+   "votes": 54,
    "neg": 0,
    "category": "Other",
    "ts": 1796388118000
@@ -1387,7 +1387,7 @@
   {
    "title": "Anker EverFrost Powered Cooler 40 (Battery Included) $499 (RRP $1,699) Delivered @ Anker Solix AU",
    "link": "https://www.ozbargain.com.au/node/987412",
-   "votes": 52,
+   "votes": 54,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1796370687000
@@ -1395,7 +1395,7 @@
   {
    "title": "[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam",
    "link": "https://www.ozbargain.com.au/node/987405",
-   "votes": 51,
+   "votes": 53,
    "neg": 0,
    "category": "Gaming",
    "ts": 1796366454000
@@ -1403,7 +1403,7 @@
   {
    "title": "[eBook] Hyperion (Book 1) by Dan Simmons $4.99 @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/987415",
-   "votes": 40,
+   "votes": 43,
    "neg": 0,
    "category": "Books & Magazines",
    "ts": 1796371580000
@@ -1411,7 +1411,7 @@
   {
    "title": "Kogan Mobile 365 Days Prepaid SIMs: 350GB $169, 900GB $199 @ Kogan Mobile",
    "link": "https://www.ozbargain.com.au/node/987378",
-   "votes": 38,
+   "votes": 40,
    "neg": 0,
    "category": "Mobile",
    "ts": 1796359187000
@@ -1427,26 +1427,26 @@
   {
    "title": "Up to 60% off Estee Lauder, 50% off Jo Malone & Clinique + $10 Del ($0/$150 Order) @ The Company Store",
    "link": "https://www.ozbargain.com.au/node/987417",
-   "votes": 24,
+   "votes": 26,
    "neg": 0,
    "category": "Health & Beauty",
    "ts": 1796373073000
   },
   {
+   "title": "Free - 4 Jak and Daxter 25th Anniversary Avatars @ PlayStation",
+   "link": "https://www.ozbargain.com.au/node/987452",
+   "votes": 23,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796409863000
+  },
+  {
    "title": "BWS: 20% Cashback (Uncapped, Exclusions Apply) @ TopCashback AU",
    "link": "https://www.ozbargain.com.au/node/987440",
-   "votes": 21,
+   "votes": 22,
    "neg": 0,
    "category": "Alcohol",
    "ts": 1796389353000
-  },
-  {
-   "title": "[SUBS] The Dog Stars - Movie Streaming @ Disney+",
-   "link": "https://www.ozbargain.com.au/node/987375",
-   "votes": 20,
-   "neg": 0,
-   "category": "Entertainment",
-   "ts": 1796358251000
   }
  ],
  "carried": {}
