@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:00:46.594Z",
+ "generatedAt": "2026-12-04T19:40:43.380Z",
  "markets": {
   "items": [
    {
@@ -7,72 +7,96 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 9139,
-    "chgPct": 0.8040987168243304,
+    "price": 9161.9,
+    "chgPct": 0.4418127559948991,
     "high52": 9296.7,
-    "off52": -1.6963008379317468
+    "off52": -1.4499768735142693
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 88,
-    "chgPct": -0.20412826553961355,
+    "price": 87.68,
+    "chgPct": -0.5670223445740072,
     "high52": 88.31,
-    "off52": -0.3510361227494081
+    "off52": -0.7133959913939479
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 153.08,
-    "chgPct": 0.14392214364125275,
+    "price": 153.51,
+    "chgPct": 0.4252252957301185,
     "high52": 155.03,
-    "off52": -1.2578210668902718
+    "off52": -0.9804553957298654
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 60.51,
-    "chgPct": 0.033060540549332024,
+    "price": 59.59,
+    "chgPct": -1.4878519647771404,
     "high52": 65.18,
-    "off52": -7.164774470696546
+    "off52": -8.57625038355324
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 32.29,
-    "chgPct": 1.4451777486538724,
+    "price": 31.1,
+    "chgPct": -2.293433633225901,
     "high52": 47.78,
-    "off52": -32.41942235244873
+    "off52": -34.91000418585182
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6623,
-    "chgPct": 0.0013423761774055047,
+    "price": 0.6588,
+    "chgPct": -0.7203619644179384,
     "high52": 0.7277,
-    "off52": -8.987220008245158
+    "off52": -9.468187439879065
    }
   ],
   "failed": [],
-  "note": "SEMI is 32% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
+  "note": "SEMI is 35% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
    {
-    "sym": "META",
-    "name": "Meta",
+    "sym": "AVGO",
+    "name": "Broadcom",
     "market": "US",
-    "price": 627.51,
+    "price": 318.82,
     "currency": "USD",
-    "chgPct": -2.907316748857469
+    "chgPct": -7.341312357020913
+   },
+   {
+    "sym": "NVDA",
+    "name": "Nvidia",
+    "market": "US",
+    "price": 139.597,
+    "currency": "USD",
+    "chgPct": -7.287644810025698
+   },
+   {
+    "sym": "MSFT",
+    "name": "Microsoft",
+    "market": "US",
+    "price": 450.82,
+    "currency": "USD",
+    "chgPct": -3.487398227914593
+   },
+   {
+    "sym": "TSLA",
+    "name": "Tesla",
+    "market": "US",
+    "price": 412.56,
+    "currency": "USD",
+    "chgPct": -2.87221242234097
    }
   ]
  },
@@ -85,45 +109,45 @@
     "stories": [
      {
       "id": 0,
-      "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "ts": 1796340925000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+      "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months in prison.",
+      "ts": 1796411257000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
-      "hasBothSides": false,
+      "hasBothSides": true,
       "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Australia news LIVE: Budget bottom line deteriorates ahead of Chalmers’ mid-year fiscal update; Russia strikes shopping mall in Kyiv, killing four civilians",
-        "desc": "Follow along with our live coverage of news from Australia and around the world.",
-        "link": "https://www.theage.com.au/national/australia-news-live-budget-bottom-line-deteriorates-ahead-of-chalmers-mid-year-fiscal-update-russia-strikes-shopping-mall-in-kyiv-killing-four-civilians-20261204-p61jqr.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
        {
         "outlet": "BBC World",
         "lean": "centre",
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "desc": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-        "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "desc": "Trump's former national security adviser is sentenced to six months in prison.",
+        "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
        },
        {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "German embassy in Kyiv hit as Russian strikes on Ukraine leave 24 dead",
-        "desc": "Russia has intensified its aerial bombardment of Ukraine as winter sets in.",
-        "link": "https://www.sbs.com.au/news/article/russian-strikes-on-ukraine-leave-24-dead-german-embassy-hit/oruxggyrt"
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Ex-Trump adviser John Bolton jailed for six months for mishandling classified information",
+        "desc": "The judge said a term of imprisonment was warranted for the crime after Bolton acknowledged in court that he had “erred seriously”.",
+        "link": "https://www.theage.com.au/world/north-america/ex-trump-adviser-john-bolton-jailed-for-six-months-for-mishandling-classified-information-20261205-p61k0v.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+        "desc": "John Bolton was sentenced to six months in prison and fined $2.25 million after pleading guilty to retaining classified records while writing a book.",
+        "link": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking"
        }
       ]
      },
      {
       "id": 1,
-      "headline": "Spies, sex and AI: Reinstated Nvidia boss Jensen Huang fronts faces grilling in Senate probe",
-      "summary": "Extramarital affairs, smuggled computer chips and national security have been on the agenda as Nvidia boss Jensen Huang has faced a Senate committee interrogation.",
-      "ts": 1796339777000,
-      "img": "https://images.7news.com.au/publication/C-23250480/76e7525e0d79f78956ced9455fcf15f783b59c15-16x9-x0y0w1280h720.png",
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "ts": 1796408650000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -131,34 +155,34 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "ASX edges higher, Wall Street swings on Nvidia; Bitcoin plunges after encryption warning",
-        "desc": "The US stock market is swinging with Nvidia as its CEO faces tough questions from senators on Capitol Hill while bitcoin slumped after an encryption warning.",
-        "link": "https://www.theage.com.au/business/markets/asx-set-to-edge-up-wall-street-swings-bitcoin-falls-sharply-after-warning-20261204-p61jqj.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "7News",
+        "outlet": "BBC World",
         "lean": "centre",
-        "title": "Spies, sex and AI: Reinstated Nvidia boss Jensen Huang fronts faces grilling in Senate probe",
-        "desc": "Extramarital affairs, smuggled computer chips and national security have been on the agenda as Nvidia boss Jensen Huang has faced a Senate committee interrogation.",
-        "link": "https://7news.com.au/business/spies-sex-and-ai-reinstated-nvidia-boss-jensen-huang-fronts-faces-grilling-in-senate-probe-c-23250480"
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "desc": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
        },
        {
         "outlet": "ABC News",
         "lean": "centre",
-        "title": "Live: Nvidia shares down as Huang faces grilling, bitcoin slides",
-        "desc": "Nvidia shares are down as Jensen Huang is questioned by a US Senate committee. The Australian share market is likely to open flat. Follow live.",
-        "link": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098"
+        "title": "Trump defends Huang after Nvidia CEO's bruising Congress grilling",
+        "desc": "Donald Trump has again thrown his support behind Jensen Huang, the day after the Nvidia boss was publicly grilled for jeopardising US national security.",
+        "link": "https://www.abc.net.au/news/2026-12-05/trump-defends-jensen-huang-as-nvidia-stocks-tumble/107464998"
+       },
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Espionage, an affair and smuggled chips: Inside Jensen Huang's US Senate grilling",
+        "desc": "The Nvidia CEO admitted chips are smuggled to China, yet insists the AI giant complied with export laws.",
+        "link": "https://www.sbs.com.au/news/article/nvidia-ceo-jensen-huang-senate-testimony-ai-chips-smuggled-china/0cabvddh0"
        }
       ]
      },
      {
       "id": 2,
-      "headline": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "ts": 1796336203000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
+      "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "ts": 1796408392000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -166,34 +190,34 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Boy vanishes without a trace on the Gold Coast - as family issue urgent plea to find him",
-        "desc": "Police hold serious concerns for Ryan's welfare due to his age and medical condition.",
-        "link": "https://www.dailymail.com/news/article-16343689/Boy-vanishes-without-trace-Gold-Coast-family-issue-urgent-plea-him.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
         "outlet": "BBC World",
         "lean": "centre",
-        "title": "Tech companies issue urgent call for advanced security over AI threat",
-        "desc": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-        "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+        "title": "Five killed in explosion at Russian nuclear centre, officials say",
+        "desc": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+        "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
        },
        {
         "outlet": "7News",
         "lean": "centre",
-        "title": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
-        "desc": "‘Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet.’",
-        "link": "https://7news.com.au/technology/do-not-ignore-this-tech-giants-issue-urgent-call-to-upgrade-security-over-ai-threat-c-23249593"
+        "title": "Five workers dead after incident at secretive Russian nuclear site",
+        "desc": "Scant details have emerged about the incident.",
+        "link": "https://7news.com.au/news/world/five-workers-dead-after-incident-at-secretive-russian-nuclear-site-c-23254427"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Five dead in incident at Russian nuclear centre, authorities say",
+        "desc": "Russian authorities say five people have died in an emergency incident that ignited a fire at a nuclear research centre south-east of Moscow.",
+        "link": "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422"
        }
       ]
      },
      {
       "id": 3,
-      "headline": "Breaking: Woolworths misled customers with fake discounts, court finds",
-      "summary": "Federal court judge Michael O'Bryan has found that Woolworths misled shoppers with fake discounts because the products were not sold at a higher price for a reasonable period.",
-      "ts": 1796341107000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/a049d40ab19ac4fd71ccc3c6f6f8a2d2?impolicy=wcms_crop_resize&cropH=1971&cropW=3504&xPos=0&yPos=183&width=862&height=485",
+      "headline": "A visual guide to how Woolworths misled shoppers",
+      "summary": "Charts of the pricing patterns of these six products show how Woolworths duped consumers through its Prices Dropped marketing program.",
+      "ts": 1796407200000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/6b927f6b1febb810634f6ee273ec703e?impolicy=wcms_crop_resize&cropH=1823&cropW=3240&xPos=0&yPos=169&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -203,81 +227,32 @@
        {
         "outlet": "ABC News",
         "lean": "centre",
-        "title": "Breaking: Woolworths misled customers with fake discounts, court finds",
-        "desc": "Federal court judge Michael O'Bryan has found that Woolworths misled shoppers with fake discounts because the products were not sold at a higher price for a reasonable period.",
-        "link": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396"
+        "title": "A visual guide to how Woolworths misled shoppers",
+        "desc": "Charts of the pricing patterns of these six products show how Woolworths duped consumers through its Prices Dropped marketing program.",
+        "link": "https://www.abc.net.au/news/2026-12-05/how-woolworths-misled-shoppers-accc-federal-court-decision/106692042"
        },
        {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Woolies’ sales discounts misled millions of shoppers, court finds",
-        "desc": "The supermarket giant misled shoppers through its “Prices Dropped” promotions, a court finds, after rival Coles lost a similar case.",
-        "link": "https://www.theage.com.au/business/consumer-affairs/woolies-sales-discounts-misled-millions-of-shoppers-court-finds-20261204-p61jkc.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+        "desc": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+        "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Woolworths facing severe penalties as court rules it fooled shoppers with fake discounts",
+        "desc": "The supermarket giant had pointed the finger at suppliers amid rising inflation and post-pandemic supply chain disruptions.",
+        "link": "https://www.sbs.com.au/news/article/woolworths-misled-shoppers-fake-prices-dropped-discounts-federal-court/l4x411oq1"
        }
       ]
      },
      {
       "id": 4,
-      "headline": "Woman bitten by octopus as Sydney confronts second day of blistering heat",
-      "summary": "One NSW beachgoer has been rushed to hospital after being bitten by a highly venomous octopus, as the mercury heads towards 40 degrees.",
-      "ts": 1796341102000,
-      "img": "https://static.ffx.io/images/$zoom_0.2358%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/ad1be1cb2385b86656c1867e3504e7d35e468328",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Woman bitten by octopus as Sydney confronts second day of blistering heat",
-        "desc": "One NSW beachgoer has been rushed to hospital after being bitten by a highly venomous octopus, as the mercury heads towards 40 degrees.",
-        "link": "https://www.theage.com.au/national/nsw/sydney-confronts-second-day-of-blistering-heatwave-some-relief-on-the-horizon-20261204-p61jqz.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Young woman bitten by deadly blue ring octopus at popular Australian beach",
-        "desc": "A teenage girl has reportedly been bitten by a highly venomous blue-ringed octopus at North Shelly Beach on the Central Coast.",
-        "link": "https://www.dailymail.com/news/article-16343877/Young-woman-bitten-deadly-blue-ring-octopus-popular-Australian-beach.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 5,
-      "headline": "‘Deeply sorry’: Monash IVF hackers took sensitive health and bank details",
-      "summary": "The fertility provider says some patients’ health, treatment, Medicare and bank details were accessed and copied.",
-      "ts": 1796339635000,
-      "img": "https://static.ffx.io/images/$zoom_0.32482537037037035%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_139%2C$y_101/t_crop_custom/q_86%2Cf_auto/b2d360bcd6ec7e8a811cae91342f08a39ff9f7ed",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "‘Deeply sorry’: Monash IVF hackers took sensitive health and bank details",
-        "desc": "The fertility provider says some patients’ health, treatment, Medicare and bank details were accessed and copied.",
-        "link": "https://www.theage.com.au/technology/deeply-sorry-monash-ivf-hackers-took-sensitive-health-and-bank-details-20261204-p61jt4.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Scott Selwood's ex Morgan Hill details deeply private end of their relationship after deaths of his brothers as AFL star announces engagement to new girlfriend Sarah Rowe",
-        "desc": "As Scott Selwood celebrates his proposal to AFLW star Sarah Rowe, his former fiancée Morgan Hill has broken her silence on the devastating collapse of their seven-year relationship",
-        "link": "https://www.dailymail.com/tvshowbiz/article-16334215/scott-selwood-morgan-hill-breakup-sarah-rowe-engaged.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 6,
-      "headline": "Trump condemns decision to strip John Wayne's name from California airport",
-      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-      "ts": 1796339615000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
+      "headline": "Man who lunged at Chris Hemsworth charged with public nuisance",
+      "summary": "A man has been charged with causing public nuisance after allegedly lunging at Australian actor Chris Hemsworth during a red carpet film event on the Gold Coast.",
+      "ts": 1796404949000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/8f280f994e6735ff11b7384f3cc18ef9?impolicy=wcms_crop_resize&cropH=240&cropW=427&xPos=0&yPos=44&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -285,18 +260,88 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Fox News",
+        "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Former New York Knick Al Harrington weighs in on team's Trump White House visit decision",
-        "desc": "Al Harrington says he'd have been open to a White House visit and team vote after NBA championship, leaving the New York Knicks' reported skip to players.",
-        "link": "https://www.foxnews.com/outkick-sports/former-new-york-knick-al-harrington-weighs-team-trump-white-house-visit-decision"
+        "title": "Chris Hemsworth is rushed at by a man while doing an interview at Avengers Doomsday event - as he dramatically shields reporter",
+        "desc": "The A-list celebrity was being interviewed by Channel 10 journalist Angela Bishop when the incident unfolded on the Gold Coast on Friday.",
+        "link": "https://www.dailymail.com/tvshowbiz/article-16344945/Chris-Hemsworth-rushed-man-Avengers-Doomsday.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
-        "outlet": "BBC World",
+        "outlet": "ABC News",
         "lean": "centre",
-        "title": "Trump condemns decision to strip John Wayne's name from California airport",
-        "desc": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-        "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss"
+        "title": "Man who lunged at Chris Hemsworth charged with public nuisance",
+        "desc": "A man has been charged with causing public nuisance after allegedly lunging at Australian actor Chris Hemsworth during a red carpet film event on the Gold Coast.",
+        "link": "https://www.abc.net.au/news/2026-12-04/man-charged-over-allegedly-jumping-at-chris-hemsworth/107464626"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Fan charged after rushing at Chris Hemsworth during Gold Coast Avengers event",
+        "desc": "The alleged serial pest will face court in January.",
+        "link": "https://7news.com.au/entertainment/wild-moment-fan-rushes-chris-hemsworth-at-gold-coast-avengers-event-c-23254334"
+       }
+      ]
+     },
+     {
+      "id": 5,
+      "headline": "Cam Bancroft peels off Shield ton in tense battle with Nathan Lyon",
+      "summary": "Cameron Bancroft has scored his second ton of the season and had a tense exchange with Nathan Lyon on an eventful day of Sheffield Shield action.",
+      "ts": 1796387940000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/ac9b558b1afe416516a5768ccd514681?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=132&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Nathan Lyon has frosty on-pitch exchange with former team-mate Cameron Bancroft amid fallout from Australia's Sandpapergate scandal",
+        "desc": "Nathan Lyon and Cameron Bancroft were overheard in a tense on-pitch exchange during a Sheffield Shield match, amid the ongoing fall-out from Australia's ball-tampering scandal.",
+        "link": "https://www.dailymail.com/sport/cricket/article-16344861/Nathan-Lyon-frosty-pitch-exchange-former-team-mate-Cameron-Bancroft-amid-fallout-Australias-Sandpapergate-scandal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Cam Bancroft peels off Shield ton in tense battle with Nathan Lyon",
+        "desc": "Cameron Bancroft has scored his second ton of the season and had a tense exchange with Nathan Lyon on an eventful day of Sheffield Shield action.",
+        "link": "https://www.abc.net.au/news/2026-12-04/bancroft-scores-100-in-tense-battle-wth-lyon/107464278"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Fired-up Nathan Lyon gets last laugh after frosty moment with Cameron Bancroft",
+        "desc": "It appears there is no love lost between the former Test teammates.",
+        "link": "https://7news.com.au/sport/cricket/fired-up-nathan-lyon-smacked-for-six-by-was-jayden-goodwin-after-frosty-moment-with-cameron-bancroft-c-23253495"
+       }
+      ]
+     },
+     {
+      "id": 6,
+      "headline": "Arrest of Dezi Freeman's alleged network shatters the enigma around fugitive",
+      "summary": "Eight arrests across Australia have brought into the open what police allege unfolded in the months killer Dezi Freeman spent on the run.",
+      "ts": 1796410800000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/561ba21e284c342c7a620e7793cfc745?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "‘They’re gonna swing from ropes’: Accused Dezi Freeman accomplice’s anti-government songs revealed",
+        "desc": "In footage posted by the sov-cit network in late 2024, accused Dezi Freeman accomplice Donna Markwell sings about lynching public officials, who will “swing from ropes” at their planned people’s “trials”, set to the beat of Kylie Monogue’s Loco-motion.",
+        "link": "https://www.theage.com.au/national/they-re-gonna-swing-from-ropes-accused-dezi-freeman-accomplice-s-anti-government-songs-revealed-20261205-p61jxc.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Arrest of Dezi Freeman's alleged network shatters the enigma around fugitive",
+        "desc": "Eight arrests across Australia have brought into the open what police allege unfolded in the months killer Dezi Freeman spent on the run.",
+        "link": "https://www.abc.net.au/news/2026-12-05/dezi-freeman-accused-arrests-shatter-enigma-around-fugitive/107461864"
        }
       ]
      }
@@ -308,10 +353,10 @@
     "stories": [
      {
       "id": 7,
-      "headline": "Politics with Michelle Grattan: Angus Taylor promises not to break election commitments",
-      "summary": "After a tough year for the federal Liberals, Angus Taylor, who became leader in a February coup, is buoyed by the lesson from Victoria – that a party can come back from near death. But he also knows every circumstance is different, and the federal Liberals have a mountain to climb to pull off a win at the 2028 election - despite the Albanese government being in a slump currently. The opposition le",
-      "ts": 1796290193000,
-      "img": "https://static.ffx.io/images/$zoom_0.1948%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/e63fd16b7c274c02b71c46c618a640e343fddfd0",
+      "headline": "WHAT DO YOU THINK? The true cost of immigrant welfare",
+      "summary": "A Center for Immigration Studies report finds immigrant-headed households have received 76% more means-tested welfare benefits on average than native-headed households. Give us your thoughts.",
+      "ts": 1796412287000,
+      "img": "https://static.foxnews.com/foxnews.com/content/uploads/2023/11/Immigrants-Rally-Washington.gif",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -319,27 +364,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Conversation",
-        "lean": "centre",
-        "title": "Politics with Michelle Grattan: Angus Taylor promises not to break election commitments",
-        "desc": "After a tough year for the federal Liberals, Angus Taylor, who became leader in a February coup, is buoyed by the lesson from Victoria – that a party can come back from near death. But he also knows every circumstance is different, and the federal Liberals have a mountain to climb to pull off a win at the 2028 election - despite the Albanese government being in a slump currently. The opposition le",
-        "link": "https://theconversation.com/politics-with-michelle-grattan-angus-taylor-promises-not-to-break-election-commitments-298231"
-       },
-       {
-        "outlet": "The Age Federal Politics",
-        "lean": "left",
-        "title": "‘Every government is on notice’: Chalmers diverges from PM on Labor drubbing",
-        "desc": "The treasurer said the Victorian wipeout sent a clear message to Canberra, a day after the prime minister said the result was mostly about state issues.",
-        "link": "https://www.theage.com.au/politics/federal/every-government-is-on-notice-chalmers-diverges-from-pm-on-labor-drubbing-20261202-p61j61.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "WHAT DO YOU THINK? The true cost of immigrant welfare",
+        "desc": "A Center for Immigration Studies report finds immigrant-headed households have received 76% more means-tested welfare benefits on average than native-headed households. Give us your thoughts.",
+        "link": "https://www.foxnews.com/politics/what-do-you-think-true-cost-immigrant-welfare"
        }
       ]
      },
      {
       "id": 8,
-      "headline": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
-      "summary": "In the centre of the Indian Ocean lies an obscure, controversial archipelago that is playing an outsized role in global security. The British Indian Ocean Territory is comprised of some 60 islands called the Chagos Archipelago, populated entirely by members and contractors of the British and US militaries. The most southerly of the islands is Diego Garcia, home to one of the most important US mili",
-      "ts": 1796340274000,
-      "img": null,
+      "headline": "GOP rep-elect threatens to go on warpath against Sens. Hawley and Kennedy by targeting 'their reputations'",
+      "summary": "Rep.-elect Anthony Constantino threatened to seek to \"harm\" the \"reputations\" of Sens. Josh Hawley of Missouri and John Kennedy of Louisiana.",
+      "ts": 1796411830000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/a7d23e96-anthony-constantino.jpg?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -347,20 +385,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Conversation",
-        "lean": "centre",
-        "title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
-        "desc": "In the centre of the Indian Ocean lies an obscure, controversial archipelago that is playing an outsized role in global security. The British Indian Ocean Territory is comprised of some 60 islands called the Chagos Archipelago, populated entirely by members and contractors of the British and US militaries. The most southerly of the islands is Diego Garcia, home to one of the most important US mili",
-        "link": "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247"
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "GOP rep-elect threatens to go on warpath against Sens. Hawley and Kennedy by targeting 'their reputations'",
+        "desc": "Rep.-elect Anthony Constantino threatened to seek to \"harm\" the \"reputations\" of Sens. Josh Hawley of Missouri and John Kennedy of Louisiana.",
+        "link": "https://www.foxnews.com/politics/gop-rep-elect-threatens-warpath-against-sens-hawley-kennedy-targeting-reputations"
        }
       ]
      },
      {
       "id": 9,
-      "headline": "GOP senator reveals tech giant’s behind-the-scenes lobbying effort before Huang hearing: ‘I did not cooperate’",
-      "summary": "Nvidia lobbyists sought senators' questions before CEO Jensen Huang faced the Senate Banking Committee, and Elizabeth Warren called it \"outrageous.\"",
-      "ts": 1796338370000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jim-banks-jensen-huang-senate-hearing-1.jpg?ve=1&tl=1",
+      "headline": "How ‘gas station weed gummies’ could trigger the next government shutdown",
+      "summary": "Sen. Tim Sheehy says the fight over a looming hemp ban and THC gummies could topple Congress' push to keep the government funded past Dec. 11.",
+      "ts": 1796411540000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/thc-products-bahama-mama-houston-1.jpg?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -370,18 +408,18 @@
        {
         "outlet": "Fox News Politics",
         "lean": "right",
-        "title": "GOP senator reveals tech giant’s behind-the-scenes lobbying effort before Huang hearing: ‘I did not cooperate’",
-        "desc": "Nvidia lobbyists sought senators' questions before CEO Jensen Huang faced the Senate Banking Committee, and Elizabeth Warren called it \"outrageous.\"",
-        "link": "https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate"
+        "title": "How ‘gas station weed gummies’ could trigger the next government shutdown",
+        "desc": "Sen. Tim Sheehy says the fight over a looming hemp ban and THC gummies could topple Congress' push to keep the government funded past Dec. 11.",
+        "link": "https://www.foxnews.com/politics/gas-station-weed-gummies-trigger-next-government-shutdown"
        }
       ]
      },
      {
       "id": 10,
-      "headline": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
-      "summary": "Nvidia CEO Jensen Huang said he didn't know or couldn't remember about once every nine minutes as senators pressed him on chip diversions to China.",
-      "ts": 1796331743000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jensen-huang-nvidia-sentae-hearing-1.png?ve=1&tl=1",
+      "headline": "John Bolton sentenced to six months in prison for mishandling classified information",
+      "summary": "John Bolton was sentenced to six months in prison and fined $2.25 million after pleading guilty to retaining classified records while writing a book.",
+      "ts": 1796409225000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/john-bolton-arrives-court-12-4.jpg?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -391,39 +429,18 @@
        {
         "outlet": "Fox News Politics",
         "lean": "right",
-        "title": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
-        "desc": "Nvidia CEO Jensen Huang said he didn't know or couldn't remember about once every nine minutes as senators pressed him on chip diversions to China.",
-        "link": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties"
+        "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+        "desc": "John Bolton was sentenced to six months in prison and fined $2.25 million after pleading guilty to retaining classified records while writing a book.",
+        "link": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking"
        }
       ]
      },
      {
       "id": 11,
-      "headline": "One Nation’s embattled general manager quits after weeks of turmoil",
-      "summary": "Longtime Pauline Hanson confidant James Ashby says One Nation will review the general manager role to ensure it meets the party’s “future needs”.",
-      "ts": 1796329850000,
-      "img": "https://static.ffx.io/images/$zoom_0.5649%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_25%2C$y_0/t_crop_custom/q_86%2Cf_auto/287da9dc20d6f97c42999a2717e0f75f18ed70fc",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Federal Politics",
-        "lean": "left",
-        "title": "One Nation’s embattled general manager quits after weeks of turmoil",
-        "desc": "Longtime Pauline Hanson confidant James Ashby says One Nation will review the general manager role to ensure it meets the party’s “future needs”.",
-        "link": "https://www.theage.com.au/politics/federal/one-nation-s-embattled-general-manager-quits-after-weeks-of-turmoil-20261204-p61jq2.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
-       }
-      ]
-     },
-     {
-      "id": 12,
-      "headline": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
-      "summary": "Fairfax County Commonwealth's Attorney Steve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure, while Democrats call the reports cherry-picked.",
-      "ts": 1796327404000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/Descano-and-Kincaid-in-Congress-1.jpg?ve=1&tl=1",
+      "headline": "Orange County supervisor Janet Nguyen defends John Wayne after airport renaming vote",
+      "summary": "Orange County Supervisor Janet Nguyen says the John Wayne Airport rename carries deep weight for Vietnamese Americans and military families.",
+      "ts": 1796409020000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/john-wayne-airport_001-1.jpg?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -433,9 +450,30 @@
        {
         "outlet": "Fox News Politics",
         "lean": "right",
-        "title": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
-        "desc": "Fairfax County Commonwealth's Attorney Steve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure, while Democrats call the reports cherry-picked.",
-        "link": "https://www.foxnews.com/politics/soros-backed-prosecutor-steve-descano-hot-seat-amid-eye-popping-crime-increase-fairfax-virginia"
+        "title": "Orange County supervisor Janet Nguyen defends John Wayne after airport renaming vote",
+        "desc": "Orange County Supervisor Janet Nguyen says the John Wayne Airport rename carries deep weight for Vietnamese Americans and military families.",
+        "link": "https://www.foxnews.com/politics/orange-county-supervisor-janet-nguyen-defends-john-wayne-after-airport-renaming-vote"
+       }
+      ]
+     },
+     {
+      "id": 12,
+      "headline": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
+      "summary": "Iranian President Masoud Pezeshkian says Iran is ready for dialogue with the United States as a U.S. naval blockade, sanctions and Gulf strikes continue.",
+      "ts": 1796408049000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/iranian-president-12-4-1.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
+        "desc": "Iranian President Masoud Pezeshkian says Iran is ready for dialogue with the United States as a U.S. naval blockade, sanctions and Gulf strikes continue.",
+        "link": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting"
        }
       ]
      }
@@ -447,10 +485,10 @@
     "stories": [
      {
       "id": 13,
-      "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "ts": 1796338951000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+      "headline": "The Verge’s 2026 holiday gift guide",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. This year, we spent hours collecting our favorites to help you get ahead of your holiday sho",
+      "ts": 1796412427000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -458,27 +496,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "BBC Tech",
-        "lean": "centre",
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "desc": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
-       },
-       {
         "outlet": "The Verge",
         "lean": "centre",
-        "title": "9 big moments from Jensen Huang’s hearing",
-        "desc": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was threatened with possible prosecution if he w",
-        "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+        "title": "The Verge’s 2026 holiday gift guide",
+        "desc": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. This year, we spent hours collecting our favorites to help you get ahead of your holiday sho",
+        "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
        }
       ]
      },
      {
       "id": 14,
-      "headline": "Silicon Valley, is this your king?",
-      "summary": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who prof",
-      "ts": 1796339700000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing crimina",
+      "ts": 1796409903000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -488,39 +519,18 @@
        {
         "outlet": "The Verge",
         "lean": "centre",
-        "title": "Silicon Valley, is this your king?",
-        "desc": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who prof",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "desc": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing crimina",
+        "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
        }
       ]
      },
      {
       "id": 15,
-      "headline": "Rumors of the encryption AI apocalypse keep coming",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors of the end of encryption don't seem to be dying down. Over the we",
-      "ts": 1796338754000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "Rumors of the encryption AI apocalypse keep coming",
-        "desc": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors of the end of encryption don't seem to be dying down. Over the we",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
-       }
-      ]
-     },
-     {
-      "id": 16,
-      "headline": "The biggest revelations of Jensen Huang's week in Washington",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "ts": 1796338287000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+      "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "ts": 1796409239000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -530,18 +540,39 @@
        {
         "outlet": "BBC Tech",
         "lean": "centre",
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "desc": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-        "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "desc": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 16,
+      "headline": "The European Space Agency is seeking its own human spaceflight program",
+      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "ts": 1796408826000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "The European Space Agency is seeking its own human spaceflight program",
+        "desc": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+        "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
        }
       ]
      },
      {
       "id": 17,
-      "headline": "The NSA's six steps to prepare for post-quantum cryptography",
-      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-      "ts": 1796337976000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
+      "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+      "ts": 1796408760000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -549,20 +580,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Ars Technica",
+        "outlet": "BBC Tech",
         "lean": "centre",
-        "title": "The NSA's six steps to prepare for post-quantum cryptography",
-        "desc": "Preparing for quantum-safe encryption means securing today's systems.",
-        "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+        "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+        "desc": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+        "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
       "id": 18,
-      "headline": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
-      "ts": 1796336850000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg",
+      "headline": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "summary": "The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPod",
+      "ts": 1796406783000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -570,11 +601,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Ars Technica",
+        "outlet": "The Verge",
         "lean": "centre",
-        "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-        "desc": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
-        "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
+        "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+        "desc": "The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPod",
+        "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"
        }
       ]
      }
@@ -586,10 +617,10 @@
     "stories": [
      {
       "id": 19,
-      "headline": "Woolworths misled consumers over ‘prices dropped’ discounts",
-      "summary": "Competition tsar Gina Cass-Gottlieb has secured her second supermarket win after Woolworths products were found to be sold at misleading discounts.",
-      "ts": 1796341222000,
-      "img": "https://static.ffx.io/images/$zoom_0.377%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_1%2C$y_124/t_crop_custom/q_86%2Cf_auto/68f727a7146e6b3b37e8c01ceada36c7263361b4a6dbdda1230d6f058b57af1b",
+      "headline": "Former Trump adviser turned critic John Bolton jailed",
+      "summary": "US President Donald Trump attacked his former security adviser John Bolton, who was sentenced to six months’ jail for mishandling classified information. Follow live updates.",
+      "ts": 1796412160000,
+      "img": "https://static.ffx.io/images/$zoom_1.1408002897936103%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_597%2C$y_235/t_crop_custom/q_86%2Cf_auto/1ef759208da99fe4fb616a0f8324fd175875bed6",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -599,32 +630,25 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Woolworths misled consumers over ‘prices dropped’ discounts",
-        "desc": "Competition tsar Gina Cass-Gottlieb has secured her second supermarket win after Woolworths products were found to be sold at misleading discounts.",
-        "link": "https://www.afr.com/companies/retail/woolworths-misled-consumers-over-prices-dropped-discounts-20261204-p61iw2?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Former Trump adviser turned critic John Bolton jailed",
+        "desc": "US President Donald Trump attacked his former security adviser John Bolton, who was sentenced to six months’ jail for mishandling classified information. Follow live updates.",
+        "link": "https://www.afr.com/politics/federal/australia-news-live-updates-former-trump-adviser-turned-critic-john-bolton-jailed-20261205-p61k0q?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Breaking: Woolworths misled customers with fake discounts, court finds",
-        "desc": "Federal court judge Michael O'Bryan has found that Woolworths misled shoppers with fake discounts because the products were not sold at a higher price for a reasonable period.",
-        "link": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396"
-       },
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "Woolies’ sales discounts misled millions of shoppers, court finds",
-        "desc": "The supermarket giant misled shoppers through its “Prices Dropped” promotions, a court finds, after rival Coles lost a similar case.",
-        "link": "https://www.theage.com.au/business/consumer-affairs/woolies-sales-discounts-misled-millions-of-shoppers-court-finds-20261204-p61jkc.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates",
+        "desc": "President Donald Trump recounted a morning phone call with Fed Chair Kevin Warsh praising the U.S. economy before blaming rate-hike pressure on \"inflation yips.\"",
+        "link": "https://www.foxbusiness.com/politics/trump-dismisses-feds-inflation-yips-says-strong-economy-demands-lower-rates"
        }
       ]
      },
      {
       "id": 20,
-      "headline": "Live: Nvidia shares down as Huang faces grilling, bitcoin slides",
-      "summary": "Nvidia shares are down as Jensen Huang is questioned by a US Senate committee. The Australian share market is likely to open flat. Follow live.",
-      "ts": 1796339777000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/0e44dd919c3a50918723babb7d14bed2?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=0&width=862&height=485",
+      "headline": "Warren Buffett's extraordinary life a lesson in keeping it simple",
+      "summary": "The \"Oracle of Omaha\", who died this week, had an investment strategy that transformed markets, attracted a cult-like following and made him billions.",
+      "ts": 1796409648000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/d6d537c19fa5680f43cdeb60e476af45?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -632,111 +656,111 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "ASX edges higher, Wall Street swings on Nvidia; Bitcoin plunges after encryption warning",
-        "desc": "The US stock market is swinging with Nvidia as its CEO faces tough questions from senators on Capitol Hill while bitcoin slumped after an encryption warning.",
-        "link": "https://www.theage.com.au/business/markets/asx-set-to-edge-up-wall-street-swings-bitcoin-falls-sharply-after-warning-20261204-p61jqj.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       },
-       {
         "outlet": "ABC Business",
         "lean": "centre",
-        "title": "Live: Nvidia shares down as Huang faces grilling, bitcoin slides",
-        "desc": "Nvidia shares are down as Jensen Huang is questioned by a US Senate committee. The Australian share market is likely to open flat. Follow live.",
-        "link": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098"
+        "title": "Warren Buffett's extraordinary life a lesson in keeping it simple",
+        "desc": "The \"Oracle of Omaha\", who died this week, had an investment strategy that transformed markets, attracted a cult-like following and made him billions.",
+        "link": "https://www.abc.net.au/news/2026-12-05/warren-buffet-simple-investment-strategy/107461590"
+       },
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "How billionaire Warren Buffett found himself part of a secret ‘throuple’",
+        "desc": "As a businessman, Warren Buffett was renowned for his no-drama lifestyle and “everyman” image. Privately, though, things were far racier.",
+        "link": "https://www.theage.com.au/business/companies/how-billionaire-warren-buffett-found-himself-part-of-a-secret-throuple-20261204-p61jr3.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        }
       ]
      },
      {
       "id": 21,
-      "headline": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
-      "summary": "US officials who have grilled Nvidia CEO Jensen Huang in an 11-hour marathon of congressional hearings say he has conceded advanced AI computer chips are being smuggled to China.",
-      "ts": 1796335597000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/821eafd9b665bc3a75643978f5e69139?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=359&width=862&height=485",
+      "headline": "Menzian housing policy is not a free market solution for the Libs",
+      "summary": "The machinery of Menzies’ property-owning democracy would look alien to many conservatives who revere him today.",
+      "ts": 1796407200000,
+      "img": "https://static.ffx.io/images/$zoom_0.5425%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_jpg/68ded5f191e917e29a9f51f4180f43ff0e085834",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
       "hasBothSides": false,
       "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Menzian housing policy is not a free market solution for the Libs",
+        "desc": "The machinery of Menzies’ property-owning democracy would look alien to many conservatives who revere him today.",
+        "link": "https://www.afr.com/property/residential/menzian-housing-policy-is-not-a-free-market-solution-for-the-libs-20261205-p61jic?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "The housing market may shift in 2027. Here’s what it means for buyers.",
+        "desc": "Realtor.com's 2027 housing forecast projects mortgage rates averaging 6.9% and home prices rising 1.2% to $423,000, as buyers gain leverage.",
+        "link": "https://www.foxbusiness.com/economy/housing-market-may-shift-2027-heres-what-means-buyers"
+       }
+      ]
+     },
+     {
+      "id": 22,
+      "headline": "A visual guide to how Woolworths misled shoppers",
+      "summary": "Charts of the pricing patterns of these six products show how Woolworths duped consumers through its Prices Dropped marketing program.",
+      "ts": 1796407200000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/6b927f6b1febb810634f6ee273ec703e?impolicy=wcms_crop_resize&cropH=1823&cropW=3240&xPos=0&yPos=169&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "A visual guide to how Woolworths misled shoppers",
+        "desc": "Charts of the pricing patterns of these six products show how Woolworths duped consumers through its Prices Dropped marketing program.",
+        "link": "https://www.abc.net.au/news/2026-12-05/how-woolworths-misled-shoppers-accc-federal-court-decision/106692042"
+       },
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Woolies’ sham discounts misled millions of shoppers, court finds",
+        "desc": "The supermarket giant misled shoppers through its “Prices Dropped” promotions, a court finds, after rival Coles lost a similar case.",
+        "link": "https://www.theage.com.au/business/consumer-affairs/woolies-sham-discounts-misled-millions-of-shoppers-court-finds-20261204-p61jkc.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+       }
+      ]
+     },
+     {
+      "id": 23,
+      "headline": "Trump defends Huang after Nvidia CEO's bruising Congress grilling",
+      "summary": "Donald Trump has again thrown his support behind Jensen Huang, the day after the Nvidia boss was publicly grilled for jeopardising US national security.",
+      "ts": 1796404319000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/7dca8069b0b5852e42122ce7e003009d?impolicy=wcms_crop_resize&cropH=1388&cropW=2468&xPos=0&yPos=0&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "Trump defends Huang after Nvidia CEO's bruising Congress grilling",
+        "desc": "Donald Trump has again thrown his support behind Jensen Huang, the day after the Nvidia boss was publicly grilled for jeopardising US national security.",
+        "link": "https://www.abc.net.au/news/2026-12-05/trump-defends-jensen-huang-as-nvidia-stocks-tumble/107464998"
+       },
        {
         "outlet": "Fox Business",
         "lean": "right",
         "title": "Nvidia CEO Jensen Huang’s Senate testimony raises questions about possible legal fallout",
         "desc": "Legal experts say Nvidia CEO Jensen Huang is likely to avoid indictment after Senate testimony, though he could lose his security clearance.",
         "link": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huangs-senate-testimony-raises-questions-about-possible-legal-fallout"
-       },
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
-        "desc": "US officials who have grilled Nvidia CEO Jensen Huang in an 11-hour marathon of congressional hearings say he has conceded advanced AI computer chips are being smuggled to China.",
-        "link": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714"
-       }
-      ]
-     },
-     {
-      "id": 22,
-      "headline": "Warren Buffett’s children must give away $12b a year to avoid tax",
-      "summary": "The legendary investor left four charities with $246 billion, turning them into global giving giants.",
-      "ts": 1796335200000,
-      "img": "https://static.ffx.io/images/$zoom_0.3629%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_1%2C$y_0/t_crop_custom/q_86%2Cf_auto/4a856c445c0a1c48f12af6aea7378f90474f805b",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Warren Buffett’s children must give away $12b a year to avoid tax",
-        "desc": "The legendary investor left four charities with $246 billion, turning them into global giving giants.",
-        "link": "https://www.afr.com/world/north-america/warren-buffett-s-children-must-give-away-12b-a-year-to-avoid-tax-20261204-p61jqx?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Fox Business",
-        "lean": "right",
-        "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
-        "desc": "Billionaire Warren Buffett's will puts 90% of cash in a low-cost S&P 500 index fund and 10% in government bonds, advice he said beats high-fee managers.",
-        "link": "https://www.foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors"
-       }
-      ]
-     },
-     {
-      "id": 23,
-      "headline": "Australians defy AI rout with record bets on US tech stocks",
-      "summary": "Investors were pouring money back into the Nasdaq just as their US counterparts were dumping shares and erasing trillions of dollars in market value.",
-      "ts": 1796335200000,
-      "img": "https://static.ffx.io/images/$zoom_0.26816166531494995%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_536%2C$y_357/t_crop_custom/q_86%2Cf_auto/6d7e202d98dfbc4261ffc13aa8bfada5297ba872",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Australians defy AI rout with record bets on US tech stocks",
-        "desc": "Investors were pouring money back into the Nasdaq just as their US counterparts were dumping shares and erasing trillions of dollars in market value.",
-        "link": "https://www.afr.com/markets/equity-markets/australians-defy-ai-rout-with-record-bets-on-us-tech-stocks-20261204-p61j60?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "One in three Australians face tech-facilitated abuse at work. Most don’t report it",
-        "desc": "Only a minority of Australians report work-related technology-facilitated abuse despite nearly half reporting longer-term impacts on their careers.",
-        "link": "https://www.theage.com.au/business/workplace/one-in-three-australians-face-tech-facilitated-abuse-at-work-most-don-t-report-it-20261204-p61jir.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        }
       ]
      },
      {
       "id": 24,
-      "headline": "Victoria’s deputy premier launches $5b pothole blitz for summer",
-      "summary": "Nationals leader Danny O’Brien says Premier Jess Wilson shares his commitment to Victoria’s regions, as the state’s new ministry gets to work.",
-      "ts": 1796342057000,
-      "img": "https://static.ffx.io/images/$zoom_0.3898%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_151%2C$y_220/t_crop_custom/q_86%2Cf_auto/6bdbb5771f9b396fb3bda7e4706ee4f7b2370979",
+      "headline": "As it happened: Woolworths boss apologises as Everyday Rewards access limited after hack",
+      "summary": "Woolworths says it will restrict access to its Everyday Rewards app and website to protect customers' data and rewards point balances after a hack this afternoon, according to a statement on the ASX.",
+      "ts": 1796358845000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/1f7ae82539f20679d16c39f7c69afd2e?impolicy=wcms_crop_resize&cropH=2235&cropW=3974&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -744,11 +768,18 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "AFR",
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Woolworths customers’ data seized in cyber hack",
+        "desc": "The supermarket giant revealed it had been hit by a cyberattack just hours after a landmark Federal Court loss over misleading conduct.",
+        "link": "https://www.theage.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+       },
+       {
+        "outlet": "ABC Business",
         "lean": "centre",
-        "title": "Victoria’s deputy premier launches $5b pothole blitz for summer",
-        "desc": "Nationals leader Danny O’Brien says Premier Jess Wilson shares his commitment to Victoria’s regions, as the state’s new ministry gets to work.",
-        "link": "https://www.afr.com/politics/federal/victoria-s-deputy-premier-launches-5b-pothole-blitz-for-summer-20261204-p61joo?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "As it happened: Woolworths boss apologises as Everyday Rewards access limited after hack",
+        "desc": "Woolworths says it will restrict access to its Everyday Rewards app and website to protect customers' data and rewards point balances after a hack this afternoon, according to a statement on the ASX.",
+        "link": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098"
        }
       ]
      }
@@ -760,10 +791,66 @@
     "stories": [
      {
       "id": 25,
-      "headline": "McIlroy admits to rustiness as Australian Open course bares its 'teeth'",
-      "summary": "Fans woke up before the crack of dawn to catch a glimpse of Rory McIlroy, although the two-time Masters winner faced challenges in his first round.",
-      "ts": 1796281974000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/77fc5517a309eb1babc32f7ceaf7a560?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=165&width=862&height=485",
+      "headline": "'I need to fix it' - Woods admits mistakes after rusty return to golf",
+      "summary": "Tiger Woods says he has \"a lot to fix\" but physically felt \"fine\" after shooting a five-over-par 77 in the first round of the Hero World Challenge - a round which marked the American's return to competitive golf for the first time in two years.",
+      "ts": 1796384161000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0eec/live/73c53d00-efd3-11f1-99a1-253766e7ad8b.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Sport",
+        "lean": "centre",
+        "title": "'I need to fix it' - Woods admits mistakes after rusty return to golf",
+        "desc": "Tiger Woods says he has \"a lot to fix\" but physically felt \"fine\" after shooting a five-over-par 77 in the first round of the Hero World Challenge - a round which marked the American's return to competitive golf for the first time in two years.",
+        "link": "https://www.bbc.co.uk/sport/golf/videos/c8g46ew79ve2o?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Rusty Tiger Woods struggles in return to golf after more than two years",
+        "desc": "Fifteen-time major champion Tiger Woods makes his return to competitive golf at the Hero World Challenge, finishing last in the 20-man field after the first round.",
+        "link": "https://www.abc.net.au/news/2026-12-04/tiger-woods-golf-return-hero-world-challenge/107460882"
+       }
+      ]
+     },
+     {
+      "id": 26,
+      "headline": "Aussie sprint prodigy Charlotte Ehioghae takes down Raelene Boyle’s 58-year-old national under-20 200m record",
+      "summary": "The rising star only turned 15 two weeks ago and ‘the world is watching’.",
+      "ts": 1796377737000,
+      "img": "https://images.7news.com.au/publication/C-23254426/3eaac5dd5a1ded88ce12f6ba4a6ca0854ec7e2f7-16x9-x0y0w1280h720.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "Aussie sprint prodigy Charlotte Ehioghae takes down Raelene Boyle’s 58-year-old national under-20 200m record",
+        "desc": "The rising star only turned 15 two weeks ago and ‘the world is watching’.",
+        "link": "https://7news.com.au/sport/athletics/aussie-sprint-prodigy-charlotte-ehioghae-takes-down-raelene-boyles-58-year-old-national-under-20-200m-record-c-23254426"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Short's national best not enough as Chinese star shatters 14-year record",
+        "desc": "Sam Short sets a new national record but is still forced to settle for a bronze behind the hometown hero in Beijing.",
+        "link": "https://www.abc.net.au/news/2026-12-04/swimming-sam-short-national-record-zhang-wins-400m-final/107460094"
+       }
+      ]
+     },
+     {
+      "id": 27,
+      "headline": "Cam Bancroft peels off Shield ton in tense battle with Nathan Lyon",
+      "summary": "Cameron Bancroft has scored his second ton of the season and had a tense exchange with Nathan Lyon on an eventful day of Sheffield Shield action.",
+      "ts": 1796376354000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/ac9b558b1afe416516a5768ccd514681?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=132&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -773,28 +860,77 @@
        {
         "outlet": "ABC Sport",
         "lean": "centre",
-        "title": "McIlroy admits to rustiness as Australian Open course bares its 'teeth'",
-        "desc": "Fans woke up before the crack of dawn to catch a glimpse of Rory McIlroy, although the two-time Masters winner faced challenges in his first round.",
-        "link": "https://www.abc.net.au/news/2026-12-03/australian-open-golf-rory-mcilroy-kingston-heath/107454726"
+        "title": "Cam Bancroft peels off Shield ton in tense battle with Nathan Lyon",
+        "desc": "Cameron Bancroft has scored his second ton of the season and had a tense exchange with Nathan Lyon on an eventful day of Sheffield Shield action.",
+        "link": "https://www.abc.net.au/news/2026-12-04/bancroft-scores-100-in-tense-battle-wth-lyon/107464278"
        },
        {
         "outlet": "7News Sport",
         "lean": "centre",
-        "title": "Marc Leishman makes hot start to Australian Open after new fitness regime: ‘For my kids and wife’",
-        "desc": "It’s no coincidence Marc Leishman is among the leaders at the Australian Open after his past seven weeks.",
-        "link": "https://7news.com.au/sport/golf/marc-leishman-makes-hot-start-to-australian-open-after-new-fitness-regime-for-my-kids-and-wife-c-23248444"
-       },
-       {
-        "outlet": "BBC Sport",
-        "lean": "centre",
-        "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
-        "desc": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss"
+        "title": "Fired-up Nathan Lyon gets last laugh after frosty moment with Cameron Bancroft",
+        "desc": "It appears there is no love lost between the former Test teammates.",
+        "link": "https://7news.com.au/sport/cricket/fired-up-nathan-lyon-smacked-for-six-by-was-jayden-goodwin-after-frosty-moment-with-cameron-bancroft-c-23253495"
        }
       ]
      },
      {
-      "id": 26,
+      "id": 28,
+      "headline": "Rory McIlroy adamant he can overcome six-shot deficit to win Australian Open",
+      "summary": "The superstar is a way off the leader in a crowded chase featuring home hope Marc Leishman.",
+      "ts": 1796372038000,
+      "img": "https://images.7news.com.au/publication/C-23254075/7faa41a6bae875f413f61c7871acfaef93e2b52a-16x9-x0y0w1280h720.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "Rory McIlroy adamant he can overcome six-shot deficit to win Australian Open",
+        "desc": "The superstar is a way off the leader in a crowded chase featuring home hope Marc Leishman.",
+        "link": "https://7news.com.au/sport/golf/rory-mcilroy-adamant-he-can-overcome-six-shot-deficit-to-win-australian-open-c-23254075"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Leishman stays in Australian Open hunt as McIlroy looks to his Masters wins",
+        "desc": "Marc Leishman is hopeful of snapping a seven-year drought at the Australian Open, while Rory McIlroy is not giving up on his chances of triumphing at Kingston Heath.",
+        "link": "https://www.abc.net.au/news/2026-12-04/australian-open-round-two-rory-mcilroy-kingston-heath/107460018"
+       }
+      ]
+     },
+     {
+      "id": 29,
+      "headline": "After 11 years, Josh Addo-Carr returns to Wests Tigers",
+      "summary": "Josh Addo-Carr has been released by Parramatta and will return to Wests Tigers, where he made his NRL debut in 2016, on a two-year deal.",
+      "ts": 1796347066000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/c2fc85d07eaeba460f2829acf9d45e9c?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=108&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "After 11 years, Josh Addo-Carr returns to Wests Tigers",
+        "desc": "Josh Addo-Carr has been released by Parramatta and will return to Wests Tigers, where he made his NRL debut in 2016, on a two-year deal.",
+        "link": "https://www.abc.net.au/news/2026-12-04/josh-addo-carr-signs-with-wests-tigers/107461540"
+       },
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "NRL veteran Josh Addo-Carr returns to Wests Tigers after Eels grant release",
+        "desc": "‘I’ve had honest conversations with him.’",
+        "link": "https://7news.com.au/sport/rugby-league/nrl-veteran-josh-addo-carr-returns-to-wests-tigers-after-eels-grant-release-c-23251586"
+       }
+      ]
+     },
+     {
+      "id": 30,
       "headline": "Scorchers survive epic 23-run over to book spot in WBBL final",
       "summary": "Sophie Devine goes from hero to villain and back again as the Scorchers prevail against the Heat in an all-time WBBL classic.",
       "ts": 1796331165000,
@@ -820,118 +956,6 @@
         "link": "https://7news.com.au/sport/cricket/perth-scorchers-sink-brisbane-heat-in-wild-wbbl-preliminary-final--c-23250400"
        }
       ]
-     },
-     {
-      "id": 27,
-      "headline": "Short's national best not enough as Chinese star shatters 14-year record",
-      "summary": "Sam Short sets a new national record but is still forced to settle for a bronze behind the hometown hero in Beijing.",
-      "ts": 1796329570000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/d8e0906164146ccc5cd3de0ed18c711f?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=32&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Short's national best not enough as Chinese star shatters 14-year record",
-        "desc": "Sam Short sets a new national record but is still forced to settle for a bronze behind the hometown hero in Beijing.",
-        "link": "https://www.abc.net.au/news/2026-12-04/swimming-sam-short-national-record-zhang-wins-400m-final/107460094"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Sam Short breaks another Grant Hackett record but settles for 400m freestyle bronze at world short course championship",
-        "desc": "A second gold medal may have eluded him in Beijing but he was far from disappointed.",
-        "link": "https://7news.com.au/sport/swimming/sam-short-breaks-another-grant-hackett-record-but-settles-for-400m-freestyle-bronze-at-world-short-course-championship-c-23250178"
-       }
-      ]
-     },
-     {
-      "id": 28,
-      "headline": "England 'asked cameras to look for 2017-18 Ashes ball-tampering'",
-      "summary": "England were \"absolutely convinced\" that Australia were ball-tampering during 2017-18 Ashes and asked camera crews to look for proof, says Paul Farbrace.",
-      "ts": 1796289396000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba0c/live/aff18cf0-eef4-11f1-bfc2-e5f6281f8821.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC Sport",
-        "lean": "centre",
-        "title": "England 'asked cameras to look for 2017-18 Ashes ball-tampering'",
-        "desc": "England were \"absolutely convinced\" that Australia were ball-tampering during 2017-18 Ashes and asked camera crews to look for proof, says Paul Farbrace.",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ev4nzgqqo?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "How Australia avoided second ball-tampering scandal just months after Sandpapergate: ‘No, no, no, no’",
-        "desc": "‘A few people were very emotional.’",
-        "link": "https://7news.com.au/sport/cricket/how-australia-avoided-second-ball-tampering-scandal-just-months-after-sandpapergate-no-no-no-no-c-23246192"
-       }
-      ]
-     },
-     {
-      "id": 29,
-      "headline": "Dockers re-live Wharfie Time grand final nightmare",
-      "summary": "As they regroup for the start of their pre-season, Fremantle have watched a replay of their 2026 grand final loss, including the infamous Wharfie Time moment when the premiership looked won.",
-      "ts": 1796283962000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/977c4504c885dff34c2b750e96cfbd9a?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=151&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Dockers re-live Wharfie Time grand final nightmare",
-        "desc": "As they regroup for the start of their pre-season, Fremantle have watched a replay of their 2026 grand final loss, including the infamous Wharfie Time moment when the premiership looked won.",
-        "link": "https://www.abc.net.au/news/2026-12-03/fremantle-dockers-wharfie-time-grand-final-loss/107458982"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Fremantle relive grand final heartbreak as Jy Amiss concedes it was a ‘tough’ watch",
-        "desc": "The players reviewed the devastating loss on their return to training this week.",
-        "link": "https://7news.com.au/sport/afl/fremantle-relive-grand-final-heartbreak-as-jy-amiss-concedes-it-was-a-tough-watch-c-23249093"
-       }
-      ]
-     },
-     {
-      "id": 30,
-      "headline": "Langer blasts bowlers over 2021 sandpaper statement",
-      "summary": "Former Australian coach Justin Langer has accused Pat Cummins, Mitchell Starc, Nathan Lyon and Josh Hazlewood of causing \"angst\" with their 2021 statement denying their knowledge of Sandpapergate.",
-      "ts": 1796282995000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/548d3349ff534f8235fd061474f20dab?impolicy=wcms_crop_resize&cropH=1904&cropW=3384&xPos=0&yPos=43&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Langer blasts bowlers over 2021 sandpaper statement",
-        "desc": "Former Australian coach Justin Langer has accused Pat Cummins, Mitchell Starc, Nathan Lyon and Josh Hazlewood of causing \"angst\" with their 2021 statement denying their knowledge of Sandpapergate.",
-        "link": "https://www.abc.net.au/news/2026-12-03/justin-langer-on-2021-bowlers-statement-sandpapergate/107458798"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Justin Langer calls out ‘unusual’ bowlers’ statement behind new sandpaper turmoil: ‘Pat Cummins knows this’",
-        "desc": "The former Australian coach has answered the question he says he has ‘never been asked’.",
-        "link": "https://7news.com.au/sport/cricket/justin-langer-calls-out-unusual-bowlers-statement-behind-new-sandpaper-turmoil-pat-cummins-knows-this-c-23246120"
-       }
-      ]
      }
     ]
    },
@@ -941,10 +965,10 @@
     "stories": [
      {
       "id": 31,
-      "headline": "‘Dune’ Director Calls Robert Pattinson A “Chameleon” Ahead Of James Bond Filming: “He’s An Acrobat As An Actor”",
-      "summary": "Robert Pattinson was cast as James Bond, and the film will reunite him with Dune: Part Three director Denis Villeneuve, who highly praises his acting abilities. In a new interview, the filmmaker explained why Pattinson can transform into so many diverse characters on screen. “That is classified; I cannot say, but I will say that Robert is […]",
-      "ts": 1796340600000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/robert-pattinson-james-bond-007.jpg",
+      "headline": "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
+      "summary": "In a competitive situation, Netflix has won the rights to develop a series based on the upcoming Catriona Stewart novel “Smokeshow” with Meghann Fahy attached to star. The project was first reported to be going out to the market back in September when it landed at SK Global. The novel on which it is based […]",
+      "ts": 1796412465000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/meghann-fahy.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -952,27 +976,34 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "‘Dune’ Director Calls Robert Pattinson A “Chameleon” Ahead Of James Bond Filming: “He’s An Acrobat As An Actor”",
-        "desc": "Robert Pattinson was cast as James Bond, and the film will reunite him with Dune: Part Three director Denis Villeneuve, who highly praises his acting abilities. In a new interview, the filmmaker explained why Pattinson can transform into so many diverse characters on screen. “That is classified; I cannot say, but I will say that Robert is […]",
-        "link": "https://deadline.com/2026/12/dune-director-robert-pattinson-chameleon-james-bond-filming-1237240270/"
-       },
-       {
         "outlet": "Variety",
         "lean": "centre",
-        "title": "Robert Pattinson Almost Quit Acting to Become a Furniture Designer but No One Bought His Custom Couches: ‘That Quashed My Dream’",
-        "desc": "Robert Pattinson told Esquire in a new profile that he nearly quit acting for good several years ago when he wasn’t getting any acting work. What a difference a few years makes, considering the 41-year-old is now both Batman and James Bond. “I’ve had a very strange career,” Pattinson said. “It kind of has a […]",
-        "link": "https://variety.com/2026/film/news/robert-pattinson-quit-acting-furniture-designer-1236964902/"
+        "title": "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
+        "desc": "In a competitive situation, Netflix has won the rights to develop a series based on the upcoming Catriona Stewart novel “Smokeshow” with Meghann Fahy attached to star. The project was first reported to be going out to the market back in September when it landed at SK Global. The novel on which it is based […]",
+        "link": "https://variety.com/2026/tv/news/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1236965972/"
+       },
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘Premonition’ TV Series Based On Sandra Bullock Film In Works At ABC From ‘Clarice’ Showrunner Elizabeth Klaviter",
+        "desc": "EXCLUSIVE: ABC is developing Premonition, a series based on Sony’s 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter. No stranger to IP-based fare, Klaviter previously served as showrunner for CBS’ Clarice, the sequel series to Oscar winner The Silence of the Lambs. Alongside her, Ashok Amritraj and Priya Amritraj will executive produce […]",
+        "link": "https://deadline.com/2026/12/premonition-tv-series-abc-elizabeth-klaviter-1237240739/"
+       },
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
+        "desc": "Gō Kurosaki directs series at Sublimation; video game adaptation also announced",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435"
        }
       ]
      },
      {
       "id": 32,
-      "headline": "Troy Aikman To Leave ESPN After End Of Current NFL Season",
-      "summary": "Troy Aikman, who followed a Hall of Fame NFL career by establishing himself as a top broadcast analyst, will no longer be at ESPN at the end of this season. The news, first reported by Bloomberg, has been confirmed to Deadline by a person familiar with the situation. It had been expected for weeks, after […]",
-      "ts": 1796339439000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/Troy-Aikman.jpg",
+      "headline": "Elisabeth Moss Set For Peacock Home Invasion Drama Series ‘The Break-In’",
+      "summary": "On the heels of Apple’s Imperfect Women, and with Hulu’s Conviction upcoming, Elisabeth Moss has found her next lead TV role in The Break-In, a Peacock drama from the creatives behind the streamer’s recent Critics’ Choice and Golden Globe-nominated series All Her Fault. Megan Gallagher, creator of the Sarah Snook mystery thriller, serves as lead […]",
+      "ts": 1796410800000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Elisabeth-Moss.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -982,25 +1013,25 @@
        {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "Troy Aikman To Leave ESPN After End Of Current NFL Season",
-        "desc": "Troy Aikman, who followed a Hall of Fame NFL career by establishing himself as a top broadcast analyst, will no longer be at ESPN at the end of this season. The news, first reported by Bloomberg, has been confirmed to Deadline by a person familiar with the situation. It had been expected for weeks, after […]",
-        "link": "https://deadline.com/2026/12/troy-aikman-leaving-espn-after-nfl-season-1237240240/"
+        "title": "Elisabeth Moss Set For Peacock Home Invasion Drama Series ‘The Break-In’",
+        "desc": "On the heels of Apple’s Imperfect Women, and with Hulu’s Conviction upcoming, Elisabeth Moss has found her next lead TV role in The Break-In, a Peacock drama from the creatives behind the streamer’s recent Critics’ Choice and Golden Globe-nominated series All Her Fault. Megan Gallagher, creator of the Sarah Snook mystery thriller, serves as lead […]",
+        "link": "https://deadline.com/2026/12/elisabeth-moss-joins-the-break-in-peacock-1237240853/"
        },
        {
         "outlet": "Variety",
         "lean": "centre",
-        "title": "Troy Aikman to Exit ESPN at Season’s End, Breaking Up With Joe Buck",
-        "desc": "Troy Aikman will leave ESPN at the end of the current NFL season, according to a person familiar with the matter, sundering his 25-season-long partnership with Joe Buck and leaving the Disney sports-media giant on the hunt — once again — for talent to fill at least some part of its football booth. The fate […]",
-        "link": "https://variety.com/2026/tv/news/troy-aikman-espn-exit-joe-buck-breakup-nfl-1236964994/"
+        "title": "Elisabeth Moss Set for Lead Role in Peacock Limited Series ‘The Break-In’",
+        "desc": "Elisabeth Moss will star in the upcoming Peacock series adaptation of “The Break-In,” Variety has learned. Moss will play the lead role of Alice Rathbone. She is the first cast member confirmed for the series. The series was announced at the streamer back in June. It is based on the Katherine Faulkner novel of the […]",
+        "link": "https://variety.com/2026/tv/news/elisabeth-moss-peacock-limited-series-the-break-in-1236965910/"
        }
       ]
      },
      {
       "id": 33,
-      "headline": "The Sopranos: 10 Clues In The Show That Prove Tony Died",
-      "summary": "Though the show never directly answers its most burning question, there are some clues in HBO's hit crime series that point to a dark end.",
-      "ts": 1796342419000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sopranos.jpg",
+      "headline": "Law & Order: SVU Season 28 Trailer Unveils First Look At Major Reunion After 8 Years",
+      "summary": "As a preview of the show's return to NBC in January, Law & Order: SVU reveals the best look yet at a reunion that's been years in the making.",
+      "ts": 1796413125000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/mixcollage-17-sep-2026-07-37-pm-4911.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1010,18 +1041,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "The Sopranos: 10 Clues In The Show That Prove Tony Died",
-        "desc": "Though the show never directly answers its most burning question, there are some clues in HBO's hit crime series that point to a dark end.",
-        "link": "https://screenrant.com/the-sopranos-clues-prove-tony-died/"
+        "title": "Law & Order: SVU Season 28 Trailer Unveils First Look At Major Reunion After 8 Years",
+        "desc": "As a preview of the show's return to NBC in January, Law & Order: SVU reveals the best look yet at a reunion that's been years in the making.",
+        "link": "https://screenrant.com/law-and-order-svu-season-28-alex-carbot-return-trailer/"
        }
       ]
      },
      {
       "id": 34,
-      "headline": "Avengers' Anti-Doctor Doom Strikeforce Announced By Marvel, All 8 Members Named",
-      "summary": "A dedicated strike force of 8 heroes, from across the Avengers, FF and X-Men.",
-      "ts": 1796342418000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/doctor-doom-and-spider-man.jpg",
+      "headline": "10 Greatest Peanuts Strips Of The 1990s",
+      "summary": "Shining brightly despite starting the end of an era, Charles M. Schulz has some fantastic moments across its last full decade, the 1990s.",
+      "ts": 1796412680000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/peanuts-best-1990s-comic-strips.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1031,18 +1062,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Avengers' Anti-Doctor Doom Strikeforce Announced By Marvel, All 8 Members Named",
-        "desc": "A dedicated strike force of 8 heroes, from across the Avengers, FF and X-Men.",
-        "link": "https://screenrant.com/avengers-team-anti-doctor-doom-explained/"
+        "title": "10 Greatest Peanuts Strips Of The 1990s",
+        "desc": "Shining brightly despite starting the end of an era, Charles M. Schulz has some fantastic moments across its last full decade, the 1990s.",
+        "link": "https://screenrant.com/greatest-peanuts-comics-1990s/"
        }
       ]
      },
      {
       "id": 35,
-      "headline": "9 Classic 90s Kids Books That Aged Like Milk",
-      "summary": "Some iconic kids books arrived in the 1990s, and while many still hold up, revisiting some today shows they haven't stood the test of time.",
-      "ts": 1796342418000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/art-from-the-cover-of-the-rainbow-fish.jpg",
+      "headline": "Paramount's 21-Year-Old Fantasy Franchise Doesn't Have A Single Bad Entry",
+      "summary": "Avatar: The Last Airbender, Legend of Korra, Seven Havens, the Avatar Aang movie, and even the Netflix show are all varying degrees of good to great.",
+      "ts": 1796412680000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-legend-of-korra_b03ri5.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1052,18 +1083,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "9 Classic 90s Kids Books That Aged Like Milk",
-        "desc": "Some iconic kids books arrived in the 1990s, and while many still hold up, revisiting some today shows they haven't stood the test of time.",
-        "link": "https://screenrant.com/classic-90s-kids-books-aged-poorly/"
+        "title": "Paramount's 21-Year-Old Fantasy Franchise Doesn't Have A Single Bad Entry",
+        "desc": "Avatar: The Last Airbender, Legend of Korra, Seven Havens, the Avatar Aang movie, and even the Netflix show are all varying degrees of good to great.",
+        "link": "https://screenrant.com/avatar-franchise-no-bad-shows-movies/"
        }
       ]
      },
      {
       "id": 36,
-      "headline": "‘Star Wars’ Screen Tests A Go In Bay Area – The Dish",
-      "summary": "EXCLUSIVE: Readying their next journey to a galaxy far, far away, Lucasfilm this weekend kicks off screen tests for the next Star Wars film from Jon Watts, marking the first installment in a new Skywalker Saga trilogy, sources tell Deadline. Actors are taking to the San Francisco Bay Area to read for two parts, we’re […]",
-      "ts": 1796342400000,
-      "img": "https://deadline.com/wp-content/uploads/2022/08/Star-Wars-Logo.jpg",
+      "headline": "Marvel Officially Confirms 2 More Powerful Characters For Avengers: Doomsday",
+      "summary": "Avengers: Doomsday's cast list has grown again, with Marvel confirming the return of two of the MCU's most powerful characters in a new release.",
+      "ts": 1796412680000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/superheroes-assembled-on-the-poster-for-avengers-doomsday.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1071,11 +1102,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Deadline",
+        "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "‘Star Wars’ Screen Tests A Go In Bay Area – The Dish",
-        "desc": "EXCLUSIVE: Readying their next journey to a galaxy far, far away, Lucasfilm this weekend kicks off screen tests for the next Star Wars film from Jon Watts, marking the first installment in a new Skywalker Saga trilogy, sources tell Deadline. Actors are taking to the San Francisco Bay Area to read for two parts, we’re […]",
-        "link": "https://deadline.com/2026/12/star-wars-screen-tests-actors-jon-watts-movie-1237239957/"
+        "title": "Marvel Officially Confirms 2 More Powerful Characters For Avengers: Doomsday",
+        "desc": "Avengers: Doomsday's cast list has grown again, with Marvel confirming the return of two of the MCU's most powerful characters in a new release.",
+        "link": "https://screenrant.com/spider-man-brand-new-day-avengers-doomsday-doctor-strange-wong/"
        }
       ]
      }
@@ -1083,37 +1114,37 @@
    }
   ],
   "sourcesOk": [
-   "The Age",
    "Crikey",
+   "ABC News",
+   "BBC World",
+   "The Age",
+   "Fox News",
+   "The Conversation",
+   "Fox News Politics",
    "The Age Federal Politics",
    "The Verge",
-   "ABC News",
    "Ars Technica",
-   "The Conversation",
-   "Variety",
+   "BBC Tech",
+   "The Age Business",
    "ABC Business",
    "AFR",
-   "Fox News",
-   "Fox News Politics",
+   "SBS News",
+   "Deadline",
+   "BBC Sport",
    "ABC Sport",
    "Fox Business",
-   "The Age Business",
    "Anime News Network",
-   "BBC World",
-   "BBC Tech",
-   "BBC Sport",
+   "7News",
    "Screen Rant",
    "Daily Mail Australia",
-   "SBS News",
-   "7News",
-   "Deadline",
-   "7News Sport"
+   "7News Sport",
+   "Variety"
   ],
   "sourcesFailed": [
    "Guardian Australia",
    "Guardian AU Politics",
-   "Guardian AU Business",
    "Guardian Tech",
+   "Guardian AU Business",
    "Guardian AU Sport",
    "Guardian Film"
   ]
@@ -1272,7 +1303,7 @@
    {
     "title": "Ace of the Diamond act II -Second Season-",
     "year": "2026",
-    "rating": 8.2,
+    "rating": 8.3,
     "genres": [
      "Sports"
     ],
@@ -1294,134 +1325,134 @@
   ]
  },
  "wotd": {
-  "word": "soporific",
+  "word": "aestival",
   "phonetic": "",
-  "pos": "Noun",
-  "def": "A sleep - inducing agent, especially a drug.",
-  "example": "The doctor prescribed a soporific to help the patient sleep.",
-  "audio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/35/LL-Q1860_%28eng%29-Vealhurl-soporific.wav/LL-Q1860_%28eng%29-Vealhurl-soporific.wav.mp3"
+  "pos": "Adjective",
+  "def": "Alternative spelling of estival.",
+  "example": null,
+  "audio": null
  },
  "commGames": null,
  "deals": [
   {
-   "title": "Kettle Ridge Cut Potato Chips 165g $3 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/987208",
-   "votes": 118,
-   "neg": 0,
-   "category": "Groceries",
-   "ts": 1796283486000
-  },
-  {
-   "title": "[Prime, PC, Epic] Free - Warhammer 40,000: Space Marine MCE, Bloodshed, Unrailed!, Construction Simulator 3 + More @ Amazon Luna",
-   "link": "https://www.ozbargain.com.au/node/987283",
-   "votes": 100,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796320947000
-  },
-  {
-   "title": "Hot Wheels Basic Car Assorted $1 (Was $2) + Delivery ($0 OnePass/C&C/in-Store) @ Kmart",
-   "link": "https://www.ozbargain.com.au/node/987151",
-   "votes": 91,
-   "neg": 0,
-   "category": "Toys & Kids",
-   "ts": 1796263949000
-  },
-  {
-   "title": "[Android, iOS, Epic] Free - Hidden around the World @ Epic Games",
-   "link": "https://www.ozbargain.com.au/node/987280",
-   "votes": 74,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796313669000
-  },
-  {
-   "title": "[PC, Epic] Free - MAFIA HOTEL @ Epic Games",
-   "link": "https://www.ozbargain.com.au/node/987198",
-   "votes": 68,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796279015000
-  },
-  {
-   "title": "1/2 Price Easy Tiger Wonton or Gyoza 355-455g $5.50 @ Woolworths",
-   "link": "https://www.ozbargain.com.au/node/987153",
-   "votes": 68,
-   "neg": 0,
-   "category": "Groceries",
-   "ts": 1796264944000
-  },
-  {
-   "title": "Arctic 5 Pack 120mm Case Fans: P12 $30 / P12 Pro PST LN $37.99 + Delivery ($0 Prime/ $59 Spend) @ Arctic HK via Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/987247",
-   "votes": 64,
-   "neg": 0,
-   "category": "Computing",
-   "ts": 1796298157000
-  },
-  {
-   "title": "[PC, Steam] Red Dead Redemption II $22.48 (RRP $89.95), Ultimate Edition $29.99 (RRP $149.95) @ Steam",
-   "link": "https://www.ozbargain.com.au/node/987256",
-   "votes": 60,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796300050000
-  },
-  {
-   "title": "Boost Mobile $300 295GB 365-Day Plan $249.99 + $30 Costco Gift Card (in-Store Only) @ Costco (Membership Required)",
-   "link": "https://www.ozbargain.com.au/node/987230",
-   "votes": 59,
-   "neg": 0,
-   "category": "Mobile",
-   "ts": 1796290889000
-  },
-  {
-   "title": "[Android, iOS] ViRaid $0 @ Apple App Store / Google Play Store",
-   "link": "https://www.ozbargain.com.au/node/987206",
-   "votes": 57,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796282483000
-  },
-  {
-   "title": "Motorola Moto G86 Power 5G 8GB/128GB $267.30, Moto Smart Watch $86.4 + 10% off All Motorola & Free Delivery @ Mobileciti",
-   "link": "https://www.ozbargain.com.au/node/987204",
-   "votes": 53,
-   "neg": 2,
-   "category": "Mobile",
-   "ts": 1796281422000
-  },
-  {
-   "title": "Samsung Galaxy S25 Ultra 256GB $1199.40 Shipped @ Samsung EPP",
-   "link": "https://www.ozbargain.com.au/node/987170",
-   "votes": 46,
-   "neg": 0,
-   "category": "Mobile",
-   "ts": 1796269683000
-  },
-  {
-   "title": "Razer Ornata V3 Tenkeyless Low Profile Gaming Keyboard Espeon / Umbreon or Pikachu / Eevee Edition $39 + Delivery @ JB Hi-Fi",
-   "link": "https://www.ozbargain.com.au/node/987323",
-   "votes": 45,
-   "neg": 0,
-   "category": "Computing",
-   "ts": 1796338528000
-  },
-  {
-   "title": "50% off Residential Services for 6 Months (from $37.50/M, Select Location) + $110 Cash or Service Credit via Referral @ Starlink",
-   "link": "https://www.ozbargain.com.au/node/987197",
-   "votes": 44,
-   "neg": 0,
-   "category": "Internet",
-   "ts": 1796278660000
-  },
-  {
    "title": "Tesla Model Y L Air Mattress - $195 (Was $300) + $10 Delivery @ Tesla",
    "link": "https://www.ozbargain.com.au/node/987308",
-   "votes": 43,
+   "votes": 113,
    "neg": 0,
    "category": "Automotive",
    "ts": 1796333880000
+  },
+  {
+   "title": "Free Priority Pass Membership for Westpac Altitude Black Mastercard Cardholders @ Priority Pass",
+   "link": "https://www.ozbargain.com.au/node/849938",
+   "votes": 105,
+   "neg": 0,
+   "category": "Travel",
+   "ts": 1717720612000
+  },
+  {
+   "title": "NBN 100/20 or 500/50 $59/Month, 1000/100 $75/Month for 6 Months (New and Existing Customers) @ Belong",
+   "link": "https://www.ozbargain.com.au/node/987336",
+   "votes": 75,
+   "neg": 0,
+   "category": "Internet",
+   "ts": 1796342743000
+  },
+  {
+   "title": "Lenovo Legion 27\" $109 FHD 144hz 1ms IPS Monitor, 23.8\" FHD 144hz 1ms IPS Monitor $74 + Delivery ($0 C&C) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/987428",
+   "votes": 69,
+   "neg": 0,
+   "category": "Computing",
+   "ts": 1796379729000
+  },
+  {
+   "title": "Bundaberg Ginger Beer 375ml 24pk $30 ($25.69 S&S) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
+   "link": "https://www.ozbargain.com.au/node/987424",
+   "votes": 63,
+   "neg": 0,
+   "category": "Groceries",
+   "ts": 1796375783000
+  },
+  {
+   "title": "eGift Cards: 10% off Uber, 15% off The Gift of Fun, $10 Promo Credit on $100 Apple eGift Card Spend in 1 Transaction @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/987441",
+   "votes": 62,
+   "neg": 0,
+   "category": "Other",
+   "ts": 1796389884000
+  },
+  {
+   "title": "[NSW, ACT, VIC] RIBBENÅS 516L French Door Fridge $749 + Delivery ($5 C&C, $0 C&C for Members / In-Store) @ IKEA",
+   "link": "https://www.ozbargain.com.au/node/987432",
+   "votes": 62,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1796383865000
+  },
+  {
+   "title": "Haldiram's Indian Snacks 200g from $2 & Gulab Jamun 1kg $8.50 (Up to 50% Off) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/987322",
+   "votes": 52,
+   "neg": 0,
+   "category": "Groceries",
+   "ts": 1796337762000
+  },
+  {
+   "title": "Anker EverFrost Powered Cooler 40 (Battery Included) $499 (RRP $1699) Delivered @ Anker Solix AU",
+   "link": "https://www.ozbargain.com.au/node/987412",
+   "votes": 49,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1796370687000
+  },
+  {
+   "title": "[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam",
+   "link": "https://www.ozbargain.com.au/node/987405",
+   "votes": 49,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796366454000
+  },
+  {
+   "title": "$2 off $15, $4 off $30, $8 off $65, $15 off $120, $28 off $229, $42 off $339, $55 off $449 (in USD) @ AliExpress",
+   "link": "https://www.ozbargain.com.au/node/987437",
+   "votes": 43,
+   "neg": 0,
+   "category": "Other",
+   "ts": 1796388118000
+  },
+  {
+   "title": "Free Whole Lamb When You Buy a 1/2 Cow $3960 - Save $790 - Free Delivery - Fat Black Cattle Co on Farmer to Fridge",
+   "link": "https://www.ozbargain.com.au/node/987317",
+   "votes": 40,
+   "neg": 1,
+   "category": "Groceries",
+   "ts": 1796336714000
+  },
+  {
+   "title": "[eBook] Hyperion (Book 1) by Dan Simmons $4.99 @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/987415",
+   "votes": 36,
+   "neg": 0,
+   "category": "Books & Magazines",
+   "ts": 1796371580000
+  },
+  {
+   "title": "Kogan Mobile 365 Days Prepaid SIMs: 350GB $169, 900GB $199 @ Kogan Mobile",
+   "link": "https://www.ozbargain.com.au/node/987378",
+   "votes": 36,
+   "neg": 0,
+   "category": "Mobile",
+   "ts": 1796359187000
+  },
+  {
+   "title": "Dune Junior Traveller Camping Chair, 2 for $20 + Shipping / $0 C&C @ Anaconda",
+   "link": "https://www.ozbargain.com.au/node/987423",
+   "votes": 34,
+   "neg": 0,
+   "category": "Toys & Kids",
+   "ts": 1796375450000
   }
  ],
  "carried": {}
