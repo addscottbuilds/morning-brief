@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T02:07:32.143Z",
+ "generatedAt": "2026-12-05T02:37:56.546Z",
  "markets": {
   "items": [
    {
@@ -8,7 +8,7 @@
     "name": "S&P/ASX 200 index",
     "fmt": "index",
     "price": 9161.9,
-    "chgPct": 0.4418127559948991,
+    "chgPct": -0.000004263580520516339,
     "high52": 9296.7,
     "off52": -1.4499768735142693
    },
@@ -99,20 +99,12 @@
     "chgPct": -3.3218781055708786
    },
    {
-    "sym": "META",
-    "name": "Meta",
+    "sym": "NFLX",
+    "name": "Netflix",
     "market": "US",
-    "price": 625.7,
+    "price": 57.98,
     "currency": "USD",
-    "chgPct": -3.187372455833554
-   },
-   {
-    "sym": "AMZN",
-    "name": "Amazon",
-    "market": "US",
-    "price": 254.52,
-    "currency": "USD",
-    "chgPct": -3.028918041577711
+    "chgPct": -3.011038501259149
    }
   ]
  },
@@ -125,6 +117,41 @@
     "stories": [
      {
       "id": 0,
+      "headline": "Police searching for driver who fled scene after pregnant woman and unborn child killed in devastating crash",
+      "summary": "The force of the collision was so severe one vehicle split in two.",
+      "ts": 1796436590000,
+      "img": "https://images.7news.com.au/publication/C-23255359/8119f8e05928789d34f80faa6268d3ce2eae1bc6-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": true,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Pregnant woman and her unborn baby killed after suspected drag race on Melbourne highway tears her car in half",
+        "desc": "Police said a dark-coloured sedan and white Mercedes are believed to have been drag racing before the crash.",
+        "link": "https://www.dailymail.com/news/article-16346743/pregnant-woman-baby-killed-melbourne-drag-racing-crash.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Pregnant woman and unborn baby killed in horrific Narre Warren crash",
+        "desc": "The 33-year-old woman was due to give birth in just weeks. Police say the destruction at the scene pointed to extreme speed.",
+        "link": "https://www.theage.com.au/national/victoria/pregnant-woman-and-unborn-baby-killed-in-horrific-narre-warren-crash-20261205-p61k1b.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Police searching for driver who fled scene after pregnant woman and unborn child killed in devastating crash",
+        "desc": "The force of the collision was so severe one vehicle split in two.",
+        "link": "https://7news.com.au/news/police-searching-for-driver-who-fled-scene-after-pregnant-woman-and-unborn-child-killed-in-devastating-crash-c-23255359"
+       }
+      ]
+     },
+     {
+      "id": 1,
       "headline": "Trump confirms airman is in ‘great shape’ after US fighter jet crashes over Strait of Hormuz",
       "summary": "The president says the cause of the crash remains unclear, as questions mount over the F-16’s fate.",
       "ts": 1796434309000,
@@ -155,41 +182,6 @@
         "title": "Trump confirms airman is in ‘great shape’ after US fighter jet crashes over Strait of Hormuz",
         "desc": "The president says the cause of the crash remains unclear, as questions mount over the F-16’s fate.",
         "link": "https://7news.com.au/news/world/trump-confirms-airman-is-in-great-shape-after-us-fighter-jet-crashes-over-strait-of-hormuz-c-23256126"
-       }
-      ]
-     },
-     {
-      "id": 1,
-      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "ts": 1796431670000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Nvidia probing Huang over alleged conflicts of interest",
-        "desc": "The internal investigation into the reinstated chief executive comes as Congress publishes a transcript of Huang’s testimony this week in which he said, “I do not recall”, more than 130 times.",
-        "link": "https://www.theage.com.au/world/north-america/nvidia-probing-huang-over-alleged-conflicts-of-interest-20261205-p61k1n.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "desc": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "Espionage, an affair and smuggled chips: Inside Jensen Huang's US Senate grilling",
-        "desc": "The Nvidia CEO admitted chips are smuggled to China, yet insists the AI giant complied with export laws.",
-        "link": "https://www.sbs.com.au/news/article/nvidia-ceo-jensen-huang-senate-testimony-ai-chips-smuggled-china/0cabvddh0"
        }
       ]
      },
@@ -265,38 +257,10 @@
      },
      {
       "id": 4,
-      "headline": "Two women killed in crash involving police car carrying prisoner on Bruce Highway near Mackay",
-      "summary": "Crash investigators are probing how the incident occurred.",
-      "ts": 1796436044000,
-      "img": "https://images.7news.com.au/publication/C-23254173/7f27ac62ac98b49812817a11938f2f42281040cf-16x9-x0y0w1280h720.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Pregnant woman and her unborn baby killed after suspected drag race on Melbourne highway tears her car in half",
-        "desc": "Police said a dark-coloured sedan and white Mercedes are believed to have been drag racing before the crash.",
-        "link": "https://www.dailymail.com/news/article-16346743/pregnant-woman-baby-killed-melbourne-drag-racing-crash.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Two women killed in crash involving police car carrying prisoner on Bruce Highway near Mackay",
-        "desc": "Crash investigators are probing how the incident occurred.",
-        "link": "https://7news.com.au/news/two-people-killed-in-crash-involving-police-car-carrying-prisoner-on-bruce-highway-near-mackay-c-23254173"
-       }
-      ]
-     },
-     {
-      "id": 5,
-      "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "ts": 1796436024000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "ts": 1796438055000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -306,24 +270,24 @@
        {
         "outlet": "BBC World",
         "lean": "centre",
-        "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-        "desc": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-        "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "desc": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
        },
        {
-        "outlet": "ABC News",
+        "outlet": "SBS News",
         "lean": "centre",
-        "title": "Fort Hood shooter makes last attempt to block execution",
-        "desc": "Nidal Hasan has filed a habeas petition asking a federal judge to block his execution, less than 24 hours before he is set to face a firing squad in Texas.",
-        "link": "https://www.abc.net.au/news/2026-12-05/fort-hood-shooter-nidal-hasan-tries-block-firing-squad-execution/107465446"
+        "title": "Espionage, an affair and smuggled chips: Inside Jensen Huang's US Senate grilling",
+        "desc": "The Nvidia CEO admitted chips are smuggled to China, yet insists the AI giant complied with export laws.",
+        "link": "https://www.sbs.com.au/news/article/nvidia-ceo-jensen-huang-senate-testimony-ai-chips-smuggled-china/0cabvddh0"
        }
       ]
      },
      {
-      "id": 6,
+      "id": 5,
       "headline": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
       "summary": "President Trump announced plans Friday to rename a California mountain peak and the San Bernardino National Forest in honor of Old Hollywood legend John Wayne.",
-      "ts": 1796436017000,
+      "ts": 1796437321000,
       "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/john-trump-split.png?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
@@ -346,6 +310,34 @@
         "link": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne"
        }
       ]
+     },
+     {
+      "id": 6,
+      "headline": "Police release CCTV of truck after school bus driver killed by rock smashing through windscreen in Donnybrook, Melbourne",
+      "summary": "Separate CCTV footage reveals how a quick-thinking teacher brought the bus carrying 46 students to a halt.",
+      "ts": 1796436493000,
+      "img": "https://images.7news.com.au/publication/C-23256232/1f6e369d66c380532dfcd563bd698b04a1190564-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Police release CCTV of truck after rock kills Melbourne school bus driver",
+        "desc": "Police have released CCTV of a truck believed to have contributed to a crash that killed a bus driver in Melbourne",
+        "link": "https://www.theage.com.au/national/police-release-cctv-of-truck-after-rock-kills-melbourne-school-bus-driver-20261205-p61k26.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Police release CCTV of truck after school bus driver killed by rock smashing through windscreen in Donnybrook, Melbourne",
+        "desc": "Separate CCTV footage reveals how a quick-thinking teacher brought the bus carrying 46 students to a halt.",
+        "link": "https://7news.com.au/news/car-accidents/police-release-cctv-of-truck-after-school-bus-driver-killed-by-rock-smashing-through-windscreen-in-donnybrook-melbourne-c-23256232"
+       }
+      ]
      }
     ]
    },
@@ -355,6 +347,27 @@
     "stories": [
      {
       "id": 7,
+      "headline": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
+      "summary": "President Donald Trump invoked Reagan's \"peace through strength\" doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
+      "ts": 1796436527000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/d510376a-trump-reagan-national-defense-forum.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
+        "desc": "President Donald Trump invoked Reagan's \"peace through strength\" doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
+        "link": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget"
+       }
+      ]
+     },
+     {
+      "id": 8,
       "headline": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
       "summary": "President Trump announced plans Friday to rename a California mountain peak and the San Bernardino National Forest in honor of Old Hollywood legend John Wayne.",
       "ts": 1796433863000,
@@ -375,7 +388,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 9,
       "headline": "EXCLUSIVE: Christian convert faces possible execution in Egypt as US lawmakers demand his freedom",
       "summary": "As Christians celebrate Jesus Christ's birth, Said Abdelrazek faces possible execution in Egypt after prosecutors sought the maximum penalty.",
       "ts": 1796429515000,
@@ -396,7 +409,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 10,
       "headline": "EXCLUSIVE: DOJ Second Amendment chief Barry Arrington to step down Dec 15, return to Texas",
       "summary": "Barry Arrington, who built the Second Amendment Section, plans a Texas litigation firm and insists his exit is unrelated to Harmeet Dhillon's resignation.",
       "ts": 1796420205000,
@@ -417,7 +430,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 11,
       "headline": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
       "summary": "Video captured Sen. Elizabeth Warren waving off a handshake from Nvidia CEO Jensen Huang after his Senate Banking Committee testimony on AI chips.",
       "ts": 1796420192000,
@@ -438,7 +451,7 @@
       ]
      },
      {
-      "id": 11,
+      "id": 12,
       "headline": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
       "summary": "The ABA rated Texas Supreme Court Justice James Sullivan \"Not Qualified\" over his judicial temperament, citing an altercation and drinking allegations.",
       "ts": 1796419283000,
@@ -457,27 +470,6 @@
         "link": "https://www.foxnews.com/politics/wrestling-matches-lion-king-moments-take-center-stage-trump-nominees-confirmation-fight"
        }
       ]
-     },
-     {
-      "id": 12,
-      "headline": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
-      "summary": "Dan Holler, Marco Rubio's trusted State Department counselor since 2018, leaves the Trump administration after helping lead Israel-Lebanon negotiations.",
-      "ts": 1796415413000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/931/523/israel-lebanon-rubio.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
-        "desc": "Dan Holler, Marco Rubio's trusted State Department counselor since 2018, leaves the Trump administration after helping lead Israel-Lebanon negotiations.",
-        "link": "https://www.foxnews.com/politics/rubios-longtime-trusted-adviser-exit-top-role-state-department-report"
-       }
-      ]
      }
     ]
    },
@@ -487,6 +479,34 @@
     "stories": [
      {
       "id": 13,
+      "headline": "The biggest revelations of Jensen Huang's week in Washington",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "ts": 1796436506000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Tech",
+        "lean": "centre",
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "desc": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+        "desc": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+        "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+       }
+      ]
+     },
+     {
+      "id": 14,
       "headline": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
       "summary": "LA used 100+ people and 2 helicopters in search for man.",
       "ts": 1796422455000,
@@ -510,34 +530,6 @@
         "title": "Why people see totally different social media comments",
         "desc": "Why do Facebook and Instagram show different comments to different people and does it matter?",
         "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
-      "id": 14,
-      "headline": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
-      "ts": 1796418727000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-        "desc": "Jensen Huang wants to believe Nvidia did nothing wrong.",
-        "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
-       },
-       {
-        "outlet": "BBC Tech",
-        "lean": "centre",
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "desc": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-        "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
@@ -745,6 +737,27 @@
      },
      {
       "id": 23,
+      "headline": "House panels release Jensen Huang transcript after committees cite 138 'do not recall' remarks",
+      "summary": "House chairmen release the 253-page transcript of Nvidia CEO Jensen Huang’s sworn testimony as lawmakers push export-control legislation over AI chips.",
+      "ts": 1796436495000,
+      "img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/jensen-huang-12-3.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "House panels release Jensen Huang transcript after committees cite 138 'do not recall' remarks",
+        "desc": "House chairmen release the 253-page transcript of Nvidia CEO Jensen Huang’s sworn testimony as lawmakers push export-control legislation over AI chips.",
+        "link": "https://www.foxbusiness.com/politics/house-panels-release-jensen-huang-transcript-committees-cite-138-do-not-recall-remarks"
+       }
+      ]
+     },
+     {
+      "id": 24,
       "headline": "Bitcoin plunges 22pc in 12 hours as encryption fears sweep market",
       "summary": "Bitcoin fell below $US42,000 as part of an AI-inspired selloff that has seen the value of the cryptocurrency fall by almost half in a month.",
       "ts": 1796434644000,
@@ -761,27 +774,6 @@
         "title": "Bitcoin plunges 22pc in 12 hours as encryption fears sweep market",
         "desc": "Bitcoin fell below $US42,000 as part of an AI-inspired selloff that has seen the value of the cryptocurrency fall by almost half in a month.",
         "link": "https://www.afr.com/markets/currencies/bitcoin-plunges-20pc-in-10-hours-as-encryption-fears-sweep-market-20261205-p61k1l?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 24,
-      "headline": "Nvidia delays quarterly report, says PwC audit no longer reliable",
-      "summary": "The chipmaker has warned that an earlier auditors report from PwC should no longer be relied upon in the wake of a scandal involving CEO Jensen Huang.",
-      "ts": 1796433982000,
-      "img": "https://static.ffx.io/images/$zoom_0.2235%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_309%2C$y_0/t_crop_custom/q_86%2Cf_auto/830fc5857a6adc5222ef693e66d71a8cd7585c1d",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Nvidia delays quarterly report, says PwC audit no longer reliable",
-        "desc": "The chipmaker has warned that an earlier auditors report from PwC should no longer be relied upon in the wake of a scandal involving CEO Jensen Huang.",
-        "link": "https://www.afr.com/world/north-america/nvidia-delays-quarterly-report-says-pwc-audit-no-longer-reliable-20261205-p61k21?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      }
@@ -974,10 +966,10 @@
     "stories": [
      {
       "id": 31,
-      "headline": "6 Fantasy Shows With The Best Lore & Magic Systems",
-      "summary": "Not all magic systems are created equal, and the lore that supports them isn't always so solid. These fantasy TV shows, however, held nothing back.",
-      "ts": 1796434218000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/shadow-and-bone_rpz1ol-1.jpg",
+      "headline": "3 Best New Netflix Series To Binge-Watch This Weekend (December 4–6, 2026)",
+      "summary": "Looking for what to watch on Netflix this weekend, December 4–6, 2026? Pride and Prejudice, The Hunting Wives, and Trinity are the best new shows.",
+      "ts": 1796436918000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tv-binge-guide-2.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -987,9 +979,9 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "6 Fantasy Shows With The Best Lore & Magic Systems",
-        "desc": "Not all magic systems are created equal, and the lore that supports them isn't always so solid. These fantasy TV shows, however, held nothing back.",
-        "link": "https://screenrant.com/fantasy-shows-with-the-best-lore-magic-system/"
+        "title": "3 Best New Netflix Series To Binge-Watch This Weekend (December 4–6, 2026)",
+        "desc": "Looking for what to watch on Netflix this weekend, December 4–6, 2026? Pride and Prejudice, The Hunting Wives, and Trinity are the best new shows.",
+        "link": "https://screenrant.com/best-new-netflix-shows-to-binge-weekend-december-4-2026/"
        },
        {
         "outlet": "Variety",
@@ -1058,6 +1050,48 @@
      },
      {
       "id": 34,
+      "headline": "Wilson Cruz Questions If He’s On “Forced Retirement” After “Five Years Without Substantial Work,” AI “Nipping At Those Heels”",
+      "summary": "More than 30 years after his trailblazing debut on My So-Called Life, Wilson Cruz is opening up about the struggles of a modern working actor. The Star Trek: Discovery alum recently questioned on social media if he’s been placed on “forced retirement” by Hollywood after going five years without any “substantial work” on screen. “Maybe […]",
+      "ts": 1796438186000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/P1013O9C-e1796436935916.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "Wilson Cruz Questions If He’s On “Forced Retirement” After “Five Years Without Substantial Work,” AI “Nipping At Those Heels”",
+        "desc": "More than 30 years after his trailblazing debut on My So-Called Life, Wilson Cruz is opening up about the struggles of a modern working actor. The Star Trek: Discovery alum recently questioned on social media if he’s been placed on “forced retirement” by Hollywood after going five years without any “substantial work” on screen. “Maybe […]",
+        "link": "https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/"
+       }
+      ]
+     },
+     {
+      "id": 35,
+      "headline": "The Witcher Successfully Recast Geralt Twice Before The Final Season",
+      "summary": "Recasting a major role can easily kill a franchise, but The Witcher has officially gotten away with it twice ahead of its ending on Netflix.",
+      "ts": 1796437818000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/henry-cavill-as-geralt-of-rivia-in-a-cave-in-the-witcher-season-3.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "The Witcher Successfully Recast Geralt Twice Before The Final Season",
+        "desc": "Recasting a major role can easily kill a franchise, but The Witcher has officially gotten away with it twice ahead of its ending on Netflix.",
+        "link": "https://screenrant.com/the-witcher-geralt-recast-successful/"
+       }
+      ]
+     },
+     {
+      "id": 36,
       "headline": "10-Part Ambitious Sci-Fi Series On HBO Max Only Takes A Weekend To Binge",
       "summary": "HBO Max's dystopian sci-fi series might be tough to watch at times, but with ten episodes and perfect worldbuilding, it is a perfect weekend binge",
       "ts": 1796436018000,
@@ -1076,83 +1110,41 @@
         "link": "https://screenrant.com/station-eleven-short-watch-hbo-max-sci-fi-series/"
        }
       ]
-     },
-     {
-      "id": 35,
-      "headline": "GTA 6: How To Open The Portal To 2002 Vice City",
-      "summary": "There's a secret portal to the retro version of 2002 Vice City hidden in GTA 6, but unlocking it is anything but straightforward.",
-      "ts": 1796436018000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/grand-theft-auto-vi_20261204101350_.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "GTA 6: How To Open The Portal To 2002 Vice City",
-        "desc": "There's a secret portal to the retro version of 2002 Vice City hidden in GTA 6, but unlocking it is anything but straightforward.",
-        "link": "https://screenrant.com/gta-6-portal-to-2002-vice-city-guide/"
-       }
-      ]
-     },
-     {
-      "id": 36,
-      "headline": "Elijah Wood Teases Lord Of The Rings: The Hunt For Gollum Plot Details",
-      "summary": "Elijah Wood dropped a few details about the highly anticipated film, Lord of the RIngs: The Hunt for Gollum after reprising his role as Frodo.",
-      "ts": 1796435791000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/gollum-in-the-hobbit.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "Elijah Wood Teases Lord Of The Rings: The Hunt For Gollum Plot Details",
-        "desc": "Elijah Wood dropped a few details about the highly anticipated film, Lord of the RIngs: The Hunt for Gollum after reprising his role as Frodo.",
-        "link": "https://screenrant.com/elijah-wood-lord-of-the-rings-the-hunt-for-gollum-plot/"
-       }
-      ]
      }
     ]
    }
   ],
   "sourcesOk": [
-   "ABC News",
    "Crikey",
    "The Age",
-   "7News",
-   "BBC World",
+   "ABC News",
    "Fox News",
-   "The Age Federal Politics",
+   "BBC World",
+   "7News",
    "Fox News Politics",
-   "The Conversation",
    "Ars Technica",
-   "BBC Tech",
    "The Age Business",
-   "AFR",
+   "The Conversation",
+   "The Age Federal Politics",
    "The Verge",
+   "BBC Tech",
+   "AFR",
    "ABC Sport",
    "Fox Business",
    "Deadline",
-   "Variety",
    "BBC Sport",
-   "SBS News",
    "ABC Business",
-   "Screen Rant",
-   "Daily Mail Australia",
+   "Variety",
    "Anime News Network",
+   "Screen Rant",
+   "SBS News",
+   "Daily Mail Australia",
    "7News Sport"
   ],
   "sourcesFailed": [
    "Guardian Australia",
-   "Guardian Tech",
    "Guardian AU Politics",
+   "Guardian Tech",
    "Guardian AU Business",
    "Guardian AU Sport",
    "Guardian Film"
@@ -1346,7 +1338,7 @@
   {
    "title": "eGift Cards: 10% off Uber, 15% off The Gift of Fun, $10 Promo Credit on $100 Apple eGift Card Spend in 1 Transaction @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/987441",
-   "votes": 143,
+   "votes": 152,
    "neg": 0,
    "category": "Other",
    "ts": 1796389884000
@@ -1354,7 +1346,7 @@
   {
    "title": "[NSW, ACT, VIC] RIBBENÅS 516L French Door Fridge $749 + Delivery ($5 C&C, $0 C&C for Members / In-Store) @ IKEA",
    "link": "https://www.ozbargain.com.au/node/987432",
-   "votes": 94,
+   "votes": 95,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1796383865000
@@ -1384,6 +1376,14 @@
    "ts": 1796375783000
   },
   {
+   "title": "Free - 4 Jak and Daxter 25th Anniversary Avatars @ PlayStation",
+   "link": "https://www.ozbargain.com.au/node/987452",
+   "votes": 60,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796409863000
+  },
+  {
    "title": "Anker EverFrost Powered Cooler 40 (Battery Included) $499 (RRP $1,699) Delivered @ Anker Solix AU",
    "link": "https://www.ozbargain.com.au/node/987412",
    "votes": 59,
@@ -1392,17 +1392,9 @@
    "ts": 1796370687000
   },
   {
-   "title": "Free - 4 Jak and Daxter 25th Anniversary Avatars @ PlayStation",
-   "link": "https://www.ozbargain.com.au/node/987452",
-   "votes": 58,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796409863000
-  },
-  {
    "title": "[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam",
    "link": "https://www.ozbargain.com.au/node/987405",
-   "votes": 55,
+   "votes": 56,
    "neg": 0,
    "category": "Gaming",
    "ts": 1796366454000
@@ -1410,7 +1402,7 @@
   {
    "title": "[eBook] Hyperion (Book 1) by Dan Simmons $4.99 @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/987415",
-   "votes": 52,
+   "votes": 54,
    "neg": 0,
    "category": "Books & Magazines",
    "ts": 1796371580000
@@ -1418,7 +1410,7 @@
   {
    "title": "BWS: 20% Cashback (Uncapped, Exclusions Apply) @ TopCashback AU",
    "link": "https://www.ozbargain.com.au/node/987440",
-   "votes": 49,
+   "votes": 51,
    "neg": 0,
    "category": "Alcohol",
    "ts": 1796389353000
@@ -1448,20 +1440,20 @@
    "ts": 1796373073000
   },
   {
+   "title": "Free 2 Years DoorDash Dash Pass for New and Returning Amazon Prime Members",
+   "link": "https://www.ozbargain.com.au/node/987505",
+   "votes": 33,
+   "neg": 0,
+   "category": "Dining & Takeaway",
+   "ts": 1796434360000
+  },
+  {
    "title": "Free OzBargain Orange Case with Each YubiKey: Security Key C NFC $48, YubiKey 5C NFC $96.50 + $9.95 Delivery @ IronSights",
    "link": "https://www.ozbargain.com.au/node/987496",
-   "votes": 25,
+   "votes": 29,
    "neg": 0,
    "category": "Computing",
    "ts": 1796427340000
-  },
-  {
-   "title": "dreame R10 Pure Cordless Vacuum Cleaner $119.99 (Was $159) Delivered @ Dreame Official AU via Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/987420",
-   "votes": 23,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1796373912000
   }
  ],
  "carried": {}
