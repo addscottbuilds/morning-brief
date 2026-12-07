@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:31:35.141Z",
+ "generatedAt": "2026-12-07T02:01:42.631Z",
  "markets": {
   "items": [
    {
@@ -7,60 +7,60 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 9160.2,
-    "chgPct": -0.018559365988514927,
+    "price": 9155.7,
+    "chgPct": -0.0676758135391199,
     "high52": 9296.7,
-    "off52": -1.4682629320081317
+    "off52": -1.5166672044919163
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 87.37,
-    "chgPct": -0.35355874098631507,
+    "price": 87.56,
+    "chgPct": -0.13686166144857476,
     "high52": 88.31,
-    "off52": -1.0644321141433561
+    "off52": -0.8492809421356584
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 153.46,
-    "chgPct": -0.032567590792079174,
+    "price": 153.32,
+    "chgPct": -0.12376686446137791,
     "high52": 155.03,
-    "off52": -1.01270721795781
+    "off52": -1.1030123201960962
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 58.96,
-    "chgPct": -1.0572246198601998,
+    "price": 59.34,
+    "chgPct": -0.4195337337602442,
     "high52": 65.18,
-    "off52": -9.542804541270336
+    "off52": -8.959803620742564
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 29.91,
-    "chgPct": -3.8263677391424173,
+    "price": 30.3,
+    "chgPct": -2.572348461919599,
     "high52": 47.78,
-    "off52": -37.40058601925492
+    "off52": -36.584344914190034
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6578,
-    "chgPct": -0.6404260737147927,
+    "price": 0.6579,
+    "chgPct": -0.6253212433824312,
     "high52": 0.7277,
-    "off52": -9.605606706060184
+    "off52": -9.591864779442073
    }
   ],
   "failed": [],
@@ -107,12 +107,12 @@
     "chgPct": -3.011038501259149
    },
    {
-    "sym": "CSL.AX",
-    "name": "CSL",
+    "sym": "WES.AX",
+    "name": "Wesfarmers",
     "market": "ASX",
-    "price": 201.365,
+    "price": 77.24,
     "currency": "AUD",
-    "chgPct": 2.7372448979591884
+    "chgPct": -2.511679001158908
    }
   ]
  },
@@ -125,10 +125,45 @@
     "stories": [
      {
       "id": 0,
-      "headline": "Senator Jacinta Nampijinpa Price found to have defamed land council boss",
-      "summary": "The Federal Court finds senator Jacinta Nampijinpa Price defamed Central Land Council boss Lesley Turner, and awards him $167,000 in damages.",
-      "ts": 1796606387000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/54c7e7ba85ea9617fab815cd1e74fce2?impolicy=wcms_crop_resize&cropH=2592&cropW=4608&xPos=0&yPos=145&width=862&height=485",
+      "headline": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "ts": 1796608676000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": true,
+      "sources": [
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "NSW man to be quarantined after possibly contracting Ebola while working in Congo",
+        "desc": "If diagnosed, it would mark the first confirmed case of Ebola in Australia.",
+        "link": "https://www.theage.com.au/national/nsw/nsw-resident-to-be-quarantined-after-possibly-contracting-ebola-while-in-congo-20261207-p61k9o.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Deadly Ebola alert hits Australia as traveller with mystery symptoms is tested for the virus after returning from outbreak-hit African nation",
+        "desc": "A traveller is being quarantined in NSW and tested for Ebola after potentially contracting while in the Congo.",
+        "link": "https://www.dailymail.com/news/article-16349525/Ebola-scare-Australia-returned-traveller-rushed-isolation-arriving-outbreak-hit-African-nation.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+        "desc": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+        "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "headline": "A year on from the Bondi massacre, Jewish community gathers to answer terror with light",
+      "summary": "Thousands have gathered at Bondi Beach to honour last year's terror attack victims. Follow our rolling coverage.",
+      "ts": 1796608333000,
+      "img": "https://assets.sbs.com.au/dims4/default/775a9fe/2147483647/strip/false/crop/3000x1378+0+273/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb1%2F43%2Fa8b7d0b54f3cba2ba9ee3183f7ad%2F20261206151419264097-original.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -138,28 +173,28 @@
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Jacinta Nampijinpa Price ordered to pay $150,000 after losing bitter defamation battle with Indigenous leader",
-        "desc": "Central Land Council chief executive Lesley Turner sued Liberal senator Nampijinpa Price over a July 2024 media release that claimed there was a no-confidence motion against him.",
-        "link": "https://www.dailymail.com/news/article-16350005/jacinta-nampijinpa-price-lesley-turner-defamation-damages.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Can you really blame Bondi's Jewish community for booing the PM? Consider how Albo responded to their plea during their most desperate hour: PETER VAN ONSELEN",
+        "desc": "They booed Anthony Albanese on his way in, they booed him on his way out.",
+        "link": "https://www.dailymail.com/news/article-16349741/PVO-Bondi-booing.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
-        "outlet": "The Age",
+        "outlet": "Crikey",
         "lean": "left",
-        "title": "Jacinta Price ordered to pay $150,000 for defaming Indigenous leader",
-        "desc": "The Liberal senator was sued by a prominent Indigenous leader over a press release. She said the lawsuit threatened to “cost me my seat in parliament”.",
-        "link": "https://www.theage.com.au/national/jacinta-price-ordered-to-pay-150-000-for-defaming-indigenous-leader-20261207-p61kb9.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Thousands gather to remember victims of Bondi terror attack",
+        "desc": "Thousands of people have gathered at Bondi to remember those killed and injured in the country’s worst terrorist attack. Meanwhile, Prime Minister Anthony Albanese has said he will contest the 2028 election and Treasurer Jim Chalmers has found more than 100 savings. The post Thousands gather to remember victims of Bondi terror attack appeared first on Crikey.",
+        "link": "https://www.crikey.com.au/2026/12/07/bondi-terror-attack-memorial-concert-anthony-albanese-2028-election/"
        },
        {
-        "outlet": "ABC News",
+        "outlet": "SBS News",
         "lean": "centre",
-        "title": "Senator Jacinta Nampijinpa Price found to have defamed land council boss",
-        "desc": "The Federal Court finds senator Jacinta Nampijinpa Price defamed Central Land Council boss Lesley Turner, and awards him $167,000 in damages.",
-        "link": "https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626"
+        "title": "A year on from the Bondi massacre, Jewish community gathers to answer terror with light",
+        "desc": "Thousands have gathered at Bondi Beach to honour last year's terror attack victims. Follow our rolling coverage.",
+        "link": "https://www.sbs.com.au/news/article/bondi-beach-hanukkah-concert-we-are-one-anniversary-terror-attack/n52ehwl7l"
        }
       ]
      },
      {
-      "id": 1,
+      "id": 2,
       "headline": "Gadi Eisenkot is set to oust Benjamin Netanyahu. Here's what his coalition could change",
       "summary": "The former army chief has toppled Netanyahu. His coalition now faces a difficult balancing act.",
       "ts": 1796605659000,
@@ -194,7 +229,7 @@
       ]
      },
      {
-      "id": 2,
+      "id": 3,
       "headline": "Volunteer dies in northern NSW fire truck crash",
       "summary": "A volunteer firefighter has died in a Rural Fire Service truck crash in far north New South Wales.",
       "ts": 1796605579000,
@@ -229,77 +264,7 @@
       ]
      },
      {
-      "id": 3,
-      "headline": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "ts": 1796605242000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "NSW resident tested for Ebola",
-        "desc": "A NSW resident is being tested for Ebola after presenting with symptoms of the deadly disease when returning from the Democratic Republic of Congo.",
-        "link": "https://www.theage.com.au/national/nsw-resident-tested-for-ebola-20261207-p61kau.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Deadly Ebola alert hits Australia as traveller with mystery symptoms is tested for the virus after returning from outbreak-hit African nation",
-        "desc": "A traveller is being quarantined in NSW and tested for Ebola after potentially contracting while in the Congo.",
-        "link": "https://www.dailymail.com/news/article-16349525/Ebola-scare-Australia-returned-traveller-rushed-isolation-arriving-outbreak-hit-African-nation.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-        "desc": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-        "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
       "id": 4,
-      "headline": "School bus driver killed in Donnybrook identified as Victoria Police investigators find truck involved",
-      "summary": "Terry Stewart was driving a bus filled with 46 students and two staff members when a rock smashed through the windscreen.",
-      "ts": 1796603378000,
-      "img": "https://images.7news.com.au/publication/C-23261553/6192a23f6aca94980f292237422cd3863172030d-16x9-x0y0w1280h720.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "School bus driver killed in Donnybrook identified as Victoria Police investigators find truck involved",
-        "desc": "Terry Stewart was driving a bus filled with 46 students and two staff members when a rock smashed through the windscreen.",
-        "link": "https://7news.com.au/news/vic/school-bus-driver-killed-by-rock-in-donnybrook-identified-as-investigators-identify-truck-involved-c-23261553"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Surfer killed in suspected great white shark attack at Narooma is identified",
-        "desc": "Emergency services were first called to Handkerchief Beach on Sunday morning following reports of a surfer being attacked by a shark.",
-        "link": "https://www.dailymail.com/news/article-16348869/surfer-shark-attack-Narooma-Handkerchief-Beach.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "Human remains found following suspected shark attack on NSW south coast",
-        "desc": "A surfer in his 20s who has not been identified is suspected to have been killed by a shark.",
-        "link": "https://www.sbs.com.au/news/article/nsw-south-coast-narooma-handkerchief-beach-suspected-shark-attack-search/vo860vktm"
-       }
-      ]
-     },
-     {
-      "id": 5,
       "headline": "Barnaby Joyce labels Albanese government a ‘pack of liars’ as Labor falls to third in latest poll",
       "summary": "The One Nation MP acknowledged the government had invested in health services but argued Labor was failing to explain how it would fund its spending commitments.",
       "ts": 1796602282000,
@@ -334,11 +299,11 @@
       ]
      },
      {
-      "id": 6,
-      "headline": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "ts": 1796606786000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61a8/live/8919c840-f197-11f1-b689-afaf8beccd4b.jpg",
+      "id": 5,
+      "headline": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
+      "summary": "The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.",
+      "ts": 1796608589000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/45e68dc715cea7367892885b0cf81c2c?impolicy=wcms_crop_resize&cropH=1971&cropW=3504&xPos=0&yPos=183&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -346,18 +311,46 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Major breakthrough in case of Melbourne bus driver killed in front of dozens of schoolchildren when rock smashed through his windscreen as truck owner comes forward",
-        "desc": "Bus driver Terry Stewart, 63, was struck when a rock fell from another vehicle and smashed through his windscreen on Donnybrook Road at Donnybrook in Melbourne's north",
-        "link": "https://www.dailymail.com/news/article-16349863/donnybrook-bus-crash-truck-update.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Woolworths customer data allegedly published in dark web ad after hack",
+        "desc": "The supermarket giant’s loyalty portal remains disabled after cyber criminals accessed 14 million customers’ data last week.",
+        "link": "https://www.theage.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
-        "outlet": "BBC World",
+        "outlet": "ABC News",
         "lean": "centre",
-        "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-        "desc": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-        "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+        "title": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
+        "desc": "The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.",
+        "link": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
+       }
+      ]
+     },
+     {
+      "id": 6,
+      "headline": "Australian football official Simon Pearce named as ‘principal guiding hand’ in Manchester City’s alleged $1.8b scheme",
+      "summary": "The A-League board member has been branded a ‘wholly unreliable witness’ after being found to have ‘lied repeatedly’.",
+      "ts": 1796608133000,
+      "img": "https://images.7news.com.au/publication/C-23261064/2bcba523c085a37870be300cd8a4dca4d4751e08-16x9-x0y0w1280h720.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "California city manager on paid leave after charges tie sprawling $9M scheme to cannabis shop",
+        "desc": "Huntington Park, California, City Manager Ricardo Reyes is on paid leave after being charged in an alleged scheme diverting $9 million in public funds.",
+        "link": "https://www.foxnews.com/us/california-city-manager-paid-leave-charges-tie-sprawling-9m-scheme-cannabis-shop"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Australian football official Simon Pearce named as ‘principal guiding hand’ in Manchester City’s alleged $1.8b scheme",
+        "desc": "The A-League board member has been branded a ‘wholly unreliable witness’ after being found to have ‘lied repeatedly’.",
+        "link": "https://7news.com.au/sport/soccer/australian-football-official-simon-pearce-named-as-principal-guiding-hand-in-manchester-citys-alleged-18b-scheme-c-23261064"
        }
       ]
      }
@@ -647,10 +640,38 @@
     "stories": [
      {
       "id": 19,
-      "headline": "ASX rises; Woolworths data up for sale; Nasdaq launches 23-hour trading",
-      "summary": "Shares jump at the open; Nasdaq to begin 23-hour trading at 1pm; Metcash tumbles after profit slumps 25pc; Ingenia dives as Warburg quits bidding war. Follow live updates.",
-      "ts": 1796606268000,
+      "headline": "ASX dips; Woolworths data up for sale; Nasdaq starts 23-hour trading",
+      "summary": "Shares inch closer to record; Nasdaq round the clock trading; Metcash tumbles on profit slump; Ingenia dives as Warburg quits bidding war. Follow live updates.",
+      "ts": 1796608620000,
       "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5c79b9132269374b0341740df62b5c023b64edef69398c1d8980244a04850808",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "ASX dips; Woolworths data up for sale; Nasdaq starts 23-hour trading",
+        "desc": "Shares inch closer to record; Nasdaq round the clock trading; Metcash tumbles on profit slump; Ingenia dives as Warburg quits bidding war. Follow live updates.",
+        "link": "https://www.afr.com/markets/equity-markets/asx-eyes-record-ahead-of-rba-wall-st-braces-for-fed-rate-rise-20261207-p61k5t?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Wall Street is moving to 23-hour trading. Here’s how it affects Australians",
+        "desc": "Australians will, from Monday, be able to trade US shares effectively around the clock. Here’s what it could mean for markets, volatility and sleep schedules.",
+        "link": "https://www.theage.com.au/business/markets/wall-street-is-moving-to-23-hour-trading-here-s-how-it-affects-australians-20261207-p61kbq.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+       }
+      ]
+     },
+     {
+      "id": 20,
+      "headline": "Woolworths’ customer data for sale on hacking forum; Warburg quits $3b race for Ingenia; Goldman’s 13 Buffett-like ASX picks",
+      "summary": "Read everything that’s happened in the news so far today.",
+      "ts": 1796608589000,
+      "img": "https://static.ffx.io/images/$zoom_0.6623%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/76090a246e2ff263ffaedcf5fec97f4631c3c53b",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -660,28 +681,84 @@
        {
         "outlet": "The Age Business",
         "lean": "left",
-        "title": "Wall Street is moving to 23-hour trading. Here’s how it affects Australians",
-        "desc": "Australians will, from Monday, be able to trade US shares effectively around the clock. Here’s what it could mean for markets, volatility and sleep schedules.",
-        "link": "https://www.theage.com.au/business/markets/wall-street-is-moving-to-23-hour-trading-here-s-how-it-affects-australians-20261207-p61kbq.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+        "title": "Woolworths customer data allegedly published in dark web ad after hack",
+        "desc": "The supermarket giant’s loyalty portal remains disabled after cyber criminals accessed 14 million customers’ data last week.",
+        "link": "https://www.theage.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        },
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "ASX rises; Woolworths data up for sale; Nasdaq launches 23-hour trading",
-        "desc": "Shares jump at the open; Nasdaq to begin 23-hour trading at 1pm; Metcash tumbles after profit slumps 25pc; Ingenia dives as Warburg quits bidding war. Follow live updates.",
-        "link": "https://www.afr.com/markets/equity-markets/asx-eyes-record-ahead-of-rba-wall-st-braces-for-fed-rate-rise-20261207-p61k5t?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
-        "desc": "The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.",
-        "link": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
+        "title": "Woolworths’ customer data for sale on hacking forum; Warburg quits $3b race for Ingenia; Goldman’s 13 Buffett-like ASX picks",
+        "desc": "Read everything that’s happened in the news so far today.",
+        "link": "https://www.afr.com/markets/equity-markets/woolworths-customer-data-for-sale-on-hacking-forum-warburg-quits-3b-race-for-ingenia-goldman-s-13-buffett-like-asx-picks-20261207-p61ke4?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
-      "id": 20,
+      "id": 21,
+      "headline": "Russian hacking ring claims responsibility for Woolworths data breach",
+      "summary": "Email addresses and phone numbers of Woolworths customers are for sale on the dark web, says cyber criminal.",
+      "ts": 1796608615000,
+      "img": "https://static.ffx.io/images/$zoom_0.2845%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_93%2C$y_0/t_crop_custom/q_86%2Cf_auto/7cc4e4cf9f69095ee3ec18815908a6e3221ac0a9",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Russian hacking ring claims responsibility for Woolworths data breach",
+        "desc": "Email addresses and phone numbers of Woolworths customers are for sale on the dark web, says cyber criminal.",
+        "link": "https://www.afr.com/companies/retail/russian-hacking-ring-claims-responsibility-for-woolworths-data-breach-20261207-p61kdm?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 22,
+      "headline": "Beyond copilots lies AI’s biggest business test",
+      "summary": "Turning AI into a substantial business return requires more than “a useful science experiment”.",
+      "ts": 1796608178000,
+      "img": "https://static.ffx.io/images/$zoom_0.776%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/f4daa35dc8229738eabcac42efa23a90c89ff6c5263cabb08682b0978c9fb302",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Beyond copilots lies AI’s biggest business test",
+        "desc": "Turning AI into a substantial business return requires more than “a useful science experiment”.",
+        "link": "https://www.afr.com/technology/beyond-copilots-lies-ai-s-biggest-business-test-20261207-p61j2p?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 23,
+      "headline": "How quickly the Financial Review forgets",
+      "summary": "Readers’ letters on corporate amnesia and the federal Labor government’s complacency.",
+      "ts": 1796607201000,
+      "img": "https://static.ffx.io/images/$zoom_0.7932584269662921%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_31/t_crop_custom/q_86%2Cf_auto/5b996dade1b237d5b81a77bcd355c0ff911671fa",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "How quickly the Financial Review forgets",
+        "desc": "Readers’ letters on corporate amnesia and the federal Labor government’s complacency.",
+        "link": "https://www.afr.com/politics/albanese-is-following-the-andrews-playbook-20261201-p61iqa?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 24,
       "headline": "Private equity raids fracture the Top 100 accounting ranks",
       "summary": "Buyout funds are snapping up local practices to build scale, forcing traditional firms to choose between autonomy and outside capital.",
       "ts": 1796606134000,
@@ -698,90 +775,6 @@
         "title": "Private equity raids fracture the Top 100 accounting ranks",
         "desc": "Buyout funds are snapping up local practices to build scale, forcing traditional firms to choose between autonomy and outside capital.",
         "link": "https://www.afr.com/companies/professional-services/private-equity-raids-fracture-the-top-100-accounting-ranks-20261207-p61i49?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 21,
-      "headline": "David Rowe cartoons for December 2026",
-      "summary": "David Rowe is a multiple Walkley award-winning cartoonist. He draws a daily political cartoon and one for the Chanticleer column.",
-      "ts": 1796605483000,
-      "img": "https://static.ffx.io/images/$zoom_0.28552170396333243%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/1c893ffbd24add77da33d05ed8558fb29a1dc6ae",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "David Rowe cartoons for December 2026",
-        "desc": "David Rowe is a multiple Walkley award-winning cartoonist. He draws a daily political cartoon and one for the Chanticleer column.",
-        "link": "https://www.afr.com/politics/federal/david-rowe-cartoons-for-december-2026-20261130-p61ikd?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 22,
-      "headline": "Woolworths’ customer data for sale on hacking forum; Warburg quits $3b race for Ingenia; Goldman’s 13 Buffett-like ASX picks",
-      "summary": "Read everything that’s happened in the news so far today.",
-      "ts": 1796605303000,
-      "img": "https://static.ffx.io/images/$zoom_0.6623%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/76090a246e2ff263ffaedcf5fec97f4631c3c53b",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Woolworths’ customer data for sale on hacking forum; Warburg quits $3b race for Ingenia; Goldman’s 13 Buffett-like ASX picks",
-        "desc": "Read everything that’s happened in the news so far today.",
-        "link": "https://www.afr.com/markets/equity-markets/woolworths-customer-data-for-sale-on-hacking-forum-warburg-quits-3b-race-for-ingenia-goldman-s-13-buffett-like-asx-picks-20261207-p61ke4?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 23,
-      "headline": "The take-down of Christian Porter is everything feminists decry",
-      "summary": "Merit overlooked, the presumption of innocence overturned, assertion preferred. All in all, a perfect adaptation of the patriarchy playbook.",
-      "ts": 1796605200000,
-      "img": "https://static.ffx.io/images/$zoom_0.4827%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_331/t_crop_custom/q_86%2Cf_auto/fbf30273af9a324982a5046474951f2f68c5f44c",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "The take-down of Christian Porter is everything feminists decry",
-        "desc": "Merit overlooked, the presumption of innocence overturned, assertion preferred. All in all, a perfect adaptation of the patriarchy playbook.",
-        "link": "https://www.afr.com/companies/professional-services/the-take-down-of-christian-porter-is-everything-feminists-decry-20261207-p61k3u?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 24,
-      "headline": "Lendlease bonds slump hard as debts drag down development giant",
-      "summary": "The storied real estate manager’s debt is trading at below par amid growing investor uncertainty about its ability to executive a wide-reaching turnaround.",
-      "ts": 1796605200000,
-      "img": "https://static.ffx.io/images/$zoom_0.5529%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/b3a01ff92950363a474225fc0c1b5623f62b2f58949539bd98f25141fe335038",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Lendlease bonds slump hard as debts drag down development giant",
-        "desc": "The storied real estate manager’s debt is trading at below par amid growing investor uncertainty about its ability to executive a wide-reaching turnaround.",
-        "link": "https://www.afr.com/property/commercial/lendlease-bonds-slump-hard-as-debts-drag-down-development-giant-20261207-p61kc4?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      }
@@ -967,6 +960,34 @@
     "stories": [
      {
       "id": 31,
+      "headline": "Denis Villeneuve Responds To Florence Pugh’s Pitch To Play A Bond Villain",
+      "summary": "While there have been many femmes fatale in the James Bond films over the years, there has never been a solo lead female villain. Florence Pugh has been campaigning to be the first. At an Elle magazine event shortly after Robert Pattinson was named the new 007, she said from the stage, “I sent Denis […]",
+      "ts": 1796607309000,
+      "img": "https://deadline.com/wp-content/uploads/2026/05/GettyImages-2212198211.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "Denis Villeneuve Responds To Florence Pugh’s Pitch To Play A Bond Villain",
+        "desc": "While there have been many femmes fatale in the James Bond films over the years, there has never been a solo lead female villain. Florence Pugh has been campaigning to be the first. At an Elle magazine event shortly after Robert Pattinson was named the new 007, she said from the stage, “I sent Denis […]",
+        "link": "https://deadline.com/2026/12/denis-villeneuve-florence-pugh-bond-villain-1237242153/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’",
+        "desc": "Florence Pugh has made her desire to play a villain in Denis Villeneuve’s forthcoming James Bond film abundantly clear, and now the director is weighing in on the chances of seeing the “Dune: Part Three” star pop up in the world of 007. In a newly shared video clip from Time magazine, a pre-recorded Pugh […]",
+        "link": "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/"
+       }
+      ]
+     },
+     {
+      "id": 32,
       "headline": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
       "summary": "Taylor Swift was one of seven panelists at a “Toy Story 5” event Sunday morning at the Directors Guild, but more eyes were upon the pop superstar than any of the other participants there to represent the film for FYC purposes. When the discussion’s host (and fellow animation voice talent), Conan O’Brien, finally got down […]",
       "ts": 1796605377000,
@@ -994,7 +1015,7 @@
       ]
      },
      {
-      "id": 32,
+      "id": 33,
       "headline": "‘Possible Love’ Wins Best Picture At Los Angeles Film Critics Association 2026 Awards — Full Winners List",
       "summary": "The Los Angeles Film Critics Association (LAFCA) has concluded voting for the winners of its 51st awards ceremony. An often trusty indicator of the Oscars’ choice for the category in March, Korean writer/director Lee Chang-dong’s Possible Love has been voted Best Picture, which LAFCA will award during its Jan. 9, 2027 ceremony at the Biltmore […]",
       "ts": 1796601300000,
@@ -1018,34 +1039,6 @@
         "title": "British Independent Film Awards: ‘I See Buildings Fall Like Lightning’ Claims Top Honor as Newcomer Jonathan Jules Wins Best Lead Performance",
         "desc": "“I See Buildings Fall Like Lightning,” Clio Barnard’s drama about a group of disillusioned working-class friends navigating adulthood and inequality, has claimed the top honor at the British Independent Film Awards. The film — which first bowed to acclaim in Cannes and stars Anthony Boyle, Joe Cole, Lola Petticrew, Jay Lycurgo and Daryl McCormack — won best […]",
         "link": "https://variety.com/2026/film/global/bifa-winners-announced-i-see-buildings-top-award-1236967048/"
-       }
-      ]
-     },
-     {
-      "id": 33,
-      "headline": "Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Thought It Handled Monica’s Death In “Really Beautiful Way”",
-      "summary": "Although Luke Grimes delivers the second season of his Yellowstone spin-off, one familiar face is missed on set. The Marshals star recently opened up about reprising his role as Kayce Dutton the CBS show without his “great friend” Kelsey Asbille returning as wife Monica, who was revealed in the debut episode to have died of […]",
-      "ts": 1796593368000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/TCDYELL_D9057.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Thought It Handled Monica’s Death In “Really Beautiful Way”",
-        "desc": "Although Luke Grimes delivers the second season of his Yellowstone spin-off, one familiar face is missed on set. The Marshals star recently opened up about reprising his role as Kayce Dutton the CBS show without his “great friend” Kelsey Asbille returning as wife Monica, who was revealed in the debut episode to have died of […]",
-        "link": "https://deadline.com/2026/12/luke-grimes-marshals-very-daunting-without-kelsey-asbille-1237242105/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "‘90210’ Star Jennie Garth Says She Still Has a ‘Very Hard Time Accepting’ Luke Perry’s Death",
-        "desc": "Jennie Garth, who rose to fame while playing Kelly Taylor on “Beverly Hills, 90210,” recently admitted that she still has a “very hard time accepting” the death of her co-star, Luke Perry, on an episode of her “9021OMG” rewatch podcast. During a recent episode, the actress was joined by guest Randy James, her manager, and […]",
-        "link": "https://variety.com/2026/tv/news/90210-jennie-garth-luke-perry-death-1236967109/"
        }
       ]
      },
@@ -1079,10 +1072,10 @@
      },
      {
       "id": 35,
-      "headline": "Star Wars’ New Kylo Ren Series Officially Resurrects A Forgotten Piece Of Legends Sith Lore",
-      "summary": "Kylo Ren's new series revives a very exciting piece of Legends Sith lore, with fascinating implications for the future of the Star Wars franchise.",
-      "ts": 1796607018000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/01/kylo-ren-better-lightsaber.jpg",
+      "headline": "Yellowstone Series Confirms Major New Location Change In 2027 Return",
+      "summary": "Exclusive: One of the hit new Yellowstone spinoff series is about to make a major location change when it returns with new episodes in 2027.",
+      "ts": 1796608819000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/logan-marshall-green-s-cal-looking-curiously-in-his-tactical-gear-and-his-arm-resting-on-the-butt-of-his-rifle-in-marshals-season-2.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1092,18 +1085,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Star Wars’ New Kylo Ren Series Officially Resurrects A Forgotten Piece Of Legends Sith Lore",
-        "desc": "Kylo Ren's new series revives a very exciting piece of Legends Sith lore, with fascinating implications for the future of the Star Wars franchise.",
-        "link": "https://screenrant.com/star-wars-new-kylo-ren-series-sith-legends-lore-palpatine/"
+        "title": "Yellowstone Series Confirms Major New Location Change In 2027 Return",
+        "desc": "Exclusive: One of the hit new Yellowstone spinoff series is about to make a major location change when it returns with new episodes in 2027.",
+        "link": "https://screenrant.com/marshals-season-2-yellowstone-location-change-spencer-hudnut/"
        }
       ]
      },
      {
       "id": 36,
-      "headline": "10 Most Divisive TV Series Finales Of All Time",
-      "summary": "TV finales don't always end the way we want them to, but some are far more divisive than others, like these 10 shows that still spark debate today.",
-      "ts": 1796607018000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-design-7.jpg",
+      "headline": "Pokémon Dark Horizon Is Basically Pokémon Colosseum 3",
+      "summary": "Discover Pokémon Dark Horizon, a fan-made sequel to Pokémon Colosseum with exciting features and a rich storyline.",
+      "ts": 1796608819000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-04-at-15-01-54.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1113,9 +1106,9 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "10 Most Divisive TV Series Finales Of All Time",
-        "desc": "TV finales don't always end the way we want them to, but some are far more divisive than others, like these 10 shows that still spark debate today.",
-        "link": "https://screenrant.com/most-divisive-tv-series-finale-all-time/"
+        "title": "Pokémon Dark Horizon Is Basically Pokémon Colosseum 3",
+        "desc": "Discover Pokémon Dark Horizon, a fan-made sequel to Pokémon Colosseum with exciting features and a rich storyline.",
+        "link": "https://screenrant.com/pokemon-dark-horizon-pokemon-colosseum-3/"
        }
       ]
      }
@@ -1125,29 +1118,29 @@
   "sourcesOk": [
    "The Age",
    "Crikey",
+   "ABC News",
    "BBC World",
-   "Fox News",
    "Fox News Politics",
-   "Ars Technica",
+   "Fox News",
    "BBC Tech",
+   "Ars Technica",
    "The Verge",
    "The Conversation",
-   "ABC Business",
    "The Age Federal Politics",
-   "AFR",
    "Fox Business",
-   "Deadline",
-   "Variety",
-   "ABC Sport",
    "The Age Business",
+   "ABC Sport",
+   "Variety",
+   "Deadline",
+   "SBS News",
+   "ABC Business",
+   "AFR",
    "BBC Sport",
-   "ABC News",
    "Anime News Network",
    "Screen Rant",
-   "SBS News",
    "Daily Mail Australia",
-   "7News",
-   "7News Sport"
+   "7News Sport",
+   "7News"
   ],
   "sourcesFailed": [
    "Guardian Australia",
@@ -1346,9 +1339,17 @@
  "commGames": null,
  "deals": [
   {
+   "title": "[iOS] SpeakDo Pro Lifetime Free (Was $39.99) @ App Store",
+   "link": "https://www.ozbargain.com.au/node/987687",
+   "votes": 111,
+   "neg": 0,
+   "category": "Mobile",
+   "ts": 1796559494000
+  },
+  {
    "title": "[PC, Steam] Free - Agent of Strange: Arrival @ Steam",
    "link": "https://www.ozbargain.com.au/node/987694",
-   "votes": 106,
+   "votes": 110,
    "neg": 0,
    "category": "Gaming",
    "ts": 1796566391000
@@ -1370,17 +1371,9 @@
    "ts": 1796542218000
   },
   {
-   "title": "Kogan Mobile 365 Days Prepaid SIM: 400GB Large Plan $159 ($154 with App Code) @ Kogan Mobile",
-   "link": "https://www.ozbargain.com.au/node/987653",
-   "votes": 45,
-   "neg": 0,
-   "category": "Mobile",
-   "ts": 1796539424000
-  },
-  {
    "title": "Click 5000mAh USB-C or Lightning Power Bank $6.98 + Delivery ($0 C&C/ in-Store/ OnePass) @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/987731",
-   "votes": 42,
+   "votes": 48,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1796599303000
@@ -1388,10 +1381,18 @@
   {
    "title": "Make 2 x $50+ Transactions via PayPal & Receive a $20 Reward (50,000 Rewards Available)",
    "link": "https://www.ozbargain.com.au/node/987730",
-   "votes": 42,
+   "votes": 45,
    "neg": 0,
    "category": "Other",
    "ts": 1796599193000
+  },
+  {
+   "title": "Kogan Mobile 365 Days Prepaid SIM: 400GB Large Plan $159 ($154 with App Code) @ Kogan Mobile",
+   "link": "https://www.ozbargain.com.au/node/987653",
+   "votes": 45,
+   "neg": 0,
+   "category": "Mobile",
+   "ts": 1796539424000
   },
   {
    "title": "Singapore Airlines ex Western Sydney (WSI): Thailand $750, Singapore $770, Vietnam $779, Korea $801 & More - Jan-Nov 2027 @ BTF",
@@ -1402,20 +1403,20 @@
    "ts": 1796549614000
   },
   {
+   "title": "Waterdrop X8 Tankless Reverse Osmosis Water Filter System (800GPD, AU Version, New Other) $399.20 Delivered @ Waterdrop eBay AU",
+   "link": "https://www.ozbargain.com.au/node/987695",
+   "votes": 37,
+   "neg": 1,
+   "category": "Home & Garden",
+   "ts": 1796567677000
+  },
+  {
    "title": "Free Apple Stickers with Purchase of Apple Device @ Apple Store",
    "link": "https://www.ozbargain.com.au/node/987680",
    "votes": 35,
    "neg": 0,
    "category": "Computing",
    "ts": 1796554313000
-  },
-  {
-   "title": "Waterdrop X8 Tankless Reverse Osmosis Water Filter System (800GPD, AU Version, New Other) $399.20 Delivered @ Waterdrop eBay AU",
-   "link": "https://www.ozbargain.com.au/node/987695",
-   "votes": 34,
-   "neg": 1,
-   "category": "Home & Garden",
-   "ts": 1796567677000
   },
   {
    "title": "Oral-B iO Advanced Clean Brush Heads 8-Pack $64 ($54 with UBank) Delivered @ Amazon AU",
@@ -1442,28 +1443,20 @@
    "ts": 1796536052000
   },
   {
-   "title": "Free Coles Beechwood Smoked Leg Ham with $175 Minimum Spend (First Online Order) @ Coles Online",
-   "link": "https://www.ozbargain.com.au/node/987693",
-   "votes": 21,
-   "neg": 0,
-   "category": "Groceries",
-   "ts": 1796565448000
-  },
-  {
-   "title": "[Switch] No Gravity Games Switchmas Giveaway 2026 - 11 Free Games @ Nintendo eShop (American Region Account Required)",
-   "link": "https://www.ozbargain.com.au/node/987655",
-   "votes": 19,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796540212000
-  },
-  {
    "title": "Fanxiang 4TB M.2 NVMe PCIe 4.0 SSD $551.99 Delivered @ Fanxiang-Official-Store via eBay",
    "link": "https://www.ozbargain.com.au/node/987739",
-   "votes": 18,
+   "votes": 22,
    "neg": 0,
    "category": "Computing",
    "ts": 1796602122000
+  },
+  {
+   "title": "Free Coles Beechwood Smoked Leg Ham with $175 Minimum Spend (First Online Order) @ Coles Online",
+   "link": "https://www.ozbargain.com.au/node/987693",
+   "votes": 22,
+   "neg": 0,
+   "category": "Groceries",
+   "ts": 1796565448000
   }
  ],
  "carried": {}
