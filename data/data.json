@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T23:00:27.439Z",
+ "generatedAt": "2026-12-09T00:00:33.962Z",
  "markets": {
   "items": [
    {
@@ -7,64 +7,64 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 9135.8,
-    "chgPct": -0.2848796593740333,
+    "price": 9102.8,
+    "chgPct": -0.4298750949366154,
     "high52": 9296.7,
-    "off52": -1.730721653920224
+    "off52": -2.0856863188013106
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 87.36,
-    "chgPct": 0.022903209237594462,
+    "price": 87.04,
+    "chgPct": -0.36630106240365384,
     "high52": 88.31,
-    "off52": -1.075755860038504
+    "off52": -1.4381157286830437
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 153.07,
-    "chgPct": -0.05876446850180381,
+    "price": 152.49,
+    "chgPct": -0.3789163758189565,
     "high52": 155.03,
-    "off52": -1.2642714313358756
+    "off52": -1.6383925691801537
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 59.02,
-    "chgPct": -0.08464481984515171,
+    "price": 58.74,
+    "chgPct": -0.47441622431712094,
     "high52": 65.18,
-    "off52": -9.450751764344895
+    "off52": -9.880331389996938
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 30.02,
-    "chgPct": -0.06658094180352013,
+    "price": 29.2,
+    "chgPct": -2.731513808327098,
     "high52": 47.78,
-    "off52": -37.17036416910842
+    "off52": -38.88656341565509
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6578,
-    "chgPct": -0.12622004705881573,
+    "price": 0.6579,
+    "chgPct": -0.11103704615384002,
     "high52": 0.7277,
-    "off52": -9.605606706060184
+    "off52": -9.591864779442073
    }
   ],
   "failed": [],
-  "note": "SEMI is 37% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
+  "note": "SEMI is 39% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
    {
     "sym": "MSFT",
@@ -75,12 +75,12 @@
     "chgPct": 3.9928456687826275
    },
    {
-    "sym": "STO.AX",
-    "name": "Santos",
+    "sym": "WOW.AX",
+    "name": "Woolworths",
     "market": "ASX",
-    "price": 9.78,
+    "price": 39.09,
     "currency": "AUD",
-    "chgPct": -3.168320488945977
+    "chgPct": -3.9085552931362186
    }
   ]
  },
@@ -93,8 +93,43 @@
     "stories": [
      {
       "id": 0,
+      "headline": "No payment details accessed, but expert warns Australians are still at risk after Woolworths and Australia Post cyber attacks",
+      "summary": "A cybersecurity expert is urging companies to strengthen their security measures and reconsider how much customer information they collect.",
+      "ts": 1796771143000,
+      "img": "https://images.7news.com.au/publication/C-23272760/8f2a9019f8ed0245a096486a6760b38a3fb5a67b-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "No payment details accessed, but expert warns Australians are still at risk after Woolworths and Australia Post cyber attacks",
+        "desc": "A cybersecurity expert is urging companies to strengthen their security measures and reconsider how much customer information they collect.",
+        "link": "https://7news.com.au/sunrise/no-payment-details-accessed-but-expert-warns-australians-are-still-at-risk-after-woolworths-and-australia-post-cyber-attacks-c-23272760"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+        "desc": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+        "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Woolworths' second cyber strike triggers warnings of 'far more targeted' personal attacks",
+        "desc": "Woolworths has temporarily shut down its online shopping and Everyday Rewards services after a \"further cyber security incident\".",
+        "link": "https://www.sbs.com.au/news/article/woolworths-second-cyber-strike-triggers-warnings-of-far-more-targeted-personal-attacks/nxwafg8lz"
+       }
+      ]
+     },
+     {
+      "id": 1,
       "headline": "Shoppers 'feel very vulnerable' online after Woolworths hack",
-      "summary": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.",
+      "summary": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, and have been left out of pocket.",
       "ts": 1796769565000,
       "img": "https://live-production.wcms.abc-cdn.net.au/f64d6b034533c36bc953a62e5c030c50?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
@@ -106,7 +141,7 @@
        {
         "outlet": "The Age",
         "lean": "left",
-        "title": "Spiralling Woolworths hack fallout hits stores: Phones down, systems offline",
+        "title": "Spiralling Woolworths hack fallout hits stores, warehouses: Phones down, systems offline",
         "desc": "The ongoing cybersecurity incident at Woolworths has forced stores to cut prices on some perishables by half, avoid store phones and limited roster availability.",
         "link": "https://www.theage.com.au/business/consumer-affairs/spiralling-woolworths-hack-fallout-hits-stores-phones-down-systems-offline-20261209-p61kvf.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
@@ -121,13 +156,13 @@
         "outlet": "ABC News",
         "lean": "centre",
         "title": "Shoppers 'feel very vulnerable' online after Woolworths hack",
-        "desc": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.",
+        "desc": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, and have been left out of pocket.",
         "link": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270"
        }
       ]
      },
      {
-      "id": 1,
+      "id": 2,
       "headline": "Athletics world mourns rising Ethiopian runner found dead her in home",
       "summary": "Ethiopian steeplechaser Frehiwot Gesese is found dead in her home, with police finding her husband's body in a forest nearby.",
       "ts": 1796765474000,
@@ -162,11 +197,11 @@
       ]
      },
      {
-      "id": 2,
-      "headline": "Far right takes power in German state for first time since World War Two",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "ts": 1796758332000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+      "id": 3,
+      "headline": "Breaking: Transperth bus driver charged over fatal crash in Perth's north",
+      "summary": "Police charge a 56-year-old Perth bus driver over a crash in Wanneroo that left a 61-year-old passenger dead and six others injured earlier this year.",
+      "ts": 1796773194000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/03304a1e99928ed34c5983419179d7a1?impolicy=wcms_crop_resize&cropH=360&cropW=640&xPos=0&yPos=33&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -176,32 +211,25 @@
        {
         "outlet": "The Age",
         "lean": "left",
-        "title": "The hard right just seized power in a German state. It’s the first time since the Nazi era",
-        "desc": "The AfD’s Ulrich Siegmund became premier of Saxony-Anhalt after a vote that sparked street protests and warnings about installing the first government of its kind since World War II.",
-        "link": "https://www.theage.com.au/world/europe/hard-right-gains-power-in-germany-for-first-time-since-wwii-20261209-p61kvm.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Transperth bus driver charged over crash that killed Banksia Grove father",
+        "desc": "Multiple passengers were on board the bus at the time, including 61-year-old Banksia Grove father Rooney Taua, who was rushed to Joondalup Health Campus with serious injuries. He later died.",
+        "link": "https://www.theage.com.au/national/western-australia/transperth-bus-driver-charged-over-crash-that-killed-banksia-grove-father-20261209-p61kzg.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
-        "outlet": "BBC World",
+        "outlet": "ABC News",
         "lean": "centre",
-        "title": "Far right takes power in German state for first time since World War Two",
-        "desc": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Far-right politician elected to lead German state for first time since World War II",
-        "desc": "The new state premier for Saxony-Anhalt vowed to ‘turn this country the right way up again’.",
-        "link": "https://7news.com.au/politics/far-right-politician-elected-to-lead-german-state-for-first-time-since-world-war-ii-c-23271535"
+        "title": "Breaking: Transperth bus driver charged over fatal crash in Perth's north",
+        "desc": "Police charge a 56-year-old Perth bus driver over a crash in Wanneroo that left a 61-year-old passenger dead and six others injured earlier this year.",
+        "link": "https://www.abc.net.au/news/2026-12-09/transperth-bus-driver-charged-over-fatal-crash-in-wanneroo/107478300"
        }
       ]
      },
      {
-      "id": 3,
-      "headline": "Crows list manager compares trade period to Gallipoli as star departs",
-      "summary": "Crows list boss Ash Naulty compares his AFLW trade period to a war zone as Ebony Marinoff is dealt to the Sydney Swans.",
-      "ts": 1796769414000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/98bc9f741ea97a6e69a003c73fab0b37?impolicy=wcms_crop_resize&cropH=2087&cropW=3710&xPos=0&yPos=17&width=862&height=485",
+      "id": 4,
+      "headline": "Second commissioner to be appointed to Big Build royal commission",
+      "summary": "The royal commission into corruption in Victoria's Big Build will be broadened to include more unions and greater coercive powers.",
+      "ts": 1796772994000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/4196d3696059d0f9e309918620edee06?impolicy=wcms_crop_resize&cropH=2811&cropW=4997&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -211,81 +239,25 @@
        {
         "outlet": "ABC News",
         "lean": "centre",
-        "title": "Crows list manager compares trade period to Gallipoli as star departs",
-        "desc": "Crows list boss Ash Naulty compares his AFLW trade period to a war zone as Ebony Marinoff is dealt to the Sydney Swans.",
-        "link": "https://www.abc.net.au/news/2026-12-09/aflw-trade-period-ebony-marinoff-joins-sydney-swans/107478178"
+        "title": "Second commissioner to be appointed to Big Build royal commission",
+        "desc": "The royal commission into corruption in Victoria's Big Build will be broadened to include more unions and greater coercive powers.",
+        "link": "https://www.abc.net.au/news/2026-12-09/victorian-government-royal-commission-changes/107478270"
        },
        {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Adelaide Crows champion Ebony Marinoff and Collingwood captain Ruby Schleicher depart clubs in AFLW trade period",
-        "desc": "The final day of the AFLW trade period has seen some blockbuster moves and one club is in a world of pain.",
-        "link": "https://7news.com.au/sport/aflw/adelaide-crows-champion-ebony-marinoff-and-collingwood-captain-ruby-schleicher-depart-clubs-in-aflw-trade-period-c-23271001"
-       }
-      ]
-     },
-     {
-      "id": 4,
-      "headline": "Newsom draws criticism for addressing NYC chef’s murder 13 days after brutal subway beating",
-      "summary": "California Gov. Gavin Newsom faces backlash for taking 13 days to address Jacky Liang's Brooklyn subway killing, as critics blast his sympathy as fake.",
-      "ts": 1796768330000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/gavin-newsom-jacky-liang-nyc-subway-beating.png?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Boy, 12, accused of stomping chef to death on NYC subway was 'sweet little boy' who 'wasn't being loved enough, friends and neighbors claim",
-        "desc": "Following the arrest of three young suspects who allegedly fatally beat Chinese father Jacky Liang, 42, on a NYC subway, a family friend of one suspect said he was merely 'trying to have fun.'",
-        "link": "https://www.dailymail.com/news/article-16354327/Jacky-Liang-subway-suspect-boy-sweet-kid-arrest-murder.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Newsom draws criticism for addressing NYC chef’s murder 13 days after brutal subway beating",
-        "desc": "California Gov. Gavin Newsom faces backlash for taking 13 days to address Jacky Liang's Brooklyn subway killing, as critics blast his sympathy as fake.",
-        "link": "https://www.foxnews.com/politics/newsom-draws-criticism-addressing-nyc-chefs-murder-13-days-after-brutal-subway-beating"
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Big Build royal commission LIVE updates: Government expands inquiry’s scope as examination of CFMEU conduct continues",
+        "desc": "The state government will give the royal commission powers and a wider brief as it examines industrial problems, corruption and criminal infiltration on the $109 billion Big Build.",
+        "link": "https://www.theage.com.au/national/victoria/big-build-royal-commission-live-updates-government-expands-inquiry-s-scope-as-examination-of-cfmeu-conduct-continues-20261209-p61kxu.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 5,
-      "headline": "Man charged after Sydney priest allegedly bashed, stomped on up to 15 times during morning walk",
-      "summary": "A 25-year-old has been charged with assaulting the priest and former Army chaplain in a Sydney park while on a post-Mass morning walk.",
-      "ts": 1796768321000,
-      "img": "https://static.ffx.io/images/$zoom_1.2289%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/9ad8a8d831dafe6c4683329b574424a7f9877fde5c4ece08c12b708f7adaefc6",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Priest is bashed and stomped on by a stranger while walking home from mass in Sydney: Young man charged over horror attack",
-        "desc": "Police were told Father Huy Viet Nguyen, 73, was walking along a footpath when a cyclist allegedly knocked him to the ground, before stomping on him up to 15 times.",
-        "link": "https://www.dailymail.com/news/article-16355065/Priest-bashed-stomped-stranger-walking-home-mass-Sydney-Young-man-charged-horror-attack.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Man charged after Sydney priest allegedly bashed, stomped on up to 15 times during morning walk",
-        "desc": "A 25-year-old has been charged with assaulting the priest and former Army chaplain in a Sydney park while on a post-Mass morning walk.",
-        "link": "https://www.theage.com.au/national/nsw/man-charged-after-sydney-priest-bashed-stomped-on-up-to-15-times-on-morning-walk-20261209-p61kw9.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 6,
-      "headline": "White House uses $300m in settlement funds for Trump's DC projects",
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-      "ts": 1796767916000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35c3/live/f12802f0-f276-11f1-99b6-a35a62fa4264.jpg",
+      "headline": "Pauline Hanson torn to shreds for ‘dangerous’ plan to scrap PNG Chiefs’ tax free wages",
+      "summary": "‘This is not about rugby league.’",
+      "ts": 1796772941000,
+      "img": "https://images.7news.com.au/publication/C-23272870/9cd32f07bfa5012b84dd383188d94bdd070faf0e-16x9-x0y2w1304h733.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -293,18 +265,46 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Craig Carton praises New York Knicks owner James Dolan for visiting the White House to celebrate championship",
-        "desc": "James Dolan gave President Donald Trump a Knicks championship ring, hat, and custom jersey at the White House, a first for an NBA champion under Trump.",
-        "link": "https://www.foxnews.com/outkick-sports/craig-carton-praises-new-york-knicks-owner-james-dolan-visiting-white-house-celebrate-championship"
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Pauline Hanson torn to shreds for ‘dangerous’ plan to scrap PNG Chiefs’ tax free wages",
+        "desc": "‘This is not about rugby league.’",
+        "link": "https://7news.com.au/sport/rugby-league/pauline-hanson-torn-to-shreds-for-dangerous-plan-to-scrap-png-chiefs-tax-free-wages-c-23272870"
        },
        {
-        "outlet": "BBC World",
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Why should a footballer on a million dollars a year pay zero tax - while the ATO turns the screws on average workers? No wonder Pauline Hanson is sounding alarm about Papua New Guinea footy deal: PVO",
+        "desc": "Why should a footballer on a million dollars a year keep the lot when a nurse or a truck driver has tax taken out of every pay packet?",
+        "link": "https://www.dailymail.com/news/article-16355151/albanese-rugby-PNG-rabbitohs-pauline-hanson-tax.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 6,
+      "headline": "Mad Max director George Miller quits AFI to create new film body",
+      "summary": "The Mad Max director says the Australian Film Institute in its current state is not “effective” or “viable”.",
+      "ts": 1796772795000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/e5e2194f86820c88b122b8d1598f4cdc?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
         "lean": "centre",
-        "title": "White House uses $300m in settlement funds for Trump's DC projects",
-        "desc": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-        "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+        "title": "Mad Max director George Miller quits AFI to create new film body",
+        "desc": "The Mad Max director says the Australian Film Institute in its current state is not “effective” or “viable”.",
+        "link": "https://www.abc.net.au/news/2026-12-09/george-miller-aacta-afi/107478418"
+       },
+       {
+        "outlet": "Crikey",
+        "lean": "left",
+        "title": "Mad Max filmmaker George Miller exits AACTAs and plots breakaway rival",
+        "desc": "The proposal from George Miller and collaborating partner Doug Mitchell arrives amid a messy board dispute that will come to a head next week. The post Mad Max filmmaker George Miller exits AACTAs and plots breakaway rival appeared first on Crikey.",
+        "link": "https://www.crikey.com.au/2026/12/08/mad-max-filmmaker-george-miller-rival-awards-aactas-afi/"
        }
       ]
      }
@@ -316,6 +316,48 @@
     "stories": [
      {
       "id": 7,
+      "headline": "Biden-appointed judge orders DHS to let transgender TSA officer pat down women at Dulles",
+      "summary": "A federal judge found the TSA's pat-down ban at Washington Dulles International Airport violated Title VII by discriminating against a transgender officer.",
+      "ts": 1796771920000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/dulles-airport-washington-dc.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "Biden-appointed judge orders DHS to let transgender TSA officer pat down women at Dulles",
+        "desc": "A federal judge found the TSA's pat-down ban at Washington Dulles International Airport violated Title VII by discriminating against a transgender officer.",
+        "link": "https://www.foxnews.com/politics/biden-appointed-judge-orders-dhs-let-transgender-tsa-officer-pat-down-women-dulles"
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "headline": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
+      "summary": "Australia’s men’s cricket team is in the middle of the busiest 12 months in Test cricket history. The international cricket calendar is always packed. In between Tests, one-day internationals and Twenty 20 matches, many players also participate in domestic competitions and T20 tournaments around the world. Given this punishing schedule, Australia’s ageing Test squad is about to be put to the test ",
+      "ts": 1796769687000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Conversation",
+        "lean": "centre",
+        "title": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
+        "desc": "Australia’s men’s cricket team is in the middle of the busiest 12 months in Test cricket history. The international cricket calendar is always packed. In between Tests, one-day internationals and Twenty 20 matches, many players also participate in domestic competitions and T20 tournaments around the world. Given this punishing schedule, Australia’s ageing Test squad is about to be put to the test ",
+        "link": "https://theconversation.com/how-can-australias-ageing-test-team-cope-during-crickets-most-gruelling-schedule-ever-296684"
+       }
+      ]
+     },
+     {
+      "id": 9,
       "headline": "US intelligence agencies manipulated 'Havana Syndrome' medical evidence, House report alleges",
       "summary": "Capping a four-year investigation, Chairman Rick Crawford released a new report accusing the Intelligence Community of violating objectivity standards and misleading the public on \"Havana Syndrome.\"",
       "ts": 1796767834000,
@@ -336,7 +378,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 10,
       "headline": "Newsom draws criticism for addressing NYC chef’s murder 13 days after brutal subway beating",
       "summary": "California Gov. Gavin Newsom faces backlash for taking 13 days to address Jacky Liang's Brooklyn subway killing, as critics blast his sympathy as fake.",
       "ts": 1796765866000,
@@ -357,7 +399,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 11,
       "headline": "Mamdani using taxpayer-funded office to push socialist-backed ‘Tax the Rich’ rally",
       "summary": "Zohran Mamdani's taxpayer-funded Office of Mass Engagement is promoting a \"Tax the Rich\" rally as he pushes for more than $8 billion in annual tax hikes.",
       "ts": 1796762589000,
@@ -378,7 +420,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 12,
       "headline": "Obama judge with long history of Trump rulings halts release of more USAID files",
       "summary": "Judge Amit P. Mehta, rebuked by the Supreme Court in President Donald Trump's records fight, issued an emergency order pausing USAID file releases.",
       "ts": 1796762109000,
@@ -395,48 +437,6 @@
         "title": "Obama judge with long history of Trump rulings halts release of more USAID files",
         "desc": "Judge Amit P. Mehta, rebuked by the Supreme Court in President Donald Trump's records fight, issued an emergency order pausing USAID file releases.",
         "link": "https://www.foxnews.com/politics/obama-judge-long-history-trump-rulings-halts-release-more-usaid-files"
-       }
-      ]
-     },
-     {
-      "id": 11,
-      "headline": "Trump declares 2009 Fort Hood shooting an 'Act of Terrorism,' updates death toll to 14",
-      "summary": "President Donald Trump announced on Truth Social Tuesday afternoon that he is declaring the Nov. 5, 2009, Fort Hood shooting an \"Act of Terrorism.\"",
-      "ts": 1796761696000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/trump-nidal-hasan-1.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Trump declares 2009 Fort Hood shooting an 'Act of Terrorism,' updates death toll to 14",
-        "desc": "President Donald Trump announced on Truth Social Tuesday afternoon that he is declaring the Nov. 5, 2009, Fort Hood shooting an \"Act of Terrorism.\"",
-        "link": "https://www.foxnews.com/politics/trump-declares-2009-fort-hood-shooting-act-terrorism-updates-death-toll-14"
-       }
-      ]
-     },
-     {
-      "id": 12,
-      "headline": "NY Dem who backed defunding police attracts criticism after participating in vigil",
-      "summary": "A New York City Democrat, Brad Lander, defended his defund the police stance after a vigil for Jacky Lie Cai Liang, saying critics spark division.",
-      "ts": 1796761148000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/931/523/brad-lander-zohran-mamdani.png?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "NY Dem who backed defunding police attracts criticism after participating in vigil",
-        "desc": "A New York City Democrat, Brad Lander, defended his defund the police stance after a vigil for Jacky Lie Cai Liang, saying critics spark division.",
-        "link": "https://www.foxnews.com/politics/ny-dem-who-backed-defunding-police-calls-criticism-sickness-after-chefs-killing"
        }
       ]
      }
@@ -476,6 +476,90 @@
      },
      {
       "id": 14,
+      "headline": "A resurgence for the soap that grows on trees",
+      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "ts": 1796774408000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Tech",
+        "lean": "centre",
+        "title": "A resurgence for the soap that grows on trees",
+        "desc": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+        "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 15,
+      "headline": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+      "ts": 1796772448000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166-1152x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+        "desc": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+        "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/"
+       }
+      ]
+     },
+     {
+      "id": 16,
+      "headline": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "ts": 1796772070000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Tech",
+        "lean": "centre",
+        "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+        "desc": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+        "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 17,
+      "headline": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "summary": "Microsoft hands migration control to IT administrators.",
+      "ts": 1796771340000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+        "desc": "Microsoft hands migration control to IT administrators.",
+        "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/"
+       }
+      ]
+     },
+     {
+      "id": 18,
       "headline": "Skydance’s co-CEO thinks it could be as big as YouTube",
       "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which includes the films, shows, and linear TV channels acros",
       "ts": 1796769440000,
@@ -492,90 +576,6 @@
         "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
         "desc": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which includes the films, shows, and linear TV channels acros",
         "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube"
-       }
-      ]
-     },
-     {
-      "id": 15,
-      "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, suc",
-      "ts": 1796765460000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-        "desc": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, suc",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-       }
-      ]
-     },
-     {
-      "id": 16,
-      "headline": "Apple’s robot HomeView may launch next year",
-      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The robotic HomeView will apparently be able to serve as an ",
-      "ts": 1796765151000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "Apple’s robot HomeView may launch next year",
-        "desc": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The robotic HomeView will apparently be able to serve as an ",
-        "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview"
-       }
-      ]
-     },
-     {
-      "id": 17,
-      "headline": "Tech Life",
-      "summary": "AI is helping to provide essential government services to the people of Ukraine.",
-      "ts": 1796763600000,
-      "img": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps64ts.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC Tech",
-        "lean": "centre",
-        "title": "Tech Life",
-        "desc": "AI is helping to provide essential government services to the people of Ukraine.",
-        "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
-      "id": 18,
-      "headline": "Brand-new PS5 games can ship on disc in 2028",
-      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though publishers can still launch games after January 2028 as long as they make thei",
-      "ts": 1796762090000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "Brand-new PS5 games can ship on disc in 2028",
-        "desc": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though publishers can still launch games after January 2028 as long as they make thei",
-        "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline"
        }
       ]
      }
@@ -651,7 +651,7 @@
      {
       "id": 21,
       "headline": "Shoppers 'feel very vulnerable' online after Woolworths hack",
-      "summary": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.",
+      "summary": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, and have been left out of pocket.",
       "ts": 1796759145000,
       "img": "https://live-production.wcms.abc-cdn.net.au/f64d6b034533c36bc953a62e5c030c50?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
@@ -664,7 +664,7 @@
         "outlet": "ABC Business",
         "lean": "centre",
         "title": "Shoppers 'feel very vulnerable' online after Woolworths hack",
-        "desc": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.",
+        "desc": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, and have been left out of pocket.",
         "link": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270"
        },
        {
@@ -678,34 +678,6 @@
      },
      {
       "id": 22,
-      "headline": "Mortgage stress rising as research reveals huge daily cost of rate rises",
-      "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
-      "ts": 1796752800000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/a0366fec504e64f58429b6c722b49c9d?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Mortgage stress rising as research reveals huge daily cost of rate rises",
-        "desc": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
-        "link": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382"
-       },
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Chalmers downgrades ‘wellbeing’ budget as financial stress rises",
-        "desc": "Treasury’s Measuring What Matters report shows financial pressures, declining social cohesion and mental health challenges.",
-        "link": "https://www.afr.com/policy/economy/chalmers-downgrades-wellbeing-budget-as-financial-stress-rises-20261209-p61kls?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 23,
       "headline": "Australia sues China-linked rare earths investors on national security grounds",
       "summary": "Four China-linked investors in Northern Minerals, a key player in the Australian rare earths industry, will face Federal Court action over allegations they failed to follow a government order to sell their shares.",
       "ts": 1796715597000,
@@ -733,11 +705,11 @@
       ]
      },
      {
-      "id": 24,
-      "headline": "ASX to slip; Megaport confirms cyberattack on 20 servers",
-      "summary": "Australian shares to open modestly lower; Woolworths remains offline; Gold Fields pulls Northern Star bid; Rio Tinto plans $4.4b Utah copper expansion. Follow live.",
-      "ts": 1796770288000,
-      "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/80433ead51bcd7d99db98a1b7ad1079744c68b1dbc127630477e9c0ec5f0d40a",
+      "id": 23,
+      "headline": "Business silence after cybersecurity incidents ‘crazy’, says Hume",
+      "summary": "Deputy Liberal leader fuming after state-owned Australia Post failed to immediately notify government of data breach. Follow live updates.",
+      "ts": 1796773007000,
+      "img": "https://static.ffx.io/images/$zoom_0.1975%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5329531cd7c263f2e0d1dc7a6d162bde032a2b5f",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -747,9 +719,30 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "ASX to slip; Megaport confirms cyberattack on 20 servers",
-        "desc": "Australian shares to open modestly lower; Woolworths remains offline; Gold Fields pulls Northern Star bid; Rio Tinto plans $4.4b Utah copper expansion. Follow live.",
-        "link": "https://www.afr.com/markets/equity-markets/asx-to-slip-us-stocks-swing-20261209-p61kvr?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Business silence after cybersecurity incidents ‘crazy’, says Hume",
+        "desc": "Deputy Liberal leader fuming after state-owned Australia Post failed to immediately notify government of data breach. Follow live updates.",
+        "link": "https://www.afr.com/politics/federal/australia-news-live-updates-pakistan-says-it-killed-dozens-after-barrick-mine-attack-20261209-p61kvp?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 24,
+      "headline": "Mad Max director George Miller quits AFI to create new film body",
+      "summary": "The Mad Max director says the Australian Film Institute in its current state is not “effective” or “viable”.",
+      "ts": 1796772795000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/e5e2194f86820c88b122b8d1598f4cdc?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "Mad Max director George Miller quits AFI to create new film body",
+        "desc": "The Mad Max director says the Australian Film Institute in its current state is not “effective” or “viable”.",
+        "link": "https://www.abc.net.au/news/2026-12-09/george-miller-aacta-afi/107478418"
        }
       ]
      }
@@ -935,10 +928,10 @@
     "stories": [
      {
       "id": 31,
-      "headline": "10 Classic Sitcom Characters Who Have Aged Like Milk",
-      "summary": "Comedy is specific to a time and place, and these specific characters from some of the most beloved sitcoms have aged like whole milk.",
-      "ts": 1796770818000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/ross-and-cousin-friends.jpg",
+      "headline": "Ryan Gosling’s Star Wars: Starfighter Skipping Major New Release",
+      "summary": "The Star Wars: Starfighter teaser trailer broke an all-time Lucasfilm record, but the movie is now skipping a major release next year.",
+      "ts": 1796774073000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/ryan-gosling-as-kade-auberon-in-star-wars-starfighter.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -948,18 +941,53 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "10 Classic Sitcom Characters Who Have Aged Like Milk",
-        "desc": "Comedy is specific to a time and place, and these specific characters from some of the most beloved sitcoms have aged like whole milk.",
-        "link": "https://screenrant.com/classic-sitcom-characters-aged-badly/"
+        "title": "Ryan Gosling’s Star Wars: Starfighter Skipping Major New Release",
+        "desc": "The Star Wars: Starfighter teaser trailer broke an all-time Lucasfilm record, but the movie is now skipping a major release next year.",
+        "link": "https://screenrant.com/star-wars-starfighter-skipping-cannes-film-festival/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "Star Wars, Magic: The Gathering Strike Multiyear Partnership, First Crossover Set to Release in 2027",
+        "desc": "Magic: The Gathering is going to a galaxy far, far away in a new multiyear collaboration deal between the Wizards of the Coast tabletop trading card game and Star Wars. Per Wizards of the Coast and Lucasfilm, “Part of Universes Beyond, Magic’s collaborations with the world’s most beloved stories and worlds, this collaboration unites two […]",
+        "link": "https://variety.com/2026/gaming/news/magic-the-gathering-star-wars-set-release-2027-1236969191/"
        }
       ]
      },
      {
       "id": 32,
-      "headline": "Filmmaker Edward Burns Steers Micro-Budget Indie ‘Beneath the Blue Suburban Skies’ to DIY Platform Release",
-      "summary": "Edward Burns was forged in the fire of New York’s heady independent film scene of the early 1990s. With his latest project, he’s going back to the egg with plans to self-distribute the micro-budget drama “Beneath the Blue Suburban Skies” as a platform release. Burns is starting with one theater, Cinema Village, in New York, […]",
-      "ts": 1796770296000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/image1_9f6c79.jpeg",
+      "headline": "Netflix’s Trinity Sets Up A Major Genre Shift For Season 2",
+      "summary": "Netflix's new political thriller, Trinity, currently sits at #1, and if it's lucky enough to get another season, it's all ready for a massive shift.",
+      "ts": 1796772618000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/trinity_102_250722_ds_00322r-1.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "Netflix’s Trinity Sets Up A Major Genre Shift For Season 2",
+        "desc": "Netflix's new political thriller, Trinity, currently sits at #1, and if it's lucky enough to get another season, it's all ready for a massive shift.",
+        "link": "https://screenrant.com/trinity-season-2-scifi-genre-shift/"
+       },
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘Trinity’ Opens Strong For Netflix As ‘The Hunting Wives’ Sees Sophomore Growth",
+        "desc": "Jed Mercurio’s latest conspiracy thriller appealed to Netflix viewers as Trinity docks at the top of Netflix’s ratings chart. The drama series, which stars Gugu Mbatha-Raw, Richard Madden and Marcia Gay Harden, scored 13.5M views. It was Netflix’s most-watched number one since Josh Hartnett’s Below hit 21.2M to top the list in October. Trinity, which […]",
+        "link": "https://deadline.com/2026/12/trinity-the-hunting-wives-ratings-netflix-1237244580/"
+       }
+      ]
+     },
+     {
+      "id": 33,
+      "headline": "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
+      "summary": "As “The Batman Part II” speeds toward its 2028 release date, Warner Bros. Pictures has signed a new multi-year producing deal with filmmaker Matt Reeves and his 6th & Idaho banner. The production company, which Reeves runs with partner Lynn Harris, has a separate television deal with Warner Bros. Television, which was renewed in September. […]",
+      "ts": 1796772271000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/1393906904.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -969,39 +997,25 @@
        {
         "outlet": "Variety",
         "lean": "centre",
-        "title": "Filmmaker Edward Burns Steers Micro-Budget Indie ‘Beneath the Blue Suburban Skies’ to DIY Platform Release",
-        "desc": "Edward Burns was forged in the fire of New York’s heady independent film scene of the early 1990s. With his latest project, he’s going back to the egg with plans to self-distribute the micro-budget drama “Beneath the Blue Suburban Skies” as a platform release. Burns is starting with one theater, Cinema Village, in New York, […]",
-        "link": "https://variety.com/2026/film/news/edward-burns-beneath-blue-suburban-skies-christmas-nyc-1236969097/"
-       }
-      ]
-     },
-     {
-      "id": 33,
-      "headline": "Star Wars Confirms The Biggest Galaxy Change After Rise Of Skywalker, And Breaks A George Lucas Rule After 50 Years",
-      "summary": "The first trailer for Star Wars: Starfighter reveals that, after 50 years, the franchise has finally abandoned one of George Lucas' core ideas.",
-      "ts": 1796770218000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/ryan-gosling-as-kade-auberon-flying-in-star-wars-starfighter.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
+        "title": "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
+        "desc": "As “The Batman Part II” speeds toward its 2028 release date, Warner Bros. Pictures has signed a new multi-year producing deal with filmmaker Matt Reeves and his 6th & Idaho banner. The production company, which Reeves runs with partner Lynn Harris, has a separate television deal with Warner Bros. Television, which was renewed in September. […]",
+        "link": "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/"
+       },
        {
-        "outlet": "Screen Rant",
+        "outlet": "Deadline",
         "lean": "centre",
-        "title": "Star Wars Confirms The Biggest Galaxy Change After Rise Of Skywalker, And Breaks A George Lucas Rule After 50 Years",
-        "desc": "The first trailer for Star Wars: Starfighter reveals that, after 50 years, the franchise has finally abandoned one of George Lucas' core ideas.",
-        "link": "https://screenrant.com/star-wars-starfighter-galaxy-government-after-rise-of-skywalker/"
+        "title": "Warner Bros Inks Multi-Year First-Look Deal With ‘The Batman’ Director Matt Reeves And 6th & Idaho",
+        "desc": "Warner Bros is keeping their Batman franchise filmmaker Matt Reeves in the family as he and his studio 6th & Idaho ink a multi-year first-look deal with the studio. The three-year deal commences on Jan. 1, 2027 for Reeves and his producing partner Lynn Harris. They previously had a deal at Warners which ended in […]",
+        "link": "https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/"
        }
       ]
      },
      {
       "id": 34,
-      "headline": "Avatar Villain’s Return To Pandora Unveiled In Deleted Fire & Ash Scene",
-      "summary": "It’s been almost a year since Avatar: Fire and Ash was released, but Disney has just shared a brand-new deleted scene featuring a villain.",
-      "ts": 1796769868000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/avatar-sigourney-weaver-dr-grace-augustine-giovanni-ribisi-parker-selfridge.jpg",
+      "headline": "The DCU's R-Rated Batman Movie Officially Begins A New Era Today",
+      "summary": "The DCU's R-rated Batman movie officially starts a new era today, and it sets up an exciting chapter for Bruce Wayne in the shared universe.",
+      "ts": 1796774418000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/the-batman-ending.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1011,18 +1025,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Avatar Villain’s Return To Pandora Unveiled In Deleted Fire & Ash Scene",
-        "desc": "It’s been almost a year since Avatar: Fire and Ash was released, but Disney has just shared a brand-new deleted scene featuring a villain.",
-        "link": "https://screenrant.com/avatar-fire-ash-parker-selfridge-pandora-return-deleted-scene/"
+        "title": "The DCU's R-Rated Batman Movie Officially Begins A New Era Today",
+        "desc": "The DCU's R-rated Batman movie officially starts a new era today, and it sets up an exciting chapter for Bruce Wayne in the shared universe.",
+        "link": "https://screenrant.com/dcu-clayface-movie-digital-vod-release-december-2026/"
        }
       ]
      },
      {
       "id": 35,
-      "headline": "David Tennant’s New Netflix Series Officially Wraps Filming",
-      "summary": "David Tennant was promoted to a series regular for season 3 of a Netflix series that has now been officially confirmed to have wrapped filming.",
-      "ts": 1796769030000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/david-tennant-at-the-78th-british-academy-film-awards-at-the-royal-festival-hall.jpg",
+      "headline": "Star Trek Ascendancy: The Final Frontier Officially Announced",
+      "summary": "If you're a Star Trek fan and are wondering what the series is going to take on next, keep an eye out for Star Trek Ascendancy: The Final Frontier.",
+      "ts": 1796774418000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/geordi-troi-picard-and-data-in-star-trek.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1032,18 +1046,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "David Tennant’s New Netflix Series Officially Wraps Filming",
-        "desc": "David Tennant was promoted to a series regular for season 3 of a Netflix series that has now been officially confirmed to have wrapped filming.",
-        "link": "https://screenrant.com/the-four-seasons-season-3-filming-wrap-confirmed/"
+        "title": "Star Trek Ascendancy: The Final Frontier Officially Announced",
+        "desc": "If you're a Star Trek fan and are wondering what the series is going to take on next, keep an eye out for Star Trek Ascendancy: The Final Frontier.",
+        "link": "https://screenrant.com/star-trek-ascendancy-final-frontier-expansion-announced/"
        }
       ]
      },
      {
       "id": 36,
-      "headline": "Tomb Raider Is Officially Recasting Lara Croft",
-      "summary": "After 30 years, Tomb Raider is recasting Lara Croft once again for an upcoming project, and she could be the best actor the franchise has ever seen.",
-      "ts": 1796769020000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/rise-of-the-tomb-raider.png",
+      "headline": "HBO’s Show Isn’t The Most Important Harry Potter Event Of 2027 (It’s Not Even 2nd)",
+      "summary": "The fandom is eagerly anticipating HBO's series, but the first season of an ongoing TV show isn't the most important Harry Potter milestone in 2027.",
+      "ts": 1796774418000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/harry-potter-looking-up-in-wonder.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1053,9 +1067,9 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Tomb Raider Is Officially Recasting Lara Croft",
-        "desc": "After 30 years, Tomb Raider is recasting Lara Croft once again for an upcoming project, and she could be the best actor the franchise has ever seen.",
-        "link": "https://screenrant.com/tomb-raider-lara-croft-recast-sophie-turner/"
+        "title": "HBO’s Show Isn’t The Most Important Harry Potter Event Of 2027 (It’s Not Even 2nd)",
+        "desc": "The fandom is eagerly anticipating HBO's series, but the first season of an ongoing TV show isn't the most important Harry Potter milestone in 2027.",
+        "link": "https://screenrant.com/harry-potter-events-2027-book-anniversary/"
        }
       ]
      }
@@ -1066,27 +1080,27 @@
    "Crikey",
    "The Age",
    "ABC News",
-   "The Age Federal Politics",
+   "BBC World",
    "Fox News",
    "Fox News Politics",
-   "BBC World",
-   "7News",
-   "The Verge",
-   "Ars Technica",
-   "The Age Business",
-   "ABC Business",
    "The Conversation",
+   "The Age Business",
+   "Ars Technica",
+   "The Age Federal Politics",
    "BBC Tech",
-   "Fox Business",
-   "ABC Sport",
+   "The Verge",
    "AFR",
+   "ABC Sport",
+   "ABC Business",
    "Variety",
-   "BBC Sport",
+   "Fox Business",
    "Deadline",
-   "Screen Rant",
-   "Anime News Network",
-   "Daily Mail Australia",
+   "7News",
    "SBS News",
+   "BBC Sport",
+   "Anime News Network",
+   "Screen Rant",
+   "Daily Mail Australia",
    "7News Sport"
   ],
   "sourcesFailed": [
@@ -1285,41 +1299,41 @@
  "commGames": null,
  "deals": [
   {
-   "title": "[Perks] Sony Alpha A7 IV Full Frame Camera $2158.20 (and $400 Sony Cashback via Redemption) + $6.99 Shipping ($0 C&C) @ JB Hi-Fi",
-   "link": "https://www.ozbargain.com.au/node/988003",
-   "votes": 90,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1796728023000
-  },
-  {
-   "title": "Receive 5,000 Reward Points (worth €100 / ~A$165) with your Next Hotel Booking @ Accor",
-   "link": "https://www.ozbargain.com.au/node/987995",
-   "votes": 90,
-   "neg": 0,
-   "category": "Travel",
-   "ts": 1796724973000
-  },
-  {
-   "title": "[PC, Linux, Steam] Free - To Make a Game @ Steam",
-   "link": "https://www.ozbargain.com.au/node/987956",
-   "votes": 89,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796712819000
-  },
-  {
    "title": "Amazon Gift Cards: 2% Cashback, [Bank] 3% Bonus Cashback, $5 Bonus Amazon GC on $250 Amazon GC Spend (Activation Req) @ ShopBack",
    "link": "https://www.ozbargain.com.au/node/988025",
-   "votes": 83,
+   "votes": 99,
    "neg": 0,
    "category": "Other",
    "ts": 1796736666000
   },
   {
+   "title": "Receive 5,000 Reward Points (worth €100 / ~A$165) with your Next Hotel Booking @ Accor",
+   "link": "https://www.ozbargain.com.au/node/987995",
+   "votes": 94,
+   "neg": 0,
+   "category": "Travel",
+   "ts": 1796724973000
+  },
+  {
+   "title": "[Perks] Sony Alpha A7 IV Full Frame Camera $2158.20 (and $400 Sony Cashback via Redemption) + $6.99 Shipping ($0 C&C) @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/988003",
+   "votes": 92,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1796728023000
+  },
+  {
+   "title": "[PC, Linux, Steam] Free - To Make a Game @ Steam",
+   "link": "https://www.ozbargain.com.au/node/987956",
+   "votes": 90,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796712819000
+  },
+  {
    "title": "8 Pieces Wicked Boneless for $8.95 Pickup @ KFC (Online/App Order Required)",
    "link": "https://www.ozbargain.com.au/node/987938",
-   "votes": 82,
+   "votes": 84,
    "neg": 0,
    "category": "Dining & Takeaway",
    "ts": 1796702427000
@@ -1327,7 +1341,7 @@
   {
    "title": "[Perks] Roborock Qrevo 2 Breeze Robotic Vacuum $475.20 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
    "link": "https://www.ozbargain.com.au/node/987990",
-   "votes": 73,
+   "votes": 81,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1796724533000
@@ -1343,39 +1357,39 @@
   {
    "title": "[Perks] LG 65\" OLED EVO AI C6 4K Smart TV [2026] $2466.90 + Delivery @ JB Hi-Fi",
    "link": "https://www.ozbargain.com.au/node/987991",
-   "votes": 58,
+   "votes": 60,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1796724562000
   },
   {
-   "title": "30cm Metal Ruler (Stainless Steel) $1 + Delivery ($0 with OnePass/ C&C/ in-Store) @ Target",
-   "link": "https://www.ozbargain.com.au/node/987963",
-   "votes": 50,
-   "neg": 0,
-   "category": "Other",
-   "ts": 1796715883000
-  },
-  {
    "title": "[Westpac, StG, BoM, BSA] 4% Bonus Cashback on ShopBack Super Swap Gift Cards (+1.5% Standard Cashback, $20 Cap/Order) @ ShopBack",
    "link": "https://www.ozbargain.com.au/node/988023",
-   "votes": 46,
+   "votes": 55,
    "neg": 0,
    "category": "Other",
    "ts": 1796735097000
   },
   {
-   "title": "$10 Bonus Store Credit via Email for Club Members (Activation Required) @ BCF",
-   "link": "https://www.ozbargain.com.au/node/987891",
-   "votes": 45,
+   "title": "30cm Metal Ruler (Stainless Steel) $1 + Delivery ($0 with OnePass/ C&C/ in-Store) @ Target",
+   "link": "https://www.ozbargain.com.au/node/987963",
+   "votes": 53,
    "neg": 0,
-   "category": "Sports & Outdoors",
-   "ts": 1796692372000
+   "category": "Other",
+   "ts": 1796715883000
+  },
+  {
+   "title": "[PC, Steam] Free - Escape Initiative, Farmer Pug Dash @ Steam",
+   "link": "https://www.ozbargain.com.au/node/988035",
+   "votes": 49,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796760754000
   },
   {
    "title": "[PS4 | Xbox One] Tomb Raider: Definitive Survivor Trilogy $6.99 @ PlayStation Store | Microsoft Xbox Store",
    "link": "https://www.ozbargain.com.au/node/987954",
-   "votes": 44,
+   "votes": 45,
    "neg": 0,
    "category": "Gaming",
    "ts": 1796712249000
@@ -1383,26 +1397,26 @@
   {
    "title": "Xiaomi High Speed Hair Dryer $47.50, Water Flosser 2 $29.75, Photo Printer 1S $64.75 + Delivery @ Xiaomi AU",
    "link": "https://www.ozbargain.com.au/node/987946",
-   "votes": 43,
+   "votes": 44,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1796707858000
   },
   {
-   "title": "[PC, Steam] Free - Escape Initiative, Farmer Pug Dash @ Steam",
-   "link": "https://www.ozbargain.com.au/node/988035",
-   "votes": 40,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796760754000
-  },
-  {
    "title": "G.Skill Flare X5 16GB (2 x 8GB) DDR5 6000MHz CL30 Desktop RAM $299 Delivered / C&C / in-Store @ Centre Com",
    "link": "https://www.ozbargain.com.au/node/987964",
-   "votes": 38,
+   "votes": 40,
    "neg": 0,
    "category": "Computing",
    "ts": 1796715892000
+  },
+  {
+   "title": "NOVOO 140W GaN III USB-C Charger (3x USB-C, 1x USB-A) $58.99 + Delivery ($0 with Prime/ $59 Spend) @ Mbest-AU via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/987968",
+   "votes": 37,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1796717502000
   }
  ],
  "carried": {}
