@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:00:34.005Z",
+ "generatedAt": "2026-12-10T00:00:27.475Z",
  "markets": {
   "items": [
    {
@@ -7,73 +7,65 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 9084.4,
-    "chgPct": -0.6311417709322574,
+    "price": 9131.4,
+    "chgPct": -0.04816003832792901,
     "high52": 9296.7,
-    "off52": -2.283606010735004
+    "off52": -1.7780502759043648
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 86.64,
-    "chgPct": -0.8241765170801141,
+    "price": 87.49,
+    "chgPct": 0.9810718101795297,
     "high52": 88.31,
-    "off52": -1.8910655644887346
+    "off52": -0.9285471634016615
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 152.25,
-    "chgPct": -0.5357073789654209,
+    "price": 152.91,
+    "chgPct": 0.4334975369458106,
     "high52": 155.03,
-    "off52": -1.7932013158743476
+    "off52": -1.3674772624653322
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 58.26,
-    "chgPct": -1.2876998506761297,
+    "price": 59.43,
+    "chgPct": 2.008241867790027,
     "high52": 65.18,
-    "off52": -10.616753605400442
+    "off52": -8.821724455354413
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 28.87,
-    "chgPct": -3.8307809467946283,
+    "price": 30.42,
+    "chgPct": 5.368891983751537,
     "high52": 47.78,
-    "off52": -39.5772289660946
+    "off52": -36.3331938049393
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6599,
-    "chgPct": 0.28876404683694246,
+    "price": 0.6602,
+    "chgPct": 0.334356756662746,
     "high52": 0.7277,
-    "off52": -9.317026247079836
+    "off52": -9.275800467225505
    }
   ],
   "failed": [],
-  "note": "SEMI is 40% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
+  "note": "SEMI is 36% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
-   {
-    "sym": "XRO.AX",
-    "name": "Xero",
-    "market": "ASX",
-    "price": 81.73,
-    "currency": "AUD",
-    "chgPct": 6.018943938941094
-   },
    {
     "sym": "TSLA",
     "name": "Tesla",
@@ -89,22 +81,6 @@
     "price": 457.89,
     "currency": "USD",
     "chgPct": -3.982134853290625
-   },
-   {
-    "sym": "WOW.AX",
-    "name": "Woolworths",
-    "market": "ASX",
-    "price": 39.22,
-    "currency": "AUD",
-    "chgPct": -3.5889879405679945
-   },
-   {
-    "sym": "STO.AX",
-    "name": "Santos",
-    "market": "ASX",
-    "price": 9.53,
-    "currency": "AUD",
-    "chgPct": -2.5562345582522976
    }
   ]
  },
@@ -117,41 +93,76 @@
     "stories": [
      {
       "id": 0,
-      "headline": "Customers told NAB online services restored after cyberattack",
-      "summary": "The bank is just the latest major Australian company to be targeted by cybercriminals in recent days.",
-      "ts": 1796856998000,
-      "img": "https://images.7news.com.au/publication/C-23278125/c037c7427c8a1e02a6a7c8296cec7e87fe261dd9-16x9-x0y0w1280h720.jpg",
+      "headline": "Fresh food runs out at Melbourne Woolworths as supermarket battles cyber crisis",
+      "summary": "Fresh food has started to run low at some Woolworths stores in Melbourne.",
+      "ts": 1796860244000,
+      "img": "https://i.dailymail.com/1s/2026/12/09/22/112997759-0-image-m-13_1796854954852.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
-      "hasBothSides": false,
+      "hasBothSides": true,
       "sources": [
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Canberra holds cyber threat crisis talks as Burke urges Australians not to panic buy",
+        "desc": "The cyberattacks are coming “thick and fast”, Tony Burke has warned, but no single bad actor is to blame.",
+        "link": "https://www.theage.com.au/politics/federal/canberra-holds-cyber-threat-crisis-talks-as-burke-urges-australians-not-to-panic-buy-20261210-p61l9s.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Latest cyberattack steals customers' credit card details - as NAB confirms hack and Woolworths remains offline amid warnings stolen data could fuel fraud for 'years'",
-        "desc": "Thousands of Australians are still unable to access their bank accounts online after one of the country's biggest banks suffered an outage caused by a cyberattack.",
-        "link": "https://www.dailymail.com/news/article-16358049/NAB-Bank-Woolworths-offline-cyberattacks-strike-Australia-you-need-know.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Fresh food runs out at Melbourne Woolworths as supermarket battles cyber crisis",
+        "desc": "Fresh food has started to run low at some Woolworths stores in Melbourne.",
+        "link": "https://www.dailymail.com/news/article-16358133/woolworths-cyberattack-melbourne-stores-shelves.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Customers told NAB online services restored after cyberattack",
-        "desc": "The bank is just the latest major Australian company to be targeted by cybercriminals in recent days.",
-        "link": "https://7news.com.au/business/money/customers-told-nab-online-services-restored-after-cyberattack-c-23278125"
-       },
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "NAB internet and web services restored after cyber attack, bank says",
-        "desc": "There was \"no evidence that customer accounts or data were compromised as a result of this incident\", the bank said.",
-        "link": "https://www.sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2"
+        "outlet": "Crikey",
+        "lean": "left",
+        "title": "‘Threat actors have powerful new tools’: Tony Burke issues warning after fresh cyber incidents",
+        "desc": "Woolworths’ online services remain down after a second cybersecurity incident in a week. Australia Post was also affected in a separate incident. Meanwhile, RBA governor Michele Bullock has warned of a tough 2027. The post ‘Threat actors have powerful new tools’: Tony Burke issues warning after fresh cyber incidents appeared first on Crikey.",
+        "link": "https://www.crikey.com.au/2026/12/09/cyber-woolworths-australia-post-tony-burke-rba-rate-hold-michele-bullock/"
        }
       ]
      },
      {
       "id": 1,
+      "headline": "Woolworths hack leaves thousands of disabled and chronically ill Aussies at risk",
+      "summary": "The cyber attack has shut down the supermarket’s online shopping system.",
+      "ts": 1796859979000,
+      "img": "https://images.7news.com.au/publication/C-23277915/43fd77ec0ae32f9e811671d4f2779d846fcb1a41-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": true,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Cyber expert reveals how Aussies can stay safe after Woolworths and Australia Post hit by data breaches: 'Be vigilant'",
+        "desc": "In recent days, two major data breaches have affected millions of Australians.",
+        "link": "https://www.dailymail.com/news/article-16358157/woolworths-australia-post-cyberattack-protection.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Australia cyber attacks LIVE updates: Woolworths, Australia Post, NAB all hacked in same week; 4WD Supacentre customer payment details breached in hack",
+        "desc": "Follow along with our live coverage of cybersecurity incident news from Australia and around the world.",
+        "link": "https://www.theage.com.au/national/australia-hacks-live-updates-woolworths-australia-post-nab-all-hit-by-cyberattacks-in-same-week-as-nation-s-online-security-crisis-deepens-20261210-p61lb6.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Woolworths hack leaves thousands of disabled and chronically ill Aussies at risk",
+        "desc": "The cyber attack has shut down the supermarket’s online shopping system.",
+        "link": "https://7news.com.au/lifestyle/woolworths/cancelled-woolworths-deliveries-amid-hack-leaves-disabled-australians-in-the-dark-c-23277915"
+       }
+      ]
+     },
+     {
+      "id": 2,
       "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
       "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
       "ts": 1796851794000,
@@ -186,11 +197,39 @@
       ]
      },
      {
-      "id": 2,
-      "headline": "Fresh food runs out at Melbourne Woolworths as supermarket battles cyber crisis",
-      "summary": "Fresh food has started to run low at some Woolworths stores in Melbourne.",
-      "ts": 1796856625000,
-      "img": "https://i.dailymail.com/1s/2026/12/09/22/112997759-0-image-m-13_1796854954852.jpg",
+      "id": 3,
+      "headline": "‘Can’t touch a cent’: Families’ Christmas plans thrown into doubt as Woolworths cyberattack locks shoppers out of savings",
+      "summary": "Customers are facing mounting uncertainty over savings, gift cards and online grocery orders.",
+      "ts": 1796860444000,
+      "img": "https://images.7news.com.au/publication/C-23277962/a0df4c88ade1c8742c1542825f03c9f96fc562c5-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Woolworths, NAB, Australia cyberattack crisis updates: Albanese addresses culprits as credit card details are stolen",
+        "desc": "Thousands of Australians are still unable to access their bank accounts online after one of the country's biggest banks suffered an outage caused by a cyberattack.",
+        "link": "https://www.dailymail.com/news/article-16358049/NAB-Bank-Woolworths-offline-cyberattacks-strike-Australia-you-need-know.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "‘Can’t touch a cent’: Families’ Christmas plans thrown into doubt as Woolworths cyberattack locks shoppers out of savings",
+        "desc": "Customers are facing mounting uncertainty over savings, gift cards and online grocery orders.",
+        "link": "https://7news.com.au/sunrise/cant-touch-a-cent-families-christmas-plans-thrown-into-doubt-as-woolworths-cyberattack-locks-shoppers-out-of-savings-c-23277962"
+       }
+      ]
+     },
+     {
+      "id": 4,
+      "headline": "Suspicious items found at business after firefighter’s arson attack at ex-partner’s home",
+      "summary": "Officers are also investigating if nearby hydrants at the unit complex were concreted over before the blaze.",
+      "ts": 1796858553000,
+      "img": "https://static.ffx.io/images/$zoom_1.022200772200772%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_114/t_crop_custom/q_86%2Cf_auto/1c1f519e9f82eaa6742f40839ab08a0d7440c835",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -200,81 +239,25 @@
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Fresh food runs out at Melbourne Woolworths as supermarket battles cyber crisis",
-        "desc": "Fresh food has started to run low at some Woolworths stores in Melbourne.",
-        "link": "https://www.dailymail.com/news/article-16358133/woolworths-cyberattack-melbourne-stores-shelves.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Obsessed firefighter dies in fireball after driving his explosive-filled car into his ex's home - as elaborate bomb plot targeting former lover and her family is uncovered",
+        "desc": "A firefighter is dead after driving his explosive-filled vehicle into his ex-girlfriend's Gold Coast home, in what appeared to be a calculated domestic violence attack.",
+        "link": "https://www.dailymail.com/news/article-16358267/christopher-sherring-firefighter-explosives-car-tugun-home-domestic-violence.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
-       {
-        "outlet": "Crikey",
-        "lean": "left",
-        "title": "‘Threat actors have powerful new tools’: Tony Burke issues warning after fresh cyber incidents",
-        "desc": "Woolworths’ online services remain down after a second cybersecurity incident in a week. Australia Post was also affected in a separate incident. Meanwhile, RBA governor Michele Bullock has warned of a tough 2027. The post ‘Threat actors have powerful new tools’: Tony Burke issues warning after fresh cyber incidents appeared first on Crikey.",
-        "link": "https://www.crikey.com.au/2026/12/09/cyber-woolworths-australia-post-tony-burke-rba-rate-hold-michele-bullock/"
-       }
-      ]
-     },
-     {
-      "id": 3,
-      "headline": "Chilling details of brutal Schoolies attack emerge as alleged organiser denied bail",
-      "summary": "The 15-year-old was allegedly struck almost 30 times, including 21 blows to the head, with his family now facing a heartbreaking decision.",
-      "ts": 1796856457000,
-      "img": "https://images.7news.com.au/publication/C-23277292/9847eaaa680ea09f2bca3efaa127018dc88972de-16x9-x0y0w1280h720.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Credit card details stolen in another cyber attack that has hit Australia",
-        "desc": "Credit cards have been stolen in another cyber attack that has hit Australia.",
-        "link": "https://www.dailymail.com/news/article-16358111/4WD-Supacentre-hack.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Chilling details of brutal Schoolies attack emerge as alleged organiser denied bail",
-        "desc": "The 15-year-old was allegedly struck almost 30 times, including 21 blows to the head, with his family now facing a heartbreaking decision.",
-        "link": "https://7news.com.au/news/crime/chilling-details-of-brutal-schoolies-attack-emerge-as-alleged-organiser-denied-bail-c-23277292"
-       }
-      ]
-     },
-     {
-      "id": 4,
-      "headline": "Firefighter dies after alleged arson attack on ex-partner’s home in Tugun, Gold Coast",
-      "summary": "The 37-year-old suffered serious injuries after allegedly driving a car into the townhouse that burst into flames.",
-      "ts": 1796856430000,
-      "img": "https://images.7news.com.au/publication/C-23276782/8e50c0d3b0dfe3bb02e14a89640476dea987bded-16x9-x0y0w1280h720.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
        {
         "outlet": "The Age",
         "lean": "left",
         "title": "Suspicious items found at business after firefighter’s arson attack at ex-partner’s home",
         "desc": "Officers are also investigating if nearby hydrants at the unit complex were concreted over before the blaze.",
         "link": "https://www.theage.com.au/national/queensland/firefighter-crashed-car-into-former-partner-s-home-setting-it-alight-police-allege-20261209-p61l44.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Firefighter dies after alleged arson attack on ex-partner’s home in Tugun, Gold Coast",
-        "desc": "The 37-year-old suffered serious injuries after allegedly driving a car into the townhouse that burst into flames.",
-        "link": "https://7news.com.au/news/crime/chilling-details-emerge-in-alleged-firefighter-arson-attack-on-ex-partners-home-in-tugun-gold-coast-c-23276782"
        }
       ]
      },
      {
       "id": 5,
-      "headline": "Cameron Munster unveiled by South Sydney ahead of final year at Melbourne Storm",
-      "summary": "‘It was a difficult decision, but I feel it’s the right time for a new challenge for me and my family.’",
-      "ts": 1796856245000,
-      "img": "https://images.7news.com.au/publication/C-23278385/681e666209e209d2258e945df35d4101d2c03338-16x9-x0y0w1280h720.jpg",
+      "headline": "One year of under-16s social media ban: Government defends move as TikTok hit with first fine",
+      "summary": "‘I don’t think it’s possible to put a price on the health and welfare of Australian children.’",
+      "ts": 1796858266000,
+      "img": "https://images.7news.com.au/publication/C-23278173/aded953ef22ac3e12ec8c0cd1016d0004014a32f-16x9-x0y0w1280h720.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -284,25 +267,25 @@
        {
         "outlet": "7News",
         "lean": "centre",
-        "title": "Cameron Munster unveiled by South Sydney ahead of final year at Melbourne Storm",
-        "desc": "‘It was a difficult decision, but I feel it’s the right time for a new challenge for me and my family.’",
-        "link": "https://7news.com.au/sport/rugby-league/cameron-munster-unveiled-by-south-sydney-ahead-of-final-year-at-melbourne-storm-c-23278385"
+        "title": "One year of under-16s social media ban: Government defends move as TikTok hit with first fine",
+        "desc": "‘I don’t think it’s possible to put a price on the health and welfare of Australian children.’",
+        "link": "https://7news.com.au/sunrise/one-year-of-the-social-media-ban-government-defends-expense-as-tiktok-hit-with-first-fine-c-23278173"
        },
        {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Just like the locals! Harry Styles spotted running in tiny white shorts on Oxford Street in Sydney ahead of highly anticipated concerts",
-        "desc": "He is known for his dedication to fitness, taking regular walks and jogs around his home base of New York City and has competed in two marathons.",
-        "link": "https://www.dailymail.com/tvshowbiz/article-16357877/harry-styles-sydney-oxford-street-run-tiny-shorts-concerts-locals.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "TikTok first company to be fined under Australia's social media ban",
+        "desc": "The firm failed to hand over documents as Australia investigates breaches of its law, the government says.",
+        "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
       "id": 6,
-      "headline": "Breaking: Storm great Munster to leave at end of 2027, headed for Rabbitohs",
-      "summary": "Melbourne Storm great Cameron Munster will leave the club at the end of next season, heading to the South Sydney Rabbitohs in 2028.",
-      "ts": 1796854314000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/b137fa545f840e58364df103307d1ac9?impolicy=wcms_crop_resize&cropH=1123&cropW=1996&xPos=0&yPos=79&width=862&height=485",
+      "headline": "Daniel Penny marks acquittal anniversary by sharing fiery subway attack video along with stark warning",
+      "summary": "Two years after his NYC subway chokehold acquittal, Daniel Penny shared video of the 2024 F train attack that killed Debrina Kawam, warning subway violence will persist.",
+      "ts": 1796858171000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/daniel-penny-nyc-subway-trial-protesters.png?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -310,18 +293,18 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Breaking: Storm great Munster to leave at end of 2027, headed for Rabbitohs",
-        "desc": "Melbourne Storm great Cameron Munster will leave the club at the end of next season, heading to the South Sydney Rabbitohs in 2028.",
-        "link": "https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510"
-       },
-       {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Record-breaking 2,215-pound, 16-foot-long great white shark named Magnus tracked lurking off the beaches of the East Coast's popular Surf City",
-        "desc": "A record-breaking 16-foot-long white shark was discovered about 10 miles off the coast of North Carolina, near Surf City.",
-        "link": "https://www.dailymail.com/news/article-16356911/Record-breaking-16-great-shark-Magnus.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Socceroos captain Jackson Irvine slammed over Gaza documentary post just days before Bondi Beach attack anniversary",
+        "desc": "Socceroos captain Jackson Irvine has been accused of jumping on an 'anti-Israel bandwagon' after promoting a documentary about Gaza just days before the anniversary of the attack.",
+        "link": "https://www.dailymail.com/sport/football/article-16355983/Socceroos-jackson-irvine-gaza-documentary-criticism-bondi-beach.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Daniel Penny marks acquittal anniversary by sharing fiery subway attack video along with stark warning",
+        "desc": "Two years after his NYC subway chokehold acquittal, Daniel Penny shared video of the 2024 F train attack that killed Debrina Kawam, warning subway violence will persist.",
+        "link": "https://www.foxnews.com/politics/daniel-penny-marks-acquittal-anniversary-sharing-fiery-subway-attack-video-along-stark-warning"
        }
       ]
      }
@@ -333,8 +316,29 @@
     "stories": [
      {
       "id": 7,
-      "headline": "Stock trading ban for all three government branches clears House panel in final weeks of GOP majority",
-      "summary": "The House Rules Committee passed the Stop Insider Trading Act in a push to restrict all government officials, including their wives and spouses, from stock trading. However, its fate in the House floor remains uncertain.",
+      "headline": "Canberra holds cyber threat crisis talks as Burke urges Australians not to panic buy",
+      "summary": "The cyberattacks are coming “thick and fast”, Tony Burke has warned, but no single bad actor is to blame.",
+      "ts": 1796860244000,
+      "img": "https://static.ffx.io/images/$zoom_0.2523%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_79%2C$y_0/t_crop_custom/q_86%2Cf_auto/75bf411a4275eb11b4da600fcd2ed00194cdb113",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "Canberra holds cyber threat crisis talks as Burke urges Australians not to panic buy",
+        "desc": "The cyberattacks are coming “thick and fast”, Tony Burke has warned, but no single bad actor is to blame.",
+        "link": "https://www.theage.com.au/politics/federal/canberra-holds-cyber-threat-crisis-talks-as-burke-urges-australians-not-to-panic-buy-20261210-p61l9s.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "headline": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
+      "summary": "The House passed the Stop Insider Trading Act in a push to restrict all government officials, including their wives and spouses, from stock trading. However, its fate in the House floor remains uncertain.",
       "ts": 1796856781000,
       "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/11/931/523/nancy-pelosi-bryan-steil.jpg?ve=1&tl=1",
       "divergent": null,
@@ -346,14 +350,14 @@
        {
         "outlet": "Fox News Politics",
         "lean": "right",
-        "title": "Stock trading ban for all three government branches clears House panel in final weeks of GOP majority",
-        "desc": "The House Rules Committee passed the Stop Insider Trading Act in a push to restrict all government officials, including their wives and spouses, from stock trading. However, its fate in the House floor remains uncertain.",
+        "title": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
+        "desc": "The House passed the Stop Insider Trading Act in a push to restrict all government officials, including their wives and spouses, from stock trading. However, its fate in the House floor remains uncertain.",
         "link": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority"
        }
       ]
      },
      {
-      "id": 8,
+      "id": 9,
       "headline": "Trump administration launches probe into foreign-owned meatpacking 'cartel'",
       "summary": "Federal officials probe JBS Foods and National Beef over a \"Big Four meatpacking cartel\" blamed for soaring grocery prices and squeezed cattle ranchers.",
       "ts": 1796856264000,
@@ -374,7 +378,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 10,
       "headline": "Amy Klobuchar shares offbeat story of almost eating entire bowl of salad dressing in farewell address",
       "summary": "Outgoing U.S. senator Amy Klobuchar recalled nearly eating a whole bowl of Thousand Island dressing at a fancy lunch until Sen. Patty Murray stopped her.",
       "ts": 1796854054000,
@@ -395,7 +399,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 11,
       "headline": "Daniel Penny marks acquittal anniversary by sharing fiery subway attack video along with stark warning",
       "summary": "Two years after his NYC subway chokehold acquittal, Daniel Penny shared video of the 2024 F train attack that killed Debrina Kawam, warning subway violence will persist.",
       "ts": 1796853984000,
@@ -416,7 +420,7 @@
       ]
      },
      {
-      "id": 11,
+      "id": 12,
       "headline": "FBI Director Kash Patel made unannounced visit to Russia",
       "summary": "FBI Director Kash Patel made an unannounced weekend trip to Russia, sources confirmed to Fox News, a stop the bureau left out of its public statement on his overseas meetings.",
       "ts": 1796852591000,
@@ -435,27 +439,6 @@
         "link": "https://www.foxnews.com/politics/fbi-director-kash-patel-made-unannounced-visit-russia-sources"
        }
       ]
-     },
-     {
-      "id": 12,
-      "headline": "Rubio broadsides Democratic Party’s left flank as socialists gain power: 'Mask is off'",
-      "summary": "Secretary of State Marco Rubio says \"the mask is off\" on Marxists in government at his year-end press conference, citing Cuba and Venezuela.",
-      "ts": 1796852173000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/marco-rubio-state-department-press-conference.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Rubio broadsides Democratic Party’s left flank as socialists gain power: 'Mask is off'",
-        "desc": "Secretary of State Marco Rubio says \"the mask is off\" on Marxists in government at his year-end press conference, citing Cuba and Venezuela.",
-        "link": "https://www.foxnews.com/politics/rubio-broadsides-socialism-democratic-party-left-flank-gains-power"
-       }
-      ]
      }
     ]
    },
@@ -467,8 +450,8 @@
       "id": 13,
       "headline": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
       "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "ts": 1796856904000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d424/live/102929e0-f420-11f1-b8bd-d3908260e3b1.jpg",
+      "ts": 1796860083000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e8/live/76fd2e60-f424-11f1-a177-cdd300155b36.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -521,6 +504,48 @@
      },
      {
       "id": 15,
+      "headline": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The news arrives a",
+      "ts": 1796858344000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "desc": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The news arrives a",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+       }
+      ]
+     },
+     {
+      "id": 16,
+      "headline": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+      "ts": 1796857443000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+        "desc": "\"There is a time for many words, and there is also a time for sleep.\"",
+        "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+       }
+      ]
+     },
+     {
+      "id": 17,
       "headline": "Microsoft finally addresses years of complaints about Windows Search",
       "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
       "ts": 1796854703000,
@@ -541,7 +566,7 @@
       ]
      },
      {
-      "id": 16,
+      "id": 18,
       "headline": "Dune: Part Three ends the trilogy in breathtaking form",
       "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is captivating about classic cinema. Dune: Part Three is an even more intricate and enthralling movie t",
       "ts": 1796853600000,
@@ -558,48 +583,6 @@
         "title": "Dune: Part Three ends the trilogy in breathtaking form",
         "desc": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is captivating about classic cinema. Dune: Part Three is an even more intricate and enthralling movie t",
         "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review"
-       }
-      ]
-     },
-     {
-      "id": 17,
-      "headline": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
-      "ts": 1796852968000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1201217212-1152x648.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-        "desc": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
-        "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
-       }
-      ]
-     },
-     {
-      "id": 18,
-      "headline": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-      "summary": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
-      "ts": 1796851770000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spaceballs6-1152x648.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-        "desc": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
-        "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/"
        }
       ]
      }
@@ -648,8 +631,36 @@
       "id": 20,
       "headline": "Nvidia cuts Jensen Huang’s salary to $1.50 with no bonus",
       "summary": "Nvidia also disclosed in its delayed quarterly financial report that the company could be subject to large fines and penalties over the sex and spy scandal.",
-      "ts": 1796856404000,
+      "ts": 1796859159000,
       "img": "https://static.ffx.io/images/$zoom_0.2023%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_63/t_crop_custom/q_86%2Cf_auto/ed22f46b557e500b748c3c6368cf382ba9ad0d52",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Nvidia CEO’s salary is now $1.50 a year",
+        "desc": "Jensen Huang has been paid more than $US34 million in total compensation in each of the previous three years. This year will be a little different.",
+        "link": "https://www.theage.com.au/business/companies/nvidia-ceo-s-salary-cut-to-1-50-a-year-20261210-p61lcf.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+       },
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Nvidia cuts Jensen Huang’s salary to $1.50 with no bonus",
+        "desc": "Nvidia also disclosed in its delayed quarterly financial report that the company could be subject to large fines and penalties over the sex and spy scandal.",
+        "link": "https://www.afr.com/world/north-america/nvidia-cuts-jensen-huang-s-salary-to-1-50-with-no-bonus-20261210-p61lbl?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 21,
+      "headline": "Trump accuses Fed of trying to ‘kill’ US economy with rate rise",
+      "summary": "Federal Reserve officials suggested two more increases were likely next year, ignoring Donald Trump’s private and public campaign for them to cut rates.",
+      "ts": 1796857671000,
+      "img": "https://static.ffx.io/images/$zoom_0.312%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_137%2C$y_0/t_crop_custom/q_86%2Cf_auto/659c28a34a6eaad491200aea107b1fceb91ad4a7",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -659,21 +670,21 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Nvidia cuts Jensen Huang’s salary to $1.50 with no bonus",
-        "desc": "Nvidia also disclosed in its delayed quarterly financial report that the company could be subject to large fines and penalties over the sex and spy scandal.",
-        "link": "https://www.afr.com/world/north-america/nvidia-cuts-jensen-huang-s-salary-to-1-50-with-no-bonus-20261210-p61lbl?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Trump accuses Fed of trying to ‘kill’ US economy with rate rise",
+        "desc": "Federal Reserve officials suggested two more increases were likely next year, ignoring Donald Trump’s private and public campaign for them to cut rates.",
+        "link": "https://www.afr.com/policy/economy/fed-lifts-rates-by-quarter-percentage-point-20261210-p61l9e?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "ASX eyes gains, Wall Street swings wildly on Fed call; Nvidia CEO’s salary cut to $US1",
-        "desc": "Wall Street swung through unsettled trading after the Federal Reserve hiked its main interest rate to get inflation under control and indicated more increases are on the way.",
-        "link": "https://www.theage.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts",
+        "desc": "President Donald Trump on Wednesday accused the Federal Reserve of trying to \"kill\" the U.S. economy and demanded lower interest rates to pay down debt.",
+        "link": "https://www.foxbusiness.com/politics/trump-accuses-fed-trying-kill-economy-after-rate-hike-demands-rate-cuts"
        }
       ]
      },
      {
-      "id": 21,
+      "id": 22,
       "headline": "Ford recalls more than 56,000 vehicles due to a risk of engine fires",
       "summary": "Ford is recalling 56,384 Explorer and Transit vehicles over a connecting rod defect that NHTSA says can leak oil onto hot surfaces and spark an engine fire.",
       "ts": 1796850303000,
@@ -701,7 +712,7 @@
       ]
      },
      {
-      "id": 22,
+      "id": 23,
       "headline": "Woolworths shoppers hit by scam emails as experts call for stronger penalties",
       "summary": "Consumers and cybersecurity experts are questioning whether more can be done to protect personal data after a string of cyber attacks against some of Australia's largest retailers.",
       "ts": 1796839200000,
@@ -729,7 +740,7 @@
       ]
      },
      {
-      "id": 23,
+      "id": 24,
       "headline": "Cyber attack behind NAB online banking outage",
       "summary": "A distributed denial-of-service attack caused NAB's online banking outage, while two other big four banks successfully headed off similar attacks, the ABC understands.",
       "ts": 1796817924000,
@@ -753,27 +764,6 @@
         "title": "Cyber attack behind NAB online banking outage",
         "desc": "A distributed denial-of-service attack caused NAB's online banking outage, while two other big four banks successfully headed off similar attacks, the ABC understands.",
         "link": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
-       }
-      ]
-     },
-     {
-      "id": 24,
-      "headline": "Cyberattacks sweep big four banks, state health services",
-      "summary": "The wave of digital breaches continued in Australia with more firms, banks and health services hit; UK firms warned of cybersecurity reckoning. Follow updates.",
-      "ts": 1796856280000,
-      "img": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/093c34d8c3b8b35a7e7df2c81d97315a5ae678bc",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Cyberattacks sweep big four banks, state health services",
-        "desc": "The wave of digital breaches continued in Australia with more firms, banks and health services hit; UK firms warned of cybersecurity reckoning. Follow updates.",
-        "link": "https://www.afr.com/politics/federal/australia-news-live-updates-cyberattacks-sweep-big-four-banks-state-health-services-20261210-p61l8r?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      }
@@ -820,6 +810,62 @@
      },
      {
       "id": 26,
+      "headline": "How 'ruthless' Real Madrid were able to beat Arsenal",
+      "summary": "Match of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory.",
+      "ts": 1796858257000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc0f/live/d072e000-f426-11f1-a177-cdd300155b36.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Sport",
+        "lean": "centre",
+        "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
+        "desc": "Match of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory.",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Premier League confirms VAR errors against Man City in Arsenal draw",
+        "desc": "More bad news for Manchester City, with confirmation VAR made two key errors in Arsenal's favour in the teams' top-of-the-table Premier League clash which ended in a draw.",
+        "link": "https://www.abc.net.au/news/2026-12-10/premier-league-confirms-var-key-errors-man-city-arsenal/107482300"
+       }
+      ]
+     },
+     {
+      "id": 27,
+      "headline": "Mystery surrounds Madison Keys’ Australian Open withdrawal: ‘Not pregnant’",
+      "summary": "Tongues began wagging when the 31-year-old’s name wasn’t on the entry list.",
+      "ts": 1796857554000,
+      "img": "https://images.7news.com.au/publication/C-23278386/efca30d0cd7472c3de4cfd33acfd2caecf45c737-16x9-x0y2w1280h720.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "Mystery surrounds Madison Keys’ Australian Open withdrawal: ‘Not pregnant’",
+        "desc": "Tongues began wagging when the 31-year-old’s name wasn’t on the entry list.",
+        "link": "https://7news.com.au/sport/tennis/mystery-surrounds-madison-keys-australian-open-withdrawal-not-pregnant-c-23278386"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Former champ Keys to miss Australian Open but 'not pregnant'",
+        "desc": "2025 Australian Open champion Madison Keys confirms she will miss next month's tournament, while threatening to block people wrongly speculating that she is pregnant.",
+        "link": "https://www.abc.net.au/news/2026-12-10/former-champ-keys-misses-australian-open-but-not-pregnant/107482180"
+       }
+      ]
+     },
+     {
+      "id": 28,
       "headline": "Cameron Munster unveiled by South Sydney ahead of final year at Melbourne Storm",
       "summary": "‘It was a difficult decision, but I feel it’s the right time for a new challenge for me and my family.’",
       "ts": 1796856245000,
@@ -840,42 +886,14 @@
        {
         "outlet": "ABC Sport",
         "lean": "centre",
-        "title": "Breaking: Storm great Munster to leave at end of 2027, headed for Rabbitohs",
+        "title": "Storm great Munster to leave at end of 2027, headed for Rabbitohs",
         "desc": "Melbourne Storm great Cameron Munster will leave the club at the end of next season, heading to the South Sydney Rabbitohs in 2028.",
         "link": "https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510"
        }
       ]
      },
      {
-      "id": 27,
-      "headline": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-      "summary": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
-      "ts": 1796854642000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37a3/live/23bcaa50-f41a-11f1-a177-cdd300155b36.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC Sport",
-        "lean": "centre",
-        "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-        "desc": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
-        "link": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Premier League confirms VAR errors against Man City in Arsenal draw",
-        "desc": "More bad news for Manchester City, with confirmation VAR made two key errors in Arsenal's favour in the teams' top-of-the-table Premier League clash which ended in a draw.",
-        "link": "https://www.abc.net.au/news/2026-12-10/premier-league-confirms-var-key-errors-man-city-arsenal/107482300"
-       }
-      ]
-     },
-     {
-      "id": 28,
+      "id": 29,
       "headline": "Supercars champ Feeney announces major US move for 2027 season",
       "summary": "Triple Eight champion Broc Feeney announces he will join NASCAR in 2027 while juggling his Supercars title defence.",
       "ts": 1796779701000,
@@ -903,7 +921,7 @@
       ]
      },
      {
-      "id": 29,
+      "id": 30,
       "headline": "Athletics world mourns rising Ethiopian runner found dead her in home",
       "summary": "Ethiopian steeplechaser Frehiwot Gesese is found dead in her home, with police finding her husband's body in a forest nearby.",
       "ts": 1796765474000,
@@ -927,27 +945,6 @@
         "title": "World athletics rocked as rising steeplechaser Frehiwot Gesese, 20, found dead in her home",
         "desc": "Police have identified the main suspect as her husband, who subsequently took his own life and left a note.",
         "link": "https://7news.com.au/sport/athletics/world-athletics-rocked-as-rising-steeplechaser-frehiwot-gesese-20-found-dead-in-her-home-c-23272593"
-       }
-      ]
-     },
-     {
-      "id": 30,
-      "headline": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-      "summary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
-      "ts": 1796856046000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f54/live/a4976550-f412-11f1-a177-cdd300155b36.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC Sport",
-        "lean": "centre",
-        "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-        "desc": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss"
        }
       ]
      }
@@ -987,10 +984,10 @@
      },
      {
       "id": 32,
-      "headline": "Taylor Sheridan Backs Out Of Testifying Before US Congress This Week",
-      "summary": "After it was previously reported that Taylor Sheridan would be testifying before Congress, it turns out he’s not heading to Capitol Hill after all.",
-      "ts": 1796854036000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/taylor-sheridan-as-travis-wheatley-in-yellowstone.jpg",
+      "headline": "Marvel Unveils Design For Venom's Official Armored Form",
+      "summary": "Venom's new armored design is officially set to debut in 2027, with a brand-new look and symbol for Eddie Brock and his classic symbiote.",
+      "ts": 1796860818000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/agent-venom-web-swings-in-front-of-an-explosion.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1000,25 +997,39 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Taylor Sheridan Backs Out Of Testifying Before US Congress This Week",
-        "desc": "After it was previously reported that Taylor Sheridan would be testifying before Congress, it turns out he’s not heading to Capitol Hill after all.",
-        "link": "https://screenrant.com/taylor-sheridan-congress-no-testify-film-tax-bill/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Taylor Sheridan Won’t Testify on Hollywood Tax Credit, While Cost Estimate Soars Above $100 Billion",
-        "desc": "Taylor Sheridan will not be testifying at a Capitol Hill hearing on Thursday on the need for a Hollywood tax incentive due to a scheduling conflict, a source confirmed to Variety. Meanwhile, multiple sources confirmed that lawmakers have received an initial cost estimate for the bill that exceeds $100 billion over 10 years. A source […]",
-        "link": "https://variety.com/2026/film/news/taylor-sheridan-testify-hollywood-tax-credit-1236970655/"
+        "title": "Marvel Unveils Design For Venom's Official Armored Form",
+        "desc": "Venom's new armored design is officially set to debut in 2027, with a brand-new look and symbol for Eddie Brock and his classic symbiote.",
+        "link": "https://screenrant.com/venom-new-design-armored/"
        }
       ]
      },
      {
       "id": 33,
-      "headline": "‘Dune: Part Three’ Review: A Spectacular Visual Feast And Strong Cast Makes Denis Villeneuve’s Dark Trilogy Finale Worth The Journey",
-      "summary": "Since the age of 14 when he fell in love with Frank Herbert’s novel Dune, Denis Villeneuve has been obsessed with turning it into an epic motion picture, an imposing task the great David Lynch once tried and failed to successfully make work on the big screen. Villeneuve had other ideas and, even opening in […]",
-      "ts": 1796853604000,
-      "img": "https://deadline.com/wp-content/uploads/2026/11/Dune-Part-Three-Timothee-Chalamet.png",
+      "headline": "What Happened To Krystal S. After My 600-Lb Life Season 12",
+      "summary": "Krystal’s life has changed after appearing on My 600-Lb Life. She successfully lost a significant amount of weight and is now in a new relationship.",
+      "ts": 1796859918000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-09-at-6-23-15-pm.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "What Happened To Krystal S. After My 600-Lb Life Season 12",
+        "desc": "Krystal’s life has changed after appearing on My 600-Lb Life. She successfully lost a significant amount of weight and is now in a new relationship.",
+        "link": "https://screenrant.com/krystal-s-my-600-lb-life-season-12-update/"
+       }
+      ]
+     },
+     {
+      "id": 34,
+      "headline": "Kinepolis CEO Eddy Duquenne Set For CinemaCon Honor",
+      "summary": "Eddy Duquenne, the chief executive of Belgian-based global exhibitor Kinepolis, will receive CinemaCon’s Marquee Award during the 2027 edition of the leading theatrical exhibition industry event sponsored by Cinema United. The honor, presented during opening night of the Las Vegas confab at Caesar’s Palace, recognizes “an exceptional executive within theatrical exhibition whose strategic vision, l",
+      "ts": 1796859831000,
+      "img": "https://deadline.com/wp-content/uploads/2026/04/CinemaCon-logo.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1028,46 +1039,18 @@
        {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "‘Dune: Part Three’ Review: A Spectacular Visual Feast And Strong Cast Makes Denis Villeneuve’s Dark Trilogy Finale Worth The Journey",
-        "desc": "Since the age of 14 when he fell in love with Frank Herbert’s novel Dune, Denis Villeneuve has been obsessed with turning it into an epic motion picture, an imposing task the great David Lynch once tried and failed to successfully make work on the big screen. Villeneuve had other ideas and, even opening in […]",
-        "link": "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "‘Dune: Part Three’ Review: Colossal Spectacle Enthralls in Denis Villeneuve’s Trilogy Closer, Even When the Story Ices Us Out",
-        "desc": "“Dune: Part Two” ended not on a cliffhanger, exactly, but on a note of baleful pause: Paul Atreides, long-prophesied messiah of the Fremen people, defeats the Padishah Emperor of the Known Universe, pledges to marry Irulan, daughter of said emperor, for political gain, and triggers a holy war in the process. You didn’t need to […]",
-        "link": "https://variety.com/2026/film/reviews/dune-part-three-review-1236969859/"
-       }
-      ]
-     },
-     {
-      "id": 34,
-      "headline": "BET to Premiere Micro-Budget Holiday Comedy ‘Naughty or Nice’ Starring 11-Year-Old King Moore",
-      "summary": "Emerging filmmakers Kayla Walker and Justin “Mouche” Carmouche are experiencing their very own Christmas Eve miracle this holiday season. BET is set to premiere the pair’s independently produced debut comedy “Naughty or Nice” on Dec. 24 at 5:30 p.m. ET, which stars 11-year-old King Moore. “Naughty or Nice” follows Jamal (Moore), a resourceful 10-year-old determined […]",
-      "ts": 1796856861000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/Money-Reveal.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "BET to Premiere Micro-Budget Holiday Comedy ‘Naughty or Nice’ Starring 11-Year-Old King Moore",
-        "desc": "Emerging filmmakers Kayla Walker and Justin “Mouche” Carmouche are experiencing their very own Christmas Eve miracle this holiday season. BET is set to premiere the pair’s independently produced debut comedy “Naughty or Nice” on Dec. 24 at 5:30 p.m. ET, which stars 11-year-old King Moore. “Naughty or Nice” follows Jamal (Moore), a resourceful 10-year-old determined […]",
-        "link": "https://variety.com/2026/tv/news/king-moore-naughty-nice-kayla-walker-justin-carmouche-bet-1236970566/"
+        "title": "Kinepolis CEO Eddy Duquenne Set For CinemaCon Honor",
+        "desc": "Eddy Duquenne, the chief executive of Belgian-based global exhibitor Kinepolis, will receive CinemaCon’s Marquee Award during the 2027 edition of the leading theatrical exhibition industry event sponsored by Cinema United. The honor, presented during opening night of the Las Vegas confab at Caesar’s Palace, recognizes “an exceptional executive within theatrical exhibition whose strategic vision, l",
+        "link": "https://deadline.com/2026/12/kinepolis-ceo-eddy-duquenne-set-for-cinemacon-honor-1237245987/"
        }
       ]
      },
      {
       "id": 35,
-      "headline": "GTA 6: What's Actually On The Hard Drive?",
-      "summary": "The hard drive is the most consequential item in GTA 6, but what's actually on there that's got Jason and Lucia in so much trouble?",
-      "ts": 1796856672000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gta-6-cal-seeing-what-s-on-the-hard-drive-last-scene.jpg",
+      "headline": "Oscar Predictions: Best Original Song — Taylor Swift, Jesse Eisenberg and Guitarricadelafuente Lead an Open Music Field",
+      "summary": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect […]",
+      "ts": 1796859300000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/2308620830.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1075,20 +1058,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Screen Rant",
+        "outlet": "Variety",
         "lean": "centre",
-        "title": "GTA 6: What's Actually On The Hard Drive?",
-        "desc": "The hard drive is the most consequential item in GTA 6, but what's actually on there that's got Jason and Lucia in so much trouble?",
-        "link": "https://screenrant.com/gta-6-hard-drive-story-explainer/"
+        "title": "Oscar Predictions: Best Original Song — Taylor Swift, Jesse Eisenberg and Guitarricadelafuente Lead an Open Music Field",
+        "desc": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect […]",
+        "link": "https://variety.com/feature/2027-oscars-best-original-song-predictions-1236878522/"
        }
       ]
      },
      {
       "id": 36,
-      "headline": "Christian Bale’s R-Rated Sci-Fi Box Office Bomb Addressed By Director 9 Months Later",
-      "summary": "Nine months after the R-rated sci-fi movie bombed at the box office, the director is addressing the financial performance and overall reception.",
-      "ts": 1796856638000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/christian-bale-smiling-on-a-red-carpet-for-the-bride.jpg",
+      "headline": "Florian Zeller on Finding a ‘Delicate, Almost Feminine’ Side of Javier Bardem for ‘Bunker’ and the Cat With Anthony Hopkins’ Eyes",
+      "summary": "Javier Bardem hasn’t been this good in over a decade. That’s how my conversation begins with Oscar winner Florian Zeller, the writer and director of “Bunker,” which world premiered at the Venice Film Festival back in Sept. “We know all of his beautiful performances over the years, and he has done so many characters, but […]",
+      "ts": 1796859000000,
+      "img": "https://variety.com/wp-content/uploads/2026/08/The-Bunker-Behind-the-Scenes-Florian-Zeller.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1096,11 +1079,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Screen Rant",
+        "outlet": "Variety",
         "lean": "centre",
-        "title": "Christian Bale’s R-Rated Sci-Fi Box Office Bomb Addressed By Director 9 Months Later",
-        "desc": "Nine months after the R-rated sci-fi movie bombed at the box office, the director is addressing the financial performance and overall reception.",
-        "link": "https://screenrant.com/the-bride-box-office-bomb-maggie-gyllenhaal-response/"
+        "title": "Florian Zeller on Finding a ‘Delicate, Almost Feminine’ Side of Javier Bardem for ‘Bunker’ and the Cat With Anthony Hopkins’ Eyes",
+        "desc": "Javier Bardem hasn’t been this good in over a decade. That’s how my conversation begins with Oscar winner Florian Zeller, the writer and director of “Bunker,” which world premiered at the Venice Film Festival back in Sept. “We know all of his beautiful performances over the years, and he has done so many characters, but […]",
+        "link": "https://variety.com/2026/film/awards/florian-zeller-bunker-javier-bardem-anthony-hopkins-cat-1236969349/"
        }
       ]
      }
@@ -1108,30 +1091,30 @@
    }
   ],
   "sourcesOk": [
-   "Crikey",
-   "ABC News",
    "The Age",
-   "Fox News",
-   "Fox News Politics",
-   "BBC World",
+   "ABC News",
+   "Crikey",
+   "7News",
    "The Age Federal Politics",
+   "Fox News Politics",
+   "Fox News",
+   "BBC World",
    "Ars Technica",
+   "The Verge",
+   "ABC Business",
    "The Age Business",
    "The Conversation",
-   "BBC Tech",
-   "The Verge",
-   "Fox Business",
    "AFR",
-   "ABC Business",
-   "7News",
    "ABC Sport",
+   "Fox Business",
    "Variety",
+   "BBC Tech",
    "Deadline",
    "BBC Sport",
-   "Daily Mail Australia",
+   "Screen Rant",
    "SBS News",
    "Anime News Network",
-   "Screen Rant",
+   "Daily Mail Australia",
    "7News Sport"
   ],
   "sourcesFailed": [
@@ -1331,7 +1314,7 @@
   {
    "title": "[VIC] Yearly Myki Pass (Zones 1-29) $1111.50 (+ $6 Card Fee) @ Transport Victoria",
    "link": "https://www.ozbargain.com.au/node/988119",
-   "votes": 298,
+   "votes": 303,
    "neg": 0,
    "category": "Travel",
    "ts": 1796791216000
@@ -1339,7 +1322,7 @@
   {
    "title": "[PC, Steam] Free - Call of Juarez: Gunslinger @ Steam",
    "link": "https://www.ozbargain.com.au/node/988234",
-   "votes": 147,
+   "votes": 174,
    "neg": 0,
    "category": "Gaming",
    "ts": 1796839206000
@@ -1347,7 +1330,7 @@
   {
    "title": "[PS5, Steam, PC] Back Then $0 (Was up to $22.95) @ PlayStation Store & Steam",
    "link": "https://www.ozbargain.com.au/node/988196",
-   "votes": 122,
+   "votes": 128,
    "neg": 0,
    "category": "Gaming",
    "ts": 1796808815000
@@ -1355,7 +1338,7 @@
   {
    "title": "Free Hungry Jack's Cheeseburger (in-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL Round 12) @ Hungry Jack's App",
    "link": "https://www.ozbargain.com.au/node/988185",
-   "votes": 87,
+   "votes": 92,
    "neg": 0,
    "category": "Dining & Takeaway",
    "ts": 1796805949000
@@ -1363,23 +1346,15 @@
   {
    "title": "IKEA Family Member: Spend $25 on Qualifying Food at IKEA Restaurant Get $15 In-Store Voucher (No Min. Spend) @ IKEA",
    "link": "https://www.ozbargain.com.au/node/988118",
-   "votes": 85,
+   "votes": 88,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1796791160000
   },
   {
-   "title": "GWM Haval H6 Lux HEV $35,990 Driveaway, Lux PHEV $38,990 Driveaway @ GWM",
-   "link": "https://www.ozbargain.com.au/node/988083",
-   "votes": 83,
-   "neg": 0,
-   "category": "Automotive",
-   "ts": 1796780721000
-  },
-  {
    "title": "15% off $100 Netflix eGift Cards (Max 3 Per Customer) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/988226",
-   "votes": 77,
+   "votes": 81,
    "neg": 0,
    "category": "Other",
    "ts": 1796821308000
@@ -1387,7 +1362,7 @@
   {
    "title": "Blunt Compact Metro Umbrellas: 2 for $154.80 ($77.40 Each) Delivered @ Rushfaster",
    "link": "https://www.ozbargain.com.au/node/988111",
-   "votes": 75,
+   "votes": 80,
    "neg": 0,
    "category": "Fashion & Apparel",
    "ts": 1796788122000
@@ -1409,20 +1384,20 @@
    "ts": 1796809918000
   },
   {
+   "title": "[Steam, Windows, MacOS, Linux] Hollow Knight $10.97 (50% off) / Hollow Knight: Silksong $22.12 (25% off) @ Steam",
+   "link": "https://www.ozbargain.com.au/node/988236",
+   "votes": 46,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796842865000
+  },
+  {
    "title": "Indomie Mi Goreng 5pk $2.79, Red Island Olive Oil 3L $39.60, Sirena Tuna Lite 425g $5.10 + Delivery + Fees @ Coles UberEats",
    "link": "https://www.ozbargain.com.au/node/988168",
    "votes": 41,
    "neg": 0,
    "category": "Groceries",
    "ts": 1796800022000
-  },
-  {
-   "title": "[Steam, Windows, MacOS, Linux] Hollow Knight $10.97 (50% off) / Hollow Knight: Silksong $22.12 (25% off) @ Steam",
-   "link": "https://www.ozbargain.com.au/node/988236",
-   "votes": 40,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796842865000
   },
   {
    "title": "OnePass Mobile 365-Day Prepaid SIM Plan 400GB $169, 600GB $199 Delivered (Includes OnePass Membership) @ OnePass Mobile",
@@ -1435,7 +1410,7 @@
   {
    "title": "Free Large Pepperoni Pizza for The First 100 in-Store Customers, Large Pizza $7 (12/12) @ Pizza Hut (Participating Restaurants)",
    "link": "https://www.ozbargain.com.au/node/988194",
-   "votes": 32,
+   "votes": 35,
    "neg": 0,
    "category": "Dining & Takeaway",
    "ts": 1796808052000
@@ -1443,10 +1418,18 @@
   {
    "title": "3 Months Free Apple Music (Individual or Family, New Subscribers Only) @ Apple",
    "link": "https://www.ozbargain.com.au/node/988204",
-   "votes": 30,
+   "votes": 35,
    "neg": 1,
    "category": "Entertainment",
    "ts": 1796811691000
+  },
+  {
+   "title": "007 First Light (Deluxe Edition) $55.97 (50% off) @ Steam",
+   "link": "https://www.ozbargain.com.au/node/988238",
+   "votes": 29,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1796846490000
   }
  ],
  "carried": {}
