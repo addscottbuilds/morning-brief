@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T10:34:53.151Z",
+ "generatedAt": "2026-12-11T20:36:45.952Z",
  "markets": {
   "items": [
    {
@@ -57,22 +57,22 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6537,
-    "chgPct": -0.9665429159250177,
+    "price": 0.6527,
+    "chgPct": -1.1180397142791176,
     "high52": 0.7277,
-    "off52": -10.169025697402786
+    "off52": -10.306444963583903
    }
   ],
   "failed": [],
   "note": "SEMI is 40% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
    {
-    "sym": "NVDA",
-    "name": "Nvidia",
+    "sym": "AVGO",
+    "name": "Broadcom",
     "market": "US",
-    "price": 125.57,
+    "price": 347.19,
     "currency": "USD",
-    "chgPct": -5.458520497232928
+    "chgPct": 7.602428581008297
    },
    {
     "sym": "REA.AX",
@@ -81,6 +81,14 @@
     "price": 156.37,
     "currency": "AUD",
     "chgPct": -5.230303030303028
+   },
+   {
+    "sym": "META",
+    "name": "Meta",
+    "market": "US",
+    "price": 683.05,
+    "currency": "USD",
+    "chgPct": 5.1914207888549635
    },
    {
     "sym": "BHP.AX",
@@ -99,20 +107,12 @@
     "chgPct": -4.13165086837458
    },
    {
-    "sym": "GOOGL",
-    "name": "Alphabet",
-    "market": "US",
-    "price": 271.98,
-    "currency": "USD",
-    "chgPct": -3.737526801710594
-   },
-   {
-    "sym": "MSFT",
-    "name": "Microsoft",
-    "market": "US",
-    "price": 441.6,
-    "currency": "USD",
-    "chgPct": -3.5576260951977203
+    "sym": "MQG.AX",
+    "name": "Macquarie",
+    "market": "ASX",
+    "price": 230.55,
+    "currency": "AUD",
+    "chgPct": -3.4507280530215247
    }
   ]
  },
@@ -125,10 +125,80 @@
     "stories": [
      {
       "id": 0,
-      "headline": "Punch the baby monkey dies, Japan's Ichikawa zoo says",
-      "summary": "The Japanese macaque had become an international sensation this year as he was rarely seen without a stuffed orangutan toy.",
-      "ts": 1796984687000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/3b692d0eb5f7be5a2480022c283308bd?impolicy=wcms_crop_resize&cropH=1532&cropW=2723&xPos=182&yPos=245&width=862&height=485",
+      "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "ts": 1797016430000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Zohran Mamdani celebrates Benjamin Netanyahu's loss in Israeli election",
+        "desc": "New York Mayor Zohran Mamdani says he's thankful Netanyahu is out after Gadi Eisenkot's government won a 58-50 confidence vote in the Knesset.",
+        "link": "https://www.foxnews.com/politics/zohran-mamdani-celebrates-benjamin-netanyahu-loss-israeli-election"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+        "desc": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Gadi Eisenkot ousts Benjamin Netanyahu to become Israel's prime minister",
+        "desc": "The former Israeli army chief secured parliamentary backing, allowing his fragile coalition to form a government.",
+        "link": "https://www.sbs.com.au/news/article/gadi-eisenkot-ousts-benjamin-netanyahu-to-become-israels-prime-minister/20iqsyiz7"
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "headline": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "ts": 1797014844000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+        "desc": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+        "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Dozens killed in Russian attacks on Ukraine as Trump flags a ‘holiday ceasefire’",
+        "desc": "Donald Trump said Vladimir Putin had agreed to two short ceasefires, hours after 20 people were killed in a Russian strike on a bus in Ukraine, while a car bomb in Kyiv killed four.",
+        "link": "https://www.theage.com.au/world/europe/absolutely-insane-dozens-killed-in-russian-bus-strikes-car-bombing-in-ukraine-20261212-p61lw6.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Putin agrees to ceasefire, Trump says, after Russian strikes kill 29",
+        "desc": "A car bomb in central Kyiv has killed four people, including a senior Ukrainian military commander, while Russian strikes on buses in south-eastern Ukraine have killed 25 people.",
+        "link": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690"
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "headline": "Matildas to face champions Spain in tough World Cup opener",
+      "summary": "Australia faces the ultimate test first up after drawing Spain in Group C of the 2027 Women's World Cup.",
+      "ts": 1797020159000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/106cb33f1b90d9828084b7244a5db7c8?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -138,9 +208,121 @@
        {
         "outlet": "ABC News",
         "lean": "centre",
-        "title": "Punch the baby monkey dies, Japan's Ichikawa zoo says",
-        "desc": "The Japanese macaque had become an international sensation this year as he was rarely seen without a stuffed orangutan toy.",
-        "link": "https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490"
+        "title": "Matildas to face champions Spain in tough World Cup opener",
+        "desc": "Australia faces the ultimate test first up after drawing Spain in Group C of the 2027 Women's World Cup.",
+        "link": "https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Matildas to face reigning champions Spain, but World Cup draw offers a silver lining",
+        "desc": "Joe Montemurro’s Australian side has landed in Group C alongside the best team in the world, yet there is a viable pathway for them to reach the knockout stage in Brazil next year.",
+        "link": "https://www.theage.com.au/sport/soccer/matildas-to-face-reigning-champions-spain-but-world-cup-draw-offers-a-silver-lining-20261212-p61lqx.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 3,
+      "headline": "2028 Maserati Levante revealed as Italian brand details extensive Chinese collaboration",
+      "summary": "Maserati plans to offer a mix of hybrid V6 vehicles based on its own platform, plus EVs and EREVs developed with Chinese partners.",
+      "ts": 1797019778000,
+      "img": "https://images.7news.com.au/publication/C-23287835/647af1f86f8feb63d6a75b440c3c95e8154c9ec2-16x9-x0y73w1397h786.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Former CIA executive details what top-secret Chinese intel AI firms like OpenAI, Anthropic may be receiving",
+        "desc": "Top U.S. tech faces Chinese economic espionage costing up to $600 billion yearly, says ex-CIA official William Usher, as AI firms get briefings.",
+        "link": "https://www.foxnews.com/us/former-cia-executive-details-top-secret-chinese-intel-ai-firms-openai-anthropic-receiving"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "2028 Maserati Levante revealed as Italian brand details extensive Chinese collaboration",
+        "desc": "Maserati plans to offer a mix of hybrid V6 vehicles based on its own platform, plus EVs and EREVs developed with Chinese partners.",
+        "link": "https://7news.com.au/motoring/2028-maserati-levante-revealed-as-italian-brand-details-extensive-chinese-collaboration-c-23287835"
+       }
+      ]
+     },
+     {
+      "id": 4,
+      "headline": "How Cooper Woods calms the chaos of a 'dream' year following Olympic gold",
+      "summary": "In the 10 months since winning Australia's first gold medal of the 2026 Milano-Cortina Winter Olympic Games, Cooper Woods has walked through many doors opened on account of his success. But staying focused on the snow remains his goal.",
+      "ts": 1797019110000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/54b6dbaea95c0bb4bf8e8f81a6399919?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=400&yPos=263&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "How Cooper Woods calms the chaos of a 'dream' year following Olympic gold",
+        "desc": "In the 10 months since winning Australia's first gold medal of the 2026 Milano-Cortina Winter Olympic Games, Cooper Woods has walked through many doors opened on account of his success. But staying focused on the snow remains his goal.",
+        "link": "https://www.abc.net.au/news/2026-12-12/cooper-woods-returns-to-world-cup-a-year-after-olympic-gold/107223732"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+        "desc": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+        "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 5,
+      "headline": "Jess Wilson's decision on the Suburban Rail Loop may be start of her legacy",
+      "summary": "Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire east-west road link may have been opened by now. It would probably even have some potholes.",
+      "ts": 1797016266000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/295f75ea6d7f68c422b7bfdbbbb29f25?impolicy=wcms_crop_resize&cropH=506&cropW=900&xPos=0&yPos=84&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Jess Wilson's decision on the Suburban Rail Loop may be start of her legacy",
+        "desc": "Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire east-west road link may have been opened by now. It would probably even have some potholes.",
+        "link": "https://www.abc.net.au/news/2026-12-12/jess-wilson-suburban-rail-loop-srl-future-decision/107489888"
+       },
+       {
+        "outlet": "Crikey",
+        "lean": "left",
+        "title": "The Snoop: Russian embassy goes rogue, Labor blames Jess Wilson for Labor policy, and more",
+        "desc": "Plus: ABC and other media to pay costs over the case of the high-profile married Queensland man. The post The Snoop: Russian embassy goes rogue, Labor blames Jess Wilson for Labor policy, and more appeared first on Crikey.",
+        "link": "https://www.crikey.com.au/2026/12/11/jess-wilson-labor-public-transport-russian-embassy-wwe-mr-beast/"
+       }
+      ]
+     },
+     {
+      "id": 6,
+      "headline": "Viral monkey Punch dies aged one at Japanese zoo",
+      "summary": "The pint-sized creature won hearts around the world after he was pictured hugging a stuffed toy.",
+      "ts": 1797014743000,
+      "img": "https://images.7news.com.au/publication/C-23288277/3f343670370d8593345660682e246525ab3f19e9-16x9-x0y52w800h450.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1",
+        "desc": "Viral Japanese zoo monkey Punch, beloved for hugging a stuffed orangutan toy, died after losing his appetite, with the Ichikawa zoo announcing a memorial.",
+        "link": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1"
        },
        {
         "outlet": "7News",
@@ -148,202 +330,6 @@
         "title": "Viral monkey Punch dies aged one at Japanese zoo",
         "desc": "The pint-sized creature won hearts around the world after he was pictured hugging a stuffed toy.",
         "link": "https://7news.com.au/news/world/viral-monkey-punch-dies-aged-one-at-japanese-zoo-c-23288277"
-       },
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Internet star Punch the monkey dies at Japanese zoo",
-        "desc": "Footage of the macaque and the stuffed orangutan he was given after being abandoned by his mother went viral earlier this year.",
-        "link": "https://www.theage.com.au/world/asia/internet-star-punch-the-monkey-dies-at-japanese-zoo-20261211-p61lvt.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 1,
-      "headline": "Former NRL player Josh McGuire sentenced for assaulting child",
-      "summary": "The ex-Brisbane Broncos forward has been released without a conviction.",
-      "ts": 1796980347000,
-      "img": "https://images.7news.com.au/publication/C-23288095/7aa6dcab7f9d6575cc159b53495d0ad458aff133-16x9-x0y75w800h450.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Former NRL star sentenced for assaulting child",
-        "desc": "The ex-Queensland State of Origin forward walked out of Brisbane District Court after being released without a conviction when sentenced on Friday.",
-        "link": "https://www.theage.com.au/national/queensland/former-nrl-star-sentenced-for-assaulting-child-20261211-p61lvm.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Former NRL player Josh McGuire sentenced for assaulting child",
-        "desc": "The ex-Brisbane Broncos forward has been released without a conviction.",
-        "link": "https://7news.com.au/news/crime/former-nrl-player-josh-mcguire-sentenced-for-assaulting-child-c-23288095"
-       },
-       {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "NBA's gambling problem spirals as former player Ed Davis pleads guilty to rigging props",
-        "desc": "Ed Davis flipped his plea to guilty in the NBA betting scandal one day after ex-teammate Malik Beasley, admitting he leaked prop bet info as a loan shark.",
-        "link": "https://www.foxnews.com/outkick-sports/nbas-gambling-problem-spirals-former-player-ed-davis-pleads-guilty-rigging-props"
-       }
-      ]
-     },
-     {
-      "id": 2,
-      "headline": "Why Australians can be left waiting days to get their own money back",
-      "summary": "Government ministers have praised retailers for shutting services quickly, but advocates warn that families will bear the financial costs.",
-      "ts": 1796979115000,
-      "img": "https://assets.sbs.com.au/dims4/default/d499d05/2147483647/strip/false/crop/2471x1135+0+128/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6b%2F73%2F1bb1e48145cdbc932ab1719a5cc2%2F20190515001399429556-original.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Inglis drops Mitchell off Starc's bowling",
-        "desc": "Josh Inglis puts down a catch at third slip off the bowling of Mitchell Starc, reprieving Daryl Mitchell.",
-        "link": "https://www.theage.com.au/national/inglis-drops-mitchell-off-starcs-bowling-20261211-p61lva.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Mitchell Starc fires back at heckler who says nobody paid to watch him play - as fans are evicted from stadium for second time in two days",
-        "desc": "Starc was fielding near the Members End at Optus Stadium in Perth when spectators could be heard yelling at him on day two of the First Test between Australia and New Zealand.",
-        "link": "https://www.dailymail.com/sport/cricket/article-16361417/mitchell-starc-hecklers-evicted-optus-stadium-perth.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "Why Australians can be left waiting days to get their own money back",
-        "desc": "Government ministers have praised retailers for shutting services quickly, but advocates warn that families will bear the financial costs.",
-        "link": "https://www.sbs.com.au/news/article/woolworths-cyber-outage-refund-delays-australian-payment-system-debt-spiral/vopj1gz5y"
-       }
-      ]
-     },
-     {
-      "id": 3,
-      "headline": "Prince Harry, Meghan caught up in Singapore’s Changi Airport cyberattack",
-      "summary": "It’s uncertain how many Australian travellers may be caught up in a cyberattack exposing passport details for 1.7 million people.",
-      "ts": 1796974403000,
-      "img": "https://images.7news.com.au/publication/C-23287322/9f9f939f7f47f6c41c62f9e8c00f91c065bb3896-16x9-x0y0w1280h720.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Prince Harry, Meghan caught up in Singapore’s Changi Airport cyberattack",
-        "desc": "It’s uncertain how many Australian travellers may be caught up in a cyberattack exposing passport details for 1.7 million people.",
-        "link": "https://7news.com.au/technology/prince-harry-meghan-caught-up-in-singapores-changi-airport-cyberattack-c-23287322"
-       },
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-        "desc": "The airport is now warning passengers to be on alert for scam calls or emails.",
-        "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "The 'pirate's code' that can dictate where our stolen data ends up",
-        "desc": "When hackers demand a ransom for stolen customer data, companies face a difficult choice. And the stakes can be enormous.",
-        "link": "https://www.sbs.com.au/news/article/stolen-australian-data-dark-web-marketplace/3t3et67yz"
-       }
-      ]
-     },
-     {
-      "id": 4,
-      "headline": "David Jones the latest to be hit by cyberattack",
-      "summary": "David Jones has been hit by a cyberattack, the latest in a string of Australian businesses targeted.",
-      "ts": 1796985204000,
-      "img": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/ed689e8e136bc1f6723e5ed5d23467f32daba1b2",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "David Jones the latest to be hit by cyberattack",
-        "desc": "David Jones has been hit by a cyberattack, the latest in a string of Australian businesses targeted.",
-        "link": "https://www.theage.com.au/national/david-jones-the-latest-to-be-hit-by-cyberattack-20261211-p61lvw.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "David Jones' customer database hacked - just after announcing its final store closure dates",
-        "desc": "David Jones is the latest victim of the nationwide hacking scandal - as it confirms the final trade dates for its 19 stores that are set to close.",
-        "link": "https://www.dailymail.com/news/article-16361937/David-Jones-announces-final-store-closure-dates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 5,
-      "headline": "Australia vs NZ Test LIVE updates: Rocchiccioli snares late wicket after Black Caps take lead, Paine breaks Sandpapergate silence",
-      "summary": "Despite Corey Rocchiccioli taking a wicket in the last over of day three, New Zealand will take a lead into day four of the first Test after a record seventh partnership saw the tourists take the ascendancy.",
-      "ts": 1796983583000,
-      "img": "https://static.ffx.io/images/$zoom_0.377%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_424%2C$y_6/t_crop_custom/q_86%2Cf_auto/425400348cd0d448680905865398c5a0900e2170",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Australia vs NZ Test LIVE updates: Rocchiccioli snares late wicket after Black Caps take lead, Paine breaks Sandpapergate silence",
-        "desc": "Despite Corey Rocchiccioli taking a wicket in the last over of day three, New Zealand will take a lead into day four of the first Test after a record seventh partnership saw the tourists take the ascendancy.",
-        "link": "https://www.theage.com.au/sport/cricket/australia-vs-nz-test-live-updates-australia-search-for-wickets-on-day-three-in-perth-20261211-p61lko.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Justin Timberlake breaks silence on Britney Spears's explosive memoir after shock abortion reveal… as he talks being 'betrayed' by pop star",
-        "desc": "Justin Timberlake is opening up about the dramatic revelations in his ex-girlfriend Britney Spears's memoir in the new four-part docuseries, Timberlake.",
-        "link": "https://www.dailymail.com/tvshowbiz/article-16361753/Justin-Timberlake-breaks-silence-Britney-Spears-memoir-abortion.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 6,
-      "headline": "China tested 'weapon of mass destruction' over Pacific: newly released government files",
-      "summary": "DFAT saw an unarmed intercontinental ballistic missile launch in July as a \"test of a weapon of mass destruction over our region\".",
-      "ts": 1796982891000,
-      "img": "https://assets.sbs.com.au/dims4/default/26c9ba6/2147483647/strip/false/crop/2343x1077+0+0/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7c%2F04%2Fa5dec7c34e0595bd858f5f5f4188%2F20260707166894652018-original.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Russell Brand's ex-assistant claims she was assaulted by the '6ft 3in toddler' - as rapist rambles about 'good versus evil' in newly released video",
-        "desc": "The convicted sex offender is serving a 10-and-a-half-year prison sentence at HMP Littlehey for rape and sexual assault.",
-        "link": "https://www.dailymail.com/crime-desk/article-16360761/Russell-Brand-assistant-assaulted-rapist-video.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "China tested 'weapon of mass destruction' over Pacific: newly released government files",
-        "desc": "DFAT saw an unarmed intercontinental ballistic missile launch in July as a \"test of a weapon of mass destruction over our region\".",
-        "link": "https://www.sbs.com.au/news/article/china-tested-weapon-of-mass-destruction-over-our-region-newly-released-files-suggest/bsnalk6ik"
        }
       ]
      }
@@ -383,10 +369,10 @@
      },
      {
       "id": 8,
-      "headline": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests",
-      "summary": "The District of Columbia council is urging six Democratic governors-elect to pull National Guard troops deployed under Trump's public-safety initiative.",
-      "ts": 1796983254000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/11/931/523/national-guard-in-dc-001.jpg?ve=1&tl=1",
+      "headline": "Zohran Mamdani celebrates Benjamin Netanyahu's loss in Israeli election",
+      "summary": "New York Mayor Zohran Mamdani says he's thankful Netanyahu is out after Gadi Eisenkot's government won a 58-50 confidence vote in the Knesset.",
+      "ts": 1797016430000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Zohran_Hannukah.jpg?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -396,18 +382,18 @@
        {
         "outlet": "Fox News Politics",
         "lean": "right",
-        "title": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests",
-        "desc": "The District of Columbia council is urging six Democratic governors-elect to pull National Guard troops deployed under Trump's public-safety initiative.",
-        "link": "https://www.foxnews.com/politics/dc-leaders-urge-incoming-dem-governors-pull-national-guard-troops-white-house-touts-20000-arrests"
+        "title": "Zohran Mamdani celebrates Benjamin Netanyahu's loss in Israeli election",
+        "desc": "New York Mayor Zohran Mamdani says he's thankful Netanyahu is out after Gadi Eisenkot's government won a 58-50 confidence vote in the Knesset.",
+        "link": "https://www.foxnews.com/politics/zohran-mamdani-celebrates-benjamin-netanyahu-loss-israeli-election"
        }
       ]
      },
      {
       "id": 9,
-      "headline": "Accidental IRS group text to wrong lawyer fuels debate over policy critics say unfairly crushed landowners",
-      "summary": "Unsealed texts show IRS attorneys weighing fraud charges without badges of evidence as 75% penalties hit conservation easement cases.",
-      "ts": 1796983221000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/07/931/523/irs.jpg?ve=1&tl=1",
+      "headline": "GOP Rep Thomas Massie isn't ruling out a 2028 presidential bid as Dem ally backs idea: 'I hope he runs'",
+      "summary": "Rep. Thomas Massie is not ruling out the possibility of mounting a 2028 White House bid, while Rep. Ro Khanna, who is mulling a presidential bid, hopes that Massie runs.",
+      "ts": 1797016061000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/95dcca6e-thomas-massie-september-2026.png?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -417,18 +403,18 @@
        {
         "outlet": "Fox News Politics",
         "lean": "right",
-        "title": "Accidental IRS group text to wrong lawyer fuels debate over policy critics say unfairly crushed landowners",
-        "desc": "Unsealed texts show IRS attorneys weighing fraud charges without badges of evidence as 75% penalties hit conservation easement cases.",
-        "link": "https://www.foxnews.com/politics/accidental-irs-group-text-wrong-lawyer-fuels-debate-policy-critics-say-unfairly-crushed-landowners"
+        "title": "GOP Rep Thomas Massie isn't ruling out a 2028 presidential bid as Dem ally backs idea: 'I hope he runs'",
+        "desc": "Rep. Thomas Massie is not ruling out the possibility of mounting a 2028 White House bid, while Rep. Ro Khanna, who is mulling a presidential bid, hopes that Massie runs.",
+        "link": "https://www.foxnews.com/politics/gop-rep-thomas-massie-isnt-ruling-out-2028-presidential-bid-dem-ally-backs-idea-i-hope-he-runs"
        }
       ]
      },
      {
       "id": 10,
-      "headline": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
-      "summary": "FBI Director Kash Patel presented President Trump with a framed badge and plaque at Quantico, declaring him \"Special Agent Donald J. Trump\" before graduates.",
-      "ts": 1796973403000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/donald-trump-honorary-fbi-special-agent.jpg?ve=1&tl=1",
+      "headline": "Top Trump advisor under scrutiny for 17-month delay in blacklisting alleged Chinese spy’s firm",
+      "summary": "An ex-Commerce export control chief says the 17-month delay in blacklisting China-linked Megaspeed may have sought to appease Nvidia CEO Jensen Huang.",
+      "ts": 1797015654000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/howard-lutnick-commerce-secretary.png?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -438,18 +424,18 @@
        {
         "outlet": "Fox News Politics",
         "lean": "right",
-        "title": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
-        "desc": "FBI Director Kash Patel presented President Trump with a framed badge and plaque at Quantico, declaring him \"Special Agent Donald J. Trump\" before graduates.",
-        "link": "https://www.foxnews.com/politics/trump-bestowed-honorary-fbi-special-agent-title-national-academy-graduation"
+        "title": "Top Trump advisor under scrutiny for 17-month delay in blacklisting alleged Chinese spy’s firm",
+        "desc": "An ex-Commerce export control chief says the 17-month delay in blacklisting China-linked Megaspeed may have sought to appease Nvidia CEO Jensen Huang.",
+        "link": "https://www.foxnews.com/politics/top-trump-adviser-scrutiny-17-month-delay-blacklisting-alleged-chinese-spy-firm"
        }
       ]
      },
      {
       "id": 11,
-      "headline": "Luck has run out: Chalmers urged to find more money after budget reset",
-      "summary": "An economic downturn is driving up welfare costs and cutting tax receipts – a sharp turnaround after economists accused Labor of failing to bank a near-$500 billion windfall.",
-      "ts": 1796968179000,
-      "img": "https://static.ffx.io/images/$zoom_0.13206135428357652%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_66/t_crop_custom/q_86%2Cf_auto/3fe1a2157926417b98f9c30f25fae6d0dc555254",
+      "headline": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists'",
+      "summary": "The United States military conducted a deadly strike against a low-profile vessel on Friday, killing two alleged \"narco-terrorists,\" according to U.S. Southern Command.",
+      "ts": 1797013419000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Screenshot-2026-12-11-122840.png?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -457,20 +443,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Age Federal Politics",
-        "lean": "left",
-        "title": "Luck has run out: Chalmers urged to find more money after budget reset",
-        "desc": "An economic downturn is driving up welfare costs and cutting tax receipts – a sharp turnaround after economists accused Labor of failing to bank a near-$500 billion windfall.",
-        "link": "https://www.theage.com.au/politics/federal/ndis-infrastructure-axed-in-13b-savings-blitz-as-deficits-swell-and-spending-climbs-20261211-p61lkl.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists'",
+        "desc": "The United States military conducted a deadly strike against a low-profile vessel on Friday, killing two alleged \"narco-terrorists,\" according to U.S. Southern Command.",
+        "link": "https://www.foxnews.com/politics/us-military-strikes-vessel-eastern-pacific-kills-two-alleged-narco-terrorists"
        }
       ]
      },
      {
       "id": 12,
-      "headline": "Albanese should level with Australians about how bad our cybersummer is going to get",
-      "summary": "The prime minister would not even use the word “stockpile” when asked if Australians needed to prepare.",
-      "ts": 1796965493000,
-      "img": "https://static.ffx.io/images/$zoom_0.29449183190170675%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_7/t_crop_custom/q_86%2Cf_auto/fdb31a22ae0ed4564ddb528094b1d14c4106ab19",
+      "headline": "A year ago, no one knew when One Nation would peak. Now we do",
+      "summary": "One Nation’s accomplishment this year is entrenching itself in the political system. But on its current standing, it will remain on the margins of parliamentary power.",
+      "ts": 1797012000000,
+      "img": "https://static.ffx.io/images/$zoom_0.6814671814671814%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_139/t_crop_custom/q_86%2Cf_auto/03a48637831a46016b20e877fc8b51a64b27daaf",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -480,9 +466,9 @@
        {
         "outlet": "The Age Federal Politics",
         "lean": "left",
-        "title": "Albanese should level with Australians about how bad our cybersummer is going to get",
-        "desc": "The prime minister would not even use the word “stockpile” when asked if Australians needed to prepare.",
-        "link": "https://www.theage.com.au/politics/federal/albanese-should-level-with-australians-about-how-bad-our-cybersummer-is-going-to-get-20261211-p61lq7.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+        "title": "A year ago, no one knew when One Nation would peak. Now we do",
+        "desc": "One Nation’s accomplishment this year is entrenching itself in the political system. But on its current standing, it will remain on the margins of parliamentary power.",
+        "link": "https://www.theage.com.au/politics/federal/a-year-ago-no-one-knew-when-one-nation-would-peak-now-we-do-20261212-p61lnr.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
        }
       ]
      }
@@ -494,10 +480,10 @@
     "stories": [
      {
       "id": 13,
-      "headline": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone run",
-      "ts": 1796939996000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+      "ts": 1797006104000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d18/live/83573150-f57e-11f1-9aeb-93c1e64a38f2.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -505,27 +491,27 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "desc": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone run",
-        "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
-       },
-       {
         "outlet": "BBC Tech",
         "lean": "centre",
-        "title": "ChatGPT spots man is having stroke in chat about tech support",
-        "desc": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-        "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+        "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+        "desc": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+        "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "The passport data of world leaders was exposed by flaws in border systems",
+        "desc": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+        "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
        }
       ]
      },
      {
       "id": 14,
-      "headline": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had this model been in place, it would have ad",
-      "ts": 1796938096000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "summary": "Voyager 1 is now more than one light-day from Earth.",
+      "ts": 1797019650000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -533,27 +519,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Verge",
+        "outlet": "Ars Technica",
         "lean": "centre",
-        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-        "desc": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had this model been in place, it would have ad",
-        "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-       },
-       {
-        "outlet": "BBC Tech",
-        "lean": "centre",
-        "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-        "desc": "Huang's conduct has led to several investigations into Nvidia's operations.",
-        "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+        "desc": "Voyager 1 is now more than one light-day from Earth.",
+        "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
        }
       ]
      },
      {
       "id": 15,
-      "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "ts": 1796985151000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg",
+      "headline": "The Verge’s 2026 holiday gift guide",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. Open this post in the browser to view the embed. This year, we spent hours collecting our fa",
+      "ts": 1797019200000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -561,20 +540,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "BBC Tech",
+        "outlet": "The Verge",
         "lean": "centre",
-        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-        "desc": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-        "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+        "title": "The Verge’s 2026 holiday gift guide",
+        "desc": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. Open this post in the browser to view the embed. This year, we spent hours collecting our fa",
+        "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
        }
       ]
      },
      {
       "id": 16,
-      "headline": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the wor",
-      "ts": 1796980033000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the best games of 2026 that only just recently dropped temporarily to $39.99. Sony is offerin",
+      "ts": 1797019200000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -584,39 +563,18 @@
        {
         "outlet": "The Verge",
         "lean": "centre",
-        "title": "After outcry, Chamberlain decides it doesn’t own your data",
-        "desc": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the wor",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+        "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+        "desc": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the best games of 2026 that only just recently dropped temporarily to $39.99. Sony is offerin",
+        "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"
        }
       ]
      },
      {
       "id": 17,
-      "headline": "Who is Time Person of The Year Dario Amodei?",
-      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-      "ts": 1796964255000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC Tech",
-        "lean": "centre",
-        "title": "Who is Time Person of The Year Dario Amodei?",
-        "desc": "It comes as advances made by AI are triggering increased concerns about the technology.",
-        "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
-      "id": 18,
-      "headline": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "summary": "Jake Strasser read his speech from his phone. | Image: The Game Awards Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked the audience, including 1",
-      "ts": 1796957838000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_V1kBCc0VT6.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire and its subsidiaries",
+      "ts": 1797018945000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13411783/50056_115th_BC2_181485.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -626,9 +584,30 @@
        {
         "outlet": "The Verge",
         "lean": "centre",
-        "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-        "desc": "Jake Strasser read his speech from his phone. | Image: The Game Awards Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked the audience, including 1",
-        "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
+        "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+        "desc": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire and its subsidiaries",
+        "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
+       }
+      ]
+     },
+     {
+      "id": 18,
+      "headline": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+      "summary": "This week, state epidemiologists announced a unified definition for measles deaths.",
+      "ts": 1797018572000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+        "desc": "This week, state epidemiologists announced a unified definition for measles deaths.",
+        "link": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
        }
       ]
      }
@@ -640,78 +619,15 @@
     "stories": [
      {
       "id": 19,
-      "headline": "Woolworths ‘temporary’ supply gaps hide real damage caused by hack",
-      "summary": "Leaked documents reveal extensive damage to Woolworths’ IT systems as some states run low on stock. Cyber experts say it could be months before online systems are fully operational.",
-      "ts": 1796971737000,
-      "img": "https://static.ffx.io/images/$zoom_0.2118%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/64bfd96b337c6bca98a301674d660d2f8feaaccd",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Woolworths ‘temporary’ supply gaps hide real damage caused by hack",
-        "desc": "Leaked documents reveal extensive damage to Woolworths’ IT systems as some states run low on stock. Cyber experts say it could be months before online systems are fully operational.",
-        "link": "https://www.afr.com/companies/retail/woolworths-temporary-supply-gaps-hide-real-damage-caused-by-hack-20261211-p61lqp?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Hackers demand Monash IVF pay ransom by Sunday or patient data will be released",
-        "desc": "A new hacking group claiming to have stolen the personal details of more than 18,000 Monash IVF clients has threatened to publish them on Sunday unless a ransom is paid.",
-        "link": "https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078"
-       },
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "What damage can hackers do with your Woolworths data?",
-        "desc": "The major disruption to grocery shopping and the unclear fate of customers’ sensitive data are among a raft of questions Woolworths is racing to answer.",
-        "link": "https://www.theage.com.au/business/companies/how-the-woolworths-cyberattack-could-affect-you-20261209-p61l0f.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       }
-      ]
-     },
-     {
-      "id": 20,
-      "headline": "Hacks hits Australia, bitcoin’s bad run and are rate cuts coming?",
-      "summary": "The chooks discuss the cyberattack crisis and why everyone thinks interest rates are heading lower, and take a question from an Aussie in London on Tim Tam prices.",
-      "ts": 1796969670000,
-      "img": "https://static.ffx.io/images/$zoom_0.6622%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/42755e87c2f67e3e6a8a1a3f43cb94c06f1ace77",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Hacks hits Australia, bitcoin’s bad run and are rate cuts coming?",
-        "desc": "The chooks discuss the cyberattack crisis and why everyone thinks interest rates are heading lower, and take a question from an Aussie in London on Tim Tam prices.",
-        "link": "https://www.afr.com/policy/economy/hacks-hits-australia-bitcoin-s-bad-run-and-are-rate-cuts-coming-20261211-p61k5n?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Fox Business",
-        "lean": "right",
-        "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
-        "desc": "Donald Trump criticized Fed Chair Kevin Warsh after the FOMC hiked rates, arguing lower interest rates would bring down inflation and help housing.",
-        "link": "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board"
-       }
-      ]
-     },
-     {
-      "id": 21,
-      "headline": "Banks, super funds and insurers called to emergency cyber attack briefing",
-      "summary": "The banking regulator and the corporate watchdog call corporations together for an urgent meeting to protect consumers from a wave of cyber attacks.",
+      "headline": "Land council threatens traditional owners with legal action over fishing deal",
+      "summary": "A bitter dispute develops over tourism access to Aboriginal waters on one of the NT's premier barramundi fishing rivers, after a traditional owners' body signed its own agreement with tour operators in a challenge to land council powers.",
       "ts": 1796967809000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/648f036cf3f040a5b09304f3992995c0?impolicy=wcms_crop_resize&cropH=2592&cropW=4608&xPos=0&yPos=475&width=862&height=485",
+      "img": "https://live-production.wcms.abc-cdn.net.au/71fc09e9a08b20e9c023d05588d9abaa?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=469&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
-      "hasBothSides": false,
+      "hasBothSides": true,
       "sources": [
        {
         "outlet": "The Age Business",
@@ -720,27 +636,6 @@
         "desc": "At least 15 Australian businesses have been hit by cyberattacks in the past fortnight, including Woolworths, Bunnings, NAB and foreign exchange company OFX.",
         "link": "https://www.theage.com.au/business/companies/cyberattacks-hitting-economy-as-woolworths-flags-thin-stock-20261211-p61llp.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        },
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Banks, super funds and insurers called to emergency cyber attack briefing",
-        "desc": "The banking regulator and the corporate watchdog call corporations together for an urgent meeting to protect consumers from a wave of cyber attacks.",
-        "link": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090"
-       }
-      ]
-     },
-     {
-      "id": 22,
-      "headline": "Land council threatens traditional owners with legal action over fishing deal",
-      "summary": "A bitter dispute develops over tourism access to Aboriginal waters on one of the NT's premier barramundi fishing rivers, after a traditional owners' body signed its own agreement with tour operators in a challenge to land council powers.",
-      "ts": 1796936571000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/71fc09e9a08b20e9c023d05588d9abaa?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=469&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
        {
         "outlet": "ABC Business",
         "lean": "centre",
@@ -758,7 +653,35 @@
       ]
      },
      {
-      "id": 23,
+      "id": 20,
+      "headline": "How China cracked the 'quasi cartel' of the world's most powerful chips",
+      "summary": "Two analysts explain how the chip smuggling trade works and why China is willing to go to extreme lengths to get its hands on America's most advanced technology.",
+      "ts": 1796946309000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/a1211bd8a4b93e1fbf355c4faa3cd8e0?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "Nvidia CEO Jensen Huang apologizes for affair, says chips diverted to China in House Intel briefing",
+        "desc": "Nvidia CEO Jensen Huang apologized for an affair and device lapses while acknowledging China chip diversion and a new compliance model.",
+        "link": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing"
+       },
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "How China cracked the 'quasi cartel' of the world's most powerful chips",
+        "desc": "Two analysts explain how the chip smuggling trade works and why China is willing to go to extreme lengths to get its hands on America's most advanced technology.",
+        "link": "https://www.abc.net.au/news/2026-12-11/how-chinese-buyers-obtain-american-chips/107478614"
+       }
+      ]
+     },
+     {
+      "id": 21,
       "headline": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
       "summary": "The magazine says Dario Amodei is the most influential person of 2026 because he is \"willing humanity into a new reality of his making\".",
       "ts": 1796920846000,
@@ -786,11 +709,11 @@
       ]
      },
      {
-      "id": 24,
-      "headline": "David Jones says it suffered cybersecurity breach",
-      "summary": "The collapsed retailer suspended its email David Jones Reward vouchers as it became the latest Australian business to suffer a cyberattack. Follow updates.",
-      "ts": 1796985255000,
-      "img": "https://static.ffx.io/images/$zoom_0.344533036636997%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_781%2C$y_0/t_crop_custom/q_86%2Cf_auto/7520b3a1d3dc0d7be0c8988492f330a39232c28e",
+      "id": 22,
+      "headline": "Concern as brewery development proposal bypasses local voices",
+      "summary": "A popular Beechworth tourism site plans to expand, but some locals are frustrated that the development has bypassed local planning.",
+      "ts": 1797020865000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/8d8e72c8841398aea492f70522ebf79f?impolicy=wcms_crop_resize&cropH=809&cropW=1438&xPos=253&yPos=0&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -798,11 +721,53 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "AFR",
+        "outlet": "ABC Business",
         "lean": "centre",
-        "title": "David Jones says it suffered cybersecurity breach",
-        "desc": "The collapsed retailer suspended its email David Jones Reward vouchers as it became the latest Australian business to suffer a cyberattack. Follow updates.",
-        "link": "https://www.afr.com/politics/federal/australia-news-live-updates-spy-agency-warns-of-fake-it-calls-trump-to-extend-china-tariff-truce-20261211-p61ljs?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Concern as brewery development proposal bypasses local voices",
+        "desc": "A popular Beechworth tourism site plans to expand, but some locals are frustrated that the development has bypassed local planning.",
+        "link": "https://www.abc.net.au/news/2026-12-12/last-st-brewery-development-plans-beechworth/107484092"
+       }
+      ]
+     },
+     {
+      "id": 23,
+      "headline": "What you need to know about the cuts to the home battery rebate",
+      "summary": "The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will take effect.",
+      "ts": 1797016281000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/87f6728cfe04262e9bcbf3ab80efa5c6?impolicy=wcms_crop_resize&cropH=581&cropW=1033&xPos=0&yPos=54&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "What you need to know about the cuts to the home battery rebate",
+        "desc": "The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will take effect.",
+        "link": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366"
+       }
+      ]
+     },
+     {
+      "id": 24,
+      "headline": "Nissan to invest $1.4B in US plants for next-gen SUVs and hybrids",
+      "summary": "Nissan's $1.4 billion U.S. investment will create about 1,500 jobs through 2030, funding upgrades at its Smyrna, Decherd and Canton manufacturing plants.",
+      "ts": 1797013412000,
+      "img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/nissan-assembly-plant-01.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "Nissan to invest $1.4B in US plants for next-gen SUVs and hybrids",
+        "desc": "Nissan's $1.4 billion U.S. investment will create about 1,500 jobs through 2030, funding upgrades at its Smyrna, Decherd and Canton manufacturing plants.",
+        "link": "https://www.foxbusiness.com/markets/nissan-invest-1-4b-us-plants-next-gen-suvs-hybrids"
        }
       ]
      }
@@ -870,10 +835,73 @@
      },
      {
       "id": 27,
-      "headline": "Best heads to Eels and Turbo brothers re-sign with Manly",
-      "summary": "Parramatta has pulled off a major recruitment coup with New South Wales and Australian centre Bradman Best to join the club from Newcastle in 2028.",
-      "ts": 1796886189000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/647a2a1b50f34135708d449b7f104802?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485",
+      "headline": "Man City auditor investigated by finance regulator",
+      "summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
+      "ts": 1797020221000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f7e/live/449d2720-f598-11f1-8f17-fd95af60f585.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Sport",
+        "lean": "centre",
+        "title": "Man City auditor investigated by finance regulator",
+        "desc": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 28,
+      "headline": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
+      "summary": "Where can you watch the fight, will the bars be open, and will there be trains?",
+      "ts": 1797019504000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f10/live/ff91e1e0-f577-11f1-a177-cdd300155b36.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Sport",
+        "lean": "centre",
+        "title": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
+        "desc": "Where can you watch the fight, will the bars be open, and will there be trains?",
+        "link": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 29,
+      "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+      "ts": 1797019318000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Sport",
+        "lean": "centre",
+        "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+        "desc": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+        "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 30,
+      "headline": "How Cooper Woods calms the chaos of a 'dream' year following Olympic gold",
+      "summary": "In the 10 months since winning Australia's first gold medal of the 2026 Milano-Cortina Winter Olympic Games, Cooper Woods has walked through many doors opened on account of his success. But staying focused on the snow remains his goal.",
+      "ts": 1797019110000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/54b6dbaea95c0bb4bf8e8f81a6399919?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=400&yPos=263&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -883,79 +911,9 @@
        {
         "outlet": "ABC Sport",
         "lean": "centre",
-        "title": "Best heads to Eels and Turbo brothers re-sign with Manly",
-        "desc": "Parramatta has pulled off a major recruitment coup with New South Wales and Australian centre Bradman Best to join the club from Newcastle in 2028.",
-        "link": "https://www.abc.net.au/news/2026-12-10/bradman-best-signs-parramatta-eels-2028/107486220"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Newcastle Knights NRL grand finalist Bradman Best to quit club and join Parramatta Eels",
-        "desc": "An Aussie sporting icon and new father-in-law has got his wish.",
-        "link": "https://7news.com.au/sport/rugby-league/newcastle-knights-nrl-grand-finalist-bradman-best-to-quit-club-and-join-parramatta-eels-c-23281426"
-       }
-      ]
-     },
-     {
-      "id": 28,
-      "headline": "Dougie Cochrane sidelined for rest of 2026 after copping head knock at training",
-      "summary": "Port Adelaide will put Dougie Cochrane on ice for the rest of the year after a training mishap.",
-      "ts": 1796982662000,
-      "img": "https://images.7news.com.au/publication/C-23288245/87a9e4cb7e97eb5bfd74eea01ec7df0084cfc497-16x9-x0y0w1280h720.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Dougie Cochrane sidelined for rest of 2026 after copping head knock at training",
-        "desc": "Port Adelaide will put Dougie Cochrane on ice for the rest of the year after a training mishap.",
-        "link": "https://7news.com.au/sport/afl/dougie-cochrane-sidelined-for-rest-of-2026-after-copping-head-knock-at-training-c-23288245"
-       }
-      ]
-     },
-     {
-      "id": 29,
-      "headline": "207? 77? 42? Calculating how many points Man City could be deducted",
-      "summary": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails.",
-      "ts": 1796982516000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3adb/live/ac030b10-f48e-11f1-95e4-7551c3b45a6e.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC Sport",
-        "lean": "centre",
-        "title": "207? 77? 42? Calculating how many points Man City could be deducted",
-        "desc": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
-      "id": 30,
-      "headline": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-      "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
-      "ts": 1796981517000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d109/live/94eefd30-f3d5-11f1-a177-cdd300155b36.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC Sport",
-        "lean": "centre",
-        "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-        "desc": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss"
+        "title": "How Cooper Woods calms the chaos of a 'dream' year following Olympic gold",
+        "desc": "In the 10 months since winning Australia's first gold medal of the 2026 Milano-Cortina Winter Olympic Games, Cooper Woods has walked through many doors opened on account of his success. But staying focused on the snow remains his goal.",
+        "link": "https://www.abc.net.au/news/2026-12-12/cooper-woods-returns-to-world-cup-a-year-after-olympic-gold/107223732"
        }
       ]
      }
@@ -967,66 +925,10 @@
     "stories": [
      {
       "id": 31,
-      "headline": "Cyberpunk 2077 Game Gets Animated Anthology Series on Netflix in 2027",
-      "summary": "Series will tell 8 standalone stories from animation studios around the world",
-      "ts": 1796975550000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/games.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Anime News Network",
-        "lean": "centre",
-        "title": "Cyberpunk 2077 Game Gets Animated Anthology Series on Netflix in 2027",
-        "desc": "Series will tell 8 standalone stories from animation studios around the world",
-        "link": "https://www.animenewsnetwork.com/interest/2026-12-11/cyberpunk-2077-game-gets-animated-anthology-series-on-netflix-in-2027/.244686"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Amazon’s ‘Secret Level’ Video Game Anthology Sets Season 2 Episodes: ‘Slay the Spire,’ ‘Halo,’ ‘Warcraft,’ ‘Pong’ and More Adaptations",
-        "desc": "Amazon has unveiled the first details about the second season of its adult animated video game anthology series, “Secret Level,” including a planned Summer 2027 release window. Per the official description for “Secret Level” Season 2, “Original, mind-bending stories set in the worlds of the most beloved and popular games of all time, the groundbreaking […]",
-        "link": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411/"
-       }
-      ]
-     },
-     {
-      "id": 32,
-      "headline": "The Legend of Zelda: Ocarina of Time Wins Best Art Direction at The Game Awards 2026",
-      "summary": "Pokémon Pokopia wins 2 awards, Marvel Tōkon: Fighting Souls wins Best Fighting Game",
-      "ts": 1796974843000,
-      "img": "https://variety.com/wp-content/uploads/2026/11/Grand-Theft-Auto-6.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Anime News Network",
-        "lean": "centre",
-        "title": "The Legend of Zelda: Ocarina of Time Wins Best Art Direction at The Game Awards 2026",
-        "desc": "Pokémon Pokopia wins 2 awards, Marvel Tōkon: Fighting Souls wins Best Fighting Game",
-        "link": "https://www.animenewsnetwork.com/news/2026-12-11/the-legend-of-zelda-ocarina-of-time-wins-best-art-direction-at-the-game-awards-2026/.244665"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "‘Grand Theft Auto VI’ Breaks the Game Awards’ All-Time Record With Game of the Year Victory",
-        "desc": "“Grand Theft Auto VI” is now the most decorated game in the history of the Game Awards. Rockstar Games’ blockbuster won game of the year on Thursday night at the Peacock Theater in Los Angeles, capping a haul of eight trophies at the 13th annual ceremony. Combined with its two previous wins for most anticipated […]",
-        "link": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/"
-       }
-      ]
-     },
-     {
-      "id": 33,
-      "headline": "Steam Officially Makes 4 Huge Games 100% Free Until December 14",
-      "summary": "Download 5 incredible free games on Steam before December 14.",
-      "ts": 1796985016000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/steam-2-free-games-july-2026-limited-time.jpg",
+      "headline": "Netflix Cancels Hit Mystery Series After Initial Season 2 Renewal",
+      "summary": "Netflix cancels a hit mystery series it had initially renewed for a second season almost two years ago, reversing its earlier decision.",
+      "ts": 1797017726000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/dakota-fanning-looking-concerned-at-a-dinner-party-on-netflix-s-the-perfect-couple.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1036,18 +938,95 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Steam Officially Makes 4 Huge Games 100% Free Until December 14",
-        "desc": "Download 5 incredible free games on Steam before December 14.",
-        "link": "https://screenrant.com/steam-4-free-games-december-14-2026-limited-time/"
+        "title": "Netflix Cancels Hit Mystery Series After Initial Season 2 Renewal",
+        "desc": "Netflix cancels a hit mystery series it had initially renewed for a second season almost two years ago, reversing its earlier decision.",
+        "link": "https://screenrant.com/netflix-the-perfect-couple-season-2-cancellation/"
+       },
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘The Perfect Couple’: Netflix Scraps Plans For Season 2 Of Mystery Series",
+        "desc": "EXCLUSIVE: Netflix’s The Perfect Couple will stay perfect as it is, with no follow-up installment. The streamer no longer is pursuing a second season of the limited series starring and executive produced by Nicole Kidman, after taking two stabs with two writers rooms, Deadline has learned. Following the ratings success of the 2024 Perfect Couple […]",
+        "link": "https://deadline.com/2026/12/the-perfect-couple-season-2-dead-netflix-1237247012/"
+       },
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "Cyberpunk 2077 Game Gets Animated Anthology Series on Netflix in 2027",
+        "desc": "Series will tell 8 standalone stories from animation studios around the world",
+        "link": "https://www.animenewsnetwork.com/interest/2026-12-11/cyberpunk-2077-game-gets-animated-anthology-series-on-netflix-in-2027/.244686"
+       }
+      ]
+     },
+     {
+      "id": 32,
+      "headline": "Percy Jackson and the Olympians Season 3 Interview with Charlie Bushnell",
+      "summary": "Percy Jackson star Charlie Bushnell breaks down Luke's final season 3 scenes, the power imbalance with Kronos, and his love of Camp Half-Blood shirts.",
+      "ts": 1797017641000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/charlie-bushnell-as-luke-castellan-in-percy-jackson-and-the-olympians-season-3-episode-3.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "Percy Jackson and the Olympians Season 3 Interview with Charlie Bushnell",
+        "desc": "Percy Jackson star Charlie Bushnell breaks down Luke's final season 3 scenes, the power imbalance with Kronos, and his love of Camp Half-Blood shirts.",
+        "link": "https://screenrant.com/video/percy-jackson-season-3-finale-charlie-bushnell-luke-fate/"
+       },
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘Percy Jackson & The Olympians’ Season 3 Ending Explained: All Signs Point To A Certain Mythological Maze",
+        "desc": "SPOILER ALERT: This post spoils the finale of Percy Jackson and the Olympians Season 3. Disney+’s Percy Jackson and the Olympians Season 3 has ended with a darker cliffhanger note involving the titular hero (Walker Scobell). The penultimate and finale episodes have arrived on the streamer just ten days before the Winter Solstice, a key […]",
+        "link": "https://deadline.com/2026/12/percy-jackson-the-olympians-season-3-ending-explained-recap-1237247111/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "‘Percy Jackson and the Olympians,’ ‘Camp Snoopy,’ ‘Tyson,’ ‘Desi Lydic Foxsplains’ Among PGA Nominees in Sports, Children’s and Short-Form",
+        "desc": "The Producers Guild of America has unveiled nominees in the sports, children’s and short-form categories for its 38th Annual Producers Guild Awards — and there are a few familiar titles. The latest seasons of “Formula 1: Drive to Survive” and “Hard Knocks: Training Camp,” both nominated last year in the outstanding sports program category, are […]",
+        "link": "https://variety.com/2026/tv/news/producers-guild-nominees-sports-childrens-short-form-2027-1236972575/"
+       }
+      ]
+     },
+     {
+      "id": 33,
+      "headline": "Alejandro Monteverde’s ‘Zero A.D.: The Birth of Christ’ Is a Costume Thriller About the First Coming of Jesus. But Don’t Call it a ‘Faith-Based’ Movie: ‘I’m Not a Fan of Labels’",
+      "summary": "Writer-director Alejandro Monteverde is “not a fan of labels at all.” His aversion is so strong that after years of development on his latest film “Zero A.D.: The Birth of Christ,” a thriller about the first coming of Jesus, he stepped away for fear it would be called a “faith-based” movie. “I was like, ‘If […]",
+      "ts": 1797016800000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/THE-NEW-EVE_D63_20241203_0108.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "Alejandro Monteverde’s ‘Zero A.D.: The Birth of Christ’ Is a Costume Thriller About the First Coming of Jesus. But Don’t Call it a ‘Faith-Based’ Movie: ‘I’m Not a Fan of Labels’",
+        "desc": "Writer-director Alejandro Monteverde is “not a fan of labels at all.” His aversion is so strong that after years of development on his latest film “Zero A.D.: The Birth of Christ,” a thriller about the first coming of Jesus, he stepped away for fear it would be called a “faith-based” movie. “I was like, ‘If […]",
+        "link": "https://variety.com/2026/film/features/alejandro-monteverde-zero-ad-jesus-thriller-angel-studios-1236970678/"
+       },
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘Sunrise On The Reaping’ & ‘Zero A.D.: The Birth Of Christ’ Battle For No. 1; Angel Studios Pic Has Near $10M In Presales",
+        "desc": "Before everybody goes to the movies next weekend for Avengers: Doomsday and Dune: Part Three, hardly anyone will be at the movies this weekend with only one wide entry, Angel Studios’ Zero A.D.: The Birth of Christ. The pic from Sound of Freedom and Cabrini director Alejandro Monteverde has a shot at No. 1 with […]",
+        "link": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
        }
       ]
      },
      {
       "id": 34,
-      "headline": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
-      "summary": "Norl Fanya, Estel, Shisuha Alvy perform ending theme",
-      "ts": 1796983654000,
-      "img": null,
+      "headline": "Nexstar And Tegna Merger Remains On Hold As Appellate Court Declines To Limit Injunction",
+      "summary": "A federal appellate court ruled against Nexstar’s effort to limit the scope of an injunction that has prevented it from merging with Tegna, another setback to the company’s plans to create a broadcast station giant. In a ruling issued on Friday, a three-judge panel of the Ninth Circuit ruled affirmed a lower court ruling that […]",
+      "ts": 1797021135000,
+      "img": "https://deadline.com/wp-content/uploads/2025/08/Nexstar-Media-Group-and-Tegna.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1055,20 +1034,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Anime News Network",
+        "outlet": "Deadline",
         "lean": "centre",
-        "title": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
-        "desc": "Norl Fanya, Estel, Shisuha Alvy perform ending theme",
-        "link": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694"
+        "title": "Nexstar And Tegna Merger Remains On Hold As Appellate Court Declines To Limit Injunction",
+        "desc": "A federal appellate court ruled against Nexstar’s effort to limit the scope of an injunction that has prevented it from merging with Tegna, another setback to the company’s plans to create a broadcast station giant. In a ruling issued on Friday, a three-judge panel of the Ninth Circuit ruled affirmed a lower court ruling that […]",
+        "link": "https://deadline.com/2026/12/nexstar-tegna-merger-appeals-court-ruling-1237248643/"
        }
       ]
      },
      {
       "id": 35,
-      "headline": "Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs",
-      "summary": "Universal Music Group and Singapore investment giant Temasek are teaming up on a joint venture, expected to launch with $800 million in equity, that will acquire music catalogs from Greater China and the Chinese diaspora. The venture, to be called Strait Music, was unveiled on Friday. The two partners expect to make a combined initial […]",
-      "ts": 1796983093000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/Universal-Music-GroupTemasek.jpg",
+      "headline": "Harry Potter Officially Sets Up A Major Magic Change In Season 2",
+      "summary": "Visiting the Harry Potter set, we were stunned to spot a fantastic detail that potentially rewrites the rules of magic—but what does it mean?",
+      "ts": 1797021019000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/harry-potter-with-spectacles.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1076,20 +1055,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Variety",
+        "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs",
-        "desc": "Universal Music Group and Singapore investment giant Temasek are teaming up on a joint venture, expected to launch with $800 million in equity, that will acquire music catalogs from Greater China and the Chinese diaspora. The venture, to be called Strait Music, was unveiled on Friday. The two partners expect to make a combined initial […]",
-        "link": "https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/"
+        "title": "Harry Potter Officially Sets Up A Major Magic Change In Season 2",
+        "desc": "Visiting the Harry Potter set, we were stunned to spot a fantastic detail that potentially rewrites the rules of magic—but what does it mean?",
+        "link": "https://screenrant.com/harry-potter-season-2-magic-change-book/"
        }
       ]
      },
      {
       "id": 36,
-      "headline": "‘Consumidor Final,’ a Mordant Argentinean ‘Wild Tales’-Style Thriller, Swooped on by Film Factory",
-      "summary": "Bringing to market one of the most sellable titles from Latin America in early 2027, Film Factory Entertainment has swooped on international sales rights to “Consumidor Final,” headed by Joaquín Furriel, star of the Martin Scorsese-presented Tribeca hit “The Freshly Cut Grass.” He plays opposite Diego Peretti, lead of “Los Simuladores,” the big series hit […]",
-      "ts": 1796982435000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/Consumidor-Final.jpg",
+      "headline": "8 Animated Disney Movies That Are Difficult To Rewatch As An Adult",
+      "summary": "From Chicken Little to Pocahontas, these eight Disney animated movies reveal dated humor, uncomfortable stereotypes, and other problems on rewatch.",
+      "ts": 1797020238000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/peter-pan-from-disney.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1097,11 +1076,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Variety",
+        "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "‘Consumidor Final,’ a Mordant Argentinean ‘Wild Tales’-Style Thriller, Swooped on by Film Factory",
-        "desc": "Bringing to market one of the most sellable titles from Latin America in early 2027, Film Factory Entertainment has swooped on international sales rights to “Consumidor Final,” headed by Joaquín Furriel, star of the Martin Scorsese-presented Tribeca hit “The Freshly Cut Grass.” He plays opposite Diego Peretti, lead of “Los Simuladores,” the big series hit […]",
-        "link": "https://variety.com/2026/film/global/consumidor-final-wild-tales-diego-peretti-joaquin-furriel-1236972291/"
+        "title": "8 Animated Disney Movies That Are Difficult To Rewatch As An Adult",
+        "desc": "From Chicken Little to Pocahontas, these eight Disney animated movies reveal dated humor, uncomfortable stereotypes, and other problems on rewatch.",
+        "link": "https://screenrant.com/animated-disney-movies-difficult-rewatch-adults/"
        }
       ]
      }
@@ -1109,31 +1088,31 @@
    }
   ],
   "sourcesOk": [
-   "The Age",
-   "ABC News",
    "Crikey",
+   "ABC News",
    "BBC World",
-   "7News",
+   "The Age",
    "Fox News",
-   "Fox News Politics",
-   "Ars Technica",
-   "The Conversation",
-   "BBC Tech",
-   "The Verge",
-   "ABC Business",
    "The Age Federal Politics",
-   "AFR",
-   "Deadline",
-   "Variety",
-   "ABC Sport",
+   "Fox News Politics",
+   "BBC Tech",
+   "7News",
+   "The Conversation",
+   "Ars Technica",
    "The Age Business",
-   "Fox Business",
+   "The Verge",
    "BBC Sport",
+   "ABC Sport",
+   "Variety",
+   "Deadline",
+   "Fox Business",
+   "SBS News",
+   "AFR",
+   "ABC Business",
    "Anime News Network",
    "Screen Rant",
    "Daily Mail Australia",
-   "7News Sport",
-   "SBS News"
+   "7News Sport"
   ],
   "sourcesFailed": [
    "Guardian Australia",
@@ -1320,134 +1299,134 @@
   ]
  },
  "wotd": {
-  "word": "discombobulate",
+  "word": "inglenook",
   "phonetic": "",
-  "pos": "Verb",
-  "def": "To throw into a state of confusion; to befuddle or perplex.",
+  "pos": "Noun",
+  "def": "A nook or corner beside an open fireplace; a chimney corner.",
   "example": null,
-  "audio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/En-us-discombobulate.ogg/En-us-discombobulate.ogg.mp3"
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b1/LL-Q1860_%28eng%29-I_learned_some_phrases-inglenook.wav/LL-Q1860_%28eng%29-I_learned_some_phrases-inglenook.wav.mp3"
  },
  "commGames": null,
  "deals": [
   {
    "title": "Dunlop 26 Inch Mountain Bike $49 + Delivery ($0 C&C / in-Store) @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/988494",
-   "votes": 214,
+   "votes": 264,
    "neg": 0,
    "category": "Sports & Outdoors",
    "ts": 1796967151000
   },
   {
-   "title": "Ozito PXC 18V 15L Wet & Dry Vacuum Kit $49 + Delivery ($0 C&C/In-Store) @ Bunnings",
-   "link": "https://www.ozbargain.com.au/node/988417",
-   "votes": 208,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1796939128000
-  },
-  {
-   "title": "[PC, Epic] Free - Skull and Bones Deluxe Edition | [Android] Horn @ Epic Games",
-   "link": "https://www.ozbargain.com.au/node/988402",
-   "votes": 185,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796915255000
-  },
-  {
-   "title": "$10 Store Credit, Requires Activation @ Supercheap Auto",
-   "link": "https://www.ozbargain.com.au/node/988409",
-   "votes": 166,
-   "neg": 0,
-   "category": "Automotive",
-   "ts": 1796932736000
-  },
-  {
-   "title": "[Switch] BioShock: Legacy Collection $8.24 @ Nintendo Store",
-   "link": "https://www.ozbargain.com.au/node/988421",
-   "votes": 88,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796940096000
-  },
-  {
-   "title": "[PC, Steam] Spyro Reignited Trilogy $6.39 @ Steam",
-   "link": "https://www.ozbargain.com.au/node/988405",
-   "votes": 71,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796926218000
-  },
-  {
-   "title": "Starlink Mini $177 via Price Check (Click and Collect Only) @ The Good Guys",
-   "link": "https://www.ozbargain.com.au/node/988393",
-   "votes": 65,
-   "neg": 0,
-   "category": "Internet",
-   "ts": 1796906605000
-  },
-  {
-   "title": "[PC, Steam] BioShock: Legacy Collection $7.51 @ Steam",
-   "link": "https://www.ozbargain.com.au/node/988416",
-   "votes": 53,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1796939004000
-  },
-  {
-   "title": "AmEx Statement Credit: Spend $100 or More at Selected Independent Liquor Stores, Get $30 Back (up to 2 Times) @ American Express",
-   "link": "https://www.ozbargain.com.au/node/988412",
-   "votes": 50,
-   "neg": 0,
-   "category": "Alcohol",
-   "ts": 1796934576000
-  },
-  {
-   "title": "12 Days of Deals Day 10: Logitech MX Keys S Keyboard & Mouse $189.98 (Was $249.99) Delivered @ Costco (Membership Required)",
-   "link": "https://www.ozbargain.com.au/node/988422",
-   "votes": 47,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1796940424000
-  },
-  {
-   "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349, X2D $1168.20, H2D $2113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
+   "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349.20, X2D Combo $1,168.20, H2D $2,113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
    "link": "https://www.ozbargain.com.au/node/988434",
-   "votes": 45,
+   "votes": 49,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1796943953000
   },
   {
-   "title": "[Switch, Switch 2] Free - Shiny Yveltal for Pokémon Legends: Z-A and Furniture for Pokémon Pokopia via in-Game Mystery Gift",
-   "link": "https://www.ozbargain.com.au/node/988427",
-   "votes": 33,
+   "title": "Campmaster DualFuel Single Burner Stove $49 @ Bunnings",
+   "link": "https://www.ozbargain.com.au/node/988522",
+   "votes": 42,
    "neg": 0,
-   "category": "Gaming",
-   "ts": 1796941886000
+   "category": "Home & Garden",
+   "ts": 1796981140000
   },
   {
-   "title": "Jason Bourne 5 Movie Ultimate Collection $9.99 @ AppleTV",
-   "link": "https://www.ozbargain.com.au/node/988411",
-   "votes": 29,
+   "title": "Free $5 Voucher for Signing-up to Cheesecake Shop",
+   "link": "https://www.ozbargain.com.au/node/108609",
+   "votes": 40,
    "neg": 0,
-   "category": "Entertainment",
-   "ts": 1796934402000
+   "category": "Dining & Takeaway",
+   "ts": 1372441314000
+  },
+  {
+   "title": "7-Eleven - 12 Days of Deals",
+   "link": "https://www.ozbargain.com.au/node/988502",
+   "votes": 36,
+   "neg": 0,
+   "category": "Dining & Takeaway",
+   "ts": 1796970873000
+  },
+  {
+   "title": "Nature's Own Magnesium Glycinate 1150mg 300 Tablets $29.99 + Delivery ($0 C&C/In-Store) @ Chemist Warehouse",
+   "link": "https://www.ozbargain.com.au/node/988542",
+   "votes": 33,
+   "neg": 0,
+   "category": "Health & Beauty",
+   "ts": 1796988825000
+  },
+  {
+   "title": "Buy One Get One Free Burrito at Taco Bell (Thursday to Sunday Only) @ DoorDash",
+   "link": "https://www.ozbargain.com.au/node/988503",
+   "votes": 32,
+   "neg": 0,
+   "category": "Dining & Takeaway",
+   "ts": 1796971528000
+  },
+  {
+   "title": "[VIC] Free Pidapipo Gelato from 3-7pm Sat. (12/12), 1-5pm Sun. (13/12), 4-9pm (18/12), 3-4pm (19/12) @ TAC Pop-up (Melbourne)",
+   "link": "https://www.ozbargain.com.au/node/988499",
+   "votes": 31,
+   "neg": 0,
+   "category": "Dining & Takeaway",
+   "ts": 1796968255000
   },
   {
    "title": "[NSW] 100 Free Cups of Froyo Daily from 12pm Saturday & Sunday (12-13/12) @ Yogurberry (Ashfield Mall, Freq. Froyo Members)",
    "link": "https://www.ozbargain.com.au/node/988464",
-   "votes": 25,
+   "votes": 26,
    "neg": 0,
    "category": "Dining & Takeaway",
    "ts": 1796955429000
   },
   {
-   "title": "7-Eleven - 12 Days of Deals",
-   "link": "https://www.ozbargain.com.au/node/988502",
-   "votes": 24,
+   "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU",
+   "link": "https://www.ozbargain.com.au/node/988564",
+   "votes": 23,
+   "neg": 1,
+   "category": "Home & Garden",
+   "ts": 1796995641000
+  },
+  {
+   "title": "Zyron PowaSnap MagSafe Power Bank 10000mAh with Built-In USB-C Cable $35 + $5.99 Delivery @ Zyron Tech",
+   "link": "https://www.ozbargain.com.au/node/988465",
+   "votes": 15,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1796955618000
+  },
+  {
+   "title": "ASICS GEL-Nimbus 28 Men's & Women's Running Shoes (All Widths) $155 Delivered (RRP $280) @ Runners Shop",
+   "link": "https://www.ozbargain.com.au/node/988446",
+   "votes": 14,
+   "neg": 0,
+   "category": "Sports & Outdoors",
+   "ts": 1796949238000
+  },
+  {
+   "title": "$2 off Your Next 3 Coffees with Mastercard Click to Pay @ Skip App",
+   "link": "https://www.ozbargain.com.au/node/988501",
+   "votes": 13,
    "neg": 0,
    "category": "Dining & Takeaway",
-   "ts": 1796970873000
+   "ts": 1796970642000
+  },
+  {
+   "title": "[RACV] 15% off Gift Cards (Limit 1 Per Member, 2000 Redemptions Per Card Brand) @ RACV (Membership Required)",
+   "link": "https://www.ozbargain.com.au/node/988437",
+   "votes": 13,
+   "neg": 0,
+   "category": "Other",
+   "ts": 1796944406000
+  },
+  {
+   "title": "10% off Sitewide (Online Only) + $10 Delivery ($0 C&C/ $99 Order) @ BWS (Excludes NT)",
+   "link": "https://www.ozbargain.com.au/node/988483",
+   "votes": 11,
+   "neg": 0,
+   "category": "Alcohol",
+   "ts": 1796962088000
   }
  ],
  "carried": {}
