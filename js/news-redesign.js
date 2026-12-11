@@ -170,7 +170,7 @@
     return details;
   }
 
-  function storyCard(story, { index, topic, mode, newIds }) {
+  function storyCard(story, { index, topic, mode, newIds, openDetails }) {
     const card = make("article", "news-article");
     if (story.id != null) card.dataset.newsStoryId = String(story.id);
     const lead = index === 0;
@@ -182,36 +182,48 @@
 
     const metadata = make("div", "news-story-meta");
     if (newIds?.has(story.id)) metadata.append(make("span", "news-story-new", "New"));
-    if (sources.length) {
-      metadata.append(make("span", "", sources.length + (sources.length === 1 ? " source" : " sources")));
-    }
     const time = publishedTime(story.ts);
     if (time) metadata.append(time);
     if (metadata.hasChildNodes()) card.append(metadata);
 
     const body = make("div", "news-article-body");
     const copy = make("div", "news-article-copy");
-    const headline = make("h2", "news-headline", story.headline);
+    const headline = make("h2", "news-headline");
     headline.id = "news-headline-" + index;
     headline.tabIndex = -1;
     headline.dataset.newsFocus = key + ":headline";
     card.setAttribute("aria-labelledby", headline.id);
-    copy.append(headline);
-    if (lead && story.summary) copy.append(summaryBlock(story, mode));
-    body.append(copy);
-
-    renderImage(body, story.img);
-
-    card.append(body);
     const coverage = coverageBlock(story, sources, mode, key, !lead && Boolean(story.summary));
     if (coverage) {
+      coverage.id = "news-coverage-" + index;
+      coverage.open = openDetails.has(key);
       coverage.firstElementChild.setAttribute("aria-describedby", headline.id);
-      card.append(coverage);
+      const button = make("button", "news-headline-button", story.headline);
+      button.type = "button";
+      button.dataset.newsFocus = key + ":headline-button";
+      button.setAttribute("aria-controls", coverage.id);
+      const syncExpanded = () => button.setAttribute("aria-expanded", String(coverage.open));
+      syncExpanded();
+      button.addEventListener("click", () => {
+        coverage.open = !coverage.open;
+        syncExpanded();
+      });
+      coverage.addEventListener("toggle", syncExpanded);
+      headline.append(button);
+    } else {
+      headline.textContent = story.headline;
     }
+
+    copy.append(headline);
+    if (lead && story.summary) copy.append(summaryBlock(story, mode));
+    renderImage(body, story.img);
+    body.append(copy);
+    card.append(body);
+    if (coverage) card.append(coverage);
     return card;
   }
 
-  function releasePanel(releases) {
+  function releasePanel(releases, openDetails) {
     const groups = releaseGroups
       .map(([key, label]) => [key, label, releases?.[key]])
       .filter(([, , items]) => Array.isArray(items) && items.some(item => item?.title));
@@ -232,6 +244,7 @@
         const details = make("details", "news-release-item");
         const detailKey = "release:" + key + ":" + item.title + ":" + index;
         details.dataset.newsDetail = detailKey;
+        details.open = openDetails.has(detailKey);
         const trigger = make("summary");
         trigger.dataset.newsFocus = detailKey;
         const name = make("span", "news-release-name", item.title);
@@ -264,7 +277,7 @@
 
     // Preserve disclosures and focus when a background check refreshes the same topic.
     const unchangedTopic = list.dataset.newsTopic === topic;
-    const open = unchangedTopic
+    const openDetails = unchangedTopic
       ? new Set(Array.from(list.querySelectorAll("details[open][data-news-detail]"), detail => detail.dataset.newsDetail))
       : new Set();
     const focused = unchangedTopic && list.contains(document.activeElement)
@@ -279,14 +292,11 @@
         ? "No stories in this topic for this edition."
         : "This edition has no stories yet."));
     }
-    stories.forEach((story, index) => content.append(storyCard(story, { index, topic, mode, newIds })));
-    const releaseSection = releasePanel(releases);
+    stories.forEach((story, index) => content.append(storyCard(story, { index, topic, mode, newIds, openDetails })));
+    const releaseSection = releasePanel(releases, openDetails);
     if (releaseSection) content.append(releaseSection);
     list.replaceChildren(content);
 
-    for (const detail of list.querySelectorAll("[data-news-detail]")) {
-      if (open.has(detail.dataset.newsDetail)) detail.open = true;
-    }
     if (focused) {
       const match = Array.from(list.querySelectorAll("[data-news-focus]")).find(item => item.dataset.newsFocus === focused);
       match?.focus({ preventScroll: true });

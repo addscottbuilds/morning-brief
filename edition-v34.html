@@ -15,7 +15,7 @@
   <script src="js/edition-theme.js"></script>
   <link rel="stylesheet" href="css/edition-base.css">
   <link rel="stylesheet" href="css/edition.css?v=45">
-  <link rel="stylesheet" href="css/news-redesign.css">
+  <link rel="stylesheet" href="css/news-redesign.css?v=47">
   <link rel="stylesheet" href="css/games-redesign.css">
 </head>
 <body>
@@ -40,11 +40,12 @@
       </header>
       <section id="news-section" aria-label="News stories">
         <div class="tabs" id="news-tabs" role="group" aria-label="News categories" hidden></div>
-        <div class="news-feed-meta"><p id="news-results-status" role="status"></p><span id="news-mode"></span></div>
+        <p class="news-feed-meta" id="news-results-status" role="status"></p>
         <a href="#today" id="back-to-today-story" class="edition-link" hidden>← Back to Today</a>
         <div class="news-list" id="news-list"><p class="muted-cell">Loading the digest…</p></div>
         <details class="source-help">
           <summary>How we show sources</summary>
+          <p id="news-mode"></p>
           <p>Summaries are generated or excerpted from a publisher. Read the original reporting for the full account. Outlet labels describe broad editorial positions. They do not rate individual articles.</p>
         </details>
       </section>
@@ -378,7 +379,7 @@
 </dialog>
 
 <script src="js/config.js"></script>
-<script src="js/news-redesign.js"></script>
+<script src="js/news-redesign.js?v=47"></script>
 <script src="js/edition-app.js?v=45"></script>
 <script src="js/wordle-edition.js"></script>
 <script src="js/crossword-edition.js"></script>
