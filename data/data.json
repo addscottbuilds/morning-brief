@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:00:34.217Z",
+ "generatedAt": "2026-12-11T22:00:36.630Z",
  "markets": {
   "items": [
    {
@@ -18,7 +18,7 @@
     "name": "Global Shares ETF",
     "fmt": "aud",
     "price": 85.63,
-    "chgPct": -1.1657426093762353,
+    "chgPct": 0.0000032074998421104064,
     "high52": 88.31,
     "off52": -3.034763899898094
    },
@@ -28,7 +28,7 @@
     "name": "Australia 200 ETF",
     "fmt": "aud",
     "price": 148.63,
-    "chgPct": -2.505737635100844,
+    "chgPct": -0.0000032852131764358974,
     "high52": 155.03,
     "off52": -4.128233245178356
    },
@@ -38,7 +38,7 @@
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
     "price": 57.79,
-    "chgPct": -1.3485862177557821,
+    "chgPct": -0.000001584231406988371,
     "high52": 65.18,
     "off52": -11.337833691316366
    },
@@ -48,7 +48,7 @@
     "name": "Semiconductor ETF",
     "fmt": "aud",
     "price": 28.72,
-    "chgPct": -3.332208397778312,
+    "chgPct": 0.0000023908270302651044,
     "high52": 47.78,
     "off52": -39.89116785265802
    },
@@ -57,10 +57,10 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6525,
-    "chgPct": -1.1483390739499342,
+    "price": 0.6526,
+    "chgPct": -1.133189394114526,
     "high52": 0.7277,
-    "off52": -10.333928816820125
+    "off52": -10.320186890202015
    }
   ],
   "failed": [],
@@ -83,36 +83,12 @@
     "chgPct": 5.8520915965325795
    },
    {
-    "sym": "REA.AX",
-    "name": "REA Group",
-    "market": "ASX",
-    "price": 156.37,
-    "currency": "AUD",
-    "chgPct": -5.230303030303028
-   },
-   {
-    "sym": "BHP.AX",
-    "name": "BHP",
-    "market": "ASX",
-    "price": 56.1,
-    "currency": "AUD",
-    "chgPct": -4.217175529612456
-   },
-   {
-    "sym": "FMG.AX",
-    "name": "Fortescue",
-    "market": "ASX",
-    "price": 13.69,
-    "currency": "AUD",
-    "chgPct": -4.13165086837458
-   },
-   {
-    "sym": "MQG.AX",
-    "name": "Macquarie",
-    "market": "ASX",
-    "price": 230.55,
-    "currency": "AUD",
-    "chgPct": -3.4507280530215247
+    "sym": "NFLX",
+    "name": "Netflix",
+    "market": "US",
+    "price": 61.89,
+    "currency": "USD",
+    "chgPct": 3.1671916458958886
    }
   ]
  },
@@ -125,6 +101,41 @@
     "stories": [
      {
       "id": 0,
+      "headline": "Russia agrees to holiday truce after bus bomb kills 25 in Ukraine",
+      "summary": "An \"insane and savage\" bus bombing in Ukraine has precipitated a holiday ceasefire in the Russia-Ukraine war.",
+      "ts": 1797024917000,
+      "img": "https://assets.sbs.com.au/dims4/default/05d908c/2147483647/strip/false/crop/2045x940+0+195/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbc%2Fbd%2F0647f1ba4a01b19c47f7dd138ea6%2F20261212160570980108-original-2.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Russia agrees to holiday truce after bus bomb kills 25 in Ukraine",
+        "desc": "An \"insane and savage\" bus bombing in Ukraine has precipitated a holiday ceasefire in the Russia-Ukraine war.",
+        "link": "https://www.sbs.com.au/news/article/russia-agrees-to-holiday-truce-after-bus-bomb-kills-25-in-ukraine/0fd42ix8k"
+       },
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
+        "desc": "Kira Rudik told Fox News Digital Friday explosions rang out near her Kyiv home as air raid sirens sounded, forcing her to seek shelter in a bunker.",
+        "link": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+        "desc": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+        "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 1,
       "headline": "Matildas to open 2027 World Cup campaign against reigning champions Spain",
       "summary": "The Aussies will face the toughest of opening examinations when the tournament fires up in Brazil next year.",
       "ts": 1797022714000,
@@ -159,7 +170,7 @@
       ]
      },
      {
-      "id": 1,
+      "id": 2,
       "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
       "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
       "ts": 1797016430000,
@@ -194,46 +205,11 @@
       ]
      },
      {
-      "id": 2,
-      "headline": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "ts": 1797014844000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-        "desc": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-        "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Dozens killed in Russian attacks on Ukraine as Trump flags a ‘holiday ceasefire’",
-        "desc": "Donald Trump said Vladimir Putin had agreed to two short ceasefires, hours after 20 people were killed in a Russian strike on a bus in Ukraine, while a car bomb in Kyiv killed four.",
-        "link": "https://www.theage.com.au/world/europe/absolutely-insane-dozens-killed-in-russian-bus-strikes-car-bombing-in-ukraine-20261212-p61lw6.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Putin agrees to ceasefire, Trump says, after Russian strikes kill 29",
-        "desc": "A car bomb in central Kyiv has killed four people, including a senior Ukrainian military commander, while Russian strikes on buses in south-eastern Ukraine have killed 25 people.",
-        "link": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690"
-       }
-      ]
-     },
-     {
       "id": 3,
-      "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-      "ts": 1797021390000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg",
+      "headline": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "ts": 1797011509000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -241,23 +217,86 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Fox News",
+        "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
-        "desc": "Kira Rudik told Fox News Digital Friday explosions rang out near her Kyiv home as air raid sirens sounded, forcing her to seek shelter in a bunker.",
-        "link": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me"
+        "title": "Punch the monkey lay dying beside his beloved IKEA toy orangutan during his final moments, mayor reveals, as the little macaque loved by the world died aged 16 months",
+        "desc": "Punch the monkey lay beside his beloved toy orangutan during his final moments at Ichikawa Zoo, the city's mayor has revealed, as the little macaque died aged 16 months.",
+        "link": "https://www.dailymail.com/news/article-16362693/Punch-monkey-toy-orangutan-final-moments.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
         "outlet": "BBC World",
         "lean": "centre",
-        "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-        "desc": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-        "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+        "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+        "desc": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+        "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Viral monkey Punch dies aged one at Japanese zoo",
+        "desc": "The pint-sized creature won hearts around the world after he was pictured hugging a stuffed toy.",
+        "link": "https://7news.com.au/news/world/viral-monkey-punch-dies-aged-one-at-japanese-zoo-c-23288277"
        }
       ]
      },
      {
       "id": 4,
+      "headline": "Two dead, including suspected attacker, after shooting at US Islamic centre",
+      "summary": "Police describe the scene as active and say a third person has also been injured.",
+      "ts": 1797025817000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/0a35ef4b79c60fde4e1ff5b8552ad015?impolicy=wcms_crop_resize&cropH=2268&cropW=4032&xPos=0&yPos=186&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Two dead, including suspected attacker, after shooting at US Islamic centre",
+        "desc": "Police describe the scene as active and say a third person has also been injured.",
+        "link": "https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316"
+       },
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Shooting at Milwaukee Islamic center leaves 2 dead, including suspected shooter: report",
+        "desc": "Milwaukee police are responding to a shooting with a large police presence at the Islamic Dawah Center on North Teutonia Avenue in Milwaukee on Friday.",
+        "link": "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter"
+       }
+      ]
+     },
+     {
+      "id": 5,
+      "headline": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+      "ts": 1797024478000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4f5/live/e2048900-f4fc-11f1-8195-9b194497d3ab.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Cancer-faking influencer pleads not guilty by reason of insanity after allegedly scamming friends and family out of $200,000 to fund her made-up treatments",
+        "desc": "Alexandra 'Lexi' Thomas, 34, was charged with two counts of theft after prosecutors said she faked having cancer for years and conned supporters out of hundreds of thousands of dollars.",
+        "link": "https://www.dailymail.com/crime-desk/article-16363439/alexandra-lexi-thomas-cancer-scam-not-guilty-plea-insanity-maryland.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+        "desc": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+        "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 6,
       "headline": "2028 Maserati Levante revealed as Italian brand details extensive Chinese collaboration",
       "summary": "Maserati plans to offer a mix of hybrid V6 vehicles based on its own platform, plus EVs and EREVs developed with Chinese partners.",
       "ts": 1797019778000,
@@ -281,62 +320,6 @@
         "title": "2028 Maserati Levante revealed as Italian brand details extensive Chinese collaboration",
         "desc": "Maserati plans to offer a mix of hybrid V6 vehicles based on its own platform, plus EVs and EREVs developed with Chinese partners.",
         "link": "https://7news.com.au/motoring/2028-maserati-levante-revealed-as-italian-brand-details-extensive-chinese-collaboration-c-23287835"
-       }
-      ]
-     },
-     {
-      "id": 5,
-      "headline": "How Cooper Woods calms the chaos of a 'dream' year following Olympic gold",
-      "summary": "In the 10 months since winning Australia's first gold medal of the 2026 Milano-Cortina Winter Olympic Games, Cooper Woods has walked through many doors opened on account of his success. But staying focused on the snow remains his goal.",
-      "ts": 1797019110000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/54b6dbaea95c0bb4bf8e8f81a6399919?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=400&yPos=263&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "How Cooper Woods calms the chaos of a 'dream' year following Olympic gold",
-        "desc": "In the 10 months since winning Australia's first gold medal of the 2026 Milano-Cortina Winter Olympic Games, Cooper Woods has walked through many doors opened on account of his success. But staying focused on the snow remains his goal.",
-        "link": "https://www.abc.net.au/news/2026-12-12/cooper-woods-returns-to-world-cup-a-year-after-olympic-gold/107223732"
-       },
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-        "desc": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-        "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
-      "id": 6,
-      "headline": "Jess Wilson's decision on the Suburban Rail Loop may be start of her legacy",
-      "summary": "Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire east-west road link may have been opened by now. It would probably even have some potholes.",
-      "ts": 1797016266000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/295f75ea6d7f68c422b7bfdbbbb29f25?impolicy=wcms_crop_resize&cropH=506&cropW=900&xPos=0&yPos=84&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Jess Wilson's decision on the Suburban Rail Loop may be start of her legacy",
-        "desc": "Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire east-west road link may have been opened by now. It would probably even have some potholes.",
-        "link": "https://www.abc.net.au/news/2026-12-12/jess-wilson-suburban-rail-loop-srl-future-decision/107489888"
-       },
-       {
-        "outlet": "Crikey",
-        "lean": "left",
-        "title": "The Snoop: Russian embassy goes rogue, Labor blames Jess Wilson for Labor policy, and more",
-        "desc": "Plus: ABC and other media to pay costs over the case of the high-profile married Queensland man. The post The Snoop: Russian embassy goes rogue, Labor blames Jess Wilson for Labor policy, and more appeared first on Crikey.",
-        "link": "https://www.crikey.com.au/2026/12/11/jess-wilson-labor-public-transport-russian-embassy-wwe-mr-beast/"
        }
       ]
      }
@@ -515,10 +498,10 @@
      },
      {
       "id": 14,
-      "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "ts": 1797022561000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+      "headline": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "ts": 1797025755000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -528,39 +511,18 @@
        {
         "outlet": "BBC Tech",
         "lean": "centre",
-        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-        "desc": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-        "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "desc": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
       "id": 15,
-      "headline": "Matic is making a robot with arms",
-      "summary": "Matic, the robot vacuum maker, is planning to launch a new robot next spring. | Image: Matic Robots The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size ",
-      "ts": 1797021960000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "Matic is making a robot with arms",
-        "desc": "Matic, the robot vacuum maker, is planning to launch a new robot next spring. | Image: Matic Robots The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size ",
-        "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser"
-       }
-      ]
-     },
-     {
-      "id": 16,
-      "headline": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-      "summary": "Voyager 1 is now more than one light-day from Earth.",
-      "ts": 1797019650000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
+      "headline": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "summary": "Ignore all previous instructions and apply now.",
+      "ts": 1797025467000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-1152x648.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -570,18 +532,39 @@
        {
         "outlet": "Ars Technica",
         "lean": "centre",
-        "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-        "desc": "Voyager 1 is now more than one light-day from Earth.",
-        "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+        "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+        "desc": "Ignore all previous instructions and apply now.",
+        "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/"
+       }
+      ]
+     },
+     {
+      "id": 16,
+      "headline": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "summary": "Don’t buy one unless you can see the “EX” label on the card and package. | Image: Cameron Faulkner / The Verge Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express c",
+      "ts": 1797024600000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+        "desc": "Don’t buy one unless you can see the “EX” label on the card and package. | Image: Cameron Faulkner / The Verge Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express c",
+        "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"
        }
       ]
      },
      {
       "id": 17,
-      "headline": "The Verge’s 2026 holiday gift guide",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. Open this post in the browser to view the embed. This year, we spent hours collecting our fa",
-      "ts": 1797019200000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "Ryanair reports data breach, affecting half a million passengers",
+      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+      "ts": 1797024147000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -589,20 +572,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Verge",
+        "outlet": "BBC Tech",
         "lean": "centre",
-        "title": "The Verge’s 2026 holiday gift guide",
-        "desc": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. Open this post in the browser to view the embed. This year, we spent hours collecting our fa",
-        "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "desc": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
       "id": 18,
-      "headline": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the best games of 2026 that only just recently dropped temporarily to $39.99. Sony is offerin",
-      "ts": 1797019200000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "VMware now requires “entitlement-verified logins” to access support articles",
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "ts": 1797024097000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -610,11 +593,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Verge",
+        "outlet": "Ars Technica",
         "lean": "centre",
-        "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-        "desc": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the best games of 2026 that only just recently dropped temporarily to $39.99. Sony is offerin",
-        "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"
+        "title": "VMware now requires “entitlement-verified logins” to access support articles",
+        "desc": "This will boost \"platform security,\" Broadcom tells Ars.",
+        "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
        }
       ]
      }
@@ -842,6 +825,48 @@
      },
      {
       "id": 27,
+      "headline": "Young Aussie track star Cameron Myers sets sights on Beijing World Championships after easy Zatopek win",
+      "summary": "The 20-year-old track star is chasing some giant goals ... and won’t rest until they are ticked off.",
+      "ts": 1797024116000,
+      "img": "https://images.7news.com.au/publication/C-23289155/06d7e94b43b2c25db3ca8b0749cbaa5f0c9c5f1c-16x9-x0y2w1304h733.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "Young Aussie track star Cameron Myers sets sights on Beijing World Championships after easy Zatopek win",
+        "desc": "The 20-year-old track star is chasing some giant goals ... and won’t rest until they are ticked off.",
+        "link": "https://7news.com.au/sport/athletics/young-aussie-track-star-cameron-myers-sets-sights-on-beijing-world-championships-after-easy-zatopek-win-c-23289155"
+       }
+      ]
+     },
+     {
+      "id": 28,
+      "headline": "Mixed response to Winter's 'principled' stand over Hobart stadium rising cost",
+      "summary": "Dean Winter is hoping he can \"sleep better at night\" after opposing a \"blank cheque\" for the Hobart stadium, but his split from Labor's official position has been met with a mixed response on the streets.",
+      "ts": 1797023703000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/eb1de16b4c4e26abc3dd57077a65e897?impolicy=wcms_crop_resize&cropH=2558&cropW=4547&xPos=0&yPos=340&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Mixed response to Winter's 'principled' stand over Hobart stadium rising cost",
+        "desc": "Dean Winter is hoping he can \"sleep better at night\" after opposing a \"blank cheque\" for the Hobart stadium, but his split from Labor's official position has been met with a mixed response on the streets.",
+        "link": "https://www.abc.net.au/news/2026-12-12/community-reax-voxpop-dean-winter-labor-stadium-cost/107490444"
+       }
+      ]
+     },
+     {
+      "id": 29,
       "headline": "Matildas to open 2027 World Cup campaign against reigning champions Spain",
       "summary": "The Aussies will face the toughest of opening examinations when the tournament fires up in Brazil next year.",
       "ts": 1797022714000,
@@ -862,28 +887,7 @@
       ]
      },
      {
-      "id": 28,
-      "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
-      "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
-      "ts": 1797022455000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC Sport",
-        "lean": "centre",
-        "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-        "desc": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
-        "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
-      "id": 29,
+      "id": 30,
       "headline": "Man City auditor investigated by finance regulator",
       "summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
       "ts": 1797020221000,
@@ -902,27 +906,6 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss"
        }
       ]
-     },
-     {
-      "id": 30,
-      "headline": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
-      "summary": "Where can you watch the fight, will the bars be open, and will there be trains?",
-      "ts": 1797019504000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f10/live/ff91e1e0-f577-11f1-a177-cdd300155b36.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC Sport",
-        "lean": "centre",
-        "title": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
-        "desc": "Where can you watch the fight, will the bars be open, and will there be trains?",
-        "link": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss"
-       }
-      ]
      }
     ]
    },
@@ -932,16 +915,23 @@
     "stories": [
      {
       "id": 31,
-      "headline": "‘Perfect Couple’ Season 2 Not Moving Forward at Netflix",
-      "summary": "Netflix is no longer planning a second season for “The Perfect Couple,” Variety has confirmed with sources. It was originally reported in March 2025 that the streamer was developing a followup to the popular series, though it would have gone the anthology wrote and featured an entirely new story and new characters than the first […]",
-      "ts": 1797018197000,
-      "img": "https://variety.com/wp-content/uploads/2024/09/ThePerfectCouple.2.jpg",
+      "headline": "All 134 Episodes Of The Best Swords & Sorcery Series Deliver Perfect Fantasy Worldbuilding",
+      "summary": "Not all 1990s TV shows have aged well, but while this semi-historical fantasy was overshadowed, it remains a masterful piece of worldbuilding.",
+      "ts": 1797026418000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-design-2026-12-10t230729-579.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
       "hasBothSides": false,
       "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "All 134 Episodes Of The Best Swords & Sorcery Series Deliver Perfect Fantasy Worldbuilding",
+        "desc": "Not all 1990s TV shows have aged well, but while this semi-historical fantasy was overshadowed, it remains a masterful piece of worldbuilding.",
+        "link": "https://screenrant.com/xena-warrior-princess-best-fantasy-worldbuilding/"
+       },
        {
         "outlet": "Variety",
         "lean": "centre",
@@ -960,38 +950,66 @@
      },
      {
       "id": 32,
-      "headline": "Alejandro Monteverde’s ‘Zero A.D.: The Birth of Christ’ Is a Costume Thriller About the First Coming of Jesus. But Don’t Call it a ‘Faith-Based’ Movie: ‘I’m Not a Fan of Labels’",
-      "summary": "Writer-director Alejandro Monteverde is “not a fan of labels at all.” His aversion is so strong that after years of development on his latest film “Zero A.D.: The Birth of Christ,” a thriller about the first coming of Jesus, he stepped away for fear it would be called a “faith-based” movie. “I was like, ‘If […]",
-      "ts": 1797016800000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/THE-NEW-EVE_D63_20241203_0108.jpg",
+      "headline": "‘Zero A.D.: The Birth Of Christ’ Has More Blessings Than ‘Reaping’ At The B.O. With $13M+ No. 1 Opening – Update",
+      "summary": "FRIDAY PM: Angel Studios’ Zero A.D.: The Birth of Christ is currently holier than Lionsgate’s fourth frame of The Hunger Games: Sunrise on the Reaping for the weekend with an estimated $13.5M to $12M. Zero A.D., after revised $900K previews last night, plus another $900K in early access is counting $1.8M toward its $5M+ Friday. […]",
+      "ts": 1797025860000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Zero-A.D.-The-Birth-of-Christ-.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
       "hasBothSides": false,
       "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘Zero A.D.: The Birth Of Christ’ Has More Blessings Than ‘Reaping’ At The B.O. With $13M+ No. 1 Opening – Update",
+        "desc": "FRIDAY PM: Angel Studios’ Zero A.D.: The Birth of Christ is currently holier than Lionsgate’s fourth frame of The Hunger Games: Sunrise on the Reaping for the weekend with an estimated $13.5M to $12M. Zero A.D., after revised $900K previews last night, plus another $900K in early access is counting $1.8M toward its $5M+ Friday. […]",
+        "link": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
+       },
        {
         "outlet": "Variety",
         "lean": "centre",
         "title": "Alejandro Monteverde’s ‘Zero A.D.: The Birth of Christ’ Is a Costume Thriller About the First Coming of Jesus. But Don’t Call it a ‘Faith-Based’ Movie: ‘I’m Not a Fan of Labels’",
         "desc": "Writer-director Alejandro Monteverde is “not a fan of labels at all.” His aversion is so strong that after years of development on his latest film “Zero A.D.: The Birth of Christ,” a thriller about the first coming of Jesus, he stepped away for fear it would be called a “faith-based” movie. “I was like, ‘If […]",
         "link": "https://variety.com/2026/film/features/alejandro-monteverde-zero-ad-jesus-thriller-angel-studios-1236970678/"
-       },
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "‘Sunrise On The Reaping’ & ‘Zero A.D.: The Birth Of Christ’ Battle For No. 1; Angel Studios Pic Has Near $10M In Presales",
-        "desc": "Before everybody goes to the movies next weekend for Avengers: Doomsday and Dune: Part Three, hardly anyone will be at the movies this weekend with only one wide entry, Angel Studios’ Zero A.D.: The Birth of Christ. The pic from Sound of Freedom and Cabrini director Alejandro Monteverde has a shot at No. 1 with […]",
-        "link": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
        }
       ]
      },
      {
       "id": 33,
-      "headline": "‘Percy Jackson & The Olympians’ Season 3 Ending Explained: All Signs Point To A Certain Mythological Maze",
-      "summary": "SPOILER ALERT: This post spoils the finale of Percy Jackson and the Olympians Season 3. Disney+’s Percy Jackson and the Olympians Season 3 has ended with a darker cliffhanger note involving the titular hero (Walker Scobell). The penultimate and finale episodes have arrived on the streamer just ten days before the Winter Solstice, a key […]",
-      "ts": 1797014028000,
-      "img": "https://deadline.com/wp-content/uploads/2026/11/178562_0563_4f75972f.jpeg",
+      "headline": "25 Greatest Isekai Anime Like That Time I Got Reincarnated As A Slime",
+      "summary": "If you love Isekai anime in general, you'll want to check out these anime like That Time I Got Reincarnated As A Slime as soon as possible.",
+      "ts": 1797024619000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/rimuru-tempest-from-that-time-i-got-reincarnated-as-a-slime-with-a-background-of-overlord-and-log-horizon.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "25 Greatest Isekai Anime Like That Time I Got Reincarnated As A Slime",
+        "desc": "If you love Isekai anime in general, you'll want to check out these anime like That Time I Got Reincarnated As A Slime as soon as possible.",
+        "link": "https://screenrant.com/that-time-i-got-reincarnated-as-a-slime-best-similar-anime/"
+       },
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast",
+        "desc": "Abby Trott, Emi Lo, Caleb Yen, more star in film opening in U.S., Canada on January 29",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704"
+       }
+      ]
+     },
+     {
+      "id": 34,
+      "headline": "‘Percy Jackson And The Olympians’ Season 3 Finale Mid-Credit Scene Teases Twist On ‘Battle Of The Labyrinth’",
+      "summary": "SPOILER ALERT: This post spoils a post-credit scene for Percy Jackson and the Olympians’ Season 3 finale. It’s Percy Jackson’s (Walker Scobell) turn to need rescuing as of the Percy Jackson and the Olympians Season 3 finale. Demonstrating immense power as a child of Hades (one of the eldest three gods in the Olympian family), […]",
+      "ts": 1797024600000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/181513_1668_94f99fb8.jpeg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1001,46 +1019,25 @@
        {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "‘Percy Jackson & The Olympians’ Season 3 Ending Explained: All Signs Point To A Certain Mythological Maze",
-        "desc": "SPOILER ALERT: This post spoils the finale of Percy Jackson and the Olympians Season 3. Disney+’s Percy Jackson and the Olympians Season 3 has ended with a darker cliffhanger note involving the titular hero (Walker Scobell). The penultimate and finale episodes have arrived on the streamer just ten days before the Winter Solstice, a key […]",
-        "link": "https://deadline.com/2026/12/percy-jackson-the-olympians-season-3-ending-explained-recap-1237247111/"
+        "title": "‘Percy Jackson And The Olympians’ Season 3 Finale Mid-Credit Scene Teases Twist On ‘Battle Of The Labyrinth’",
+        "desc": "SPOILER ALERT: This post spoils a post-credit scene for Percy Jackson and the Olympians’ Season 3 finale. It’s Percy Jackson’s (Walker Scobell) turn to need rescuing as of the Percy Jackson and the Olympians Season 3 finale. Demonstrating immense power as a child of Hades (one of the eldest three gods in the Olympian family), […]",
+        "link": "https://deadline.com/2026/12/percy-jackson-and-the-olympians-season-3-post-credit-scene-1237248568/"
        },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "‘Percy Jackson and the Olympians,’ ‘Camp Snoopy,’ ‘Tyson,’ ‘Desi Lydic Foxsplains’ Among PGA Nominees in Sports, Children’s and Short-Form",
-        "desc": "The Producers Guild of America has unveiled nominees in the sports, children’s and short-form categories for its 38th Annual Producers Guild Awards — and there are a few familiar titles. The latest seasons of “Formula 1: Drive to Survive” and “Hard Knocks: Training Camp,” both nominated last year in the outstanding sports program category, are […]",
-        "link": "https://variety.com/2026/tv/news/producers-guild-nominees-sports-childrens-short-form-2027-1236972575/"
-       }
-      ]
-     },
-     {
-      "id": 34,
-      "headline": "Oscars 2027 Best Actress Predictions: Nominees, Contenders, & Winner",
-      "summary": "Many actresses are vying for a Best Actress nomination at the 2027 Oscars. Here are predicted nominees, a winner, and names still in the mix.",
-      "ts": 1797022822000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/oscars-2027-best-actress-predictions.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Oscars 2027 Best Actress Predictions: Nominees, Contenders, & Winner",
-        "desc": "Many actresses are vying for a Best Actress nomination at the 2027 Oscars. Here are predicted nominees, a winner, and names still in the mix.",
-        "link": "https://screenrant.com/oscars-2027-best-actress-predictions/"
+        "title": "All The Rick Riordan Presents Books, Beyond Percy Jackson",
+        "desc": "Fans of Percy Jackson will love these middle-grade, Rick Riordan-endorsed adventures through mythology and folklore from different cultures.",
+        "link": "https://screenrant.com/rick-riordan-presents-books-beyond-percy-jackson/"
        }
       ]
      },
      {
       "id": 35,
-      "headline": "8 Biggest Theories For Outlander Book 10",
-      "summary": "We can't wait for Diana Gabaldon to release the final installment of the Outlander series, and there are some wild theories about what's in store.",
-      "ts": 1797022819000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/sam-heughan-looking-ahead-in-a-promo-shot-for-outlander.jpg",
+      "headline": "The Last Of Us New Games Officially Confirmed By Naughty Dog",
+      "summary": "The Last of Us has been on hiatus for a long time, but Naughty Dog has given us confirmation that there are more projects on the way.",
+      "ts": 1797026418000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/elle-in-the-last-of-us-part-2.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1050,18 +1047,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "8 Biggest Theories For Outlander Book 10",
-        "desc": "We can't wait for Diana Gabaldon to release the final installment of the Outlander series, and there are some wild theories about what's in store.",
-        "link": "https://screenrant.com/outlander-book-10-theories-diana-gabaldon-a-blessing-for-a-warrior-going-out/"
+        "title": "The Last Of Us New Games Officially Confirmed By Naughty Dog",
+        "desc": "The Last of Us has been on hiatus for a long time, but Naughty Dog has given us confirmation that there are more projects on the way.",
+        "link": "https://screenrant.com/last-of-us-new-games-naughty-dog-confirmed/"
        }
       ]
      },
      {
       "id": 36,
-      "headline": "GTA 6: Can You Romance Nate As Lucia?",
-      "summary": "Grand Theft Auto 6 players may be curious if swolemates Nate and Luce the Juice can have a deeper romantic relationship.",
-      "ts": 1797022819000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/grand-theft-auto-vi_20261209225446_.jpg",
+      "headline": "‘The Price is Right’ EP John Quinn Teases Sunday’s Live Show, Promises Plinko Will Make An Appearance",
+      "summary": "It doesn’t seem possible that in the 54 years that The Price is Right has been on CBS, there has never been a live show hosted by Bob Barker or Drew Carey. But that will change Sunday, when TV’s longest running game show will go live to the east coast for the first time. Here, […]",
+      "ts": 1797026400000,
+      "img": "https://deadline.com/wp-content/uploads/2025/08/John-Quinn-The-Price-Is-Right.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1069,11 +1066,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Screen Rant",
+        "outlet": "Deadline",
         "lean": "centre",
-        "title": "GTA 6: Can You Romance Nate As Lucia?",
-        "desc": "Grand Theft Auto 6 players may be curious if swolemates Nate and Luce the Juice can have a deeper romantic relationship.",
-        "link": "https://screenrant.com/gta-6-nate-lucia-romance/"
+        "title": "‘The Price is Right’ EP John Quinn Teases Sunday’s Live Show, Promises Plinko Will Make An Appearance",
+        "desc": "It doesn’t seem possible that in the 54 years that The Price is Right has been on CBS, there has never been a live show hosted by Bob Barker or Drew Carey. But that will change Sunday, when TV’s longest running game show will go live to the east coast for the first time. Here, […]",
+        "link": "https://deadline.com/2026/12/the-price-is-right-live-show-what-to-expect-1237248558/"
        }
       ]
      }
@@ -1081,38 +1078,38 @@
    }
   ],
   "sourcesOk": [
-   "Crikey",
    "The Age",
-   "BBC World",
-   "Fox News",
-   "ABC News",
-   "Fox News Politics",
-   "The Age Federal Politics",
    "Ars Technica",
-   "BBC Tech",
-   "The Conversation",
-   "The Verge",
-   "AFR",
-   "ABC Business",
-   "BBC Sport",
-   "Variety",
-   "ABC Sport",
+   "Crikey",
    "The Age Business",
+   "ABC News",
+   "Variety",
    "Deadline",
+   "AFR",
+   "BBC World",
+   "The Verge",
    "Fox Business",
-   "SBS News",
+   "ABC Business",
+   "The Conversation",
+   "BBC Tech",
+   "BBC Sport",
    "Anime News Network",
+   "Fox News",
+   "The Age Federal Politics",
+   "Fox News Politics",
+   "7News",
+   "7News Sport",
+   "ABC Sport",
    "Screen Rant",
    "Daily Mail Australia",
-   "7News Sport",
-   "7News"
+   "SBS News"
   ],
   "sourcesFailed": [
    "Guardian Australia",
    "Guardian AU Politics",
-   "Guardian Tech",
-   "Guardian AU Business",
    "Guardian AU Sport",
+   "Guardian AU Business",
+   "Guardian Tech",
    "Guardian Film"
   ]
  },
@@ -1304,26 +1301,26 @@
   {
    "title": "Dunlop 26 Inch Mountain Bike $49 + Delivery ($0 C&C / in-Store) @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/988494",
-   "votes": 267,
+   "votes": 273,
    "neg": 0,
    "category": "Sports & Outdoors",
    "ts": 1796967151000
   },
   {
-   "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349.20, X2D Combo $1,168.20, H2D $2,113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
-   "link": "https://www.ozbargain.com.au/node/988434",
-   "votes": 50,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1796943953000
-  },
-  {
    "title": "Campmaster DualFuel Single Burner Stove $49 @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/988522",
-   "votes": 42,
+   "votes": 45,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1796981140000
+  },
+  {
+   "title": "7-Eleven - 12 Days of Deals",
+   "link": "https://www.ozbargain.com.au/node/988502",
+   "votes": 41,
+   "neg": 0,
+   "category": "Dining & Takeaway",
+   "ts": 1796970873000
   },
   {
    "title": "Free $5 Voucher for Signing-up to Cheesecake Shop",
@@ -1334,17 +1331,9 @@
    "ts": 1372441314000
   },
   {
-   "title": "7-Eleven - 12 Days of Deals",
-   "link": "https://www.ozbargain.com.au/node/988502",
-   "votes": 37,
-   "neg": 0,
-   "category": "Dining & Takeaway",
-   "ts": 1796970873000
-  },
-  {
    "title": "Nature's Own Magnesium Glycinate 1150mg 300 Tablets $29.99 + Delivery ($0 C&C/In-Store) @ Chemist Warehouse",
    "link": "https://www.ozbargain.com.au/node/988542",
-   "votes": 34,
+   "votes": 36,
    "neg": 0,
    "category": "Health & Beauty",
    "ts": 1796988825000
@@ -1376,7 +1365,7 @@
   {
    "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU",
    "link": "https://www.ozbargain.com.au/node/988564",
-   "votes": 26,
+   "votes": 27,
    "neg": 2,
    "category": "Home & Garden",
    "ts": 1796995641000
@@ -1390,12 +1379,20 @@
    "ts": 1796955618000
   },
   {
-   "title": "[RACV] 15% off Gift Cards (Limit 1 Per Member, 2000 Redemptions Per Card Brand) @ RACV (Membership Required)",
-   "link": "https://www.ozbargain.com.au/node/988437",
-   "votes": 15,
+   "title": "[Switch] Untitled Goose Game $12, Thank Goodness You're Here! $14.99, Bundle $23.99 @ Nintendo eShop",
+   "link": "https://www.ozbargain.com.au/node/988569",
+   "votes": 14,
    "neg": 0,
-   "category": "Other",
-   "ts": 1796944406000
+   "category": "Gaming",
+   "ts": 1797019014000
+  },
+  {
+   "title": "$2 off Your Next 3 Coffees with Mastercard Click to Pay @ Skip App",
+   "link": "https://www.ozbargain.com.au/node/988501",
+   "votes": 14,
+   "neg": 0,
+   "category": "Dining & Takeaway",
+   "ts": 1796970642000
   },
   {
    "title": "ASICS GEL-Nimbus 28 Men's & Women's Running Shoes (All Widths) $155 Delivered (RRP $280) @ Runners Shop",
@@ -1406,12 +1403,12 @@
    "ts": 1796949238000
   },
   {
-   "title": "$2 off Your Next 3 Coffees with Mastercard Click to Pay @ Skip App",
-   "link": "https://www.ozbargain.com.au/node/988501",
-   "votes": 13,
+   "title": "[Pre-Order, Switch 2, PS5, XSX] Spyro: A Realm Beyond $19 With Trade-In of 2 Select Games @ EB Games",
+   "link": "https://www.ozbargain.com.au/node/988518",
+   "votes": 11,
    "neg": 0,
-   "category": "Dining & Takeaway",
-   "ts": 1796970642000
+   "category": "Gaming",
+   "ts": 1796979394000
   },
   {
    "title": "10% off Sitewide (Online Only) + $10 Delivery ($0 C&C/ $99 Order) @ BWS (Excludes NT)",
