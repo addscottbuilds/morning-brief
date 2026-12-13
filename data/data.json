@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T22:00:38.804Z",
+ "generatedAt": "2026-12-13T23:00:27.577Z",
  "markets": {
   "items": [
    {
@@ -8,7 +8,7 @@
     "name": "S&P/ASX 200 index",
     "fmt": "index",
     "price": 8874.8,
-    "chgPct": 0.0000022007538600391178,
+    "chgPct": -2.437201121310402,
     "high52": 9296.7,
     "off52": -4.538169457979729
    },
@@ -18,7 +18,7 @@
     "name": "Global Shares ETF",
     "fmt": "aud",
     "price": 85.63,
-    "chgPct": 0.0000032074998421104064,
+    "chgPct": -1.1657426093762353,
     "high52": 88.31,
     "off52": -3.034763899898094
    },
@@ -28,7 +28,7 @@
     "name": "Australia 200 ETF",
     "fmt": "aud",
     "price": 148.63,
-    "chgPct": -0.0000032852131764358974,
+    "chgPct": -2.505737635100844,
     "high52": 155.03,
     "off52": -4.128233245178356
    },
@@ -38,7 +38,7 @@
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
     "price": 57.79,
-    "chgPct": -0.000001584231406988371,
+    "chgPct": -1.3485862177557821,
     "high52": 65.18,
     "off52": -11.337833691316366
    },
@@ -48,7 +48,7 @@
     "name": "Semiconductor ETF",
     "fmt": "aud",
     "price": 28.72,
-    "chgPct": 0.0000023908270302651044,
+    "chgPct": -3.332208397778312,
     "high52": 47.78,
     "off52": -39.89116785265802
    },
@@ -57,10 +57,10 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6519,
-    "chgPct": 0.40505217275953004,
+    "price": 0.652,
+    "chgPct": 0.4204540828949417,
     "high52": 0.7277,
-    "off52": -10.416380376528785
+    "off52": -10.402638449910675
    }
   ],
   "failed": [],
@@ -83,12 +83,36 @@
     "chgPct": 5.8520915965325795
    },
    {
-    "sym": "NFLX",
-    "name": "Netflix",
-    "market": "US",
-    "price": 61.89,
-    "currency": "USD",
-    "chgPct": 3.1671916458958886
+    "sym": "REA.AX",
+    "name": "REA Group",
+    "market": "ASX",
+    "price": 156.37,
+    "currency": "AUD",
+    "chgPct": -5.230303030303028
+   },
+   {
+    "sym": "BHP.AX",
+    "name": "BHP",
+    "market": "ASX",
+    "price": 56.1,
+    "currency": "AUD",
+    "chgPct": -4.217175529612456
+   },
+   {
+    "sym": "FMG.AX",
+    "name": "Fortescue",
+    "market": "ASX",
+    "price": 13.69,
+    "currency": "AUD",
+    "chgPct": -4.13165086837458
+   },
+   {
+    "sym": "MQG.AX",
+    "name": "Macquarie",
+    "market": "ASX",
+    "price": 230.55,
+    "currency": "AUD",
+    "chgPct": -3.4507280530215247
    }
   ]
  },
@@ -143,8 +167,78 @@
      },
      {
       "id": 1,
+      "headline": "Sabotage or accident? Serbia mourns 14 dead and 1,700 injured in factory blast",
+      "summary": "Serbian military intelligence said it's unclear whether deliberate actions were behind the explosion at a supposedly safe plant.",
+      "ts": 1797202469000,
+      "img": "https://assets.sbs.com.au/dims4/default/c99e4f9/2147483647/strip/false/crop/3992x1834+0+205/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F39%2F21%2Fb6e145d24400b197ae817d00304f%2Fafp-20261213-e2dg79e-v3-highres-topshotserbiaexplosionfactoryweaponry.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Sabotage or accident? Serbia mourns 14 dead and 1,700 injured in factory blast",
+        "desc": "Serbian military intelligence said it's unclear whether deliberate actions were behind the explosion at a supposedly safe plant.",
+        "link": "https://www.sbs.com.au/news/article/serbia-explosives-factory-blast-baric-belgrade-prva-iskra-mourning/xgwnd5xv7"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "‘As if an atomic bomb had hit’: What we know about the blasts that destroyed a Serbian explosives factory",
+        "desc": "Serbian authorities believe the explosion may have been an act of sabotage.",
+        "link": "https://7news.com.au/news/world/as-if-an-atomic-bomb-had-hit-what-we-know-about-the-blasts-that-destroyed-a-serbian-explosives-factory-c-23291765"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+        "desc": "A number of people are dead and hundreds injured, local officials say.",
+        "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "headline": "‘This is us reclaiming our beach’: Bondi community remains hopeful one year on from massacre",
+      "summary": "‘The impact is something that I’ll probably feel for the rest of my life. I’ll never forget where I was.’",
+      "ts": 1797199933000,
+      "img": "https://images.7news.com.au/publication/C-23289814/97ece6c16846373a2b61bf1e2af2cd0eb23a451b-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": true,
+      "sources": [
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "‘This is us reclaiming our beach’: Bondi community remains hopeful one year on from massacre",
+        "desc": "‘The impact is something that I’ll probably feel for the rest of my life. I’ll never forget where I was.’",
+        "link": "https://7news.com.au/news/bondi-beach-shooting/this-is-us-reclaiming-our-beach-bondi-community-remains-hopeful-one-year-on-from-massacre-c-23289814"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Back to the beach: Can Bondi ever return to what it was?",
+        "desc": "It’s been a year since the Bondi terror attack and today, for a special episode of The Morning Edition, we return to the beach.",
+        "link": "https://www.theage.com.au/national/back-to-the-beach-can-bondi-ever-return-to-what-it-was-20261214-p61m56.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "At least one hundred children were at the Bondi massacre. Now the survivors are asking questions no little boy or girl should ever have to ask",
+        "desc": "On December 14 last year, Jessica Chapnik Kahn took her five-year-old daughter Shemi to Bondi Beach to mark the start of Hanukkah, the Jewish celebration known as the Festival of Lights.",
+        "link": "https://www.dailymail.com/news/article-16358419/jessica-chapnik-kahn-bondi-massacre.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 3,
       "headline": "Live updates: Australia marks one year since Bondi Beach terror attack",
-      "summary": "A year on from the deadly attack during a Hanukkah celebration, Australians are gathering to honour those who lost their lives.",
+      "summary": "The PM has defended his decision to attend the G20 summit instead of the occasion to mark a year since the deadly attack on a Hanukkah celebration.",
       "ts": 1797196897000,
       "img": "https://assets.sbs.com.au/dims4/default/0002db3/2147483647/strip/false/crop/4720x2169+0+0/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F91%2F08%2Feea300e54554b4a217785d87f104%2F20261214132895413902-original.jpg",
       "divergent": null,
@@ -157,7 +251,7 @@
         "outlet": "SBS News",
         "lean": "centre",
         "title": "Live updates: Australia marks one year since Bondi Beach terror attack",
-        "desc": "A year on from the deadly attack during a Hanukkah celebration, Australians are gathering to honour those who lost their lives.",
+        "desc": "The PM has defended his decision to attend the G20 summit instead of the occasion to mark a year since the deadly attack on a Hanukkah celebration.",
         "link": "https://www.sbs.com.au/news/live-blog/bondi-beach-terror-attack-anniversary-live-updates/vndiijm5e"
        },
        {
@@ -177,39 +271,11 @@
       ]
      },
      {
-      "id": 2,
-      "headline": "Back to the beach: Can Bondi ever return to what it was?",
-      "summary": "It’s been a year since the Bondi terror attack and today, for a special episode of The Morning Edition, we return to the beach.",
-      "ts": 1797199117000,
-      "img": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/de63c2b44febc36c2fb0180dda3a4d775057d2f1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Back to the beach: Can Bondi ever return to what it was?",
-        "desc": "It’s been a year since the Bondi terror attack and today, for a special episode of The Morning Edition, we return to the beach.",
-        "link": "https://www.theage.com.au/national/back-to-the-beach-can-bondi-ever-return-to-what-it-was-20261214-p61m56.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "At least one hundred children were at the Bondi massacre. Now the survivors are asking questions no little boy or girl should ever have to ask",
-        "desc": "On December 14 last year, Jessica Chapnik Kahn took her five-year-old daughter Shemi to Bondi Beach to mark the start of Hanukkah, the Jewish celebration known as the Festival of Lights.",
-        "link": "https://www.dailymail.com/news/article-16358419/jessica-chapnik-kahn-bondi-massacre.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 3,
-      "headline": "Tszyu cleared of brain damage as boxing world split on his future",
-      "summary": "Tim Tszyu has been cleared of serious brain damage as the boxing world remains divided over whether Australia's fallen superstar should fight on.",
-      "ts": 1797198806000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/94353e72811411a73e6dda10b00f01fb?impolicy=wcms_crop_resize&cropH=1214&cropW=2158&xPos=0&yPos=62&width=862&height=485",
+      "id": 4,
+      "headline": "Injured MP Helen Haines seen for first time since losing both legs as Governor-General Sam Mostyn posts photos",
+      "summary": "‘Helen is so grateful for all the cards, letters, expressions of care and love for her, and wanted to give her Christmas wishes to everyone.’",
+      "ts": 1797201874000,
+      "img": "https://images.7news.com.au/publication/C-23293067/8d539a081933e5b716485b3723d2b96f6524cc8e-16x9-x0y0w1920h1080.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -217,46 +283,18 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Tszyu cleared of brain damage as boxing world split on his future",
-        "desc": "Tim Tszyu has been cleared of serious brain damage as the boxing world remains divided over whether Australia's fallen superstar should fight on.",
-        "link": "https://www.abc.net.au/news/2026-12-14/tim-tszyu-knock-out-loss-leads-to-retirement-speculation/107495430"
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Andrew Mountbatten-Windsor is seen for the first time in months as it is reported Buckingham Palace 'had concerns about the then-Prince's financial contacts in 2019'",
+        "desc": "The disgraced former duke, 66, was seen driving a black Range Rover yesterday on the grounds of his brother, the King's, private Sandringham estate in Norfolk.",
+        "link": "https://www.dailymail.com/news/royals/article-16366647/Andrew-Mountbatten-Windsor-seen-reported-Buckingham-Palace-concerns-Princes-financial-contacts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
         "outlet": "7News",
         "lean": "centre",
-        "title": "Grave concerns as Tim Tszyu assessed for brain damage after knockout defeat to Erislandy Lara",
-        "desc": "‘He should retire.’",
-        "link": "https://7news.com.au/sport/boxing/grave-concerns-as-tim-tszyu-assessed-for-brain-damage-after-knockout-defeat-to-erislandy-lara-c-23293997"
-       }
-      ]
-     },
-     {
-      "id": 4,
-      "headline": "Sweltering days ahead for Queensland as heatwave conditions continue",
-      "summary": "Queenslanders are being warned \"hot and sticky\" conditions will likely persist across parts of the state until Wednesday.",
-      "ts": 1797198664000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/0e6f7bcac9d6babc546aea5c522bc959?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=116&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Hot days, hot nights to persist in Brisbane for days as heatwave covers state",
-        "desc": "The weather bureau has forecast overnight temperatures won’t drop below 23 degrees until at least Thursday.",
-        "link": "https://www.theage.com.au/national/queensland/hot-days-hot-nights-to-persist-in-brisbane-for-days-as-heatwave-covers-state-20261214-p61m5i.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Sweltering days ahead for Queensland as heatwave conditions continue",
-        "desc": "Queenslanders are being warned \"hot and sticky\" conditions will likely persist across parts of the state until Wednesday.",
-        "link": "https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886"
+        "title": "Injured MP Helen Haines seen for first time since losing both legs as Governor-General Sam Mostyn posts photos",
+        "desc": "‘Helen is so grateful for all the cards, letters, expressions of care and love for her, and wanted to give her Christmas wishes to everyone.’",
+        "link": "https://7news.com.au/news/injured-mp-helen-haines-seen-for-first-time-since-losing-both-legs-as-governor-general-sam-mostyn-posts-photos-c-23293067"
        }
       ]
      },
@@ -264,7 +302,7 @@
       "id": 5,
       "headline": "Bondi hero returns to Bondi for anniversary",
       "summary": "Ahmed al Ahmed has returned to Bondi one year on from the terror attack that claimed 16 lives.",
-      "ts": 1797198063000,
+      "ts": 1797201304000,
       "img": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/14561e5140b9289914475f7f3e5fb06729b678e7",
       "divergent": null,
       "left_view": null,
@@ -273,27 +311,27 @@
       "hasBothSides": true,
       "sources": [
        {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Bondi Rescue star Jackson 'Jacko' Doolan who ran barefoot to the scene of Australia's deadliest terrorist attack gets engaged to his long-time girlfriend",
+        "desc": "Bondi Rescue star Jackson 'Jacko' Doolan is engaged to his long-time girlfriend Millie Clout.",
+        "link": "https://www.dailymail.com/tvshowbiz/article-16366649/bondi-rescue-jacko-doolan-terrorist-attack-barefoot-hero-proposes-girlfriend.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
         "outlet": "The Age",
         "lean": "left",
         "title": "Bondi hero returns to Bondi for anniversary",
         "desc": "Ahmed al Ahmed has returned to Bondi one year on from the terror attack that claimed 16 lives.",
         "link": "https://www.theage.com.au/national/bondi-hero-returns-to-bondi-for-anniversary-20261214-p61m61.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "How Ahmed Al Ahmed became a hero to his wife long before Bondi with another act of beach courage",
-        "desc": "When it came to the Bondi hero's first great act of saving a life at a beach, years before his act of bravery in the 2025 shooting massacre, he almost died alongside his wife.",
-        "link": "https://www.dailymail.com/news/article-16320169/bondi-hero-ahmed-al-ahmed-book-saved-wife-alsu-gold-coast-rip.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        }
       ]
      },
      {
       "id": 6,
-      "headline": "Pet Christmas warning: The hidden festive dangers that could land your pet in emergency care",
-      "summary": "A simple mistake could prove devastating for pets, with some emergency claims reaching $13,500.",
-      "ts": 1797198056000,
-      "img": "https://images.7news.com.au/publication/C-23117887/5128b233202dd5b46f379eb93bba335d97d3d5a2-16x9-x0y0w1280h720.png",
+      "headline": "Bondi Beach terror attack’s youngest victim Matilda Britvan to be honoured with new foundation",
+      "summary": "The memory of 10-year-old Matilda will be preserved through a foundation to help young people.",
+      "ts": 1797200487000,
+      "img": "https://images.7news.com.au/publication/C-23291975/2775c3a9049f44a539ac2c65f223e91c0053c681-16x9-x0y0w1280h720.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -303,16 +341,16 @@
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Emergency measures activated as the Woolworths cyber-attack continues to cause chaos for supply chains days out from Christmas",
-        "desc": "Several state governments have stepped in after Woolworths admitted its supply chain was suffering in the lead-up to Christmas.",
-        "link": "https://www.dailymail.com/news/article-16365991/woolworths-cyberattack-christmas-supply-shortages-emergency-measures.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Celebrity chef 'Fast' Ed Halmagyi details disturbing encounter with menacing antisemites just hours before Bondi massacre - as mourners gather for anniversary",
+        "desc": "Hours before 16 Jewish people were allegedly murdered at Bondi Beach, three strangers stopped in front of celebrity chef 'Fast' Ed Halmagyi's bakery, looked him in the eye threatened to kill him.",
+        "link": "https://www.dailymail.com/news/article-16358749/fast-ed-halmagyi-antisemitism-bondi-anniversary.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
         "outlet": "7News",
         "lean": "centre",
-        "title": "Pet Christmas warning: The hidden festive dangers that could land your pet in emergency care",
-        "desc": "A simple mistake could prove devastating for pets, with some emergency claims reaching $13,500.",
-        "link": "https://7news.com.au/features/pet-christmas-warning-the-hidden-festive-dangers-that-could-land-your-pet-in-emergency-care-c-23117887"
+        "title": "Bondi Beach terror attack’s youngest victim Matilda Britvan to be honoured with new foundation",
+        "desc": "The memory of 10-year-old Matilda will be preserved through a foundation to help young people.",
+        "link": "https://7news.com.au/news/bondi-beach-shooting/bondi-beach-terror-attacks-youngest-victim-matilda-britvan-to-be-honoured-with-new-foundation-c-23291975"
        }
       ]
      }
@@ -324,6 +362,27 @@
     "stories": [
      {
       "id": 7,
+      "headline": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
+      "summary": "Philadelphia will host the 2028 Democratic National Convention Aug. 7-10, putting battleground Pennsylvania at the center of the party's White House push.",
+      "ts": 1797202285000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/07/931/523/03c05cf2-gettyimages-2167986178.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
+        "desc": "Philadelphia will host the 2028 Democratic National Convention Aug. 7-10, putting battleground Pennsylvania at the center of the party's White House push.",
+        "link": "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight"
+       }
+      ]
+     },
+     {
+      "id": 8,
       "headline": "Wasn’t us: OpenAI chief says his firm was not responsible for Australian cyberattacks",
       "summary": "Ahead of a meeting with Prime Minister Anthony Albanese, Open AI CEO Sam Altman released a statement pointing the finger at China.",
       "ts": 1797196201000,
@@ -344,7 +403,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 9,
       "headline": "Trump to host Israel's new leader for pivotal talks in Florida after Netanyahu era",
       "summary": "President Donald Trump will take a break from his holiday to host Israeli Prime Minister Gadi Eisenkot for talks on Iran, Gaza and other issues at Mar-a-Lago, a U.S. official says.",
       "ts": 1797192801000,
@@ -365,7 +424,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 10,
       "headline": "Trump hits back at Chicago’s bid to strip Andrew Jackson’s name from historic park",
       "summary": "Trump says Jesse Jackson would have opposed renaming Chicago's Jackson Park, as the Obama Foundation backs stripping Andrew Jackson's name after 145 years.",
       "ts": 1797189417000,
@@ -386,7 +445,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 11,
       "headline": "Jewish Australians experienced a torrent of hate after Bondi. This is what’s needed to heal the nation",
       "summary": "Many things troubled me in the months after the Bondi massacre, where 15 precious souls were murdered (a 16th victim died of her injuries last month), 40 people were injured, and countless others terrorised for no other crime than celebrating the Jewish festival of Chanukah. One of the more disturbing things I observed through early 2026 was the continued rise in antisemitism in Australia, rather ",
       "ts": 1797187372000,
@@ -407,7 +466,7 @@
       ]
      },
      {
-      "id": 11,
+      "id": 12,
       "headline": "A year on from the Bondi terror attack, Australia remains divided in grief",
       "summary": "Saeed Khan/Getty Today marks 12 months since the terrorist attack on the Chanukah by the Sea festival at Bondi Beach, where two gunmen killed 15 people and injured dozens more. A 16th victim injured in the shootings died last month. The victims were aged between 10 and 90. A summer’s night that should have been remembered for smiling children and sufganiyot turned, in minutes, into Australia’s wor",
       "ts": 1797187357000,
@@ -424,27 +483,6 @@
         "title": "A year on from the Bondi terror attack, Australia remains divided in grief",
         "desc": "Saeed Khan/Getty Today marks 12 months since the terrorist attack on the Chanukah by the Sea festival at Bondi Beach, where two gunmen killed 15 people and injured dozens more. A 16th victim injured in the shootings died last month. The victims were aged between 10 and 90. A summer’s night that should have been remembered for smiling children and sufganiyot turned, in minutes, into Australia’s wor",
         "link": "https://theconversation.com/a-year-on-from-the-bondi-terror-attack-australia-remains-divided-in-grief-298345"
-       }
-      ]
-     },
-     {
-      "id": 12,
-      "headline": "After a year cast in shadow, Albanese’s task is to reset the nation for the next",
-      "summary": "As 2026 draws to a close, that old political truth has resurfaced: most of all, people want to feel secure, both physically and economically.",
-      "ts": 1797186600000,
-      "img": "https://static.ffx.io/images/$zoom_0.5812294182217344%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_21/t_crop_custom/q_86%2Cf_auto/7493da76c885356b70f6cc7b4e0dc7402305e487",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Federal Politics",
-        "lean": "left",
-        "title": "After a year cast in shadow, Albanese’s task is to reset the nation for the next",
-        "desc": "As 2026 draws to a close, that old political truth has resurfaced: most of all, people want to feel secure, both physically and economically.",
-        "link": "https://www.theage.com.au/politics/federal/after-a-year-cast-in-shadow-albanese-s-task-is-to-reset-the-nation-for-the-next-20261214-p61m17.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
        }
       ]
      }
@@ -588,10 +626,10 @@
     "stories": [
      {
       "id": 19,
-      "headline": "Putin suspected of apocalyptic blasts after secret Ukraine shipments",
-      "summary": "Serbian investigators have no answers yet as to what caused the massive deadly explosions on the weekend, but the country has been funnelling TNT to Ukraine.",
-      "ts": 1797198201000,
-      "img": "https://static.ffx.io/images/$zoom_0.2653%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_96/t_crop_custom/q_86%2Cf_auto/1f5952a5226928cc4ae068b41cf0aed9fce9a6d6",
+      "headline": "Forget the magnificent seven. This is Wall Street’s new obsession",
+      "summary": "Although equity investors have dumped AI stocks, they haven’t thrown out shares altogether and headed for bonds. Instead, they have created their own haven.",
+      "ts": 1797199802000,
+      "img": "https://static.ffx.io/images/$zoom_0.3146%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_26/t_crop_custom/q_86%2Cf_jpg/48f539ec1f1a8196efad33d75599e2aeba123759",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -601,17 +639,45 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Putin suspected of apocalyptic blasts after secret Ukraine shipments",
-        "desc": "Serbian investigators have no answers yet as to what caused the massive deadly explosions on the weekend, but the country has been funnelling TNT to Ukraine.",
-        "link": "https://www.afr.com/world/europe/putin-suspected-of-apocalyptic-blasts-after-secret-ukraine-shipments-20261214-p61m50?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Forget the magnificent seven. This is Wall Street’s new obsession",
+        "desc": "Although equity investors have dumped AI stocks, they haven’t thrown out shares altogether and headed for bonds. Instead, they have created their own haven.",
+        "link": "https://www.afr.com/chanticleer/forget-the-magnificent-seven-this-is-wall-street-s-new-obsession-20261214-p61m5k?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "ASX eyes gains as Wall Street stops the bleeding; Oil prices slump",
+        "desc": "The US stock market held firmer on Friday in New York following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of AI data centres.",
+        "link": "https://www.theage.com.au/business/markets/asx-set-to-advance-as-wall-street-stops-the-bleeding-20261214-p61m4i.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        }
       ]
      },
      {
       "id": 20,
-      "headline": "ASX set to bounce; Woolworths faces market test after cyberattack",
-      "summary": "Australian shares to gain; cyber incident hits AFG; Qantas set to bounce after oil dives below $US85; OFX ends Equals takeover talks. Follow live here.",
-      "ts": 1797198189000,
+      "headline": "Monash IVF says stolen patient data published online",
+      "summary": "The fertility services provider is working with the authorities and cybersecurity experts to understand the implications of the “disturbing” leak.",
+      "ts": 1797202430000,
+      "img": "https://static.ffx.io/images/$zoom_0.41493842592592595%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_305%2C$y_159/t_crop_custom/q_86%2Cf_auto/b2d360bcd6ec7e8a811cae91342f08a39ff9f7ed",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Monash IVF says stolen patient data published online",
+        "desc": "The fertility services provider is working with the authorities and cybersecurity experts to understand the implications of the “disturbing” leak.",
+        "link": "https://www.afr.com/companies/healthcare-and-fitness/monash-ivf-says-stolen-patient-data-published-online-20261214-p61m6g?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 21,
+      "headline": "Woolworths takes $180m hit; Wes Maas bids to buy back company",
+      "summary": "ASX set to bounce; cyber incidents hit Origin, AFG; Qantas to rebound after oil dives below $US85; Monash IVF data leaked; OFX ends Equals talks. Follow live here.",
+      "ts": 1797202352000,
       "img": "https://static.ffx.io/images/$zoom_0.4818%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_jpg/423bfdbac62c03acca0261f628d86cb9f332eaf8",
       "divergent": null,
       "left_view": null,
@@ -622,39 +688,18 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "ASX set to bounce; Woolworths faces market test after cyberattack",
-        "desc": "Australian shares to gain; cyber incident hits AFG; Qantas set to bounce after oil dives below $US85; OFX ends Equals takeover talks. Follow live here.",
+        "title": "Woolworths takes $180m hit; Wes Maas bids to buy back company",
+        "desc": "ASX set to bounce; cyber incidents hit Origin, AFG; Qantas to rebound after oil dives below $US85; Monash IVF data leaked; OFX ends Equals talks. Follow live here.",
         "link": "https://www.afr.com/markets/equity-markets/asx-set-to-bounce-woolworths-faces-market-test-after-cyber-attack-20261214-p61m2t?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
-      "id": 21,
-      "headline": "Albanese enlists US tech giants to combat AI cyberattacks",
-      "summary": "Anthony Albanese has defended his Miami trip overlapping with the Bondi terror attack anniversary after meeting OpenAI’s Sam Altman and Anthropic’s Dario Amodei. Follow live updates.",
-      "ts": 1797198034000,
-      "img": "https://static.ffx.io/images/$zoom_0.3661008652094717%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_398%2C$y_289/t_crop_custom/q_86%2Cf_auto/7e642a0bccdce833b3b1a2b131c33266272932e9",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Albanese enlists US tech giants to combat AI cyberattacks",
-        "desc": "Anthony Albanese has defended his Miami trip overlapping with the Bondi terror attack anniversary after meeting OpenAI’s Sam Altman and Anthropic’s Dario Amodei. Follow live updates.",
-        "link": "https://www.afr.com/politics/federal/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause-20261214-p61m4c?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
       "id": 22,
-      "headline": "AI-boosted platform sells $1.8m home for just $900",
-      "summary": "The vendor were in Sweden and their house was in regional NSW. But by using a self-service system that found buyers for them, they saved tens of thousands.",
-      "ts": 1797195144000,
-      "img": "https://static.ffx.io/images/$zoom_0.4137%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/688e9579e7f190f908f66fe66c0553bdb9ef5281",
+      "headline": "Woolworths reveals $180m hit from crisis",
+      "summary": "As the supermarket scrambles to recover from a major cyberattack, it has revealed the extent of the damage that has been inflicted on its sales so far.",
+      "ts": 1797201465000,
+      "img": "https://static.ffx.io/images/$zoom_0.2128388190349468%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_40/t_crop_custom/q_86%2Cf_auto/6616867827d0e4a931d780c263976a06372660bc",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -662,20 +707,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "AI-boosted platform sells $1.8m home for just $900",
-        "desc": "The vendor were in Sweden and their house was in regional NSW. But by using a self-service system that found buyers for them, they saved tens of thousands.",
-        "link": "https://www.afr.com/property/residential/ai-boosted-platform-sells-1-8m-home-for-just-900-20261214-p61lqy?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Woolworths reveals $180m hit from crisis",
+        "desc": "As the supermarket scrambles to recover from a major cyberattack, it has revealed the extent of the damage that has been inflicted on its sales so far.",
+        "link": "https://www.theage.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        }
       ]
      },
      {
       "id": 23,
-      "headline": "As inflation hits, country towns urge tourists to keep visiting",
-      "summary": "Operators in the regions rely on summer tourism, but financial strain is leading some customers to cut their holidays short.",
-      "ts": 1797190744000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/7004b6ff9040f162fd6ee6083586215e?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=106&width=862&height=485",
+      "headline": "As AI accelerates, closing the vulnerability gap becomes essential",
+      "summary": "Artificial intelligence is helping researchers find cyber vulnerabilities and giving attackers a quicker way to turn published details into code they can use.",
+      "ts": 1797200631000,
+      "img": "https://static.ffx.io/images/$zoom_0.7874%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_11/t_crop_custom/q_86%2Cf_auto/66efa02d25583a777af5d73176f5c1702a0c92806e920ffd8ea441f191f42431",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -683,20 +728,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "ABC Business",
+        "outlet": "AFR",
         "lean": "centre",
-        "title": "As inflation hits, country towns urge tourists to keep visiting",
-        "desc": "Operators in the regions rely on summer tourism, but financial strain is leading some customers to cut their holidays short.",
-        "link": "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054"
+        "title": "As AI accelerates, closing the vulnerability gap becomes essential",
+        "desc": "Artificial intelligence is helping researchers find cyber vulnerabilities and giving attackers a quicker way to turn published details into code they can use.",
+        "link": "https://www.afr.com/technology/as-ai-accelerates-closing-the-vulnerability-gap-becomes-essential-20261214-p61kzl?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 24,
-      "headline": "Columnist quits over rejected piece on Tasmania's $1.5b stadium",
-      "summary": "A Hobart barrister ends his weekly column in The Mercury after 24 years, saying the newspaper has rejected his piece criticising the financial burden imposed by the Macquarie Point stadium project.",
-      "ts": 1797190374000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/d93d347cba8f2205155ad057f1cd872d?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+      "headline": "Inside LLBean’s $50M Maine flagship makeover and ‘experiential’ retail bet",
+      "summary": "After a $50 million renovation, L.L.Bean CEO Greg Elder spoke to FOX Business how the brand turned its Freeport flagship into a more immersive destination while expanding south.",
+      "ts": 1797199689000,
+      "img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/ll-bean-trout-pond-flagship.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -704,11 +749,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Columnist quits over rejected piece on Tasmania's $1.5b stadium",
-        "desc": "A Hobart barrister ends his weekly column in The Mercury after 24 years, saying the newspaper has rejected his piece criticising the financial burden imposed by the Macquarie Point stadium project.",
-        "link": "https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202"
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "Inside LLBean’s $50M Maine flagship makeover and ‘experiential’ retail bet",
+        "desc": "After a $50 million renovation, L.L.Bean CEO Greg Elder spoke to FOX Business how the brand turned its Freeport flagship into a more immersive destination while expanding south.",
+        "link": "https://www.foxbusiness.com/lifestyle/inside-l-l-beans-50m-maine-flagship-makeover-experiential-retail-bet"
        }
       ]
      }
@@ -804,10 +849,10 @@
      },
      {
       "id": 28,
-      "headline": "Bundesliga",
-      "summary": "Watch highlights from matchday 13 in the Bundesliga.",
-      "ts": 1797198621000,
-      "img": "https://ichef.bbci.co.uk/images/ic/240x135/p0psjxdw.jpg",
+      "headline": "Match of the Day",
+      "summary": "Leaders Arsenal face Bournemouth on a busy Sunday in the Premier League.",
+      "ts": 1797205375000,
+      "img": "https://ichef.bbci.co.uk/images/ic/240x135/p0psr244.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -817,39 +862,18 @@
        {
         "outlet": "BBC Sport",
         "lean": "centre",
-        "title": "Bundesliga",
-        "desc": "Watch highlights from matchday 13 in the Bundesliga.",
-        "link": "https://www.bbc.co.uk/iplayer/episode/l005953j?at_medium=RSS&at_campaign=rss"
+        "title": "Match of the Day",
+        "desc": "Leaders Arsenal face Bournemouth on a busy Sunday in the Premier League.",
+        "link": "https://www.bbc.co.uk/iplayer/episode/m0035lq3?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
       "id": 29,
-      "headline": "Western Australia Cricket chiefs defend docile Perth pitch as captains weigh in after tough draw",
-      "summary": "‘Five-day Test cricket should be played like this.’",
-      "ts": 1797197570000,
-      "img": "https://images.7news.com.au/publication/C-23294020/e4bb33c4b4185f0f849f503c6f5b144dfb042e18-16x9-x0y0w1304h734.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Western Australia Cricket chiefs defend docile Perth pitch as captains weigh in after tough draw",
-        "desc": "‘Five-day Test cricket should be played like this.’",
-        "link": "https://7news.com.au/sport/cricket/western-australia-cricket-chiefs-defend-docile-perth-pitch-as-captains-weigh-in-after-tough-draw-c-23294020"
-       }
-      ]
-     },
-     {
-      "id": 30,
-      "headline": "Arsenal thrash Bournemouth to extend lead at top of table",
-      "summary": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
-      "ts": 1797197353000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecd9/live/e8e7ed00-f71a-11f1-a11e-7d1d67700488.jpg",
+      "headline": "Flawless Van Veen lays down World Championship marker",
+      "summary": "Last year's beaten finalist Gian van Veen looks imperious in his World Championship opener, as does Gary Anderson but 16th seed Chris Dobey loses in sudden death to Cor Dekker.",
+      "ts": 1797202742000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13ff/live/6e13d180-f746-11f1-8343-bd9c591882c3.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -859,9 +883,30 @@
        {
         "outlet": "BBC Sport",
         "lean": "centre",
-        "title": "Arsenal thrash Bournemouth to extend lead at top of table",
-        "desc": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
-        "link": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss"
+        "title": "Flawless Van Veen lays down World Championship marker",
+        "desc": "Last year's beaten finalist Gian van Veen looks imperious in his World Championship opener, as does Gary Anderson but 16th seed Chris Dobey loses in sudden death to Cor Dekker.",
+        "link": "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 30,
+      "headline": "England's Fitzpatrick and Woad win Grant Thornton Invitational",
+      "summary": "English pair Alex Fitzpatrick and Lottie Woad finish 28 under to win the 2026 Grant Thornton Invitational.",
+      "ts": 1797201192000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/751b/live/13b44700-f742-11f1-9e3f-41890290fd3d.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Sport",
+        "lean": "centre",
+        "title": "England's Fitzpatrick and Woad win Grant Thornton Invitational",
+        "desc": "English pair Alex Fitzpatrick and Lottie Woad finish 28 under to win the 2026 Grant Thornton Invitational.",
+        "link": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&at_campaign=rss"
        }
       ]
      }
@@ -873,10 +918,10 @@
     "stories": [
      {
       "id": 31,
-      "headline": "Every Long-Running Anime Series Ending In 2027",
-      "summary": "From franchises that were released in the early 2010s to newer titles, here are all the long-running anime series that will end in 2027.",
-      "ts": 1797199050000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/kaiju-no-8-black-clover-and-haikyu.jpg",
+      "headline": "‘Book of Mormon’ Broadway Crew Member Dies From Heart Attack Before Saturday Matinee",
+      "summary": "Broadway’s The Book of Mormon is mourning the death of a day-one crew member, who died of a heart attack during a performance this weekend. On Saturday, 66-year-old stagehand Scott Dixon suffered cardiac arrest at his post above the stage during the matinee performance at Eugene O’Neill Theatre, where he had worked with the 9x […]",
+      "ts": 1797201938000,
+      "img": "https://deadline.com/wp-content/uploads/2021/11/211105_BOM_Opening-143-e1797200947180.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -884,18 +929,18 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Screen Rant",
+        "outlet": "Deadline",
         "lean": "centre",
-        "title": "Every Long-Running Anime Series Ending In 2027",
-        "desc": "From franchises that were released in the early 2010s to newer titles, here are all the long-running anime series that will end in 2027.",
-        "link": "https://screenrant.com/every-long-running-anime-series-ending-2027/"
+        "title": "‘Book of Mormon’ Broadway Crew Member Dies From Heart Attack Before Saturday Matinee",
+        "desc": "Broadway’s The Book of Mormon is mourning the death of a day-one crew member, who died of a heart attack during a performance this weekend. On Saturday, 66-year-old stagehand Scott Dixon suffered cardiac arrest at his post above the stage during the matinee performance at Eugene O’Neill Theatre, where he had worked with the 9x […]",
+        "link": "https://deadline.com/2026/12/book-of-mormon-broadway-crew-member-dies-heart-attack-1237249252/"
        },
        {
-        "outlet": "Anime News Network",
+        "outlet": "Variety",
         "lean": "centre",
-        "title": "Fool Night Anime Series Review",
-        "desc": "Fool Night's world is one of the most well-realized that I have seen in any recent anime, and it is a delightfully horrific pleasure to simply exist within such an abattoir of wretched misery.",
-        "link": "https://www.animenewsnetwork.com/review/fool-night/anime-series/.244709"
+        "title": "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater",
+        "desc": "“The Book of Mormon” crew member Scott Dixon died after suffering a cardiac arrest before the Broadway show’s matinee performance on Saturday. He was 66. Dixon was the production flyman, meaning he operated the system that is used to raise and lower scenery and other stage equipment. The medical event happened as he reached his […]",
+        "link": "https://variety.com/2026/digital/news/book-of-mormon-crew-member-dies-1236973594/"
        }
       ]
      },
@@ -957,10 +1002,10 @@
      },
      {
       "id": 34,
-      "headline": "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
-      "summary": "Universal Film is the first major studio to cross $2 billion at the North American box office in 2026. This is all before Disney dominates the holiday season with Marvel Studio’s Avengers: Doomsday. The milestone marks the second time in Universal’s history that the Studio has crossed the $2 billion threshold domestically in a single […]",
-      "ts": 1797178200000,
-      "img": "https://deadline.com/wp-content/uploads/2021/10/Universal-Pictures-Logo.jpg",
+      "headline": "Mistborn Fans, Mark Your Calendars For December 13",
+      "summary": "Brandon Sanderson’s Mistborn returns with The Well of Ascension, but getting your hands on the new deckbuilding expansion might be tricky.",
+      "ts": 1797202817000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/mistborn-the-well-of-ascension-by-brandon-sanderson.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -968,27 +1013,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Deadline",
+        "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
-        "desc": "Universal Film is the first major studio to cross $2 billion at the North American box office in 2026. This is all before Disney dominates the holiday season with Marvel Studio’s Avengers: Doomsday. The milestone marks the second time in Universal’s history that the Studio has crossed the $2 billion threshold domestically in a single […]",
-        "link": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026",
-        "desc": "Universal has officially surpassed $2 billion at the domestic box office, becoming the first studio to reach the milestone in 2026 with less than a month until the new year. This is the second time the studio has hit that number; the first came in 2015, thanks to a slate bolstered by titles like “Jurassic […]",
-        "link": "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/"
+        "title": "Mistborn Fans, Mark Your Calendars For December 13",
+        "desc": "Brandon Sanderson’s Mistborn returns with The Well of Ascension, but getting your hands on the new deckbuilding expansion might be tricky.",
+        "link": "https://screenrant.com/mistborn-deckbuilder-well-of-ascension-expansion-2026/"
        }
       ]
      },
      {
       "id": 35,
-      "headline": "How The Hunt For Gollum Is Breaking A Major Lord Of The Rings Movie Tradition",
-      "summary": "The next Lord of the Rings movie, The Lord of the Rings: The Hunt for Gollum, will mark a major change for this franchise—and it could mean a new era.",
-      "ts": 1797199218000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gollum-in-the-return-of-the-king.jpg",
+      "headline": "Apple TV's New 10-Part Cyberpunk Sci-Fi Series Is Coming To Replace Blade Runner",
+      "summary": "Apple TV has a new cyberpunk series on the way, and it is coming to serve as the perfect sci-fi replacement for the iconic Blade Runner franchise.",
+      "ts": 1797201998000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/651fb2f3-a3a6-40bc-b7ab-45ccbcb0eff5.jpeg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -998,18 +1036,18 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "How The Hunt For Gollum Is Breaking A Major Lord Of The Rings Movie Tradition",
-        "desc": "The next Lord of the Rings movie, The Lord of the Rings: The Hunt for Gollum, will mark a major change for this franchise—and it could mean a new era.",
-        "link": "https://screenrant.com/the-hunt-for-gollum-lord-of-the-rings-movie-tradition/"
+        "title": "Apple TV's New 10-Part Cyberpunk Sci-Fi Series Is Coming To Replace Blade Runner",
+        "desc": "Apple TV has a new cyberpunk series on the way, and it is coming to serve as the perfect sci-fi replacement for the iconic Blade Runner franchise.",
+        "link": "https://screenrant.com/neuromancer-apple-tv-sci-fi-series-replace-blade-runner/"
        }
       ]
      },
      {
       "id": 36,
-      "headline": "3 Years Later, TMNT Unveils Michelangelo’s Official Mutant Mayhem Last Ronin Design",
-      "summary": "The 2023 TMNT movie set a new visual style for everyone's favorite defenders of New York, but this upcoming story mixes in another beloved TMNT tale.",
-      "ts": 1797199218000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/tmnt-mutant-mayhem.jpg",
+      "headline": "GTA 6: How To Skim From Your Stash Bags",
+      "summary": "There's an easy yet somewhat hidden way to stock up on Jason and Lucia's supply of consumable narcotics in Grand Theft Auto 6.",
+      "ts": 1797201018000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/grand-theft-auto-vi_20261213152739_.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1019,9 +1057,9 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "3 Years Later, TMNT Unveils Michelangelo’s Official Mutant Mayhem Last Ronin Design",
-        "desc": "The 2023 TMNT movie set a new visual style for everyone's favorite defenders of New York, but this upcoming story mixes in another beloved TMNT tale.",
-        "link": "https://screenrant.com/tmnt-michelangelo-last-ronin-costume-return/"
+        "title": "GTA 6: How To Skim From Your Stash Bags",
+        "desc": "There's an easy yet somewhat hidden way to stock up on Jason and Lucia's supply of consumable narcotics in Grand Theft Auto 6.",
+        "link": "https://screenrant.com/gta-6-skim-stash-bags-guide/"
        }
       ]
      }
@@ -1029,31 +1067,31 @@
    }
   ],
   "sourcesOk": [
+   "ABC News",
    "Crikey",
    "The Age",
-   "The Verge",
-   "ABC News",
-   "Ars Technica",
-   "7News",
    "BBC World",
-   "BBC Tech",
-   "The Age Federal Politics",
-   "The Age Business",
-   "Deadline",
-   "AFR",
-   "Variety",
+   "Fox News",
    "Fox News Politics",
+   "BBC Tech",
+   "7News",
+   "Ars Technica",
+   "The Age Federal Politics",
+   "The Verge",
+   "ABC Business",
+   "AFR",
+   "BBC Sport",
    "The Conversation",
    "ABC Sport",
    "Fox Business",
-   "BBC Sport",
-   "Fox News",
-   "Anime News Network",
-   "ABC Business",
-   "Screen Rant",
+   "Variety",
+   "Deadline",
+   "The Age Business",
    "Daily Mail Australia",
+   "Anime News Network",
    "SBS News",
-   "7News Sport"
+   "7News Sport",
+   "Screen Rant"
   ],
   "sourcesFailed": [
    "Guardian Australia",
@@ -1252,7 +1290,7 @@
   {
    "title": "[PC, Mac, PS5, XSX] Path of Exile 2 (1.0 Full Release) - Now Free to Play @ Path of Exile / Steam / Epic / Consoles",
    "link": "https://www.ozbargain.com.au/node/988748",
-   "votes": 149,
+   "votes": 164,
    "neg": 0,
    "category": "Gaming",
    "ts": 1797152880000
@@ -1268,23 +1306,15 @@
   {
    "title": "[NSW, VIC] Fraser Briggs Premium Lager Case (24 Bottles) $14.29 + Delivery @ ALDI via DoorDash",
    "link": "https://www.ozbargain.com.au/node/988733",
-   "votes": 122,
+   "votes": 125,
    "neg": 3,
    "category": "Alcohol",
    "ts": 1797141114000
   },
   {
-   "title": "[Android, iOS] Balatro $8.99 @ Google Play & Apple App Store",
-   "link": "https://www.ozbargain.com.au/node/988706",
-   "votes": 96,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1797122751000
-  },
-  {
    "title": "[Prime] Anker Prime 200W 6-Port GaN USB-C Charging Station $89.99 (RRP $172.98) Delivered @ AnkerDirect AU via Amazon",
    "link": "https://www.ozbargain.com.au/node/988754",
-   "votes": 68,
+   "votes": 72,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1797157410000
@@ -1292,7 +1322,7 @@
   {
    "title": "Stan Smith Shoes Cloud White $74.12 (Was $180) + Delivery @ adidas",
    "link": "https://www.ozbargain.com.au/node/988725",
-   "votes": 68,
+   "votes": 70,
    "neg": 0,
    "category": "Fashion & Apparel",
    "ts": 1797137640000
@@ -1300,10 +1330,26 @@
   {
    "title": "eBay Australia Cashback: 10% (4-10pm AEDT, $20 Cap/Order), [Bank] 2% & 10% Bonus with Apple Pay ($20 Cap/Order Each) @ ShopBack",
    "link": "https://www.ozbargain.com.au/node/988779",
-   "votes": 46,
+   "votes": 63,
    "neg": 0,
    "category": "Other",
    "ts": 1797170894000
+  },
+  {
+   "title": "eBay Australia: 10% Cashback ($20 Cap Per Member Per Day, Excludes Coupons) @ TopCashback AU",
+   "link": "https://www.ozbargain.com.au/node/988776",
+   "votes": 54,
+   "neg": 0,
+   "category": "Other",
+   "ts": 1797168086000
+  },
+  {
+   "title": "Xbox Game Pass Ultimate 14-Day Trial for $1 (Ongoing $25.95/Month) @ Xbox",
+   "link": "https://www.ozbargain.com.au/node/988758",
+   "votes": 46,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1797159031000
   },
   {
    "title": "Apple MacBook Pro 14.2\" PROLED XDR M5 Pro 24GB/1TB $4,159 (RRP $4,599) Delivered @ Hub by Triforce (PB $3,951.05 @ Officeworks)",
@@ -1314,36 +1360,20 @@
    "ts": 1797130150000
   },
   {
-   "title": "eBay Australia: 10% Cashback ($20 Cap Per Member, Excludes Coupons) @ TopCashback AU",
-   "link": "https://www.ozbargain.com.au/node/988776",
-   "votes": 43,
+   "title": "Samsung EVO Select (2024) microSD 512GB $138.24 Delivered @ Amazon UK via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/988763",
+   "votes": 41,
    "neg": 0,
-   "category": "Other",
-   "ts": 1797168086000
-  },
-  {
-   "title": "Xbox Game Pass Ultimate 14-Day Trial for $1 (Ongoing $25.95/Month) @ Xbox",
-   "link": "https://www.ozbargain.com.au/node/988758",
-   "votes": 43,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1797159031000
+   "category": "Computing",
+   "ts": 1797162075000
   },
   {
    "title": "[PC, Steam] Remnant II Ultimate Edition $10.30 @ Steam",
    "link": "https://www.ozbargain.com.au/node/988744",
-   "votes": 35,
+   "votes": 36,
    "neg": 0,
    "category": "Gaming",
    "ts": 1797150474000
-  },
-  {
-   "title": "Samsung EVO Select (2024) microSD 512GB $138.24 Delivered @ Amazon UK via Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/988763",
-   "votes": 34,
-   "neg": 0,
-   "category": "Computing",
-   "ts": 1797162075000
   },
   {
    "title": "Ninja Nutri Precision Blender 900W BN451 $49 + $10 Delivery ($0 eBay Plus) @ Bing Lee eBay / + $9 Delivery ($0 C&C) @ Bing Lee",
@@ -1360,6 +1390,14 @@
    "neg": 0,
    "category": "Gaming",
    "ts": 1797129975000
+  },
+  {
+   "title": "[Afterpay] $10 off $120 Spend in 1 Transaction on Eligible Items with Afterpay @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/988775",
+   "votes": 20,
+   "neg": 0,
+   "category": "Other",
+   "ts": 1797167283000
   },
   {
    "title": "Hush Puppies Men's Gravity Sneaker Size US7 $66.61 Delivered @ Amazon AU",
