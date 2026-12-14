@@ -89,13 +89,33 @@ jobs:
     needs: [refresh, prepare_pages]
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment_retry2.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     concurrency:
       group: pages
-      cancel-in-progress: true
+      cancel-in-progress: false
     steps:
+      # Retry the same immutable Pages artifact after a failed deployment;
+      # never rebuild news/markets just because Pages is temporarily slow.
       - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+        with:
+          artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
+      - name: Wait before first deployment retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+        with:
+          artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
+      - name: Wait before final deployment retry
+        if: steps.deployment_retry.outcome == 'failure'
+        run: sleep 90
+      - id: deployment_retry2
+        if: steps.deployment_retry.outcome == 'failure'
         uses: actions/deploy-pages@v5
         with:
           artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
@@ -105,17 +125,15 @@ jobs:
           node-version: 22
       - name: Verify the published Sydney edition
         env:
-          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          PAGE_URL: ${{ steps.deployment_retry2.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
           EXPECTED_EDITION: ${{ needs.refresh.outputs.prepared_at }}
         run: node scripts/verify-edition.mjs "$PAGE_URL" "$EXPECTED_EDITION"
 
-  # Send the morning notification AFTER the fresh data is deployed, holding
-  # until exactly 6:00am Melbourne when the pipeline ran early. The committed
-  # .github/last-push marker ensures only ONE send per Melbourne day even
-  # though four cron slots run this pipeline; job-level concurrency serialises
-  # overlapping runs so the marker check is race-free.
+  # Send only after a verified public edition, between 06:00 and 11:30 local.
+  # Successful sends and terminal subscription/configuration failures use
+  # separate daily markers. A temporary failure remains eligible for recovery.
   push:
-    needs: deploy
+    needs: [refresh, deploy]
     if: ${{ github.event_name != 'workflow_dispatch' || inputs.notify }}
     runs-on: ubuntu-latest
     concurrency:
@@ -131,9 +149,17 @@ jobs:
           melb=$(TZ=Australia/Melbourne date +%F)
           last=$(cat .github/last-push 2>/dev/null || echo none)
           echo "melb=$melb" >> "$GITHUB_OUTPUT"
+          error_day=$(cut -d ' ' -f1 .github/last-push-error 2>/dev/null || echo none)
+          hm=$(TZ=Australia/Melbourne date +%H%M)
           if [ "$melb" = "$last" ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "push already sent for $melb — skipping"
+          elif [ "$melb" = "$error_day" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "push requires subscription/configuration repair — already alerted today"
+          elif [ "$hm" -lt 0400 ] || [ "$hm" -ge 1130 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "outside morning notification window — skipping"
           fi
       - uses: actions/setup-node@v7
         if: steps.guard.outputs.skip != 'true'
@@ -147,7 +173,6 @@ jobs:
           now=$(date +%s)
           target=$(TZ=Australia/Melbourne date -d "$(TZ=Australia/Melbourne date +%F) 06:00" +%s)
           wait=$(( target - now ))
-          if [ "$wait" -gt 3600 ]; then wait=3600; fi
           if [ "$wait" -gt 0 ]; then
             echo "sleeping ${wait}s until 6:00 Melbourne"
             sleep "$wait"
@@ -162,15 +187,29 @@ jobs:
           VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
-      - name: Record the send
-        # also after a failed send (only an expired subscription fails it), so
-        # the alert fires once a day, not on every morning run
-        if: ${{ !cancelled() && steps.guard.outputs.skip != 'true' && (steps.send.outcome == 'success' || steps.send.outcome == 'failure') }}
+          EXPECTED_EDITION: ${{ needs.refresh.outputs.prepared_at }}
+      - name: Record the confirmed send
+        if: ${{ !cancelled() && steps.send.outputs.result == 'sent' }}
+        env:
+          MELB_DAY: ${{ steps.guard.outputs.melb }}
         run: |
           git config user.name "morning-brief-bot"
           git config user.email "actions@users.noreply.github.com"
-          echo "${{ steps.guard.outputs.melb }}" > .github/last-push
+          echo "$MELB_DAY" > .github/last-push
           git add .github/last-push
-          git commit -m "Push sent for ${{ steps.guard.outputs.melb }}"
+          git commit -m "Push accepted for $MELB_DAY"
+          git pull --rebase
+          git push
+      - name: Record subscription or configuration error
+        if: ${{ !cancelled() && (steps.send.outputs.result == 'expired' || steps.send.outputs.result == 'configuration') }}
+        env:
+          MELB_DAY: ${{ steps.guard.outputs.melb }}
+          RESULT: ${{ steps.send.outputs.result }}
+        run: |
+          git config user.name "morning-brief-bot"
+          git config user.email "actions@users.noreply.github.com"
+          echo "$MELB_DAY $RESULT" > .github/last-push-error
+          git add .github/last-push-error
+          git commit -m "Push requires repair for $MELB_DAY"
           git pull --rebase
           git push

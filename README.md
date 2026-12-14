@@ -56,22 +56,35 @@ Run the offline checks with `node --test tests/publication.test.mjs`.
 
 ## Cloudflare timer trial
 
-The scheduled-only Worker under `.github/morning-brief-timer/` dispatches
-the refresh at 6:40 am Sydney. It checks the live edition at 7:00 am and
-retries at 7:05 am if the edition is stale and no refresh is running or queued. The
-8:00, 9:00, 10:00, and 11:00 am refreshes skip the notification job.
-Sydney daylight saving is handled in the Worker.
+The scheduled-only Worker under `.github/morning-brief-timer/` checks
+at 6:15, 6:40, 7:05 and 7:30 am Sydney, logs a publication/notification
+health check at 7:00 am, and refreshes hourly at 8–11 am. It only
+dispatches if data needs updating or today's notification remains pending;
+it skips if another refresh is running or queued. Sydney daylight saving
+is handled by checking the local time of each UTC cron tick.
+
+Both Pages workflows retry a failed deployment twice (30 and 90 second
+delays), reusing the prepared artifact. The daily workflow checks the
+published edition, and the push script verifies it again before delivery.
+The 6:00–11:30 am notification window allows recovery until late morning.
+`.github/last-push` records only a push service acceptance, while
+`.github/last-push-error` records a daily terminal configuration/subscription
+failure. Temporary failures remain eligible for another run. Re-enable
+notifications and update the subscription secret if it expires; to retry
+immediately on that same day, remove the error marker after repair.
+A push acceptance is not proof of iPhone delivery, and a crash between
+acceptance and committing the marker can still cause a duplicate.
 
 Store a fine-grained GitHub token scoped to this repository with **Actions
 read and write** as the encrypted Worker secret `GITHUB_ACTIONS_TOKEN`.
 Deploy to the selected personal Cloudflare account with:
 
 ```sh
-node --test .github/morning-brief-timer/worker.test.mjs
+node --test tests/publication.test.mjs tests/push.test.mjs .github/morning-brief-timer/worker.test.mjs
 npx wrangler@4.159.0 deploy --config .github/morning-brief-timer/wrangler.jsonc
 ```
 
-Use Worker logs to check the 7:00 am result and match dispatch run IDs to
+Use Worker logs to check the 7:00 am result, notification status, token-expiry warnings (if GitHub returns the expiry header), and match dispatch run IDs to
 GitHub's refresh, Pages deploy, and notification jobs. To pause the trial,
 remove the Worker's Cron Triggers. GitHub's scheduled refreshes remain
 available during the trial.

@@ -22,7 +22,7 @@ export async function verifyPublication(pageUrl, expected, {
         throw new Error(edition.reason + " · public " + (data?.generatedAt ?? "unknown"));
       }
       log("Verified public edition " + data.generatedAt);
-      return;
+      return data;
     } catch (error) {
       log("Public edition check failed · " + error.message);
     }

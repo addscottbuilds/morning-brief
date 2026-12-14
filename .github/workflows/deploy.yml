@@ -13,7 +13,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   prepare_pages:
@@ -37,10 +37,30 @@ jobs:
     needs: prepare_pages
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment_retry2.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
+      # Retry the same immutable Pages artifact after a failed deployment;
+      # never rebuild news/markets just because Pages is temporarily slow.
       - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+        with:
+          artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
+      - name: Wait before first deployment retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+        with:
+          artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
+      - name: Wait before final deployment retry
+        if: steps.deployment_retry.outcome == 'failure'
+        run: sleep 90
+      - id: deployment_retry2
+        if: steps.deployment_retry.outcome == 'failure'
         uses: actions/deploy-pages@v5
         with:
           artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}

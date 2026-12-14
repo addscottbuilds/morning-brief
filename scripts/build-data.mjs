@@ -824,4 +824,4 @@ writeFileSync(join(root, "data/data.json"), JSON.stringify(out, null, 1));
 console.log(`data.json written: ${markets.items.length} quotes, ` +
   news.categories.map(c => `${c.key}:${c.stories.length}`).join(" ") +
   ` (news mode: ${news.mode})`);
-if (news.sourcesFailed.length) console.log(`feeds failed: ${news.sourcesFailed.join(", ")}`);
+if (news.sourcesFailed.length) console.warn(`::warning::News feeds unavailable (other feeds retained): ${news.sourcesFailed.join(", ")}`);

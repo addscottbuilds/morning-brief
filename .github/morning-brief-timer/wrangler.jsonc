@@ -7,6 +7,6 @@
   "observability": { "enabled": true },
   "triggers": {
     // Cloudflare cron uses UTC. The Worker selects the Sydney times.
-    "crons": ["40 19,20 * * *", "5 20,21 * * *", "0 0,1,20-23 * * *"]
+    "crons": ["15,40 19,20 * * *", "5,30 20,21 * * *", "0 0,1,20-23 * * *"]
   }
 }
