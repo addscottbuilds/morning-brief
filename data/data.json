@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T21:00:33.295Z",
+ "generatedAt": "2026-12-14T22:00:39.345Z",
  "markets": {
   "items": [
    {
@@ -57,15 +57,23 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6457,
-    "chgPct": -0.5498662556360941,
+    "price": 0.6456,
+    "chgPct": -0.5652681657715228,
     "high52": 0.7277,
-    "off52": -11.268379826851719
+    "off52": -11.282121753469845
    }
   ],
   "failed": [],
   "note": "SEMI is 38% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
+   {
+    "sym": "META",
+    "name": "Meta",
+    "market": "US",
+    "price": 659.14,
+    "currency": "USD",
+    "chgPct": -4.102776755848464
+   },
    {
     "sym": "NFLX",
     "name": "Netflix",
@@ -75,44 +83,36 @@
     "chgPct": -4.007108440953126
    },
    {
-    "sym": "META",
-    "name": "Meta",
-    "market": "US",
-    "price": 660.11,
-    "currency": "USD",
-    "chgPct": -3.9616530089254596
-   },
-   {
     "sym": "TSLA",
     "name": "Tesla",
     "market": "US",
-    "price": 362.9,
+    "price": 362.57,
     "currency": "USD",
-    "chgPct": 3.932178034843538
+    "chgPct": 3.8376682008631113
    },
    {
     "sym": "NVDA",
     "name": "Nvidia",
     "market": "US",
-    "price": 123.82,
+    "price": 123.62,
     "currency": "USD",
-    "chgPct": -2.9091184935376635
+    "chgPct": -3.0659443399380137
    },
    {
     "sym": "JPM",
     "name": "JPMorgan",
     "market": "US",
-    "price": 294.404,
+    "price": 294.09,
     "currency": "USD",
-    "chgPct": -2.8048841425159856
+    "chgPct": -2.9085487203724414
    },
    {
     "sym": "MSFT",
     "name": "Microsoft",
     "market": "US",
-    "price": 428.41,
+    "price": 428.19,
     "currency": "USD",
-    "chgPct": -2.6141718911539895
+    "chgPct": -2.664182120102774
    }
   ]
  },
@@ -125,16 +125,58 @@
     "stories": [
      {
       "id": 0,
-      "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "ts": 1797279931000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+      "headline": "17-year-old pleads not guilty to murder of Chinese chef on New York City subway",
+      "summary": "Naizaya Gaddist will be tried as an adult after being indicted last week.",
+      "ts": 1797283834000,
+      "img": "https://assets.sbs.com.au/dims4/default/298c9ed/2147483647/strip/false/crop/8077x3711+0+838/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff3%2F36%2Fad5de4674fec9035c383f28f7bd7%2Fgettyimages-2309876344.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
       "hasBothSides": true,
       "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Distressing details of subway stomp victim's fatal brain injuries that made people in courtroom cry, as murder suspect, 17, tries to blame boy, 12",
+        "desc": "Jie Cai 'Jacky' Liang, 42, suffered ten 'severe' injuries during the bloodthirsty attack by three youngsters aged between 12 and 17 on November 25, the court heard.",
+        "link": "https://www.dailymail.com/news/article-16368981/subway-attack-jie-liang-injuries-brooklyn.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "17-year-old pleads not guilty to murder of Chinese chef on New York City subway",
+        "desc": "Naizaya Gaddist will be tried as an adult after being indicted last week.",
+        "link": "https://www.sbs.com.au/news/article/17-year-old-pleads-not-guilty-to-murder-of-chinese-chef-on-new-york-city-subway/www4x7mcw"
+       },
+       {
+        "outlet": "Crikey",
+        "lean": "left",
+        "title": "Why the death of a Chinese immigrant in New York has resonated across the Pacific",
+        "desc": "The death of Jacky Liang after a brutal assault on a New York subway has Chinese Australians asking what their hard work actually buys them, and whether Australia is any different to the United States. The post Why the death of a Chinese immigrant in New York has resonated across the Pacific appeared first on Crikey.",
+        "link": "https://www.crikey.com.au/2026/12/14/jacky-liang-death-chinese-australians-violent-crime/"
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "headline": "Leaders urge Putin to 'come to the negotiating table' as the Russian leader blasts sanctions",
+      "summary": "Anthony Albanese has urged world leaders to work towards a permanent ceasefire in Ukraine.",
+      "ts": 1797282453000,
+      "img": "https://assets.sbs.com.au/dims4/default/81a8258/2147483647/strip/false/crop/7829x3597+0+811/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F02%2F2b%2Fb1a141cb4ac0a0bf59c4063e6e7a%2F20261215145853528155-original.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Burnham's G20 'call out' leaves Putin unmoved after Trump sends PM to back of class",
+        "desc": "Andy Burnham lined up alongside Ursula von der Leyen in the 'family photo' for leaders gathered in Miami.",
+        "link": "https://www.dailymail.com/news/article-16368657/Burnham-relegated-G20-family-photo-Putin-gets-prized-second-speaking-slot-meeting-straight-Trump.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
        {
         "outlet": "Fox News",
         "lean": "right",
@@ -143,41 +185,20 @@
         "link": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
        },
        {
-        "outlet": "BBC World",
+        "outlet": "SBS News",
         "lean": "centre",
-        "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-        "desc": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-        "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Putin uses G20 to deny Ukraine invasion as Albanese tempers Iran stance",
-        "desc": "After emphasising war-induced inflation as a key purpose of his trip, Australia’s prime minister noted the Middle East conflict as a source of price rises – but did not call for it to end, as he has done back home.",
-        "link": "https://www.theage.com.au/world/north-america/putin-uses-g20-to-deny-ukraine-invasion-as-albanese-tempers-iran-stance-20261215-p61mfr.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Putin denies Ukraine war an invasion on call to G20 summit",
-        "desc": "World leaders including Prime Minister Anthony Albanese are forced to sit silently as Russian President Vladimir Putin defends his invasion of Ukraine in a speech delivered via video link.",
-        "link": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Burnham's G20 'call out' leaves Putin unmoved after Trump sends PM to back of class",
-        "desc": "Andy Burnham lined up alongside Ursula von der Leyen in the 'family photo' for leaders gathered in Miami.",
-        "link": "https://www.dailymail.com/news/article-16368657/Burnham-relegated-G20-family-photo-Putin-gets-prized-second-speaking-slot-meeting-straight-Trump.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Leaders urge Putin to 'come to the negotiating table' as the Russian leader blasts sanctions",
+        "desc": "Anthony Albanese has urged world leaders to work towards a permanent ceasefire in Ukraine.",
+        "link": "https://www.sbs.com.au/news/article/leaders-urge-putin-to-come-to-the-negotiating-table-as-the-russian-leader-blasts-sanctions/dqzepci25"
        }
       ]
      },
      {
-      "id": 1,
+      "id": 2,
       "headline": "Earthquake in northwest China killed at least 60 as rescuers search through rural villages",
       "summary": "Ongoing rescue efforts are being hampered by temperatures dropping far below freezing.",
       "ts": 1797281737000,
-      "img": "https://images.7news.com.au/publication/C-23298564/d055b3c4816543c83e6a06c774ccd1d71bada3ca-16x9-x0y0w1280h720.png",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -208,11 +229,11 @@
       ]
      },
      {
-      "id": 2,
-      "headline": "Queensland coroner investigates mysterious death of Australian man Byron Haddow in Bali villa",
-      "summary": "Byron Haddow’s death is being investigated after his body was sent back home without a heart, while his friend could be tried for manslaughter.",
-      "ts": 1797281496000,
-      "img": "https://images.7news.com.au/publication/C-23297177/2d3d55149818de98c6b70174c39a03afbcdcc4d0-16x9-x0y0w1280h720.png",
+      "id": 3,
+      "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "ts": 1797276945000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -220,55 +241,34 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Friend left young Aussie FIFO worker's body in Bali villa pool due to Indonesia's tough drug laws: 'Very scary situation'",
-        "desc": "Byron Haddow's body was found in the pool at the Seminyak,villa where he was staying at in Bali on May 26 last year.",
-        "link": "https://www.dailymail.com/news/article-16367805/byron-haddow-inquest-bali-drug-delays-friends-pool-death.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+        "desc": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+        "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
        },
        {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Queensland coroner investigates mysterious death of Australian man Byron Haddow in Bali villa",
-        "desc": "Byron Haddow’s death is being investigated after his body was sent back home without a heart, while his friend could be tried for manslaughter.",
-        "link": "https://7news.com.au/news/crime/queensland-coroner-investigates-mysterious-death-of-australian-man-byron-haddow-in-bali-villa-c-23297177"
-       }
-      ]
-     },
-     {
-      "id": 3,
-      "headline": "Cruz Hewitt earns dream grand slam debut with wildcard entry at Australian Open",
-      "summary": "The son of former world No.1 Lleyton has broken through after failing to qualify the past two years.",
-      "ts": 1797281289000,
-      "img": "https://images.7news.com.au/publication/C-23298633/005c7b81eb31771fd19f5ae5015fad2e3e1a7a1f-16x9-x0y2w1280h720.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Cruz Hewitt earns dream grand slam debut with wildcard entry at Australian Open",
-        "desc": "The son of former world No.1 Lleyton has broken through after failing to qualify the past two years.",
-        "link": "https://7news.com.au/sport/tennis/cruz-hewitt-earns-dream-grand-slam-debut-with-wildcard-entry-at-australian-open-c-23298633"
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Putin uses G20 to deny Ukraine invasion as Albanese tempers Iran stance",
+        "desc": "After emphasising war-induced inflation as a key purpose of his trip, Australia’s prime minister noted the Middle East conflict as a source of price rises – but did not call for it to end, as he has done back home.",
+        "link": "https://www.theage.com.au/world/north-america/putin-uses-g20-to-deny-ukraine-invasion-as-albanese-tempers-iran-stance-20261215-p61mfr.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
         "outlet": "ABC News",
         "lean": "centre",
-        "title": "Cruz Hewitt granted wildcard to first Australian Open main draw",
-        "desc": "Cruz Hewitt will make his hotly anticipated Australian Open main draw debut in 2027 after being awarded a prized wildcard.",
-        "link": "https://www.abc.net.au/news/2026-12-15/cruz-hewitt-granted-wildcard-to-first-australian-open-main-draw/107499946"
+        "title": "Putin denies Ukraine war an invasion on call to G20 summit",
+        "desc": "World leaders including Prime Minister Anthony Albanese are forced to sit silently as Russian President Vladimir Putin defends his invasion of Ukraine in a speech delivered via video link.",
+        "link": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870"
        }
       ]
      },
      {
       "id": 4,
-      "headline": "Fighting AI with AI: Anthony Albanese meets US technology leaders",
-      "summary": "Anxiety around the breakthrough technology is growing as a wave of cyber attacks hits Australia.",
-      "ts": 1797279653000,
-      "img": "https://assets.sbs.com.au/dims4/default/c852ef1/2147483647/strip/false/crop/5743x2639+0+296/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8c%2F8e%2F8be97ee44fd2942b67f66ca77e4d%2F20261214154866835730-original.jpg",
+      "headline": "Illinois is No 1 in the AP Top 25 for the first time since 2005 after LSU knocks off Houston",
+      "summary": "Illinois beat Penn State by 52 without its leading scorer, then got a little help from LSU to end a 21-year wait for the top spot in the AP poll.",
+      "ts": 1797284780000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brad-underwood-illinois-winthrop-basketball.jpg?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -276,18 +276,18 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Crikey",
-        "lean": "left",
-        "title": "Anthony Albanese defends G20 attendance amid Bondi criticism",
-        "desc": "Prime Minister Anthony Albanese continues to face questions over his decision to meet with world leaders and AI bosses at the G20 summit on the anniversary of the Bondi attack. Meanwhile, the cost of the recent cyberattacks on Australian companies has been revealed. The post Anthony Albanese defends G20 attendance amid Bondi criticism appeared first on Crikey.",
-        "link": "https://www.crikey.com.au/2026/12/15/anthony-albanese-g20-donald-trump-vladimir-putin-bondi-attack-anniversary/"
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Illinois is No 1 in the AP Top 25 for the first time since 2005 after LSU knocks off Houston",
+        "desc": "Illinois beat Penn State by 52 without its leading scorer, then got a little help from LSU to end a 21-year wait for the top spot in the AP poll.",
+        "link": "https://www.foxnews.com/outkick-sports/illinois-no-1-ap-top-25-first-time-since-2005-lsu-knocks-off-houston"
        },
        {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "Fighting AI with AI: Anthony Albanese meets US technology leaders",
-        "desc": "Anxiety around the breakthrough technology is growing as a wave of cyber attacks hits Australia.",
-        "link": "https://www.sbs.com.au/news/article/anthony-albanese-dario-amodei-anthropic-ai-cyber-attacks-g20-miami/2b992zbvu"
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Kaia Gerber and father Rande seen for the first time since Cindy Crawford broke silence on son Presley's death",
+        "desc": "The family have been in a state of grieving ever since and Gerber, 64, and Rande appeared somber as they stepped out in the Big Apple.",
+        "link": "https://www.dailymail.com/tvshowbiz/article-16368999/kaia-gerber-rande-new-york-presley-gerber-death.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        }
       ]
      },
@@ -295,7 +295,7 @@
       "id": 5,
       "headline": "Teenager pleads not guilty to murder of chef in New York subway attack",
       "summary": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
-      "ts": 1797279372000,
+      "ts": 1797284246000,
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
       "divergent": null,
       "left_view": null,
@@ -321,10 +321,10 @@
      },
      {
       "id": 6,
-      "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-      "ts": 1797277203000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg",
+      "headline": "Major climate report warns of dangerous heat and humidity duo",
+      "summary": "Australian scientists have warned about the most dangerous kind of heat after a year where our changing climate continued to wreak havoc.",
+      "ts": 1797283255000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/3ce84ce54965c3453eab446f6bfecb73?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -332,18 +332,18 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
-        "desc": "President Donald Trump's Christmas ceasefire in Ukraine runs Dec. 24-26, drawing praise from Jared Kushner and skepticism from Friedrich Merz at the G20.",
-        "link": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Major rematch set for teal seat as Climate 200 largesse revealed",
+        "desc": "Former Julie Bishop aide Gisele Kapterian has prevailed against Warren Mundine to once again contest the north shore seat of Bradfield for the Liberals.",
+        "link": "https://www.theage.com.au/politics/federal/major-rematch-set-for-teal-seat-as-climate-200-largesse-revealed-20261215-p61mdy.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
-        "outlet": "BBC World",
+        "outlet": "ABC News",
         "lean": "centre",
-        "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-        "desc": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-        "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+        "title": "Major climate report warns of dangerous heat and humidity duo",
+        "desc": "Australian scientists have warned about the most dangerous kind of heat after a year where our changing climate continued to wreak havoc.",
+        "link": "https://www.abc.net.au/news/2026-12-15/humid-heat-flagged-as-major-risk-in-state-of-the-climate-report/107447866"
        }
       ]
      }
@@ -355,6 +355,48 @@
     "stories": [
      {
       "id": 7,
+      "headline": "Major rematch set for teal seat as Climate 200 largesse revealed",
+      "summary": "Former Julie Bishop aide Gisele Kapterian has prevailed against Warren Mundine to once again contest the north shore seat of Bradfield for the Liberals.",
+      "ts": 1797283255000,
+      "img": "https://static.ffx.io/images/$zoom_0.657335390946502%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/921881eb09c7db1c133e1851f4f3e49c660e0387",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "Major rematch set for teal seat as Climate 200 largesse revealed",
+        "desc": "Former Julie Bishop aide Gisele Kapterian has prevailed against Warren Mundine to once again contest the north shore seat of Bradfield for the Liberals.",
+        "link": "https://www.theage.com.au/politics/federal/major-rematch-set-for-teal-seat-as-climate-200-largesse-revealed-20261215-p61mdy.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "headline": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
+      "summary": "James Comey's leak-linked case was tossed after Judge Trevor McFadden ruled the 10-year window applies only to grand jury indictments, not filings.",
+      "ts": 1797282088000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/10/931/523/former-fbi-director-james-comey-congress.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
+        "desc": "James Comey's leak-linked case was tossed after Judge Trevor McFadden ruled the 10-year window applies only to grand jury indictments, not filings.",
+        "link": "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey"
+       }
+      ]
+     },
+     {
+      "id": 9,
       "headline": "Former DHS chief urges feds to ‘follow the money’ as China-linked crime rings may be cashing in on US hemp",
       "summary": "Former acting Homeland Security Secretary Chad Wolf urges investigators to \"follow the money\" behind THC gummies sold at gas stations nationwide.",
       "ts": 1797278114000,
@@ -375,7 +417,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 10,
       "headline": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
       "summary": "President Donald Trump's Christmas ceasefire in Ukraine runs Dec. 24-26, drawing praise from Jared Kushner and skepticism from Friedrich Merz at the G20.",
       "ts": 1797277203000,
@@ -396,7 +438,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 11,
       "headline": "Reporter’s Notebook: Congress faces year-end scramble after averting government shutdown",
       "summary": "Congress averted a government shutdown, but the NDAA, FISA Section 702 and a college sports bill all face a January 3 deadline before the new Congress.",
       "ts": 1797274744000,
@@ -417,7 +459,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 12,
       "headline": "Five ways the law changed this year – and a big one to keep an eye on in 2027",
       "summary": "There is a Latin maxim, vigilantibus non dormientibus subvenit lex. It means the law best serves those who are awake, not those who are asleep. To keep readers from slumbering, thereby missing important information, law scholars have outlined five important things that occurred in the national legal landscape during 2026 – and one change on the horizon next year. 1. Cybersecurity failures In Febru",
       "ts": 1797274103000,
@@ -436,48 +478,6 @@
         "link": "https://theconversation.com/five-ways-the-law-changed-this-year-and-a-big-one-to-keep-an-eye-on-in-2027-297638"
        }
       ]
-     },
-     {
-      "id": 11,
-      "headline": "DeSantis gives clear answer on possible 2030 campaign",
-      "summary": "Outgoing Florida Gov. Ron DeSantis shut down a 2030 Senate run against Sen. Rick Scott with a Sherman quote, but he's keeping a 2028 White House bid open.",
-      "ts": 1797272373000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/12/931/523/desantis.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "DeSantis gives clear answer on possible 2030 campaign",
-        "desc": "Outgoing Florida Gov. Ron DeSantis shut down a 2030 Senate run against Sen. Rick Scott with a Sherman quote, but he's keeping a 2028 White House bid open.",
-        "link": "https://www.foxnews.com/politics/desantis-gives-clear-answer-possible-2030-campaign"
-       }
-      ]
-     },
-     {
-      "id": 12,
-      "headline": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent",
-      "summary": "President Donald Trump hosts Elon Musk, Sam Altman and Tim Cook at his Mar-a-Lago dinner in Palm Beach, Florida, with crab cocktail and filet of beef.",
-      "ts": 1797269643000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/xi-jinping-trump-g0.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent",
-        "desc": "President Donald Trump hosts Elon Musk, Sam Altman and Tim Cook at his Mar-a-Lago dinner in Palm Beach, Florida, with crab cocktail and filet of beef.",
-        "link": "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent"
-       }
-      ]
      }
     ]
    },
@@ -487,6 +487,90 @@
     "stories": [
      {
       "id": 13,
+      "headline": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "ts": 1797284286000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+        "desc": "The NemesIIS fallout is still very much in play.",
+        "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+       }
+      ]
+     },
+     {
+      "id": 14,
+      "headline": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "summary": "\"The booster is meant to land with tiny residuals.\"",
+      "ts": 1797283682000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954-1024x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+        "desc": "\"The booster is meant to land with tiny residuals.\"",
+        "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+       }
+      ]
+     },
+     {
+      "id": 15,
+      "headline": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+      "ts": 1797283101000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+        "desc": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+        "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
+       }
+      ]
+     },
+     {
+      "id": 16,
+      "headline": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+      "ts": 1797282025000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+        "desc": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+        "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/"
+       }
+      ]
+     },
+     {
+      "id": 17,
       "headline": "The EPA is about to pull the plug on 30 years of environmental records",
       "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save money. But facing similar pushback at the time, ",
       "ts": 1797281324000,
@@ -507,7 +591,7 @@
       ]
      },
      {
-      "id": 14,
+      "id": 18,
       "headline": "The looming shortage of astronaut transportation is no longer theoretical",
       "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
       "ts": 1797279161000,
@@ -526,90 +610,6 @@
         "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
        }
       ]
-     },
-     {
-      "id": 15,
-      "headline": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
-      "ts": 1797277647000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-        "desc": "Tooling and permissions issues led to a delay in automated recovery.",
-        "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
-       }
-      ]
-     },
-     {
-      "id": 16,
-      "headline": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-      "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
-      "ts": 1797277327000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/SEMAGarageEmissionsLab2-1152x648.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-        "desc": "It even tests modded EVs to ensure their range isn't too diminished.",
-        "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/"
-       }
-      ]
-     },
-     {
-      "id": 17,
-      "headline": "One label is about to change how you shop online",
-      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency will require every online marketpla",
-      "ts": 1797277310000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "One label is about to change how you shop online",
-        "desc": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency will require every online marketpla",
-        "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok"
-       }
-      ]
-     },
-     {
-      "id": 18,
-      "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilitie",
-      "ts": 1797274800000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-        "desc": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilitie",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-       }
-      ]
      }
     ]
    },
@@ -619,6 +619,34 @@
     "stories": [
      {
       "id": 19,
+      "headline": "Warren Buffett leaves millions to friends, family – and a TV anchor",
+      "summary": "The billionaire investor also set aside money in his will for two dozen employees, including $US3 million for his longtime assistant, documents show.",
+      "ts": 1797285600000,
+      "img": "https://static.ffx.io/images/$zoom_0.4274%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_129%2C$y_0/t_crop_custom/q_86%2Cf_auto/249c080a324899b43361e9bd0cf781a68db84c83",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Warren Buffett leaves millions to friends, family – and a TV anchor",
+        "desc": "The billionaire investor also set aside money in his will for two dozen employees, including $US3 million for his longtime assistant, documents show.",
+        "link": "https://www.afr.com/world/north-america/warren-buffett-leaves-millions-to-friends-family-and-a-tv-anchor-20261215-p61mgg?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Billionaire Warren Buffett leaves millions to his assistant as will details revealed",
+        "desc": "The will does not change Buffett’s overall plan to have his children give all his Berkshire Hathaway shares worth $243 billion to charity.",
+        "link": "https://www.theage.com.au/business/companies/billionaire-warren-buffett-leaves-millions-to-his-assistant-as-will-details-revealed-20261215-p61mfn.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+       }
+      ]
+     },
+     {
+      "id": 20,
       "headline": "Australia Post data advertised for sale on dark web for $US15,000",
       "summary": "The stolen Australia Post database of more than 5 million customer records is being advertised for sale on the dark web for $US15,000.",
       "ts": 1797229628000,
@@ -646,11 +674,74 @@
       ]
      },
      {
-      "id": 20,
-      "headline": "Doctors urge NT government to expedite air testing for carcinogens",
-      "summary": "Northern Territory doctors are urging the NT government to fast-track air quality testing for toxic pollutants including carcinogens in Darwin, after it was revealed the nearby Inpex gas plant has been releasing harmful emissions into the air since 2019.",
-      "ts": 1797281488000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/71938dcd2057a590b5757b21063e83ef?impolicy=wcms_crop_resize&cropH=777&cropW=1382&xPos=0&yPos=128&width=862&height=485",
+      "id": 21,
+      "headline": "The four things every business must do before hackers strike",
+      "summary": "Organisations will have to choose which disruption they get: an attack or a controlled disruption. Boards will answer for which one it was.",
+      "ts": 1797285600000,
+      "img": "https://static.ffx.io/images/$zoom_0.3309%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/28fbec72d3ff2e0b60f06c53424a86708a70c6ccb3f98f0c3cc93e911e01c904",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "The four things every business must do before hackers strike",
+        "desc": "Organisations will have to choose which disruption they get: an attack or a controlled disruption. Boards will answer for which one it was.",
+        "link": "https://www.afr.com/technology/the-four-things-every-business-must-do-before-hackers-strike-20261215-p61m6k?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 22,
+      "headline": "Carrots and ham fill Woolworths shelves as milk runs low",
+      "summary": "On the Sunshine Coast, some shelves were thinly stocked, others unstocked, and the rest filled with whatever goods are available.",
+      "ts": 1797285600000,
+      "img": "https://static.ffx.io/images/$zoom_0.2684%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_117/t_crop_custom/q_86%2Cf_auto/5e609d4d7a03ad8ed9f521303e542e89ebe065df",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Carrots and ham fill Woolworths shelves as milk runs low",
+        "desc": "On the Sunshine Coast, some shelves were thinly stocked, others unstocked, and the rest filled with whatever goods are available.",
+        "link": "https://www.afr.com/companies/retail/carrots-and-ham-fill-woolworths-shelves-as-milk-runs-low-20261215-p61m7v?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 23,
+      "headline": "When business growth outpaces the systems behind it",
+      "summary": "Hiring more people can make a growing business’s problems worse if the work they are brought in to do is already held up by unnecessary approvals",
+      "ts": 1797285300000,
+      "img": "https://static.ffx.io/images/$zoom_0.814%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/9f13608e33026f6c5feb2ef3526e036e4e3f6a2e1a1e6187138b1974a74c2dca",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "When business growth outpaces the systems behind it",
+        "desc": "Hiring more people can make a growing business’s problems worse if the work they are brought in to do is already held up by unnecessary approvals",
+        "link": "https://www.afr.com/technology/when-business-growth-outpaces-the-systems-behind-it-20261215-p61l0i?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 24,
+      "headline": "Warren Buffet will donate fortune to employees as well as charity",
+      "summary": "Warren Buffet's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.",
+      "ts": 1797285244000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/c21b08c02db5870cbff67384aa7bd4f8?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -660,93 +751,9 @@
        {
         "outlet": "ABC Business",
         "lean": "centre",
-        "title": "Doctors urge NT government to expedite air testing for carcinogens",
-        "desc": "Northern Territory doctors are urging the NT government to fast-track air quality testing for toxic pollutants including carcinogens in Darwin, after it was revealed the nearby Inpex gas plant has been releasing harmful emissions into the air since 2019.",
-        "link": "https://www.abc.net.au/news/2026-12-15/ama-nt-urges-government-to-fast-track-air-quality-testing-inpex/107493114"
-       }
-      ]
-     },
-     {
-      "id": 21,
-      "headline": "ASX to slip, $A drops with Oracle’s results awaited",
-      "summary": "Shares are poised to open lower, tracking losses in New York; Goldman cuts US 2027 growth forecast to 2pc; Apple delays Watch AI launch indefinitely. Follow live.",
-      "ts": 1797281264000,
-      "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/32437f5c8bfd2415073fd80dd4a01c4703486a1ff5b291a29ca1a62bfda7c344",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "ASX to slip, $A drops with Oracle’s results awaited",
-        "desc": "Shares are poised to open lower, tracking losses in New York; Goldman cuts US 2027 growth forecast to 2pc; Apple delays Watch AI launch indefinitely. Follow live.",
-        "link": "https://www.afr.com/markets/equity-markets/asx-to-slip-a-drops-with-oracle-s-results-awaited-20261215-p61mfm?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 22,
-      "headline": "Billionaire Warren Buffett leaves millions to his assistant as will details revealed",
-      "summary": "The will does not change Buffett’s overall plan to have his children give all his Berkshire Hathaway shares worth $243 billion to charity.",
-      "ts": 1797280879000,
-      "img": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/6c5caea016fa33840c6a876ef6c48126045e3d3c",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "Billionaire Warren Buffett leaves millions to his assistant as will details revealed",
-        "desc": "The will does not change Buffett’s overall plan to have his children give all his Berkshire Hathaway shares worth $243 billion to charity.",
-        "link": "https://www.theage.com.au/business/companies/billionaire-warren-buffett-leaves-millions-to-his-assistant-as-will-details-revealed-20261215-p61mfn.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       }
-      ]
-     },
-     {
-      "id": 23,
-      "headline": "PM omits tax rises, soft-pedals on Iran in G20 economic growth pitch",
-      "summary": "Anthony Albanese has ghosted the tax increases that were the centrepiece of the May budget when spruiking his agenda to fellow leaders at the summit.",
-      "ts": 1797279097000,
-      "img": "https://static.ffx.io/images/$zoom_0.3739406779661017%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_78/t_crop_custom/q_86%2Cf_auto/fb3a444bc0b55085cf882b69274073a7fa89b7fe",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "PM omits tax rises, soft-pedals on Iran in G20 economic growth pitch",
-        "desc": "Anthony Albanese has ghosted the tax increases that were the centrepiece of the May budget when spruiking his agenda to fellow leaders at the summit.",
-        "link": "https://www.afr.com/politics/federal/pm-omits-tax-rises-soft-pedals-on-iran-in-g20-economic-growth-pitch-20261215-p61mfp?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 24,
-      "headline": "Cybercriminals stole $3.3M from a New Jersey town, and now its taxpayers may foot the bill",
-      "summary": "Spotswood, N.J., plans a seven-year municipal bond that could add $150 to annual property tax bills after a $3.3 million cybertheft hit the borough.",
-      "ts": 1797278406000,
-      "img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2025/07/cyber-criminal-hacker.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox Business",
-        "lean": "right",
-        "title": "Cybercriminals stole $3.3M from a New Jersey town, and now its taxpayers may foot the bill",
-        "desc": "Spotswood, N.J., plans a seven-year municipal bond that could add $150 to annual property tax bills after a $3.3 million cybertheft hit the borough.",
-        "link": "https://www.foxbusiness.com/technology/cybercriminals-stole-3-3m-from-new-jersey-town-now-its-taxpayers-may-foot-bill"
+        "title": "Warren Buffet will donate fortune to employees as well as charity",
+        "desc": "Warren Buffet's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.",
+        "link": "https://www.abc.net.au/news/2026-12-15/warren-buffet-leaves-millions-to-longtime-employees/107500006"
        }
       ]
      }
@@ -758,6 +765,34 @@
     "stories": [
      {
       "id": 25,
+      "headline": "Tim Tszyu ignores calls to retire after brutal world-title beatdown against Erislandy Lara",
+      "summary": "Champions around the world are urging the Aussie boxer to give it away but Tszyu is refusing.",
+      "ts": 1797283256000,
+      "img": "https://images.7news.com.au/publication/C-23298667/5dfa0c3bc95ad79efe02f8aa5c42b171ba405a14-16x9-x0y2w1280h720.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "Tim Tszyu ignores calls to retire after brutal world-title beatdown against Erislandy Lara",
+        "desc": "Champions around the world are urging the Aussie boxer to give it away but Tszyu is refusing.",
+        "link": "https://7news.com.au/sport/boxing/tim-tszyu-ignores-calls-to-retire-after-brutal-world-title-beatdown-against-erislandy-lara-c-23298667"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Tszyu says he will return to ring despite health warnings from boxing peers",
+        "desc": "A defiant Tim Tszyu is vowing to box on, ignoring pleas to hang up the gloves after a fourth brutal world-title beat-down in the past two-and-a-half years.",
+        "link": "https://www.abc.net.au/news/2026-12-15/tim-tszyu-resists-retirement-calls-after-knockout-loss/107499976"
+       }
+      ]
+     },
+     {
+      "id": 26,
       "headline": "Cruz Hewitt earns dream grand slam debut with wildcard entry at Australian Open",
       "summary": "The son of former world No.1 Lleyton has broken through after failing to qualify the past two years.",
       "ts": 1797281289000,
@@ -778,37 +813,9 @@
        {
         "outlet": "ABC Sport",
         "lean": "centre",
-        "title": "Cruz Hewitt granted wildcard to first Australian Open main draw",
+        "title": "Lleyton Hewitt's son awarded wildcard spot in Australian Open",
         "desc": "Cruz Hewitt will make his hotly anticipated Australian Open main draw debut in 2027 after being awarded a prized wildcard.",
         "link": "https://www.abc.net.au/news/2026-12-15/cruz-hewitt-granted-wildcard-to-first-australian-open-main-draw/107499946"
-       }
-      ]
-     },
-     {
-      "id": 26,
-      "headline": "Tim Tszyu resists retirement calls after fourth knockout loss",
-      "summary": "A defiant Tim Tszyu is vowing to box on, ignoring pleas to hang up the gloves after a fourth brutal world-title beat-down in the past two-and-a-half years.",
-      "ts": 1797279012000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/b32caae9356c99ec8c9d57e62885e513?impolicy=wcms_crop_resize&cropH=2662&cropW=4732&xPos=0&yPos=83&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Tim Tszyu resists retirement calls after fourth knockout loss",
-        "desc": "A defiant Tim Tszyu is vowing to box on, ignoring pleas to hang up the gloves after a fourth brutal world-title beat-down in the past two-and-a-half years.",
-        "link": "https://www.abc.net.au/news/2026-12-15/tim-tszyu-resists-retirement-calls-after-knockout-loss/107499976"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Grave concerns as Tim Tszyu assessed for brain damage after knockout defeat to Erislandy Lara",
-        "desc": "‘He should retire.’",
-        "link": "https://7news.com.au/sport/boxing/grave-concerns-as-tim-tszyu-assessed-for-brain-damage-after-knockout-defeat-to-erislandy-lara-c-23293997"
        }
       ]
      },
@@ -932,10 +939,38 @@
     "stories": [
      {
       "id": 31,
-      "headline": "‘How To Train Your Dragon 2’ To Fly Earlier In Summer; Emma Stone & Chris Pine Rom-Com ‘The Catch’ Undated",
-      "summary": "Universal has moved up its release of live-action How to Train Your Dragon 2 to May 21, 2027 from June 11 next year. The movie is taking over another Uni title vacating that spot, the Emma Stone-Chris Pine romantic comedy The Catch which for the time being will be undated. Rather than go two weekends […]",
-      "ts": 1797279932000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-10.41.14-AM-e1796928647222.png",
+      "headline": "The Screen Awards Return For 2026, Celebrating The Best In Movies, TV & Anime",
+      "summary": "The Screen Awards return for 2026 with 54 categories and expanded juries celebrating the best movies, TV shows, and anime of the year.",
+      "ts": 1797284594000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/screen-awards-2026.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "The Screen Awards Return For 2026, Celebrating The Best In Movies, TV & Anime",
+        "desc": "The Screen Awards return for 2026 with 54 categories and expanded juries celebrating the best movies, TV shows, and anime of the year.",
+        "link": "https://screenrant.com/screen-awards-2026-return-announcement/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "The Best Overlooked Movies of 2026",
+        "desc": "Everyone has a different definition of what constitutes an overlooked film. Some contend that even if a film made more than $100 million at the box office but didn’t really become part of the cultural conversation, it’s still overlooked. Others feel that films that get an Indie Spirit nomination or a film critics’ group mention […]",
+        "link": "https://variety.com/lists/best-overlooked-movies-2026/"
+       }
+      ]
+     },
+     {
+      "id": 32,
+      "headline": "‘High Potential’ Adds Judy Greer, Esai Morales, Tone Bell & More To Season 3",
+      "summary": "High Potential is expanding its Season 3 cast. The popular series starring Kaitlin Olson has added 10 as guest stars. They are Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. High Potential follows a single mom with an exceptional mind (Olson), whose […]",
+      "ts": 1797284552000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Judy-Greer-Joshua-Malina-Esai-Morales-Dascha-Polanco-Daniel-Gillies-Duff-Goldman-Sam-Daly-Tone-Bell-Beth-Grant-Michael-ONeill.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -945,28 +980,105 @@
        {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "‘How To Train Your Dragon 2’ To Fly Earlier In Summer; Emma Stone & Chris Pine Rom-Com ‘The Catch’ Undated",
-        "desc": "Universal has moved up its release of live-action How to Train Your Dragon 2 to May 21, 2027 from June 11 next year. The movie is taking over another Uni title vacating that spot, the Emma Stone-Chris Pine romantic comedy The Catch which for the time being will be undated. Rather than go two weekends […]",
-        "link": "https://deadline.com/2026/12/how-to-train-your-dragon-2-the-catch-release-date-change-1237249885/"
-       },
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "How To Train Your Dragon 2 Is Releasing Early",
-        "desc": "The live-action version of How To Train Your Dragon 2 was previously scheduled for June 2027, but now it will hit the big screen earlier.",
-        "link": "https://screenrant.com/how-to-train-your-dragon-2-release-date-2027-early/"
+        "title": "‘High Potential’ Adds Judy Greer, Esai Morales, Tone Bell & More To Season 3",
+        "desc": "High Potential is expanding its Season 3 cast. The popular series starring Kaitlin Olson has added 10 as guest stars. They are Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. High Potential follows a single mom with an exceptional mind (Olson), whose […]",
+        "link": "https://deadline.com/2026/12/high-potential-season-3-judy-greer-esai-morales-tone-bell-1237249920/"
        },
        {
         "outlet": "Variety",
         "lean": "centre",
-        "title": "‘How to Train Your Dragon 2’ Moves Up 2027 Release Date, Emma Stone Rom-Com ‘The Catch’ Removed From Universal’s Schedule",
-        "desc": "Universal’s “How to Train Your Dragon 2” will land in theaters a few weeks earlier than expected. The live-action sequel was set for June 11, 2027 and will now premiere on May 21. “How to Train Your Dragon 2” is taking the place of Emma Stone’s romantic comedy “The Catch,” which has been removed from […]",
-        "link": "https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/"
+        "title": "‘High Potential’ Sets Judy Greer, Duff Goldman, Esai Morales and More as Season 3 Guest Stars",
+        "desc": "“High Potential” has added 10 guest stars to the cast of its third season: Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. Kaitlin Olson stars in “High Potential” as Morgan Gillory, “a single mom with an exceptional mind, whose unconventional knack for […]",
+        "link": "https://variety.com/2026/tv/news/high-potential-judy-greer-duff-goldman-esai-morales-1236974108/"
        }
       ]
      },
      {
-      "id": 32,
+      "id": 33,
+      "headline": "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
+      "summary": "Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive, for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video U.S. brand. Golihew had been on leave since May and opted not to return to the streamer. The news was shared internally by Dan Berger, […]",
+      "ts": 1797282177000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Tammy-Golihew.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
+        "desc": "Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive, for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video U.S. brand. Golihew had been on leave since May and opted not to return to the streamer. The news was shared internally by Dan Berger, […]",
+        "link": "https://deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "Tammy Golihew Exits as Amazon MGM Studios’ Head of Corporate and Series Communications",
+        "desc": "Tammy Golihew has exited her role as head of global content and communications for Amazon MGM Studios. Golihew has been on medical leave for the past few months, and her departure had been expected. It was confirmed Monday by Dan Berger, Amazon’s PR chief. “Tammy has been an invaluable resource and partner for me since […]",
+        "link": "https://variety.com/2026/biz/news/tammy-golihew-amazon-mgm-studios-communications-exit-1236954394/"
+       }
+      ]
+     },
+     {
+      "id": 34,
+      "headline": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing",
+      "summary": "EXCLUSIVE: Nobody Wants This creator/executive producer Erin Foster and executive producer Sara Foster are expanding their romantic comedy brand into the YA arena with Kissing Cowboys. The duo have acquired the book by The Princess Diaries author Meg Cabot for a TV series adaptation, which has been set up for development at Hulu. Search is […]",
+      "ts": 1797282000000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Kissing-Cowboys-k.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing",
+        "desc": "EXCLUSIVE: Nobody Wants This creator/executive producer Erin Foster and executive producer Sara Foster are expanding their romantic comedy brand into the YA arena with Kissing Cowboys. The duo have acquired the book by The Princess Diaries author Meg Cabot for a TV series adaptation, which has been set up for development at Hulu. Search is […]",
+        "link": "https://deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673/"
+       },
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "Korean TV Series Kidnap Game Gets Webtoon Adaptation",
+        "desc": "Thriller series centers on series of kidnappings occurring simultaneously across 7 Asian cities",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-14/korean-tv-series-kidnap-game-gets-webtoon-adaptation/.244767"
+       }
+      ]
+     },
+     {
+      "id": 35,
+      "headline": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
+      "summary": "Alex Kurtzman is exiting his longtime home at CBS Studios and his position as the head of the “Star Trek” franchise on TV, Variety has learned. Kurtzman and his Secret Hideout production banner’s current overall deal with CBS Studios runs until the end of 2026. Upon the conclusion of the deal, he will be free […]",
+      "ts": 1797282000000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/Alex-Kurtzman-Star-Trek-CBS-Studios.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
+        "desc": "Alex Kurtzman is exiting his longtime home at CBS Studios and his position as the head of the “Star Trek” franchise on TV, Variety has learned. Kurtzman and his Secret Hideout production banner’s current overall deal with CBS Studios runs until the end of 2026. Upon the conclusion of the deal, he will be free […]",
+        "link": "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074/"
+       },
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "Alex Kurtzman Leaving CBS Studios After 15 Years & 8 ‘Star Trek’ Series As He Eyes Next Chapter",
+        "desc": "Alex Kurtzman will be leaving CBS Studios when his most recent nine-figure overall deal with the studio concludes at the end of the year. This ends a collaboration that spanned a decade and a half, with Kurtzman spearheading the studio’s Star Trek universe on Paramount+. He is expected to segue into a new film and […]",
+        "link": "https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/"
+       }
+      ]
+     },
+     {
+      "id": 36,
       "headline": "Oscars Shortlist Predictions: ‘The Odyssey’ and ‘La Bola Negra’ Poised to Lead as Taylor Swift and Saoirse Ronan Vie for Spots",
       "summary": "Studios and awards strategists are about to get the season’s first progress report. On Tuesday, Dec. 15, the Academy unveils its shortlists in 12 categories, offering the earliest hard evidence of how campaigns and their films are landing with Oscar voters. More than a dozen critics groups have already handed out prizes, and televised precursors […]",
       "ts": 1797280990000,
@@ -992,111 +1104,6 @@
         "link": "https://deadline.com/2026/12/gris-jordana-la-bola-negra-los-javis-penelope-cruz-1237242798/"
        }
       ]
-     },
-     {
-      "id": 33,
-      "headline": "Alex Okuliar To Join Skydance As Head Of Litigation",
-      "summary": "Alex Okuliar has been named the executive vice president, deputy general counsel and head of litigation for Skydance Corp., where he will oversee litigation, including that involving intellectual property, employment law and competition. Okuliar previously served under Skydance’s chief legal officer, Makan Delrahim, when Delrahim led the Justice Department’s Antitrust Division in President Donald ",
-      "ts": 1797280324000,
-      "img": "https://deadline.com/wp-content/uploads/2026/11/skydance-logo-stock-market.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Alex Okuliar To Join Skydance As Head Of Litigation",
-        "desc": "Alex Okuliar has been named the executive vice president, deputy general counsel and head of litigation for Skydance Corp., where he will oversee litigation, including that involving intellectual property, employment law and competition. Okuliar previously served under Skydance’s chief legal officer, Makan Delrahim, when Delrahim led the Justice Department’s Antitrust Division in President Donald ",
-        "link": "https://deadline.com/2026/12/alex-okuliar-skydance-litigation-1237249881/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Skydance Hires Alex Okuliar, Morrison Foerster’s Antitrust Co-Chair and Former Trump DOJ Official, as Head of Litigation",
-        "desc": "Skydance, formed through the merger of Paramount and Warner Bros. Discovery, named Alex Okuliar executive vice president, deputy general counsel and head of litigation. Okuliar reports to Makan Delrahim, Skydance’s chief legal officer. In the role, Okuliar will oversee the company’s global litigation, including matters involving intellectual property, employment law and competition. Okuliar joins ",
-        "link": "https://variety.com/2026/biz/news/skydance-alex-okuliar-head-of-litigation-1236974184/"
-       }
-      ]
-     },
-     {
-      "id": 34,
-      "headline": "Doctor Doom Tears Off Thor’s Arm In New Avengers: Doomsday Fan Art Ahead Of Release",
-      "summary": "Chris Hemsworth's Thor loses an arm fighting Robert Downey Jr.'s Doctor Doom in new Avengers: Doomsday art ahead of the MCU movie's release.",
-      "ts": 1797277447000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-looking-surprised-in-avengers-doomsday.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "Doctor Doom Tears Off Thor’s Arm In New Avengers: Doomsday Fan Art Ahead Of Release",
-        "desc": "Chris Hemsworth's Thor loses an arm fighting Robert Downey Jr.'s Doctor Doom in new Avengers: Doomsday art ahead of the MCU movie's release.",
-        "link": "https://screenrant.com/avengers-doomsday-thor-lose-arm-doctor-doom-mcu-art/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’",
-        "desc": "The cast of “Avengers: Doomsday” shared their thoughts about joining Kai Cenat’s livestream on Saturday during a recent conversation with Pop Base. When asked if it was “the most unique stop” on their global press tour, Wyatt Russell, who plays John Walker, described the stream as “the most unique stop of my life.” “You know […]",
-        "link": "https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/"
-       }
-      ]
-     },
-     {
-      "id": 35,
-      "headline": "Gore Verbinski Directing New Adaptation Of 98-Year-Old Heist Thriller Franchise",
-      "summary": "Pirates of the Caribbean director Gore Verbinski is set to helm a new adaptation of a heist thriller franchise that dates back to 1928.",
-      "ts": 1797276753000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-11.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "Gore Verbinski Directing New Adaptation Of 98-Year-Old Heist Thriller Franchise",
-        "desc": "Pirates of the Caribbean director Gore Verbinski is set to helm a new adaptation of a heist thriller franchise that dates back to 1928.",
-        "link": "https://screenrant.com/the-saint-reboot-paramount-director-gore-verbinski-update/"
-       },
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Gore Verbinski Set To Direct New Take On ‘The Saint’ For Paramount",
-        "desc": "EXCLUSIVE: We can tell you that Oscar winner Gore Verbinski is attached to direct an entirely new take on The Saint for Paramount, based on a pitch the Rango and Pirates of the Caribbean filmmaker brought to the studio. Patrick Aison, who wrote Prey and Predator: Badlands, will pen the screenplay. Producers are Lorenzo di […]",
-        "link": "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/"
-       }
-      ]
-     },
-     {
-      "id": 36,
-      "headline": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
-      "summary": "Alex Kurtzman is exiting his longtime home at CBS Studios and his position as the head of the “Star Trek” franchise on TV, Variety has learned. Kurtzman and his Secret Hideout production banner’s current overall deal with CBS Studios runs until the end of 2026. Upon the conclusion of the deal, he will be free […]",
-      "ts": 1797282000000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/Alex-Kurtzman-Star-Trek-CBS-Studios.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
-        "desc": "Alex Kurtzman is exiting his longtime home at CBS Studios and his position as the head of the “Star Trek” franchise on TV, Variety has learned. Kurtzman and his Secret Hideout production banner’s current overall deal with CBS Studios runs until the end of 2026. Upon the conclusion of the deal, he will be free […]",
-        "link": "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074/"
-       }
-      ]
      }
     ]
    }
@@ -1104,29 +1111,29 @@
   "sourcesOk": [
    "The Age",
    "Crikey",
-   "ABC News",
-   "Fox News",
    "The Age Federal Politics",
-   "The Conversation",
-   "Fox News Politics",
-   "Ars Technica",
-   "The Age Business",
-   "BBC World",
-   "BBC Tech",
    "The Verge",
-   "AFR",
+   "Ars Technica",
+   "Fox News",
+   "The Conversation",
    "Variety",
    "Deadline",
+   "AFR",
+   "ABC News",
    "Fox Business",
+   "Fox News Politics",
+   "Anime News Network",
+   "BBC Tech",
+   "The Age Business",
+   "ABC Sport",
+   "7News",
+   "ABC Business",
+   "BBC World",
+   "Daily Mail Australia",
+   "Screen Rant",
    "BBC Sport",
    "SBS News",
-   "ABC Sport",
-   "ABC Business",
-   "Anime News Network",
-   "Screen Rant",
-   "7News Sport",
-   "Daily Mail Australia",
-   "7News"
+   "7News Sport"
   ],
   "sourcesFailed": [
    "Guardian Australia",
@@ -1334,7 +1341,7 @@
   {
    "title": "JB Hi-Fi: Get $15 Cashback When You Spend $50 or More @ Up Bank (Activation Required)",
    "link": "https://www.ozbargain.com.au/node/988851",
-   "votes": 189,
+   "votes": 196,
    "neg": 0,
    "category": "Other",
    "ts": 1797218229000
@@ -1342,7 +1349,7 @@
   {
    "title": "[PC, Steam] Free - Umbra Lumen @ Steam",
    "link": "https://www.ozbargain.com.au/node/988890",
-   "votes": 95,
+   "votes": 101,
    "neg": 0,
    "category": "Gaming",
    "ts": 1797238092000
@@ -1350,7 +1357,7 @@
   {
    "title": "Bahco SL25BL 25pce 1/4\" Drive Black Limited Edition Ratchet and Socket Set $19.99 + Delivery ($0 C&C / $99 Order) @ Sydney Tools",
    "link": "https://www.ozbargain.com.au/node/988817",
-   "votes": 92,
+   "votes": 95,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1797209109000
@@ -1358,7 +1365,7 @@
   {
    "title": "15% off Sitewide Online + Delivery ($0 C&C / $149+ Metro / $199+ Regional Standard / $99+ Express Delivery Orders) @ Liquorland",
    "link": "https://www.ozbargain.com.au/node/988823",
-   "votes": 79,
+   "votes": 81,
    "neg": 0,
    "category": "Alcohol",
    "ts": 1797210272000
@@ -1366,7 +1373,7 @@
   {
    "title": "Woolworths Online: Get $10 Cashback When You Spend $50 or More @ Up Bank (Activation Required)",
    "link": "https://www.ozbargain.com.au/node/988853",
-   "votes": 77,
+   "votes": 80,
    "neg": 5,
    "category": "Groceries",
    "ts": 1797218572000
@@ -1374,7 +1381,7 @@
   {
    "title": "Samsung 49\" Odyssey G9 G95C VA 240Hz DQHD Curved Monitor $999 ($899 with Trade-In) + $15 Delivery @ Samsung Australia",
    "link": "https://www.ozbargain.com.au/node/988856",
-   "votes": 71,
+   "votes": 73,
    "neg": 0,
    "category": "Computing",
    "ts": 1797220123000
@@ -1382,7 +1389,7 @@
   {
    "title": "LEGO City Fries Food Truck 60488 $17.99, Recycling Truck 60495 $36 & More + Delivery ($0 Prime/$59 Spend) @ Amazon AU / Myer",
    "link": "https://www.ozbargain.com.au/node/988884",
-   "votes": 67,
+   "votes": 71,
    "neg": 0,
    "category": "Toys & Kids",
    "ts": 1797231648000
@@ -1390,7 +1397,7 @@
   {
    "title": "LEGO Speed Champions Ken Block Hoonigan 65 Mustang $30 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/988861",
-   "votes": 65,
+   "votes": 67,
    "neg": 0,
    "category": "Toys & Kids",
    "ts": 1797222076000
@@ -1398,7 +1405,7 @@
   {
    "title": "$200/$250/$300 Costco Shop Card with 4 Michelin Tyres + Free Fitting @ Costco (Membership Required)",
    "link": "https://www.ozbargain.com.au/node/988859",
-   "votes": 55,
+   "votes": 57,
    "neg": 0,
    "category": "Automotive",
    "ts": 1797221497000
@@ -1414,7 +1421,7 @@
   {
    "title": "El Jannah: $10 off Order $25 Min Spend @ CommBank Yello",
    "link": "https://www.ozbargain.com.au/node/988896",
-   "votes": 49,
+   "votes": 54,
    "neg": 0,
    "category": "Dining & Takeaway",
    "ts": 1797243676000
@@ -1422,7 +1429,7 @@
   {
    "title": "[Refurb] Eufycam 3 Solar (S330) 2-Pack with HomeBase 3 (Grade A) $315 Delivered @ Goodbuyz",
    "link": "https://www.ozbargain.com.au/node/988865",
-   "votes": 49,
+   "votes": 51,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1797224648000
@@ -1430,7 +1437,7 @@
   {
    "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15 + 82 More @ Coles",
    "link": "https://www.ozbargain.com.au/node/988877",
-   "votes": 46,
+   "votes": 50,
    "neg": 0,
    "category": "Groceries",
    "ts": 1797229915000
@@ -1438,7 +1445,7 @@
   {
    "title": "30-Day Free Trial Fastmail Individual Email with Masked Email Aliases $0 Then $90/Year @ Fastmail",
    "link": "https://www.ozbargain.com.au/node/988841",
-   "votes": 38,
+   "votes": 40,
    "neg": 0,
    "category": "Internet",
    "ts": 1797214913000
