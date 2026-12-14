@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T22:00:39.345Z",
+ "generatedAt": "2026-12-14T23:00:44.094Z",
  "markets": {
   "items": [
    {
@@ -8,7 +8,7 @@
     "name": "S&P/ASX 200 index",
     "fmt": "index",
     "price": 8865.7,
-    "chgPct": -0.10253532347504818,
+    "chgPct": -2.537239597647439,
     "high52": 9296.7,
     "off52": -4.636053653446922
    },
@@ -18,7 +18,7 @@
     "name": "Global Shares ETF",
     "fmt": "aud",
     "price": 86.18,
-    "chgPct": -3.541143807706178e-7,
+    "chgPct": 0.6423014880571941,
     "high52": 88.31,
     "off52": -2.411957875665265
    },
@@ -28,7 +28,7 @@
     "name": "Australia 200 ETF",
     "fmt": "aud",
     "price": 148.53,
-    "chgPct": 8.218562823465251e-7,
+    "chgPct": -0.06728445100391932,
     "high52": 155.03,
     "off52": -4.192736889634265
    },
@@ -38,7 +38,7 @@
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
     "price": 58.88,
-    "chgPct": -0.0000018140543689552564,
+    "chgPct": 1.886137856384411,
     "high52": 65.18,
     "off52": -9.665541577170917
    },
@@ -48,7 +48,7 @@
     "name": "Semiconductor ETF",
     "fmt": "aud",
     "price": 29.82,
-    "chgPct": 0.000001023392973364737,
+    "chgPct": 3.8300860478573187,
     "high52": 47.78,
     "off52": -37.588949351192966
    },
@@ -57,15 +57,23 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6456,
-    "chgPct": -0.5652681657715228,
+    "price": 0.6453,
+    "chgPct": -0.6114738961777577,
     "high52": 0.7277,
-    "off52": -11.282121753469845
+    "off52": -11.323347533324176
    }
   ],
   "failed": [],
   "note": "SEMI is 38% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
+   {
+    "sym": "WOW.AX",
+    "name": "Woolworths",
+    "market": "ASX",
+    "price": 37.32,
+    "currency": "AUD",
+    "chgPct": -4.722997843824318
+   },
    {
     "sym": "META",
     "name": "Meta",
@@ -91,28 +99,20 @@
     "chgPct": 3.8376682008631113
    },
    {
-    "sym": "NVDA",
-    "name": "Nvidia",
-    "market": "US",
-    "price": 123.62,
-    "currency": "USD",
-    "chgPct": -3.0659443399380137
+    "sym": "WDS.AX",
+    "name": "Woodside",
+    "market": "ASX",
+    "price": 31.98,
+    "currency": "AUD",
+    "chgPct": -3.732694687351005
    },
    {
-    "sym": "JPM",
-    "name": "JPMorgan",
-    "market": "US",
-    "price": 294.09,
-    "currency": "USD",
-    "chgPct": -2.9085487203724414
-   },
-   {
-    "sym": "MSFT",
-    "name": "Microsoft",
-    "market": "US",
-    "price": 428.19,
-    "currency": "USD",
-    "chgPct": -2.664182120102774
+    "sym": "STO.AX",
+    "name": "Santos",
+    "market": "ASX",
+    "price": 9.1,
+    "currency": "AUD",
+    "chgPct": -3.703701760099339
    }
   ]
  },
@@ -125,10 +125,10 @@
     "stories": [
      {
       "id": 0,
-      "headline": "17-year-old pleads not guilty to murder of Chinese chef on New York City subway",
-      "summary": "Naizaya Gaddist will be tried as an adult after being indicted last week.",
-      "ts": 1797283834000,
-      "img": "https://assets.sbs.com.au/dims4/default/298c9ed/2147483647/strip/false/crop/8077x3711+0+838/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff3%2F36%2Fad5de4674fec9035c383f28f7bd7%2Fgettyimages-2309876344.jpg",
+      "headline": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
+      "ts": 1797288949000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -138,9 +138,16 @@
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Distressing details of subway stomp victim's fatal brain injuries that made people in courtroom cry, as murder suspect, 17, tries to blame boy, 12",
-        "desc": "Jie Cai 'Jacky' Liang, 42, suffered ten 'severe' injuries during the bloodthirsty attack by three youngsters aged between 12 and 17 on November 25, the court heard.",
-        "link": "https://www.dailymail.com/news/article-16368981/subway-attack-jie-liang-injuries-brooklyn.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Full video of subway stomping attack revealed: Moment teenage suspects approached Chinese chef on train... then taunted and followed him into station where he was beaten to death",
+        "desc": "Surveillance footage revealed what occurred on the train in the moments before the fatal encounter - including Liang's hat being whacked off his head by his 13-year-old murder suspect.",
+        "link": "https://www.dailymail.com/news/article-16369405/subway-murder-video-jacky-liang-new-york.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+        "desc": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
+        "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
        },
        {
         "outlet": "SBS News",
@@ -160,6 +167,76 @@
      },
      {
       "id": 1,
+      "headline": "Christmas grocery warning as Woolworths cyberattack crisis puts fresh food supplies at risk",
+      "summary": "A supply chain expert has revealed how long the crisis is likely to last.",
+      "ts": 1797288756000,
+      "img": "https://images.7news.com.au/publication/C-23298579/bb6659c6c3c724eaf9bb9e3f17b45957f4df1e19-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Cash warning as ex-NAB boss exposes the risk of cyber-attacks crippling Australia's banking system - as Boost Juice founder shares how to protect yourself after her company was hacked",
+        "desc": "Former NAB and Australia Post boss Ahmed Fahour urged Australia not to underestimate the risks of moving away from cash and traditional banking services.",
+        "link": "https://www.dailymail.com/news/article-16369527/Former-NAB-boss-issues-chilling-warning-happen-cyberattacks-cripple-Australias-banking-bit-cash-couple-days.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Christmas grocery warning as Woolworths cyberattack crisis puts fresh food supplies at risk",
+        "desc": "A supply chain expert has revealed how long the crisis is likely to last.",
+        "link": "https://7news.com.au/lifestyle/woolworths/christmas-grocery-warning-as-woolworths-cyberattack-crisis-puts-fresh-food-supplies-at-risk-c-23298579"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Live: Woolworths says SE Qld, Adelaide hit hardest by grocery supply gaps",
+        "desc": "Woolworths says it's working hard to ensure supplies, while the Australian dollar is in the doldrums. Follow live.",
+        "link": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "headline": "Warren Buffett will donate fortune to employees as well as charity",
+      "summary": "Warren Buffett's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.",
+      "ts": 1797287835000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/c21b08c02db5870cbff67384aa7bd4f8?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=0&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": true,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Warren Buffett left behind $28m for his trusted employees - including favorite journalists and bridge player",
+        "desc": "Warren Buffett ensured that those closest to him, including friends and employees, would be taken care of even as he pledged to donate the vast majority of his $160 billion fortune after his death.",
+        "link": "https://www.dailymail.com/news/article-16369117/Warren-Buffett-28m-employees-favorite-journalists-bridge-player.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Warren Buffett will donate fortune to employees as well as charity",
+        "desc": "Warren Buffett's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.",
+        "link": "https://www.abc.net.au/news/2026-12-15/warren-buffett-leaves-millions-to-longtime-employees/107500006"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Billionaire Warren Buffett leaves millions to his assistant as will details revealed",
+        "desc": "The will does not change Buffett’s overall plan to have his children give all his Berkshire Hathaway shares worth $243 billion to charity.",
+        "link": "https://www.theage.com.au/business/companies/billionaire-warren-buffett-leaves-millions-to-his-assistant-as-will-details-revealed-20261215-p61mfn.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 3,
       "headline": "Leaders urge Putin to 'come to the negotiating table' as the Russian leader blasts sanctions",
       "summary": "Anthony Albanese has urged world leaders to work towards a permanent ceasefire in Ukraine.",
       "ts": 1797282453000,
@@ -194,7 +271,7 @@
       ]
      },
      {
-      "id": 2,
+      "id": 4,
       "headline": "Earthquake in northwest China killed at least 60 as rescuers search through rural villages",
       "summary": "Ongoing rescue efforts are being hampered by temperatures dropping far below freezing.",
       "ts": 1797281737000,
@@ -229,7 +306,7 @@
       ]
      },
      {
-      "id": 3,
+      "id": 5,
       "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
       "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
       "ts": 1797276945000,
@@ -264,67 +341,11 @@
       ]
      },
      {
-      "id": 4,
-      "headline": "Illinois is No 1 in the AP Top 25 for the first time since 2005 after LSU knocks off Houston",
-      "summary": "Illinois beat Penn State by 52 without its leading scorer, then got a little help from LSU to end a 21-year wait for the top spot in the AP poll.",
-      "ts": 1797284780000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brad-underwood-illinois-winthrop-basketball.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Illinois is No 1 in the AP Top 25 for the first time since 2005 after LSU knocks off Houston",
-        "desc": "Illinois beat Penn State by 52 without its leading scorer, then got a little help from LSU to end a 21-year wait for the top spot in the AP poll.",
-        "link": "https://www.foxnews.com/outkick-sports/illinois-no-1-ap-top-25-first-time-since-2005-lsu-knocks-off-houston"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Kaia Gerber and father Rande seen for the first time since Cindy Crawford broke silence on son Presley's death",
-        "desc": "The family have been in a state of grieving ever since and Gerber, 64, and Rande appeared somber as they stepped out in the Big Apple.",
-        "link": "https://www.dailymail.com/tvshowbiz/article-16368999/kaia-gerber-rande-new-york-presley-gerber-death.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 5,
-      "headline": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "summary": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
-      "ts": 1797284246000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Pictured: Teenager found guilty of killing girlfriend after taking her to fight with love rival who stabbed her to death in fight over him",
-        "desc": "Blake Dowling, 18, was convicted at Leeds Crown Court over the death of his girlfriend Chloe Watson, 16.",
-        "link": "https://www.dailymail.com/news/article-16368595/Teenager-18-guilty-killing-girlfriend-16-stabbed-death-love-rival-fight-him.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-        "desc": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
-        "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
       "id": 6,
-      "headline": "Major climate report warns of dangerous heat and humidity duo",
-      "summary": "Australian scientists have warned about the most dangerous kind of heat after a year where our changing climate continued to wreak havoc.",
-      "ts": 1797283255000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/3ce84ce54965c3453eab446f6bfecb73?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+      "headline": "Man dressed as The Grinch slapped with speeding fine along the Pacific Hwy near Logan",
+      "summary": "Police pulled over the speeding car only to find the Dr Seuss character unusually helpful.",
+      "ts": 1797288693000,
+      "img": "https://images.7news.com.au/publication/C-23298541/b775c347697c677f06d195a155bec97b66f1fc33-16x9-x0y0w1280h720.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -334,16 +355,16 @@
        {
         "outlet": "The Age",
         "lean": "left",
-        "title": "Major rematch set for teal seat as Climate 200 largesse revealed",
-        "desc": "Former Julie Bishop aide Gisele Kapterian has prevailed against Warren Mundine to once again contest the north shore seat of Bradfield for the Liberals.",
-        "link": "https://www.theage.com.au/politics/federal/major-rematch-set-for-teal-seat-as-climate-200-largesse-revealed-20261215-p61mdy.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "‘No holidays’: Police bust ‘the Grinch’ speeding south of Brisbane",
+        "desc": "The driver, a man aged in his 20s, was recorded travelling 17km/h above the speed limit along the Pacific Highway.",
+        "link": "https://www.theage.com.au/national/queensland/no-holidays-police-bust-the-grinch-speeding-south-of-brisbane-20261215-p61mhi.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
-        "outlet": "ABC News",
+        "outlet": "7News",
         "lean": "centre",
-        "title": "Major climate report warns of dangerous heat and humidity duo",
-        "desc": "Australian scientists have warned about the most dangerous kind of heat after a year where our changing climate continued to wreak havoc.",
-        "link": "https://www.abc.net.au/news/2026-12-15/humid-heat-flagged-as-major-risk-in-state-of-the-climate-report/107447866"
+        "title": "Man dressed as The Grinch slapped with speeding fine along the Pacific Hwy near Logan",
+        "desc": "Police pulled over the speeding car only to find the Dr Seuss character unusually helpful.",
+        "link": "https://7news.com.au/news/missing-person/man-dressed-as-the-grinch-slapped-with-speeding-fine-along-the-pacific-hwy-near-logan--c-23298541"
        }
       ]
      }
@@ -355,6 +376,48 @@
     "stories": [
      {
       "id": 7,
+      "headline": "Smile, nod, leave: Why Albanese praised Trump and held back on Iran at G20",
+      "summary": "Labor insiders say there was genuine concern that the tariff-minded US president could harbour a grudge if the PM snubbed him in Miami.",
+      "ts": 1797288487000,
+      "img": "https://static.ffx.io/images/$zoom_0.8855724074074074%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_67/t_crop_custom/q_86%2Cf_auto/1ac19e01da488891b26ada03ada83d20e329c881",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "Smile, nod, leave: Why Albanese praised Trump and held back on Iran at G20",
+        "desc": "Labor insiders say there was genuine concern that the tariff-minded US president could harbour a grudge if the PM snubbed him in Miami.",
+        "link": "https://www.theage.com.au/politics/federal/smile-nod-leave-why-albanese-praised-trump-and-held-back-on-iran-at-g20-20261215-p61mgm.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "headline": "Ilhan Omar insists feds are keeping her in dark as investigation rages on: ‘Know as much as you do’",
+      "summary": "Rep. Ilhan Omar says she knows nothing of the DOJ and DHS criminal investigation, denying a target letter as a judge keeps her search warrant sealed.",
+      "ts": 1797286803000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/ilhan-omar_001.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "Ilhan Omar insists feds are keeping her in dark as investigation rages on: ‘Know as much as you do’",
+        "desc": "Rep. Ilhan Omar says she knows nothing of the DOJ and DHS criminal investigation, denying a target letter as a judge keeps her search warrant sealed.",
+        "link": "https://www.foxnews.com/politics/ilhan-omar-insists-feds-keeping-her-dark-investigation-rages-know-much-you-do"
+       }
+      ]
+     },
+     {
+      "id": 9,
       "headline": "Major rematch set for teal seat as Climate 200 largesse revealed",
       "summary": "Former Julie Bishop aide Gisele Kapterian has prevailed against Warren Mundine to once again contest the north shore seat of Bradfield for the Liberals.",
       "ts": 1797283255000,
@@ -375,7 +438,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 10,
       "headline": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
       "summary": "James Comey's leak-linked case was tossed after Judge Trevor McFadden ruled the 10-year window applies only to grand jury indictments, not filings.",
       "ts": 1797282088000,
@@ -396,7 +459,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 11,
       "headline": "Former DHS chief urges feds to ‘follow the money’ as China-linked crime rings may be cashing in on US hemp",
       "summary": "Former acting Homeland Security Secretary Chad Wolf urges investigators to \"follow the money\" behind THC gummies sold at gas stations nationwide.",
       "ts": 1797278114000,
@@ -417,7 +480,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 12,
       "headline": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
       "summary": "President Donald Trump's Christmas ceasefire in Ukraine runs Dec. 24-26, drawing praise from Jared Kushner and skepticism from Friedrich Merz at the G20.",
       "ts": 1797277203000,
@@ -436,48 +499,6 @@
         "link": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
        }
       ]
-     },
-     {
-      "id": 11,
-      "headline": "Reporter’s Notebook: Congress faces year-end scramble after averting government shutdown",
-      "summary": "Congress averted a government shutdown, but the NDAA, FISA Section 702 and a college sports bill all face a January 3 deadline before the new Congress.",
-      "ts": 1797274744000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/931/523/us-capitol-dome.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Reporter’s Notebook: Congress faces year-end scramble after averting government shutdown",
-        "desc": "Congress averted a government shutdown, but the NDAA, FISA Section 702 and a college sports bill all face a January 3 deadline before the new Congress.",
-        "link": "https://www.foxnews.com/politics/reporters-notebook-congress-faces-year-end-scramble-averting-government-shutdown"
-       }
-      ]
-     },
-     {
-      "id": 12,
-      "headline": "Five ways the law changed this year – and a big one to keep an eye on in 2027",
-      "summary": "There is a Latin maxim, vigilantibus non dormientibus subvenit lex. It means the law best serves those who are awake, not those who are asleep. To keep readers from slumbering, thereby missing important information, law scholars have outlined five important things that occurred in the national legal landscape during 2026 – and one change on the horizon next year. 1. Cybersecurity failures In Febru",
-      "ts": 1797274103000,
-      "img": null,
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Conversation",
-        "lean": "centre",
-        "title": "Five ways the law changed this year – and a big one to keep an eye on in 2027",
-        "desc": "There is a Latin maxim, vigilantibus non dormientibus subvenit lex. It means the law best serves those who are awake, not those who are asleep. To keep readers from slumbering, thereby missing important information, law scholars have outlined five important things that occurred in the national legal landscape during 2026 – and one change on the horizon next year. 1. Cybersecurity failures In Febru",
-        "link": "https://theconversation.com/five-ways-the-law-changed-this-year-and-a-big-one-to-keep-an-eye-on-in-2027-297638"
-       }
-      ]
      }
     ]
    },
@@ -487,6 +508,27 @@
     "stories": [
      {
       "id": 13,
+      "headline": "Kodiak launches daily driverless freight runs in Texas",
+      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, Kodiak aims to close the gap with",
+      "ts": 1797285600000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "Kodiak launches daily driverless freight runs in Texas",
+        "desc": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, Kodiak aims to close the gap with",
+        "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+       }
+      ]
+     },
+     {
+      "id": 14,
       "headline": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "summary": "The NemesIIS fallout is still very much in play.",
       "ts": 1797284286000,
@@ -507,7 +549,7 @@
       ]
      },
      {
-      "id": 14,
+      "id": 15,
       "headline": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
       "summary": "\"The booster is meant to land with tiny residuals.\"",
       "ts": 1797283682000,
@@ -528,7 +570,7 @@
       ]
      },
      {
-      "id": 15,
+      "id": 16,
       "headline": "Apple’s messy compliance with Russia sanctions hits developers who left country",
       "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
       "ts": 1797283101000,
@@ -549,7 +591,7 @@
       ]
      },
      {
-      "id": 16,
+      "id": 17,
       "headline": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
       "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
       "ts": 1797282025000,
@@ -570,7 +612,7 @@
       ]
      },
      {
-      "id": 17,
+      "id": 18,
       "headline": "The EPA is about to pull the plug on 30 years of environmental records",
       "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save money. But facing similar pushback at the time, ",
       "ts": 1797281324000,
@@ -587,27 +629,6 @@
         "title": "The EPA is about to pull the plug on 30 years of environmental records",
         "desc": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save money. But facing similar pushback at the time, ",
         "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters"
-       }
-      ]
-     },
-     {
-      "id": 18,
-      "headline": "The looming shortage of astronaut transportation is no longer theoretical",
-      "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
-      "ts": 1797279161000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "The looming shortage of astronaut transportation is no longer theoretical",
-        "desc": "Only Vast Space has secured transportation for its mission to the ISS.",
-        "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
        }
       ]
      }
@@ -635,6 +656,13 @@
         "title": "Warren Buffett leaves millions to friends, family – and a TV anchor",
         "desc": "The billionaire investor also set aside money in his will for two dozen employees, including $US3 million for his longtime assistant, documents show.",
         "link": "https://www.afr.com/world/north-america/warren-buffett-leaves-millions-to-friends-family-and-a-tv-anchor-20261215-p61mgg?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "Warren Buffett will donate fortune to employees as well as charity",
+        "desc": "Warren Buffett's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.",
+        "link": "https://www.abc.net.au/news/2026-12-15/warren-buffett-leaves-millions-to-longtime-employees/107500006"
        },
        {
         "outlet": "The Age Business",
@@ -675,10 +703,10 @@
      },
      {
       "id": 21,
-      "headline": "The four things every business must do before hackers strike",
-      "summary": "Organisations will have to choose which disruption they get: an attack or a controlled disruption. Boards will answer for which one it was.",
-      "ts": 1797285600000,
-      "img": "https://static.ffx.io/images/$zoom_0.3309%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/28fbec72d3ff2e0b60f06c53424a86708a70c6ccb3f98f0c3cc93e911e01c904",
+      "headline": "Fired up world leaders let rip at Trump as cameras roll",
+      "summary": "Over the past two years, the US president has dominated the global stage and world leaders have cowed in his presence. But something changed in Miami.",
+      "ts": 1797289021000,
+      "img": "https://static.ffx.io/images/$zoom_0.1886%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/q_86%2Cf_auto/f1e8b453355c9dfd4eb9b30861146e39a60e5bcb",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -688,18 +716,18 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "The four things every business must do before hackers strike",
-        "desc": "Organisations will have to choose which disruption they get: an attack or a controlled disruption. Boards will answer for which one it was.",
-        "link": "https://www.afr.com/technology/the-four-things-every-business-must-do-before-hackers-strike-20261215-p61m6k?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Fired up world leaders let rip at Trump as cameras roll",
+        "desc": "Over the past two years, the US president has dominated the global stage and world leaders have cowed in his presence. But something changed in Miami.",
+        "link": "https://www.afr.com/world/north-america/fired-up-world-leaders-let-rip-at-trump-as-cameras-roll-20261215-p61mg8?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 22,
-      "headline": "Carrots and ham fill Woolworths shelves as milk runs low",
-      "summary": "On the Sunshine Coast, some shelves were thinly stocked, others unstocked, and the rest filled with whatever goods are available.",
-      "ts": 1797285600000,
-      "img": "https://static.ffx.io/images/$zoom_0.2684%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_117/t_crop_custom/q_86%2Cf_auto/5e609d4d7a03ad8ed9f521303e542e89ebe065df",
+      "headline": "The bulls aren’t beaten yet. UBS has seven trades for the ASX in 2027",
+      "summary": "Wall Street’s optimists are still bullish, hoping for 20 per cent gains next year. But’s it’s a very different story on the Australian market.",
+      "ts": 1797287569000,
+      "img": "https://static.ffx.io/images/$zoom_0.3151%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_83/t_crop_custom/q_86%2Cf_auto/ef0e9d6a7267ecc84023cac38f9a88a78b0dda03",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -709,39 +737,18 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Carrots and ham fill Woolworths shelves as milk runs low",
-        "desc": "On the Sunshine Coast, some shelves were thinly stocked, others unstocked, and the rest filled with whatever goods are available.",
-        "link": "https://www.afr.com/companies/retail/carrots-and-ham-fill-woolworths-shelves-as-milk-runs-low-20261215-p61m7v?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "The bulls aren’t beaten yet. UBS has seven trades for the ASX in 2027",
+        "desc": "Wall Street’s optimists are still bullish, hoping for 20 per cent gains next year. But’s it’s a very different story on the Australian market.",
+        "link": "https://www.afr.com/chanticleer/the-bulls-aren-t-beaten-yet-ubs-has-seven-trades-for-the-asx-in-2027-20261215-p61mgy?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 23,
-      "headline": "When business growth outpaces the systems behind it",
-      "summary": "Hiring more people can make a growing business’s problems worse if the work they are brought in to do is already held up by unnecessary approvals",
-      "ts": 1797285300000,
-      "img": "https://static.ffx.io/images/$zoom_0.814%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/9f13608e33026f6c5feb2ef3526e036e4e3f6a2e1a1e6187138b1974a74c2dca",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "When business growth outpaces the systems behind it",
-        "desc": "Hiring more people can make a growing business’s problems worse if the work they are brought in to do is already held up by unnecessary approvals",
-        "link": "https://www.afr.com/technology/when-business-growth-outpaces-the-systems-behind-it-20261215-p61l0i?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 24,
-      "headline": "Warren Buffet will donate fortune to employees as well as charity",
-      "summary": "Warren Buffet's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.",
-      "ts": 1797285244000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/c21b08c02db5870cbff67384aa7bd4f8?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=0&width=862&height=485",
+      "headline": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
+      "summary": "Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.",
+      "ts": 1797286514000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/42dc413df56ce1701e727c0f4db2d729?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=917&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -751,9 +758,30 @@
        {
         "outlet": "ABC Business",
         "lean": "centre",
-        "title": "Warren Buffet will donate fortune to employees as well as charity",
-        "desc": "Warren Buffet's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.",
-        "link": "https://www.abc.net.au/news/2026-12-15/warren-buffet-leaves-millions-to-longtime-employees/107500006"
+        "title": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
+        "desc": "Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.",
+        "link": "https://www.abc.net.au/news/2026-12-15/woolworths-warns-of-difficult-few-days-ahead/107500080"
+       }
+      ]
+     },
+     {
+      "id": 24,
+      "headline": "ASX to slip; Inghams faces up to $20m hit from Woolworths disruption",
+      "summary": "Shares are poised to open lower, tracking losses in New York; Oracle beats revenue estimates; $A falls 1 per cent; iron ore extends slump. Follow live.",
+      "ts": 1797286498000,
+      "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/32437f5c8bfd2415073fd80dd4a01c4703486a1ff5b291a29ca1a62bfda7c344",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "ASX to slip; Inghams faces up to $20m hit from Woolworths disruption",
+        "desc": "Shares are poised to open lower, tracking losses in New York; Oracle beats revenue estimates; $A falls 1 per cent; iron ore extends slump. Follow live.",
+        "link": "https://www.afr.com/markets/equity-markets/asx-to-slip-a-drops-with-oracle-s-results-awaited-20261215-p61mfm?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      }
@@ -939,38 +967,10 @@
     "stories": [
      {
       "id": 31,
-      "headline": "The Screen Awards Return For 2026, Celebrating The Best In Movies, TV & Anime",
-      "summary": "The Screen Awards return for 2026 with 54 categories and expanded juries celebrating the best movies, TV shows, and anime of the year.",
-      "ts": 1797284594000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/screen-awards-2026.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "The Screen Awards Return For 2026, Celebrating The Best In Movies, TV & Anime",
-        "desc": "The Screen Awards return for 2026 with 54 categories and expanded juries celebrating the best movies, TV shows, and anime of the year.",
-        "link": "https://screenrant.com/screen-awards-2026-return-announcement/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "The Best Overlooked Movies of 2026",
-        "desc": "Everyone has a different definition of what constitutes an overlooked film. Some contend that even if a film made more than $100 million at the box office but didn’t really become part of the cultural conversation, it’s still overlooked. Others feel that films that get an Indie Spirit nomination or a film critics’ group mention […]",
-        "link": "https://variety.com/lists/best-overlooked-movies-2026/"
-       }
-      ]
-     },
-     {
-      "id": 32,
-      "headline": "‘High Potential’ Adds Judy Greer, Esai Morales, Tone Bell & More To Season 3",
-      "summary": "High Potential is expanding its Season 3 cast. The popular series starring Kaitlin Olson has added 10 as guest stars. They are Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. High Potential follows a single mom with an exceptional mind (Olson), whose […]",
-      "ts": 1797284552000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/Judy-Greer-Joshua-Malina-Esai-Morales-Dascha-Polanco-Daniel-Gillies-Duff-Goldman-Sam-Daly-Tone-Bell-Beth-Grant-Michael-ONeill.jpg",
+      "headline": "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
+      "summary": "EXCLUSIVE: Star Trek is boldly going where few sci-fi franchises have gone before — prestige television. Since the HBO/HBO Max creative team, led by Casey Bloys, took over programming for Paramount+ following Paramount’s $110B acquisition of Warner Bros. Discovery, they have made reinventing the venerable Paramount IP a priority. The process is now underway — […]",
+      "ts": 1797289200000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/The-Startrek-Enterprise.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -980,21 +980,77 @@
        {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "‘High Potential’ Adds Judy Greer, Esai Morales, Tone Bell & More To Season 3",
-        "desc": "High Potential is expanding its Season 3 cast. The popular series starring Kaitlin Olson has added 10 as guest stars. They are Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. High Potential follows a single mom with an exceptional mind (Olson), whose […]",
-        "link": "https://deadline.com/2026/12/high-potential-season-3-judy-greer-esai-morales-tone-bell-1237249920/"
+        "title": "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
+        "desc": "EXCLUSIVE: Star Trek is boldly going where few sci-fi franchises have gone before — prestige television. Since the HBO/HBO Max creative team, led by Casey Bloys, took over programming for Paramount+ following Paramount’s $110B acquisition of Warner Bros. Discovery, they have made reinventing the venerable Paramount IP a priority. The process is now underway — […]",
+        "link": "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/"
        },
        {
         "outlet": "Variety",
         "lean": "centre",
-        "title": "‘High Potential’ Sets Judy Greer, Duff Goldman, Esai Morales and More as Season 3 Guest Stars",
-        "desc": "“High Potential” has added 10 guest stars to the cast of its third season: Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. Kaitlin Olson stars in “High Potential” as Morgan Gillory, “a single mom with an exceptional mind, whose unconventional knack for […]",
-        "link": "https://variety.com/2026/tv/news/high-potential-judy-greer-duff-goldman-esai-morales-1236974108/"
+        "title": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
+        "desc": "Alex Kurtzman is exiting his longtime home at CBS Studios and his position as the head of the “Star Trek” franchise on TV, Variety has learned. Kurtzman and his Secret Hideout production banner’s current overall deal with CBS Studios runs until the end of 2026. Upon the conclusion of the deal, he will be free […]",
+        "link": "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074/"
+       }
+      ]
+     },
+     {
+      "id": 32,
+      "headline": "High Potential Season 3 Cast Adds Multiple Big Bang Theory Stars In Mystery Roles",
+      "summary": "When High Potential returns for its third season in 2027, many famous faces will be stopping by, including two actors from The Big Bang Theory.",
+      "ts": 1797287591000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/morgan-gillory-and-detective-karadec-in-high-potential-season-2-episode-4.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "High Potential Season 3 Cast Adds Multiple Big Bang Theory Stars In Mystery Roles",
+        "desc": "When High Potential returns for its third season in 2027, many famous faces will be stopping by, including two actors from The Big Bang Theory.",
+        "link": "https://screenrant.com/high-potential-season-3-judy-greer-joshua-malina-guest-stars-cast/"
+       },
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘High Potential’ Adds Judy Greer, Esai Morales, Tone Bell & More To Season 3",
+        "desc": "High Potential is expanding its Season 3 cast. The popular series starring Kaitlin Olson has added 10 as guest stars. They are Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. High Potential follows a single mom with an exceptional mind (Olson), whose […]",
+        "link": "https://deadline.com/2026/12/high-potential-season-3-judy-greer-esai-morales-tone-bell-1237249920/"
        }
       ]
      },
      {
       "id": 33,
+      "headline": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
+      "summary": "Peacock’s Friday the 13th prequel series Crystal Lake has been renewed for a second season. The slasher series, from Brad Caleb Kane and A24, is set 7 years before the original film. At the center of the story is single mother Pam Voorhees (Linda Cardellini), who has been unable to shake her grief after her […]",
+      "ts": 1797287400000,
+      "img": "https://deadline.com/wp-content/uploads/2026/10/NUP_207978_01144_264d6a.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
+        "desc": "Peacock’s Friday the 13th prequel series Crystal Lake has been renewed for a second season. The slasher series, from Brad Caleb Kane and A24, is set 7 years before the original film. At the center of the story is single mother Pam Voorhees (Linda Cardellini), who has been unable to shake her grief after her […]",
+        "link": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "‘Crystal Lake’ Renewed for Season 2 at Peacock",
+        "desc": "The “Friday the 13th” prequel series “Crystal Lake” has been renewed for Season 2 at Peacock, Variety has learned. The horror series starring Linda Cardellini as Pam Voorhees originally debuted on the streamer in October. The show proved to be an immediate hit for Peacock, with “Crystal Lake” amassing 1.3 billion minutes viewed in its […]",
+        "link": "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352/"
+       }
+      ]
+     },
+     {
+      "id": 34,
       "headline": "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
       "summary": "Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive, for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video U.S. brand. Golihew had been on leave since May and opted not to return to the streamer. The news was shared internally by Dan Berger, […]",
       "ts": 1797282177000,
@@ -1022,7 +1078,7 @@
       ]
      },
      {
-      "id": 34,
+      "id": 35,
       "headline": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing",
       "summary": "EXCLUSIVE: Nobody Wants This creator/executive producer Erin Foster and executive producer Sara Foster are expanding their romantic comedy brand into the YA arena with Kissing Cowboys. The duo have acquired the book by The Princess Diaries author Meg Cabot for a TV series adaptation, which has been set up for development at Hulu. Search is […]",
       "ts": 1797282000000,
@@ -1050,39 +1106,11 @@
       ]
      },
      {
-      "id": 35,
-      "headline": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
-      "summary": "Alex Kurtzman is exiting his longtime home at CBS Studios and his position as the head of the “Star Trek” franchise on TV, Variety has learned. Kurtzman and his Secret Hideout production banner’s current overall deal with CBS Studios runs until the end of 2026. Upon the conclusion of the deal, he will be free […]",
-      "ts": 1797282000000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/Alex-Kurtzman-Star-Trek-CBS-Studios.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
-        "desc": "Alex Kurtzman is exiting his longtime home at CBS Studios and his position as the head of the “Star Trek” franchise on TV, Variety has learned. Kurtzman and his Secret Hideout production banner’s current overall deal with CBS Studios runs until the end of 2026. Upon the conclusion of the deal, he will be free […]",
-        "link": "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074/"
-       },
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Alex Kurtzman Leaving CBS Studios After 15 Years & 8 ‘Star Trek’ Series As He Eyes Next Chapter",
-        "desc": "Alex Kurtzman will be leaving CBS Studios when his most recent nine-figure overall deal with the studio concludes at the end of the year. This ends a collaboration that spanned a decade and a half, with Kurtzman spearheading the studio’s Star Trek universe on Paramount+. He is expected to segue into a new film and […]",
-        "link": "https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/"
-       }
-      ]
-     },
-     {
       "id": 36,
-      "headline": "Oscars Shortlist Predictions: ‘The Odyssey’ and ‘La Bola Negra’ Poised to Lead as Taylor Swift and Saoirse Ronan Vie for Spots",
-      "summary": "Studios and awards strategists are about to get the season’s first progress report. On Tuesday, Dec. 15, the Academy unveils its shortlists in 12 categories, offering the earliest hard evidence of how campaigns and their films are landing with Oscar voters. More than a dozen critics groups have already handed out prizes, and televised precursors […]",
-      "ts": 1797280990000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/Oscars-shortlist.jpg",
+      "headline": "Lost Meets Yellowjackets In Netflix's Perfect 6-Part Thriller Binge",
+      "summary": "Flashbacks and shifting timelines meet bears, falls, and starvation in Netflix's isolated survival thriller that crosses Lost with Yellowjackets.",
+      "ts": 1797289158000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sophie-thatcher-s-natalie-in-yellowjackets-season-3.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1090,18 +1118,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Variety",
+        "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Oscars Shortlist Predictions: ‘The Odyssey’ and ‘La Bola Negra’ Poised to Lead as Taylor Swift and Saoirse Ronan Vie for Spots",
-        "desc": "Studios and awards strategists are about to get the season’s first progress report. On Tuesday, Dec. 15, the Academy unveils its shortlists in 12 categories, offering the earliest hard evidence of how campaigns and their films are landing with Oscar voters. More than a dozen critics groups have already handed out prizes, and televised precursors […]",
-        "link": "https://variety.com/2026/film/awards/oscars-shortlist-predictions-2027-odyssey-la-bola-negra-1236974028/"
-       },
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Gris Jordana Talks Shooting ‘La Bola Negra’ On 35mm, The Challenges Of Creating Three Distinct Visual Worlds & Collaborating With Los Javis",
-        "desc": "Spanish cinematographer Gris Jordana knew she was signing up for something ambitious when filmmakers Javier Calvo and Javier Ambrossi, collectively known as Los Javis, first told her about La Bola Negra. The trio were still working together on acclaimed Spanish miniseries La Mesías when the directors began laying the groundwork for what would be their […]",
-        "link": "https://deadline.com/2026/12/gris-jordana-la-bola-negra-los-javis-penelope-cruz-1237242798/"
+        "title": "Lost Meets Yellowjackets In Netflix's Perfect 6-Part Thriller Binge",
+        "desc": "Flashbacks and shifting timelines meet bears, falls, and starvation in Netflix's isolated survival thriller that crosses Lost with Yellowjackets.",
+        "link": "https://screenrant.com/keep-breathing-netflix-lost-meets-yellowjackets/"
        }
       ]
      }
@@ -1109,30 +1130,30 @@
    }
   ],
   "sourcesOk": [
-   "The Age",
    "Crikey",
-   "The Age Federal Politics",
-   "The Verge",
-   "Ars Technica",
-   "Fox News",
-   "The Conversation",
-   "Variety",
-   "Deadline",
-   "AFR",
    "ABC News",
-   "Fox Business",
-   "Fox News Politics",
-   "Anime News Network",
-   "BBC Tech",
-   "The Age Business",
-   "ABC Sport",
+   "The Age",
+   "The Age Federal Politics",
    "7News",
-   "ABC Business",
    "BBC World",
-   "Daily Mail Australia",
-   "Screen Rant",
-   "BBC Sport",
+   "Fox News",
+   "Fox News Politics",
+   "The Conversation",
+   "BBC Tech",
+   "ABC Business",
+   "Ars Technica",
    "SBS News",
+   "The Age Business",
+   "The Verge",
+   "AFR",
+   "Fox Business",
+   "ABC Sport",
+   "BBC Sport",
+   "Deadline",
+   "Variety",
+   "Screen Rant",
+   "Anime News Network",
+   "Daily Mail Australia",
    "7News Sport"
   ],
   "sourcesFailed": [
@@ -1208,7 +1229,7 @@
    {
     "title": "Crystal Lake",
     "year": "2026",
-    "rating": 7.8,
+    "rating": 7.5,
     "genres": [
      "Drama",
      "Horror",
@@ -1341,7 +1362,7 @@
   {
    "title": "JB Hi-Fi: Get $15 Cashback When You Spend $50 or More @ Up Bank (Activation Required)",
    "link": "https://www.ozbargain.com.au/node/988851",
-   "votes": 196,
+   "votes": 200,
    "neg": 0,
    "category": "Other",
    "ts": 1797218229000
@@ -1349,23 +1370,15 @@
   {
    "title": "[PC, Steam] Free - Umbra Lumen @ Steam",
    "link": "https://www.ozbargain.com.au/node/988890",
-   "votes": 101,
+   "votes": 106,
    "neg": 0,
    "category": "Gaming",
    "ts": 1797238092000
   },
   {
-   "title": "Bahco SL25BL 25pce 1/4\" Drive Black Limited Edition Ratchet and Socket Set $19.99 + Delivery ($0 C&C / $99 Order) @ Sydney Tools",
-   "link": "https://www.ozbargain.com.au/node/988817",
-   "votes": 95,
-   "neg": 0,
-   "category": "Home & Garden",
-   "ts": 1797209109000
-  },
-  {
    "title": "15% off Sitewide Online + Delivery ($0 C&C / $149+ Metro / $199+ Regional Standard / $99+ Express Delivery Orders) @ Liquorland",
    "link": "https://www.ozbargain.com.au/node/988823",
-   "votes": 81,
+   "votes": 82,
    "neg": 0,
    "category": "Alcohol",
    "ts": 1797210272000
@@ -1373,10 +1386,18 @@
   {
    "title": "Woolworths Online: Get $10 Cashback When You Spend $50 or More @ Up Bank (Activation Required)",
    "link": "https://www.ozbargain.com.au/node/988853",
-   "votes": 80,
-   "neg": 5,
+   "votes": 81,
+   "neg": 6,
    "category": "Groceries",
    "ts": 1797218572000
+  },
+  {
+   "title": "LEGO City Fries Food Truck 60488 $17.99, Recycling Truck 60495 $36 & More + Delivery ($0 Prime/$59 Spend) @ Amazon AU / Myer",
+   "link": "https://www.ozbargain.com.au/node/988884",
+   "votes": 74,
+   "neg": 0,
+   "category": "Toys & Kids",
+   "ts": 1797231648000
   },
   {
    "title": "Samsung 49\" Odyssey G9 G95C VA 240Hz DQHD Curved Monitor $999 ($899 with Trade-In) + $15 Delivery @ Samsung Australia",
@@ -1387,20 +1408,20 @@
    "ts": 1797220123000
   },
   {
-   "title": "LEGO City Fries Food Truck 60488 $17.99, Recycling Truck 60495 $36 & More + Delivery ($0 Prime/$59 Spend) @ Amazon AU / Myer",
-   "link": "https://www.ozbargain.com.au/node/988884",
-   "votes": 71,
-   "neg": 0,
-   "category": "Toys & Kids",
-   "ts": 1797231648000
-  },
-  {
    "title": "LEGO Speed Champions Ken Block Hoonigan 65 Mustang $30 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/988861",
    "votes": 67,
    "neg": 0,
    "category": "Toys & Kids",
    "ts": 1797222076000
+  },
+  {
+   "title": "El Jannah: $10 off Order $25 Min Spend @ CommBank Yello",
+   "link": "https://www.ozbargain.com.au/node/988896",
+   "votes": 58,
+   "neg": 0,
+   "category": "Dining & Takeaway",
+   "ts": 1797243676000
   },
   {
    "title": "$200/$250/$300 Costco Shop Card with 4 Michelin Tyres + Free Fitting @ Costco (Membership Required)",
@@ -1411,36 +1432,28 @@
    "ts": 1797221497000
   },
   {
-   "title": "ELEGOO Filament: Buy 3, Get 2 Free (Add 5): 5x 1kg Rapid PETG $50.95 ($49.75 eBay Plus) + Del ($0 to Metro Areas) @ ELEGOO eBay",
-   "link": "https://www.ozbargain.com.au/node/988814",
-   "votes": 55,
+   "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15 + 82 More @ Coles",
+   "link": "https://www.ozbargain.com.au/node/988877",
+   "votes": 53,
    "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1797208870000
+   "category": "Groceries",
+   "ts": 1797229915000
   },
   {
-   "title": "El Jannah: $10 off Order $25 Min Spend @ CommBank Yello",
-   "link": "https://www.ozbargain.com.au/node/988896",
-   "votes": 54,
-   "neg": 0,
-   "category": "Dining & Takeaway",
-   "ts": 1797243676000
-  },
-  {
-   "title": "[Refurb] Eufycam 3 Solar (S330) 2-Pack with HomeBase 3 (Grade A) $315 Delivered @ Goodbuyz",
+   "title": "[Refurb] Eufycam 3 Solar (S330) 2-Pack with HomeBase 3 (Grade A) $330 Delivered @ Goodbuyz",
    "link": "https://www.ozbargain.com.au/node/988865",
-   "votes": 51,
+   "votes": 52,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1797224648000
   },
   {
-   "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15 + 82 More @ Coles",
-   "link": "https://www.ozbargain.com.au/node/988877",
-   "votes": 50,
+   "title": "[PC, Steam] Free: Brimstone Brawlers - Early Access @ Steam",
+   "link": "https://www.ozbargain.com.au/node/988937",
+   "votes": 45,
    "neg": 0,
-   "category": "Groceries",
-   "ts": 1797229915000
+   "category": "Gaming",
+   "ts": 1797278553000
   },
   {
    "title": "30-Day Free Trial Fastmail Individual Email with Masked Email Aliases $0 Then $90/Year @ Fastmail",
@@ -1449,6 +1462,14 @@
    "neg": 0,
    "category": "Internet",
    "ts": 1797214913000
+  },
+  {
+   "title": "[WA] Corsair Vengeance RGB Pro 16GB (2x8GB) DDR4-3600 C18 RAM $119 @ PLE Computers (In-Store Only)",
+   "link": "https://www.ozbargain.com.au/node/988898",
+   "votes": 29,
+   "neg": 0,
+   "category": "Computing",
+   "ts": 1797245806000
   }
  ],
  "carried": {}
