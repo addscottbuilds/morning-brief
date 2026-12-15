@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:00:44.094Z",
+ "generatedAt": "2026-12-15T00:00:28.993Z",
  "markets": {
   "items": [
    {
@@ -7,73 +7,65 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 8865.7,
-    "chgPct": -2.537239597647439,
+    "price": 8818.9,
+    "chgPct": -0.6298711623666728,
     "high52": 9296.7,
-    "off52": -4.636053653446922
+    "off52": -5.139458087278293
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 86.18,
-    "chgPct": 0.6423014880571941,
+    "price": 86.03,
+    "chgPct": -0.1740546584411783,
     "high52": 88.31,
-    "off52": -2.411957875665265
+    "off52": -2.581814064092403
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 148.53,
-    "chgPct": -0.06728445100391932,
+    "price": 147.74,
+    "chgPct": -0.5318782641819972,
     "high52": 155.03,
-    "off52": -4.192736889634265
+    "off52": -4.702315680835962
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 58.88,
-    "chgPct": 1.886137856384411,
+    "price": 58.73,
+    "chgPct": -0.2547572442155852,
     "high52": 65.18,
-    "off52": -9.665541577170917
+    "off52": -9.895673519484518
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 29.82,
-    "chgPct": 3.8300860478573187,
+    "price": 29.63,
+    "chgPct": -0.6371552540867312,
     "high52": 47.78,
-    "off52": -37.588949351192966
+    "off52": -37.98660527417329
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6453,
-    "chgPct": -0.6114738961777577,
+    "price": 0.6455,
+    "chgPct": -0.5806700759069345,
     "high52": 0.7277,
-    "off52": -11.323347533324176
+    "off52": -11.295863680087955
    }
   ],
   "failed": [],
   "note": "SEMI is 38% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
-   {
-    "sym": "WOW.AX",
-    "name": "Woolworths",
-    "market": "ASX",
-    "price": 37.32,
-    "currency": "AUD",
-    "chgPct": -4.722997843824318
-   },
    {
     "sym": "META",
     "name": "Meta",
@@ -99,20 +91,28 @@
     "chgPct": 3.8376682008631113
    },
    {
-    "sym": "WDS.AX",
-    "name": "Woodside",
-    "market": "ASX",
-    "price": 31.98,
-    "currency": "AUD",
-    "chgPct": -3.732694687351005
+    "sym": "NVDA",
+    "name": "Nvidia",
+    "market": "US",
+    "price": 123.62,
+    "currency": "USD",
+    "chgPct": -3.0659443399380137
    },
    {
-    "sym": "STO.AX",
-    "name": "Santos",
+    "sym": "JPM",
+    "name": "JPMorgan",
+    "market": "US",
+    "price": 294.09,
+    "currency": "USD",
+    "chgPct": -2.9085487203724414
+   },
+   {
+    "sym": "COL.AX",
+    "name": "Coles",
     "market": "ASX",
-    "price": 9.1,
+    "price": 23.55,
     "currency": "AUD",
-    "chgPct": -3.703701760099339
+    "chgPct": 2.838429660687673
    }
   ]
  },
@@ -125,10 +125,10 @@
     "stories": [
      {
       "id": 0,
-      "headline": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
-      "ts": 1797288949000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
+      "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "ts": 1797282453000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -138,73 +138,38 @@
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Full video of subway stomping attack revealed: Moment teenage suspects approached Chinese chef on train... then taunted and followed him into station where he was beaten to death",
-        "desc": "Surveillance footage revealed what occurred on the train in the moments before the fatal encounter - including Liang's hat being whacked off his head by his 13-year-old murder suspect.",
-        "link": "https://www.dailymail.com/news/article-16369405/subway-murder-video-jacky-liang-new-york.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Burnham's G20 'call out' leaves Putin unmoved after Trump sends PM to back of class",
+        "desc": "Andy Burnham lined up alongside Ursula von der Leyen in the 'family photo' for leaders gathered in Miami.",
+        "link": "https://www.dailymail.com/news/article-16368657/Burnham-relegated-G20-family-photo-Putin-gets-prized-second-speaking-slot-meeting-straight-Trump.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
         "outlet": "BBC World",
         "lean": "centre",
-        "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-        "desc": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
-        "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
+        "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+        "desc": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+        "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
        },
        {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "17-year-old pleads not guilty to murder of Chinese chef on New York City subway",
-        "desc": "Naizaya Gaddist will be tried as an adult after being indicted last week.",
-        "link": "https://www.sbs.com.au/news/article/17-year-old-pleads-not-guilty-to-murder-of-chinese-chef-on-new-york-city-subway/www4x7mcw"
-       },
-       {
-        "outlet": "Crikey",
+        "outlet": "The Age",
         "lean": "left",
-        "title": "Why the death of a Chinese immigrant in New York has resonated across the Pacific",
-        "desc": "The death of Jacky Liang after a brutal assault on a New York subway has Chinese Australians asking what their hard work actually buys them, and whether Australia is any different to the United States. The post Why the death of a Chinese immigrant in New York has resonated across the Pacific appeared first on Crikey.",
-        "link": "https://www.crikey.com.au/2026/12/14/jacky-liang-death-chinese-australians-violent-crime/"
+        "title": "Putin uses G20 to deny Ukraine invasion as Albanese tempers Iran stance",
+        "desc": "After emphasising war-induced inflation as a key purpose of his trip, Australia’s prime minister noted the Middle East conflict as a source of price rises – but did not call for it to end, as he has done back home.",
+        "link": "https://www.theage.com.au/world/north-america/putin-uses-g20-to-deny-ukraine-invasion-as-albanese-tempers-iran-stance-20261215-p61mfr.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Putin denies Ukraine war an invasion on call to G20 summit",
+        "desc": "World leaders including Prime Minister Anthony Albanese are forced to sit silently as Russian President Vladimir Putin defends his invasion of Ukraine in a speech delivered via video link.",
+        "link": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870"
        }
       ]
      },
      {
       "id": 1,
-      "headline": "Christmas grocery warning as Woolworths cyberattack crisis puts fresh food supplies at risk",
-      "summary": "A supply chain expert has revealed how long the crisis is likely to last.",
-      "ts": 1797288756000,
-      "img": "https://images.7news.com.au/publication/C-23298579/bb6659c6c3c724eaf9bb9e3f17b45957f4df1e19-16x9-x0y0w1280h720.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Cash warning as ex-NAB boss exposes the risk of cyber-attacks crippling Australia's banking system - as Boost Juice founder shares how to protect yourself after her company was hacked",
-        "desc": "Former NAB and Australia Post boss Ahmed Fahour urged Australia not to underestimate the risks of moving away from cash and traditional banking services.",
-        "link": "https://www.dailymail.com/news/article-16369527/Former-NAB-boss-issues-chilling-warning-happen-cyberattacks-cripple-Australias-banking-bit-cash-couple-days.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Christmas grocery warning as Woolworths cyberattack crisis puts fresh food supplies at risk",
-        "desc": "A supply chain expert has revealed how long the crisis is likely to last.",
-        "link": "https://7news.com.au/lifestyle/woolworths/christmas-grocery-warning-as-woolworths-cyberattack-crisis-puts-fresh-food-supplies-at-risk-c-23298579"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Live: Woolworths says SE Qld, Adelaide hit hardest by grocery supply gaps",
-        "desc": "Woolworths says it's working hard to ensure supplies, while the Australian dollar is in the doldrums. Follow live.",
-        "link": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-       }
-      ]
-     },
-     {
-      "id": 2,
       "headline": "Warren Buffett will donate fortune to employees as well as charity",
       "summary": "Warren Buffett's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.",
-      "ts": 1797287835000,
+      "ts": 1797292109000,
       "img": "https://live-production.wcms.abc-cdn.net.au/c21b08c02db5870cbff67384aa7bd4f8?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
       "left_view": null,
@@ -236,11 +201,11 @@
       ]
      },
      {
-      "id": 3,
-      "headline": "Leaders urge Putin to 'come to the negotiating table' as the Russian leader blasts sanctions",
-      "summary": "Anthony Albanese has urged world leaders to work towards a permanent ceasefire in Ukraine.",
-      "ts": 1797282453000,
-      "img": "https://assets.sbs.com.au/dims4/default/81a8258/2147483647/strip/false/crop/7829x3597+0+811/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F02%2F2b%2Fb1a141cb4ac0a0bf59c4063e6e7a%2F20261215145853528155-original.jpg",
+      "id": 2,
+      "headline": "Christmas grocery warning as Woolworths cyberattack crisis puts fresh food supplies at risk",
+      "summary": "A supply chain expert has revealed how long the crisis is likely to last.",
+      "ts": 1797291323000,
+      "img": "https://images.7news.com.au/publication/C-23298579/bb6659c6c3c724eaf9bb9e3f17b45957f4df1e19-16x9-x0y0w1280h720.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -250,28 +215,28 @@
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Burnham's G20 'call out' leaves Putin unmoved after Trump sends PM to back of class",
-        "desc": "Andy Burnham lined up alongside Ursula von der Leyen in the 'family photo' for leaders gathered in Miami.",
-        "link": "https://www.dailymail.com/news/article-16368657/Burnham-relegated-G20-family-photo-Putin-gets-prized-second-speaking-slot-meeting-straight-Trump.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Cash warning as ex-NAB boss exposes the risk of cyber-attacks crippling Australia's banking system - as Boost Juice founder shares how to protect yourself after her company was hacked",
+        "desc": "Former NAB and Australia Post boss Ahmed Fahour urged Australia not to underestimate the risks of moving away from cash and traditional banking services.",
+        "link": "https://www.dailymail.com/news/article-16369527/Former-NAB-boss-issues-chilling-warning-happen-cyberattacks-cripple-Australias-banking-bit-cash-couple-days.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
-        "desc": "The United Kingdom blamed Russia's FSB for its first known state-sponsored cyberattack on its energy sector, as PM Andy Burnham vowed a robust response.",
-        "link": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
-       },
-       {
-        "outlet": "SBS News",
+        "outlet": "7News",
         "lean": "centre",
-        "title": "Leaders urge Putin to 'come to the negotiating table' as the Russian leader blasts sanctions",
-        "desc": "Anthony Albanese has urged world leaders to work towards a permanent ceasefire in Ukraine.",
-        "link": "https://www.sbs.com.au/news/article/leaders-urge-putin-to-come-to-the-negotiating-table-as-the-russian-leader-blasts-sanctions/dqzepci25"
+        "title": "Christmas grocery warning as Woolworths cyberattack crisis puts fresh food supplies at risk",
+        "desc": "A supply chain expert has revealed how long the crisis is likely to last.",
+        "link": "https://7news.com.au/lifestyle/woolworths/christmas-grocery-warning-as-woolworths-cyberattack-crisis-puts-fresh-food-supplies-at-risk-c-23298579"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Live: Woolworths says SE Qld, Adelaide hit hardest by grocery supply gaps",
+        "desc": "Woolworths says it's working hard to ensure supplies, while the Australian dollar is in the doldrums. Follow live.",
+        "link": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
        }
       ]
      },
      {
-      "id": 4,
+      "id": 3,
       "headline": "Earthquake in northwest China killed at least 60 as rescuers search through rural villages",
       "summary": "Ongoing rescue efforts are being hampered by temperatures dropping far below freezing.",
       "ts": 1797281737000,
@@ -306,11 +271,11 @@
       ]
      },
      {
-      "id": 5,
-      "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "ts": 1797276945000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+      "id": 4,
+      "headline": "Bondi victims remembered one year on from terror attack",
+      "summary": "Survivors and family members were joined by officials and members of the public at the A Moment for Bondi event at Bondi Beach on Monday night",
+      "ts": 1797244477000,
+      "img": "https://images.7news.com.au/publication/C-23298000/f1c8359ddc8d38c7e222cdb3868f8e10aa656241-16x9-x0y426w8186h4605.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -318,34 +283,62 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "BBC World",
+        "outlet": "7News",
         "lean": "centre",
-        "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-        "desc": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-        "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+        "title": "Bondi victims remembered one year on from terror attack",
+        "desc": "Survivors and family members were joined by officials and members of the public at the A Moment for Bondi event at Bondi Beach on Monday night",
+        "link": "https://7news.com.au/news/bondi-beach-shooting/bondi-victims-remembered-one-year-on-from-terror-attack-c-23298000"
        },
        {
-        "outlet": "The Age",
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Bondi pays tribute to terror attack victims one year on — as it happened",
+        "desc": "One year after the Bondi terror attack, Australians have gathered to honour the victims and those who risked their lives to save others.",
+        "link": "https://www.sbs.com.au/news/live-blog/bondi-beach-terror-attack-anniversary-wrap/vndiijm5e"
+       },
+       {
+        "outlet": "Crikey",
         "lean": "left",
-        "title": "Putin uses G20 to deny Ukraine invasion as Albanese tempers Iran stance",
-        "desc": "After emphasising war-induced inflation as a key purpose of his trip, Australia’s prime minister noted the Middle East conflict as a source of price rises – but did not call for it to end, as he has done back home.",
-        "link": "https://www.theage.com.au/world/north-america/putin-uses-g20-to-deny-ukraine-invasion-as-albanese-tempers-iran-stance-20261215-p61mfr.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "‘A day of joy torn apart by hatred’: Australia marks one-year anniversary of Bondi terror attack",
+        "desc": "Thousands of people are expected to gather to mark the anniversary of the Bondi terror attack today. Meanwhile, Anthony Albanese is in the US trying to get the AI bosses to take responsibility for their technology. The post ‘A day of joy torn apart by hatred’: Australia marks one-year anniversary of Bondi terror attack appeared first on Crikey.",
+        "link": "https://www.crikey.com.au/2026/12/14/australia-bondi-terror-attack-anniversary-anthony-albanese-g20-ai-labor-polling/"
+       }
+      ]
+     },
+     {
+      "id": 5,
+      "headline": "Aussie small business says Woolies customers confronted by empty shelves ‘have turned to us’",
+      "summary": "‘We were absolutely ransacked. And we loved it.’",
+      "ts": 1797292632000,
+      "img": "https://images.7news.com.au/publication/C-23297140/5b88f7c31c5dbaf91e6b0f618404b4d6f5f4b2a1-16x9-x0y0w1280h720.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Woolworths warns of 'difficult few days' ahead as workers are left with out shifts, farmers forced to throw away products, and shelves remain empty",
+        "desc": "Woolworths workers are being left without shifts just 10 days before Christmas, farmers are abandoning entire crops and shoppers are struggling to access hundreds of dollars in gift cards.",
+        "link": "https://www.dailymail.com/news/article-16369611/Woolworths-warns-difficult-days-ahead-workers-left-shifts-farmers-forced-throw-away-products-shelves-remain-empty.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
-        "outlet": "ABC News",
+        "outlet": "7News",
         "lean": "centre",
-        "title": "Putin denies Ukraine war an invasion on call to G20 summit",
-        "desc": "World leaders including Prime Minister Anthony Albanese are forced to sit silently as Russian President Vladimir Putin defends his invasion of Ukraine in a speech delivered via video link.",
-        "link": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870"
+        "title": "Aussie small business says Woolies customers confronted by empty shelves ‘have turned to us’",
+        "desc": "‘We were absolutely ransacked. And we loved it.’",
+        "link": "https://7news.com.au/news/cyber-attack/aussie-small-business-says-woolies-customers-confronted-by-empty-shelves-have-turned-to-us-c-23297140"
        }
       ]
      },
      {
       "id": 6,
-      "headline": "Man dressed as The Grinch slapped with speeding fine along the Pacific Hwy near Logan",
-      "summary": "Police pulled over the speeding car only to find the Dr Seuss character unusually helpful.",
-      "ts": 1797288693000,
-      "img": "https://images.7news.com.au/publication/C-23298541/b775c347697c677f06d195a155bec97b66f1fc33-16x9-x0y0w1280h720.png",
+      "headline": "Adelaide teacher turns to hypnotherapy after weight loss drug Wegovy fails",
+      "summary": "The 55-year-old spent thousands of dollars on a so-called miracle weight loss drug but says it did nothing to curb her cravings.",
+      "ts": 1797291666000,
+      "img": "https://images.7news.com.au/publication/C-23298240/3b71f7eb0e27ce8b0da815e7613c138e62d305ae-16x9-x0y0w1280h720.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -353,18 +346,18 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "‘No holidays’: Police bust ‘the Grinch’ speeding south of Brisbane",
-        "desc": "The driver, a man aged in his 20s, was recorded travelling 17km/h above the speed limit along the Pacific Highway.",
-        "link": "https://www.theage.com.au/national/queensland/no-holidays-police-bust-the-grinch-speeding-south-of-brisbane-20261215-p61mhi.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Popular weight-loss medication could offer relief for millions with chronic illness",
+        "desc": "Novo Nordisk and NIH launch the Tame LC trial testing semaglutide, the drug in Ozempic and Wegovy, against long COVID symptoms like brain fog and fatigue.",
+        "link": "https://www.foxnews.com/health/popular-weight-loss-medication-offer-relief-millions-chronic-illness"
        },
        {
         "outlet": "7News",
         "lean": "centre",
-        "title": "Man dressed as The Grinch slapped with speeding fine along the Pacific Hwy near Logan",
-        "desc": "Police pulled over the speeding car only to find the Dr Seuss character unusually helpful.",
-        "link": "https://7news.com.au/news/missing-person/man-dressed-as-the-grinch-slapped-with-speeding-fine-along-the-pacific-hwy-near-logan--c-23298541"
+        "title": "Adelaide teacher turns to hypnotherapy after weight loss drug Wegovy fails",
+        "desc": "The 55-year-old spent thousands of dollars on a so-called miracle weight loss drug but says it did nothing to curb her cravings.",
+        "link": "https://7news.com.au/lifestyle/adelaide-teacher-turns-to-hypnotherapy-after-weight-loss-drug-wegovy-fails-c-23298240"
        }
       ]
      }
@@ -376,6 +369,34 @@
     "stories": [
      {
       "id": 7,
+      "headline": "Jewish Australians experienced a torrent of hate after Bondi. This is what’s needed to heal the nation",
+      "summary": "Many things troubled me in the months after the Bondi massacre, where 15 precious souls were murdered (a 16th victim died of her injuries last month), 40 people were injured, and countless others terrorised for no other crime than celebrating the Jewish festival of Chanukah. One of the more disturbing things I observed through early 2026 was the continued rise in antisemitism in Australia, rather ",
+      "ts": 1797267780000,
+      "img": "https://static.ffx.io/images/$zoom_0.2692605555555555%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_332%2C$y_51/t_crop_custom/q_86%2Cf_auto/f8e1ce8281041c733655d9f968cad86cabb7669e",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "Labor ready to reopen hate speech fight after Bondi royal commission",
+        "desc": "Labor MPs suggested the government had appetite to revive hate speech laws if Commissioner Virginia Bell recommended them, but securing political support remained an obstacle.",
+        "link": "https://www.theage.com.au/politics/federal/labor-ready-to-reopen-hate-speech-fight-after-bondi-royal-commission-20261215-p61m67.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+       },
+       {
+        "outlet": "The Conversation",
+        "lean": "centre",
+        "title": "Jewish Australians experienced a torrent of hate after Bondi. This is what’s needed to heal the nation",
+        "desc": "Many things troubled me in the months after the Bondi massacre, where 15 precious souls were murdered (a 16th victim died of her injuries last month), 40 people were injured, and countless others terrorised for no other crime than celebrating the Jewish festival of Chanukah. One of the more disturbing things I observed through early 2026 was the continued rise in antisemitism in Australia, rather ",
+        "link": "https://theconversation.com/jewish-australians-experienced-a-torrent-of-hate-after-bondi-this-is-whats-needed-to-heal-the-nation-297645"
+       }
+      ]
+     },
+     {
+      "id": 8,
       "headline": "Smile, nod, leave: Why Albanese praised Trump and held back on Iran at G20",
       "summary": "Labor insiders say there was genuine concern that the tariff-minded US president could harbour a grudge if the PM snubbed him in Miami.",
       "ts": 1797288487000,
@@ -396,7 +417,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 9,
       "headline": "Ilhan Omar insists feds are keeping her in dark as investigation rages on: ‘Know as much as you do’",
       "summary": "Rep. Ilhan Omar says she knows nothing of the DOJ and DHS criminal investigation, denying a target letter as a judge keeps her search warrant sealed.",
       "ts": 1797286803000,
@@ -417,7 +438,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 10,
       "headline": "Major rematch set for teal seat as Climate 200 largesse revealed",
       "summary": "Former Julie Bishop aide Gisele Kapterian has prevailed against Warren Mundine to once again contest the north shore seat of Bradfield for the Liberals.",
       "ts": 1797283255000,
@@ -438,7 +459,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 11,
       "headline": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
       "summary": "James Comey's leak-linked case was tossed after Judge Trevor McFadden ruled the 10-year window applies only to grand jury indictments, not filings.",
       "ts": 1797282088000,
@@ -459,7 +480,7 @@
       ]
      },
      {
-      "id": 11,
+      "id": 12,
       "headline": "Former DHS chief urges feds to ‘follow the money’ as China-linked crime rings may be cashing in on US hemp",
       "summary": "Former acting Homeland Security Secretary Chad Wolf urges investigators to \"follow the money\" behind THC gummies sold at gas stations nationwide.",
       "ts": 1797278114000,
@@ -478,27 +499,6 @@
         "link": "https://www.foxnews.com/politics/former-dhs-chief-urges-feds-follow-money-china-linked-crime-rings-may-cashing-us-hemp"
        }
       ]
-     },
-     {
-      "id": 12,
-      "headline": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
-      "summary": "President Donald Trump's Christmas ceasefire in Ukraine runs Dec. 24-26, drawing praise from Jared Kushner and skepticism from Friedrich Merz at the G20.",
-      "ts": 1797277203000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/donald-trump-g20.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
-        "desc": "President Donald Trump's Christmas ceasefire in Ukraine runs Dec. 24-26, drawing praise from Jared Kushner and skepticism from Friedrich Merz at the G20.",
-        "link": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
-       }
-      ]
      }
     ]
    },
@@ -508,6 +508,27 @@
     "stories": [
      {
       "id": 13,
+      "headline": "States sue to block rule that would allow sports betting on prediction markets",
+      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) lacks the authority to impose the rule, which wou",
+      "ts": 1797290952000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "States sue to block rule that would allow sports betting on prediction markets",
+        "desc": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) lacks the authority to impose the rule, which wou",
+        "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+       }
+      ]
+     },
+     {
+      "id": 14,
       "headline": "Kodiak launches daily driverless freight runs in Texas",
       "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, Kodiak aims to close the gap with",
       "ts": 1797285600000,
@@ -528,7 +549,7 @@
       ]
      },
      {
-      "id": 14,
+      "id": 15,
       "headline": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "summary": "The NemesIIS fallout is still very much in play.",
       "ts": 1797284286000,
@@ -549,7 +570,7 @@
       ]
      },
      {
-      "id": 15,
+      "id": 16,
       "headline": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
       "summary": "\"The booster is meant to land with tiny residuals.\"",
       "ts": 1797283682000,
@@ -570,7 +591,7 @@
       ]
      },
      {
-      "id": 16,
+      "id": 17,
       "headline": "Apple’s messy compliance with Russia sanctions hits developers who left country",
       "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
       "ts": 1797283101000,
@@ -591,7 +612,7 @@
       ]
      },
      {
-      "id": 17,
+      "id": 18,
       "headline": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
       "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
       "ts": 1797282025000,
@@ -610,27 +631,6 @@
         "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/"
        }
       ]
-     },
-     {
-      "id": 18,
-      "headline": "The EPA is about to pull the plug on 30 years of environmental records",
-      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save money. But facing similar pushback at the time, ",
-      "ts": 1797281324000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "The EPA is about to pull the plug on 30 years of environmental records",
-        "desc": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save money. But facing similar pushback at the time, ",
-        "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters"
-       }
-      ]
      }
     ]
    },
@@ -643,7 +643,7 @@
       "headline": "Warren Buffett leaves millions to friends, family – and a TV anchor",
       "summary": "The billionaire investor also set aside money in his will for two dozen employees, including $US3 million for his longtime assistant, documents show.",
       "ts": 1797285600000,
-      "img": "https://static.ffx.io/images/$zoom_0.4274%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_129%2C$y_0/t_crop_custom/q_86%2Cf_auto/249c080a324899b43361e9bd0cf781a68db84c83",
+      "img": "https://static.ffx.io/images/$zoom_0.3095%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_332%2C$y_0/t_crop_custom/q_86%2Cf_auto/956835d70f79ea556378342fe5acd54a55ab90e2",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -703,10 +703,10 @@
      },
      {
       "id": 21,
-      "headline": "Fired up world leaders let rip at Trump as cameras roll",
-      "summary": "Over the past two years, the US president has dominated the global stage and world leaders have cowed in his presence. But something changed in Miami.",
-      "ts": 1797289021000,
-      "img": "https://static.ffx.io/images/$zoom_0.1886%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/q_86%2Cf_auto/f1e8b453355c9dfd4eb9b30861146e39a60e5bcb",
+      "headline": "ASX opens lower, banks lose ground; Aussie dollar falls",
+      "summary": "The Australian sharemarket has opened lower after a volatile night on Wall Street, with an early rally quickly evaporating in a wobbly day of trading.",
+      "ts": 1797292793000,
+      "img": "https://static.ffx.io/images/$zoom_0.16557136385431487%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/a47452fa7f6b90849639a809c5420bdbce8d289e",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -714,61 +714,19 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Fired up world leaders let rip at Trump as cameras roll",
-        "desc": "Over the past two years, the US president has dominated the global stage and world leaders have cowed in his presence. But something changed in Miami.",
-        "link": "https://www.afr.com/world/north-america/fired-up-world-leaders-let-rip-at-trump-as-cameras-roll-20261215-p61mg8?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "ASX opens lower, banks lose ground; Aussie dollar falls",
+        "desc": "The Australian sharemarket has opened lower after a volatile night on Wall Street, with an early rally quickly evaporating in a wobbly day of trading.",
+        "link": "https://www.theage.com.au/business/markets/asx-set-to-decline-as-wall-street-wobbles-aussie-dollar-falls-20261215-p61mfs.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        }
       ]
      },
      {
       "id": 22,
-      "headline": "The bulls aren’t beaten yet. UBS has seven trades for the ASX in 2027",
-      "summary": "Wall Street’s optimists are still bullish, hoping for 20 per cent gains next year. But’s it’s a very different story on the Australian market.",
-      "ts": 1797287569000,
-      "img": "https://static.ffx.io/images/$zoom_0.3151%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_83/t_crop_custom/q_86%2Cf_auto/ef0e9d6a7267ecc84023cac38f9a88a78b0dda03",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "The bulls aren’t beaten yet. UBS has seven trades for the ASX in 2027",
-        "desc": "Wall Street’s optimists are still bullish, hoping for 20 per cent gains next year. But’s it’s a very different story on the Australian market.",
-        "link": "https://www.afr.com/chanticleer/the-bulls-aren-t-beaten-yet-ubs-has-seven-trades-for-the-asx-in-2027-20261215-p61mgy?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 23,
-      "headline": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
-      "summary": "Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.",
-      "ts": 1797286514000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/42dc413df56ce1701e727c0f4db2d729?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=917&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
-        "desc": "Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.",
-        "link": "https://www.abc.net.au/news/2026-12-15/woolworths-warns-of-difficult-few-days-ahead/107500080"
-       }
-      ]
-     },
-     {
-      "id": 24,
-      "headline": "ASX to slip; Inghams faces up to $20m hit from Woolworths disruption",
-      "summary": "Shares are poised to open lower, tracking losses in New York; Oracle beats revenue estimates; $A falls 1 per cent; iron ore extends slump. Follow live.",
-      "ts": 1797286498000,
+      "headline": "ASX slips; consumer confidence rises; Inghams dives on Woolworths fallout",
+      "summary": "Shares open lower; Oracle beats revenue estimates; Perpetual delays sale of wealth management business; $A falls 1 per cent; iron ore extends slump. Follow live.",
+      "ts": 1797292677000,
       "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/32437f5c8bfd2415073fd80dd4a01c4703486a1ff5b291a29ca1a62bfda7c344",
       "divergent": null,
       "left_view": null,
@@ -779,9 +737,51 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "ASX to slip; Inghams faces up to $20m hit from Woolworths disruption",
-        "desc": "Shares are poised to open lower, tracking losses in New York; Oracle beats revenue estimates; $A falls 1 per cent; iron ore extends slump. Follow live.",
+        "title": "ASX slips; consumer confidence rises; Inghams dives on Woolworths fallout",
+        "desc": "Shares open lower; Oracle beats revenue estimates; Perpetual delays sale of wealth management business; $A falls 1 per cent; iron ore extends slump. Follow live.",
         "link": "https://www.afr.com/markets/equity-markets/asx-to-slip-a-drops-with-oracle-s-results-awaited-20261215-p61mfm?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 23,
+      "headline": "Country town trucks in drinking water as restrictions escalate",
+      "summary": "Coonamble in western NSW carts water for drinking, washing and watering after restrictions quickly escalate during a heatwave.",
+      "ts": 1797291590000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/90ddab3e4e95e1dba13baa58649967e0?impolicy=wcms_crop_resize&cropH=663&cropW=1179&xPos=0&yPos=382&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "Country town trucks in drinking water as restrictions escalate",
+        "desc": "Coonamble in western NSW carts water for drinking, washing and watering after restrictions quickly escalate during a heatwave.",
+        "link": "https://www.abc.net.au/news/2026-12-15/coonamble-trucks-in-water-from-neighbouring-village-reserves/107495298"
+       }
+      ]
+     },
+     {
+      "id": 24,
+      "headline": "Queensland takes $2.5b budget hit, blames Labor’s tax changes",
+      "summary": "The state’s position has worsened as it grapples with the property downturn, a downgraded credit rating, and a mammoth spending pipeline ahead of the 2032 Olympics.",
+      "ts": 1797291138000,
+      "img": "https://static.ffx.io/images/$zoom_0.1935%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_jpg/5904c35e4a489e5626b4719d20c2e06620b89622",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Queensland takes $2.5b budget hit, blames Labor’s tax changes",
+        "desc": "The state’s position has worsened as it grapples with the property downturn, a downgraded credit rating, and a mammoth spending pipeline ahead of the 2032 Olympics.",
+        "link": "https://www.afr.com/politics/federal/queensland-takes-2-5b-budget-hit-blames-labor-s-tax-changes-20261215-p61mi5?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      }
@@ -793,6 +793,69 @@
     "stories": [
      {
       "id": 25,
+      "headline": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
+      "summary": "Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open after receiving a wildcard.",
+      "ts": 1797290500000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02de/live/76529760-f812-11f1-8073-15395a926516.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Sport",
+        "lean": "centre",
+        "title": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
+        "desc": "Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open after receiving a wildcard.",
+        "link": "https://www.bbc.co.uk/sport/tennis/articles/c6gqxdwg2v74o?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "Cruz Hewitt earns dream grand slam debut with wildcard entry at Australian Open",
+        "desc": "The son of former world No.1 Lleyton has broken through after failing to qualify the past two years.",
+        "link": "https://7news.com.au/sport/tennis/cruz-hewitt-earns-dream-grand-slam-debut-with-wildcard-entry-at-australian-open-c-23298633"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Lleyton Hewitt's son awarded wildcard spot in Australian Open",
+        "desc": "Cruz Hewitt will make his hotly anticipated Australian Open main draw debut in 2027 after being awarded a prized wildcard.",
+        "link": "https://www.abc.net.au/news/2026-12-15/cruz-hewitt-granted-wildcard-to-first-australian-open-main-draw/107499946"
+       }
+      ]
+     },
+     {
+      "id": 26,
+      "headline": "Mitch Marsh set to earn $13m after signing richest deal in Pakistan Super League history",
+      "summary": "The Aussie veteran will get paid a staggering amount over the next three years.",
+      "ts": 1797289583000,
+      "img": "https://images.7news.com.au/publication/C-23298777/366d97cc73bd8f3b1b1b94c72dc396cbc843ba79-16x9-x0y2w1280h720.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News Sport",
+        "lean": "centre",
+        "title": "Mitch Marsh set to earn $13m after signing richest deal in Pakistan Super League history",
+        "desc": "The Aussie veteran will get paid a staggering amount over the next three years.",
+        "link": "https://7news.com.au/sport/cricket/mitch-marsh-set-to-earn-13m-after-signing-richest-deal-in-pakistan-super-league-history-c-23298777"
+       },
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Mitch Marsh signs huge T20 contract worth reported $13m in Pakistan",
+        "desc": "The deal would make the Australian T20 captain the highest-paid player in PSL history.",
+        "link": "https://www.abc.net.au/news/2026-12-15/mitch-marsh-signs-huge-t20-contract-worth-reported-13m/107500092"
+       }
+      ]
+     },
+     {
+      "id": 27,
       "headline": "Tim Tszyu ignores calls to retire after brutal world-title beatdown against Erislandy Lara",
       "summary": "Champions around the world are urging the Aussie boxer to give it away but Tszyu is refusing.",
       "ts": 1797283256000,
@@ -820,35 +883,7 @@
       ]
      },
      {
-      "id": 26,
-      "headline": "Cruz Hewitt earns dream grand slam debut with wildcard entry at Australian Open",
-      "summary": "The son of former world No.1 Lleyton has broken through after failing to qualify the past two years.",
-      "ts": 1797281289000,
-      "img": "https://images.7news.com.au/publication/C-23298633/005c7b81eb31771fd19f5ae5015fad2e3e1a7a1f-16x9-x0y2w1280h720.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Cruz Hewitt earns dream grand slam debut with wildcard entry at Australian Open",
-        "desc": "The son of former world No.1 Lleyton has broken through after failing to qualify the past two years.",
-        "link": "https://7news.com.au/sport/tennis/cruz-hewitt-earns-dream-grand-slam-debut-with-wildcard-entry-at-australian-open-c-23298633"
-       },
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Lleyton Hewitt's son awarded wildcard spot in Australian Open",
-        "desc": "Cruz Hewitt will make his hotly anticipated Australian Open main draw debut in 2027 after being awarded a prized wildcard.",
-        "link": "https://www.abc.net.au/news/2026-12-15/cruz-hewitt-granted-wildcard-to-first-australian-open-main-draw/107499946"
-       }
-      ]
-     },
-     {
-      "id": 27,
+      "id": 28,
       "headline": "Saints snap up forward Bailee Martin with AFLW top pick",
       "summary": "AFLW number one draft pick Bailee Martin wants to march straight into St Kilda's forward line and help lift the struggling Saints back up the ladder.",
       "ts": 1797277136000,
@@ -876,7 +911,7 @@
       ]
      },
      {
-      "id": 28,
+      "id": 29,
       "headline": "Ferrari F1 boss Fred Vasseur quits with immediate effect",
       "summary": "Ferrari's F1 team has lost its boss, with Fred Vasseur resigning as team principal and general manager with immediate effect.",
       "ts": 1797243235000,
@@ -904,39 +939,11 @@
       ]
      },
      {
-      "id": 29,
-      "headline": "New Aussie world champion Liam Wilson pays emotional tribute to late dad",
-      "summary": "‘I made a promise when I was 15 years old. I was on my dad’s death bed.’",
-      "ts": 1797212449000,
-      "img": "https://images.7news.com.au/publication/C-23295006/d7e48c2ee2858559f2ec5bde2311f1b1d5c5448d-16x9-x0y2w1280h720.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "New Aussie world champion Liam Wilson pays emotional tribute to late dad",
-        "desc": "‘I made a promise when I was 15 years old. I was on my dad’s death bed.’",
-        "link": "https://7news.com.au/sport/boxing/new-aussie-world-champion-liam-wilson-pays-emotional-tribute-to-late-dad-c-23295006"
-       },
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Emotional Wilson fulfils promise to dad as he claims world title",
-        "desc": "Australia's newest boxing world champion has detailed the extent of his rough upbringing in the aftermath of an emotional triumph on the Gold Coast.",
-        "link": "https://www.abc.net.au/news/2026-12-14/liam-wilson-wba-super-featherweight-world-title/107495230"
-       }
-      ]
-     },
-     {
       "id": 30,
-      "headline": "Stefano Utoikamanu latest player to announce departure from Melbourne Storm",
-      "summary": "Stefano Utoikamanu will join the Sydney Roosters in 2028, the latest in a host of big-name exits from the NRL club at the end of 2027.",
-      "ts": 1797210246000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/c7c652a0fbac37f1a03e3aa6fc62074d?impolicy=wcms_crop_resize&cropH=1281&cropW=2278&xPos=228&yPos=42&width=862&height=485",
+      "headline": "McDonald speaks on Aussie Test stars' IPL futures",
+      "summary": "Australian Test coach Andrew McDonald will encourage his players to appear in the upcoming IPL season so long as it does not drain them amid a gruelling international schedule.",
+      "ts": 1797229917000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/28756acf33ee875c9484e0dcb1f3f9bd?impolicy=wcms_crop_resize&cropH=1982&cropW=3523&xPos=0&yPos=94&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -946,16 +953,16 @@
        {
         "outlet": "ABC Sport",
         "lean": "centre",
-        "title": "Stefano Utoikamanu latest player to announce departure from Melbourne Storm",
-        "desc": "Stefano Utoikamanu will join the Sydney Roosters in 2028, the latest in a host of big-name exits from the NRL club at the end of 2027.",
-        "link": "https://www.abc.net.au/news/2026-12-14/stefano-utoikamanu-to-leave-melbourne-storm-at-end-of-2027/107496160"
+        "title": "McDonald speaks on Aussie Test stars' IPL futures",
+        "desc": "Australian Test coach Andrew McDonald will encourage his players to appear in the upcoming IPL season so long as it does not drain them amid a gruelling international schedule.",
+        "link": "https://www.abc.net.au/news/2026-12-14/australia-ipl-test-players-cummins-green-marsh-mcdonald/107498570"
        },
        {
         "outlet": "7News Sport",
         "lean": "centre",
-        "title": "Stefano Utoikamanu set to join Sydney Roosters in 2028 as Melbourne Storm exodus crisis deepens",
-        "desc": "‘This has been a very difficult decision to make, as I have loved my time at Storm.’",
-        "link": "https://7news.com.au/sport/rugby-league/stefano-utoikamanu-set-to-join-sydney-roosters-in-2028-as-melbourne-storm-exodus-crisis-deepens-c-23294707"
+        "title": "Worst to best: Ranking the Aussie players in the first Test against New Zealand",
+        "desc": "Jack Clayton made a dream debut but Australia have a developing problem at the top of the tree.",
+        "link": "https://7news.com.au/sport/cricket/worst-to-best-ranking-the-aussie-players-in-the-first-test-against-new-zealand-c-23290259"
        }
       ]
      }
@@ -967,6 +974,34 @@
     "stories": [
      {
       "id": 31,
+      "headline": "‘Avengers’ Director Joe Russo Says Trolling Martin Scorsese Over Marvel Movie Criticisms Was a ‘Bad Joke’ but His Attacks ‘Seemed Curious and Also Tragic’",
+      "summary": "“Avengers” director Joe Russo trolled Martin Scorsese in a viral social media video posted in 2023, one the filmmaker now admits to Vanity Fair was a “bad joke.” Scorsese pointedly criticized Marvel movies in 2019, comparing them to theme park rides and noting how their stronghold on film exhibition had forced mid-budget movies and more […]",
+      "ts": 1797290798000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/joe-russo-martin-scorses_4fb190.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "‘Avengers’ Director Joe Russo Says Trolling Martin Scorsese Over Marvel Movie Criticisms Was a ‘Bad Joke’ but His Attacks ‘Seemed Curious and Also Tragic’",
+        "desc": "“Avengers” director Joe Russo trolled Martin Scorsese in a viral social media video posted in 2023, one the filmmaker now admits to Vanity Fair was a “bad joke.” Scorsese pointedly criticized Marvel movies in 2019, comparing them to theme park rides and noting how their stronghold on film exhibition had forced mid-budget movies and more […]",
+        "link": "https://variety.com/2026/film/news/avengers-director-joe-russo-martin-scorsese-marvel-movie-criticisms-1236974404/"
+       },
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "Marvel Officially Confirms Major Doomsday Return That Sets Up The Perfect Avengers TV Show",
+        "desc": "A major Avengers: Doomsday character return was just confirmed, and it opens the door for the MCU's first live-action Avengers series on Disney+.",
+        "link": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/"
+       }
+      ]
+     },
+     {
+      "id": 32,
       "headline": "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
       "summary": "EXCLUSIVE: Star Trek is boldly going where few sci-fi franchises have gone before — prestige television. Since the HBO/HBO Max creative team, led by Casey Bloys, took over programming for Paramount+ following Paramount’s $110B acquisition of Warner Bros. Discovery, they have made reinventing the venerable Paramount IP a priority. The process is now underway — […]",
       "ts": 1797289200000,
@@ -994,7 +1029,7 @@
       ]
      },
      {
-      "id": 32,
+      "id": 33,
       "headline": "High Potential Season 3 Cast Adds Multiple Big Bang Theory Stars In Mystery Roles",
       "summary": "When High Potential returns for its third season in 2027, many famous faces will be stopping by, including two actors from The Big Bang Theory.",
       "ts": 1797287591000,
@@ -1022,11 +1057,11 @@
       ]
      },
      {
-      "id": 33,
-      "headline": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
-      "summary": "Peacock’s Friday the 13th prequel series Crystal Lake has been renewed for a second season. The slasher series, from Brad Caleb Kane and A24, is set 7 years before the original film. At the center of the story is single mother Pam Voorhees (Linda Cardellini), who has been unable to shake her grief after her […]",
+      "id": 34,
+      "headline": "‘Crystal Lake’ Renewed for Season 2 at Peacock",
+      "summary": "The “Friday the 13th” prequel series “Crystal Lake” has been renewed for Season 2 at Peacock, Variety has learned. The horror series starring Linda Cardellini as Pam Voorhees originally debuted on the streamer in October. The show proved to be an immediate hit for Peacock, with “Crystal Lake” amassing 1.3 billion minutes viewed in its […]",
       "ts": 1797287400000,
-      "img": "https://deadline.com/wp-content/uploads/2026/10/NUP_207978_01144_264d6a.jpg",
+      "img": "https://variety.com/wp-content/uploads/2026/10/NUP_211121_00008.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1034,25 +1069,25 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
-        "desc": "Peacock’s Friday the 13th prequel series Crystal Lake has been renewed for a second season. The slasher series, from Brad Caleb Kane and A24, is set 7 years before the original film. At the center of the story is single mother Pam Voorhees (Linda Cardellini), who has been unable to shake her grief after her […]",
-        "link": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/"
-       },
-       {
         "outlet": "Variety",
         "lean": "centre",
         "title": "‘Crystal Lake’ Renewed for Season 2 at Peacock",
         "desc": "The “Friday the 13th” prequel series “Crystal Lake” has been renewed for Season 2 at Peacock, Variety has learned. The horror series starring Linda Cardellini as Pam Voorhees originally debuted on the streamer in October. The show proved to be an immediate hit for Peacock, with “Crystal Lake” amassing 1.3 billion minutes viewed in its […]",
         "link": "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352/"
+       },
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
+        "desc": "Peacock’s Friday the 13th prequel series Crystal Lake has been renewed for a second season. The slasher series, from Brad Caleb Kane and A24, is set 7 years before the original film. At the center of the story is single mother Pam Voorhees (Linda Cardellini), who has been unable to shake her grief after her […]",
+        "link": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/"
        }
       ]
      },
      {
-      "id": 34,
+      "id": 35,
       "headline": "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
-      "summary": "Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive, for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video U.S. brand. Golihew had been on leave since May and opted not to return to the streamer. The news was shared internally by Dan Berger, […]",
+      "summary": "Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video U.S. brand. Golihew had been on leave since May and opted not to return to the streamer. The news was shared internally by Dan Berger, […]",
       "ts": 1797282177000,
       "img": "https://deadline.com/wp-content/uploads/2026/12/Tammy-Golihew.jpg",
       "divergent": null,
@@ -1065,7 +1100,7 @@
         "outlet": "Deadline",
         "lean": "centre",
         "title": "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
-        "desc": "Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive, for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video U.S. brand. Golihew had been on leave since May and opted not to return to the streamer. The news was shared internally by Dan Berger, […]",
+        "desc": "Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video U.S. brand. Golihew had been on leave since May and opted not to return to the streamer. The news was shared internally by Dan Berger, […]",
         "link": "https://deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355/"
        },
        {
@@ -1078,7 +1113,7 @@
       ]
      },
      {
-      "id": 35,
+      "id": 36,
       "headline": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing",
       "summary": "EXCLUSIVE: Nobody Wants This creator/executive producer Erin Foster and executive producer Sara Foster are expanding their romantic comedy brand into the YA arena with Kissing Cowboys. The duo have acquired the book by The Princess Diaries author Meg Cabot for a TV series adaptation, which has been set up for development at Hulu. Search is […]",
       "ts": 1797282000000,
@@ -1104,55 +1139,34 @@
         "link": "https://www.animenewsnetwork.com/news/2026-12-14/korean-tv-series-kidnap-game-gets-webtoon-adaptation/.244767"
        }
       ]
-     },
-     {
-      "id": 36,
-      "headline": "Lost Meets Yellowjackets In Netflix's Perfect 6-Part Thriller Binge",
-      "summary": "Flashbacks and shifting timelines meet bears, falls, and starvation in Netflix's isolated survival thriller that crosses Lost with Yellowjackets.",
-      "ts": 1797289158000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sophie-thatcher-s-natalie-in-yellowjackets-season-3.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "Lost Meets Yellowjackets In Netflix's Perfect 6-Part Thriller Binge",
-        "desc": "Flashbacks and shifting timelines meet bears, falls, and starvation in Netflix's isolated survival thriller that crosses Lost with Yellowjackets.",
-        "link": "https://screenrant.com/keep-breathing-netflix-lost-meets-yellowjackets/"
-       }
-      ]
      }
     ]
    }
   ],
   "sourcesOk": [
+   "The Age",
    "Crikey",
    "ABC News",
-   "The Age",
-   "The Age Federal Politics",
    "7News",
-   "BBC World",
    "Fox News",
    "Fox News Politics",
    "The Conversation",
-   "BBC Tech",
-   "ABC Business",
-   "Ars Technica",
-   "SBS News",
+   "BBC World",
    "The Age Business",
+   "Ars Technica",
+   "The Age Federal Politics",
    "The Verge",
+   "BBC Tech",
    "AFR",
    "Fox Business",
+   "ABC Business",
    "ABC Sport",
-   "BBC Sport",
-   "Deadline",
    "Variety",
-   "Screen Rant",
+   "Deadline",
+   "SBS News",
+   "BBC Sport",
    "Anime News Network",
+   "Screen Rant",
    "Daily Mail Australia",
    "7News Sport"
   ],
@@ -1229,7 +1243,7 @@
    {
     "title": "Crystal Lake",
     "year": "2026",
-    "rating": 7.5,
+    "rating": 7.8,
     "genres": [
      "Drama",
      "Horror",
@@ -1352,17 +1366,9 @@
  "commGames": null,
  "deals": [
   {
-   "title": "Free Mail Storage Upgrade to 1GB (Usually 500MB) @ ProtonMail",
-   "link": "https://www.ozbargain.com.au/node/672660",
-   "votes": 337,
-   "neg": 0,
-   "category": "Internet",
-   "ts": 1639964407000
-  },
-  {
    "title": "JB Hi-Fi: Get $15 Cashback When You Spend $50 or More @ Up Bank (Activation Required)",
    "link": "https://www.ozbargain.com.au/node/988851",
-   "votes": 200,
+   "votes": 203,
    "neg": 0,
    "category": "Other",
    "ts": 1797218229000
@@ -1370,26 +1376,26 @@
   {
    "title": "[PC, Steam] Free - Umbra Lumen @ Steam",
    "link": "https://www.ozbargain.com.au/node/988890",
-   "votes": 106,
+   "votes": 109,
    "neg": 0,
    "category": "Gaming",
    "ts": 1797238092000
   },
   {
-   "title": "15% off Sitewide Online + Delivery ($0 C&C / $149+ Metro / $199+ Regional Standard / $99+ Express Delivery Orders) @ Liquorland",
-   "link": "https://www.ozbargain.com.au/node/988823",
-   "votes": 82,
-   "neg": 0,
-   "category": "Alcohol",
-   "ts": 1797210272000
-  },
-  {
    "title": "Woolworths Online: Get $10 Cashback When You Spend $50 or More @ Up Bank (Activation Required)",
    "link": "https://www.ozbargain.com.au/node/988853",
-   "votes": 81,
+   "votes": 82,
    "neg": 6,
    "category": "Groceries",
    "ts": 1797218572000
+  },
+  {
+   "title": "Samsung 49\" Odyssey G9 G95C VA 240Hz DQHD Curved Monitor $999 ($899 with Trade-In) + $15 Delivery @ Samsung Australia",
+   "link": "https://www.ozbargain.com.au/node/988856",
+   "votes": 75,
+   "neg": 0,
+   "category": "Computing",
+   "ts": 1797220123000
   },
   {
    "title": "LEGO City Fries Food Truck 60488 $17.99, Recycling Truck 60495 $36 & More + Delivery ($0 Prime/$59 Spend) @ Amazon AU / Myer",
@@ -1400,17 +1406,9 @@
    "ts": 1797231648000
   },
   {
-   "title": "Samsung 49\" Odyssey G9 G95C VA 240Hz DQHD Curved Monitor $999 ($899 with Trade-In) + $15 Delivery @ Samsung Australia",
-   "link": "https://www.ozbargain.com.au/node/988856",
-   "votes": 73,
-   "neg": 0,
-   "category": "Computing",
-   "ts": 1797220123000
-  },
-  {
    "title": "LEGO Speed Champions Ken Block Hoonigan 65 Mustang $30 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/988861",
-   "votes": 67,
+   "votes": 70,
    "neg": 0,
    "category": "Toys & Kids",
    "ts": 1797222076000
@@ -1426,10 +1424,18 @@
   {
    "title": "$200/$250/$300 Costco Shop Card with 4 Michelin Tyres + Free Fitting @ Costco (Membership Required)",
    "link": "https://www.ozbargain.com.au/node/988859",
-   "votes": 57,
+   "votes": 58,
    "neg": 0,
    "category": "Automotive",
    "ts": 1797221497000
+  },
+  {
+   "title": "[PC, Steam] Free: Brimstone Brawlers - Early Access @ Steam",
+   "link": "https://www.ozbargain.com.au/node/988937",
+   "votes": 53,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1797278553000
   },
   {
    "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15 + 82 More @ Coles",
@@ -1448,14 +1454,6 @@
    "ts": 1797224648000
   },
   {
-   "title": "[PC, Steam] Free: Brimstone Brawlers - Early Access @ Steam",
-   "link": "https://www.ozbargain.com.au/node/988937",
-   "votes": 45,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1797278553000
-  },
-  {
    "title": "30-Day Free Trial Fastmail Individual Email with Masked Email Aliases $0 Then $90/Year @ Fastmail",
    "link": "https://www.ozbargain.com.au/node/988841",
    "votes": 40,
@@ -1464,12 +1462,28 @@
    "ts": 1797214913000
   },
   {
+   "title": "Up to 100GB Free Global Mobile Data eSIM Valid up to 365 Days for Eligible Visa Card Holders @ GigSky",
+   "link": "https://www.ozbargain.com.au/node/988935",
+   "votes": 29,
+   "neg": 0,
+   "category": "Travel",
+   "ts": 1797277465000
+  },
+  {
    "title": "[WA] Corsair Vengeance RGB Pro 16GB (2x8GB) DDR4-3600 C18 RAM $119 @ PLE Computers (In-Store Only)",
    "link": "https://www.ozbargain.com.au/node/988898",
    "votes": 29,
    "neg": 0,
    "category": "Computing",
    "ts": 1797245806000
+  },
+  {
+   "title": "20% off Big Bash League (BBL) Tickets (Selected Categories & Matches) + Fees @ Big Bash / Ticketek / Ticketmaster",
+   "link": "https://www.ozbargain.com.au/node/988846",
+   "votes": 22,
+   "neg": 0,
+   "category": "Entertainment",
+   "ts": 1797216846000
   }
  ],
  "carried": {}
