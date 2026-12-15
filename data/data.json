@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T19:15:55.675Z",
+ "generatedAt": "2026-12-15T21:00:54.346Z",
  "markets": {
   "items": [
    {
@@ -57,15 +57,24 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6443,
-    "chgPct": -1.2313843619621405,
+    "price": 0.6437,
+    "chgPct": -1.3233619646050339,
     "high52": 0.7277,
-    "off52": -11.460766799505294
+    "off52": -11.543218359213956
    }
   ],
   "failed": [],
   "note": "SEMI is 38% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
-  "movers": []
+  "movers": [
+   {
+    "sym": "NVDA",
+    "name": "Nvidia",
+    "market": "US",
+    "price": 119.178,
+    "currency": "USD",
+    "chgPct": -3.593271839419087
+   }
+  ]
  },
  "news": {
   "mode": "basic",
@@ -76,9 +85,79 @@
     "stories": [
      {
       "id": 0,
+      "headline": "US immigration officer Jesus Ochoa charged with second-degree murder over fatal shooting of Alex Pretti in Minneapolis during ICE protest",
+      "summary": "The intensive care nurse was shot 10 times within five seconds.",
+      "ts": 1797368292000,
+      "img": "https://images.7news.com.au/publication/C-23304303/4fc3d298ac59c3390540d5b5ffad10c88eac325d-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Dying Alex Pretti's horrifying final words revealed, as CBP cop who shot him eight times is charged with second-degree murder",
+        "desc": "Jesus Ochoa, 44, was charged in Hennepin County in relation to the killing of Pretti, who was shot while attending an anti-ICE protest in January.",
+        "link": "https://www.dailymail.com/news/article-16372143/CBP-cop-charged-murder-Alex-Pretti.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "US immigration officer Jesus Ochoa charged with second-degree murder over fatal shooting of Alex Pretti in Minneapolis during ICE protest",
+        "desc": "The intensive care nurse was shot 10 times within five seconds.",
+        "link": "https://7news.com.au/news/united-states/us-immigration-officer-charged-over-fatal-shooting-of-alex-pretti-in-minneapolis-c-23304303"
+       },
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Border Patrol agent charged with murder in fatal shooting of Alex Pretti during Minnesota operation",
+        "desc": "Border Patrol agent Jesus Ochoa faces two counts of second-degree murder and a $1 million bail arrest warrant in the fatal January shooting of Minneapolis nurse Alex Pretti.",
+        "link": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "headline": "Two women to sue Isaac Heeney, Chad Warner and the Sydney Swans for $1 million over alleged Pullman Hotel scandal",
+      "summary": "The women will be known as ‘CC’ and ‘DD’ in court and will allege they were touched inappropriately during a group dance.",
+      "ts": 1797368087000,
+      "img": "https://images.7news.com.au/publication/C-23304192/2b33e12409facc52119f7d925e926de5fb448a08-16x9-x0y2w1304h733.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": true,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Sydney Swans stars and club hit with $1million compensation claim over hotel stripper scandal - as alleged new details emerge",
+        "desc": "The high-stakes legal battle will kick off on Wednesday when the women, who cannot be named for legal reasons, will file separate civil actions in Victoria's Supreme Court.",
+        "link": "https://www.dailymail.com/news/article-16372063/Sydney-Swans-stars-club-hit-1million-compensation-claim-hotel-stripper-scandal-alleged-new-details-emerge.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Two women to sue Isaac Heeney, Chad Warner and the Sydney Swans for $1 million over alleged Pullman Hotel scandal",
+        "desc": "The women will be known as ‘CC’ and ‘DD’ in court and will allege they were touched inappropriately during a group dance.",
+        "link": "https://7news.com.au/sport/afl/two-women-to-sue-isaac-heeney-chad-warner-and-the-sydney-swans-for-1-million-over-alleged-pullman-hotel-scandal-c-23304192"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Strippers to sue Swans, Heeney and Warner over Pullman party",
+        "desc": "Two women at the centre of the Sydney Swans Pullman Hotel scandal are set to sue the club and two of its star players in the Victorian Supreme Court.",
+        "link": "https://www.theage.com.au/national/victoria/strippers-to-sue-swans-heeney-and-warner-over-pullman-party-20261216-p61mpz.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 2,
       "headline": "New CCTV released of moments leading up to fatal beating of New York chef Jie Cai (Jacky) Liang as teen faces murder charges",
       "summary": "His family sobbed as footage of the brutal attack on the 42-year-old was played in court.",
-      "ts": 1797360941000,
+      "ts": 1797365849000,
       "img": "https://images.7news.com.au/publication/C-23302183/a93501a16623568033c43e649c579c9c6de17149-16x9-x0y0w1280h720.png",
       "divergent": null,
       "left_view": null,
@@ -89,9 +168,9 @@
        {
         "outlet": "Fox News",
         "lean": "right",
-        "title": "Obama, quick to comment on George Floyd, is silent on Jacky Liang killing",
-        "desc": "Former President Barack Obama, who quickly addressed George Floyd's death in 2020, has not yet spoken out about the deadly November 2026 attack against Jacky Liang.",
-        "link": "https://www.foxnews.com/politics/obama-quick-comment-george-floyd-silent-jacky-liang-killing"
+        "title": "CBS News adds editor's note after omitting Jacky Liang murder suspect's family member flipping off crowd",
+        "desc": "CBS News drew criticism and accusations of deceptively editing video of the Jacky Liang murder suspect's family entering court and raising middle fingers toward the crowd.",
+        "link": "https://www.foxnews.com/media/cbs-news-adds-editors-note-omitting-liang-murder-suspect-family-member-flipping-off-crowd"
        },
        {
         "outlet": "7News",
@@ -110,39 +189,11 @@
       ]
      },
      {
-      "id": 1,
-      "headline": "Inside the desperate final days of collapsed Sydney developer Bathla",
-      "summary": "As the residential development firm drowned under billions of dollars of debt, its chief executive sought help from an unexpected source.",
-      "ts": 1797357600000,
-      "img": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_40/t_crop_custom/q_86%2Cf_auto/8ce2e0488c473d5ec7f48741a433025ea06f9b41",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Inside the desperate final days of collapsed Sydney developer Bathla",
-        "desc": "As the residential development firm drowned under billions of dollars of debt, its chief executive sought help from an unexpected source.",
-        "link": "https://www.theage.com.au/politics/nsw/inside-the-desperate-final-days-of-collapsed-sydney-developer-bathla-20261216-p61mhu.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Grieving mate reveals horror final moments of man who died at Sydney rave - where people were 'dropping like flies'",
-        "desc": "The deadly night has also triggered a health warning over dangerously high-strength MDMA.",
-        "link": "https://www.dailymail.com/news/article-16369875/epik-sydney-festival-police-pill-testing-security-guard.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 2,
-      "headline": "Severity of Woolworths hack critical to recovery timelines, experts say",
-      "summary": "There are several possible reasons why Woolworths is still offline more than a week after being hacked, cybersecurity experts say.",
-      "ts": 1797357600000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/d37cc3b275a0408d1a014b2321765bb4?impolicy=wcms_crop_resize&cropH=3790&cropW=6739&xPos=0&yPos=352&width=862&height=485",
+      "id": 3,
+      "headline": "Trump rejects global AI regulation as divisions emerge at G20 summit",
+      "summary": "The US President wants Washington and China to take the lead on AI safeguards.",
+      "ts": 1797364902000,
+      "img": "https://assets.sbs.com.au/dims4/default/96e0147/2147483647/strip/false/crop/5616x2580+0+582/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F4a%2F0d%2Ff2975fae44b1b3baf7f7249072ff%2F20261216160657707144-original.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -150,55 +201,34 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Severity of Woolworths hack critical to recovery timelines, experts say",
-        "desc": "There are several possible reasons why Woolworths is still offline more than a week after being hacked, cybersecurity experts say.",
-        "link": "https://www.abc.net.au/news/2026-12-16/woolworths-hack-behind-the-scenes/107500700"
-       },
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Woolworths works to restore distribution centres as dairy and fresh food suppliers count the cost of cyber hack",
-        "desc": "The supermarket giant says its distribution centres are slowly resetting but the news is too little too late for some companies — especially those that sell dairy and chicken.",
-        "link": "https://7news.com.au/lifestyle/woolworths/woolworths-works-to-restore-distribution-centres-as-dairy-and-fresh-food-suppliers-count-the-cost-of-cyber-hack-c-23303108"
-       }
-      ]
-     },
-     {
-      "id": 3,
-      "headline": "When there’s ‘nothing’ to do, Lyon is a city that really delivers",
-      "summary": "For a grand day out without sightseeing or any planning at all, Lyon is the perfect city – and a reminder that doing nothing is sometimes best.",
-      "ts": 1797357600000,
-      "img": "https://static.ffx.io/images/$zoom_0.28612578012481993%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_326%2C$y_0/t_crop_custom/q_86%2Cf_auto/3ba3f2f58d63599fbe00a42606599e548d4bf194",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "When there’s ‘nothing’ to do, Lyon is a city that really delivers",
-        "desc": "For a grand day out without sightseeing or any planning at all, Lyon is the perfect city – and a reminder that doing nothing is sometimes best.",
-        "link": "https://www.theage.com.au/traveller/inspiration/when-there-s-nothing-to-do-lyon-is-a-city-that-really-delivers-20261216-p61lpy.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "What's the healthiest fruit? Experts pick the top 4 we should eat daily - and reveals the surprising type that delivers 'nothing but water'",
-        "desc": "Even those who regularly consume their five-a-day fail to hit their daily recommended intake of flavanols - vital plant compounds known to reduce the risk of heart disease.",
-        "link": "https://www.dailymail.com/health/article-16367835/which-fruit-healthiest-sugar-raspberries-bananas.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Trump's painfully awkward moment that left global leaders in silence",
+        "desc": "President Trump was met with awkward silence Tuesday when he asked G20 leaders if they wanted to 'start the discussion' during a session on energy at the global gathering in Miami.",
+        "link": "https://www.dailymail.com/news/article-16371837/Trumps-painfully-awkward-moment-g20.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Trump rejects global AI regulation as divisions emerge at G20 summit",
+        "desc": "The US President wants Washington and China to take the lead on AI safeguards.",
+        "link": "https://www.sbs.com.au/news/article/trump-g20-ai-regulation-ukraine-russia-war/39r7aim96"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Diplomacy and Trump branding collide at G20 summit",
+        "desc": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+        "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
       "id": 4,
-      "headline": "'Open for business': Why this state is betting on gas",
-      "summary": "Victoria's Labor government was all about electrification, the Coalition is now betting it all on gas.",
-      "ts": 1797357600000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/c5d71e45338702fb42776fe994fadebb?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+      "headline": "Pet raccoon mauls baby girl to death at unlicensed daycare facility in Florida",
+      "summary": "Two people, including a sheriff’s deputy, have been charged.",
+      "ts": 1797367755000,
+      "img": "https://images.7news.com.au/publication/C-23304213/ba1ca70ecc79bfbc13d3e0115b7bf1ee8dbd4450-16x9-x0y0w1280h720.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -206,27 +236,27 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "'Open for business': Why this state is betting on gas",
-        "desc": "Victoria's Labor government was all about electrification, the Coalition is now betting it all on gas.",
-        "link": "https://www.abc.net.au/news/2026-12-16/victoria-scraps-vni-west-prioritising-gas-exploration-energy/107497364"
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Baby girl dies after being attacked by daycare owner's pet raccoon that was allowed to roam the house as it wished",
+        "desc": "A heartbreaking fundraiser has been launched for Adeline Campbell after she was killed while at day care.",
+        "link": "https://www.dailymail.com/news/article-16370895/Baby-girl-dies-attacked-raccoon-daycare.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Kennesaw State football betting line at +6 against Tulsa as transfer portal thins both rosters",
-        "desc": "Bowl Season opens with Kennesaw State football facing Tulsa as Ladon Varnes starts at QB and the Owls ride a five-game win streak into the bowl matchup.",
-        "link": "https://www.foxnews.com/outkick-betting/kennesaw-state-football-betting-line-6-against-tulsa-transfer-portal-thins-rosters"
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Pet raccoon mauls baby girl to death at unlicensed daycare facility in Florida",
+        "desc": "Two people, including a sheriff’s deputy, have been charged.",
+        "link": "https://7news.com.au/news/pet-raccoon-mauls-baby-girl-to-death-at-unlicensed-daycare-facility-in-florida-c-23304213"
        }
       ]
      },
      {
       "id": 5,
-      "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "ts": 1797356523000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
+      "headline": "Live: Wall Street worries drive another losing session, ASX set to fall again",
+      "summary": "The ASX is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.",
+      "ts": 1797365986000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/2bcc5de27112144035164dd51dacf77e?impolicy=wcms_crop_resize&cropH=530&cropW=942&xPos=0&yPos=14&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -234,27 +264,27 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "BBC World",
+        "outlet": "ABC News",
         "lean": "centre",
-        "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-        "desc": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-        "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
+        "title": "Live: Wall Street worries drive another losing session, ASX set to fall again",
+        "desc": "The ASX is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.",
+        "link": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
        },
        {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Ukraine and Russia to hold largest-ever prisoner swap since start of war",
-        "desc": "The exchange is the only apparent concrete outcome of the latest round of US-mediated peace talks.",
-        "link": "https://7news.com.au/news/conflict/ukraine-and-russia-to-hold-largest-ever-prisoner-swap-since-start-of-war-c-23303813"
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "ASX set for losses as Wall Street declines",
+        "desc": "Stocks wavered on Wall Street as trading for big technology companies remained unsteady amid worries about AI profits, inflation and interest rates.",
+        "link": "https://www.theage.com.au/business/markets/asx-set-for-losses-as-wall-street-declines-20261216-p61mra.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 6,
-      "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "ts": 1797356291000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+      "headline": "As Trump dines with Albanese and world leaders, what is Australia chasing?",
+      "summary": "Anthony Albanese has urged world leaders to work towards a permanent ceasefire in Ukraine.",
+      "ts": 1797365115000,
+      "img": "https://assets.sbs.com.au/dims4/default/81a4ffb/2147483647/strip/false/crop/6410x2945+0+664/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F3e%2F1b%2F5826c61e41529b2f32f1052f0728%2F20261215195328150974-original.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -262,18 +292,18 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "desc": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        "outlet": "Crikey",
+        "lean": "left",
+        "title": "Albanese and world leaders urged to push US and China on AI guardrails",
+        "desc": "US President Donald Trump has said he will talk to his Chinese counterpart Xi Jinping about online guardrails, while also rejecting any \"globalist regime to restrict or over-regulate” artificial intelligence. Meanwhile, Australians are being warned to expect a summer of hacks. The post Albanese and world leaders urged to push US and China on AI guardrails appeared first on Crikey.",
+        "link": "https://www.crikey.com.au/2026/12/16/anthony-albanese-push-us-china-ai-guardrails-cyber-hack-miami-donald-trump-xi-jinping/"
        },
        {
-        "outlet": "ABC News",
+        "outlet": "SBS News",
         "lean": "centre",
-        "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's invasion",
-        "desc": "Both sides begin an annual exchange that could free up to 1,700 prisoners of war, the largest since the Ukraine war began.",
-        "link": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+        "title": "As Trump dines with Albanese and world leaders, what is Australia chasing?",
+        "desc": "Anthony Albanese has urged world leaders to work towards a permanent ceasefire in Ukraine.",
+        "link": "https://www.sbs.com.au/news/article/leaders-urge-putin-to-come-to-the-negotiating-table-as-the-russian-leader-blasts-sanctions/dqzepci25"
        }
       ]
      }
@@ -285,6 +315,111 @@
     "stories": [
      {
       "id": 7,
+      "headline": "Trump raises hope of China truce as world leaders issue urgent AI pleas",
+      "summary": "The US president said he was open to discussing AI regulations when he meets his Chinese counterpart Xi Jinping later.",
+      "ts": 1797368420000,
+      "img": "https://static.ffx.io/images/$zoom_0.3265%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_379%2C$y_0/t_crop_custom/q_86%2Cf_auto/597e14fd39b762ed3086e6c98afeeb462baaa9f3",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "Trump raises hope of China truce as world leaders issue urgent AI pleas",
+        "desc": "The US president said he was open to discussing AI regulations when he meets his Chinese counterpart Xi Jinping later.",
+        "link": "https://www.theage.com.au/politics/federal/trump-raises-hope-of-china-truce-as-world-leaders-issue-urgent-ai-pleas-20261216-p61mrp.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "headline": "Mamdani’s rent freeze faces an affordability reckoning as socialists eye 2028",
+      "summary": "New York City Mayor Zohran Mamdani's rent freeze may backfire, experts warn, as rent control discourages rental housing supply and rents rise.",
+      "ts": 1797367363000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Zohran-Mamdani-City-Hall-interview.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "Mamdani’s rent freeze faces an affordability reckoning as socialists eye 2028",
+        "desc": "New York City Mayor Zohran Mamdani's rent freeze may backfire, experts warn, as rent control discourages rental housing supply and rents rise.",
+        "link": "https://www.foxnews.com/politics/mamdani-rent-freeze-faces-affordability-reckoning-socialists-eye-2028"
+       }
+      ]
+     },
+     {
+      "id": 9,
+      "headline": "NY Dems’ new law reducing violent criminal sentences signed just days before fatal subway beating",
+      "summary": "Jacky Liang's NYC subway killing came just five days after New York Gov. Kathy Hochul signed a law allowing plea deals below mandatory minimums.",
+      "ts": 1797362608000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/kathy-hochul-jacky-liang.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "NY Dems’ new law reducing violent criminal sentences signed just days before fatal subway beating",
+        "desc": "Jacky Liang's NYC subway killing came just five days after New York Gov. Kathy Hochul signed a law allowing plea deals below mandatory minimums.",
+        "link": "https://www.foxnews.com/politics/ny-dems-new-law-reducing-violent-criminal-sentences-signed-days-before-fatal-subway-beating"
+       }
+      ]
+     },
+     {
+      "id": 10,
+      "headline": "Blue city council battles mayor over police budget cuts after illegal immigrant accused of killing local chief",
+      "summary": "Democratic Mayor Jacob Frey threatens a veto as the Minneapolis City Council's 2027 budget plan cuts civilian police jobs ahead of Tuesday's final vote.",
+      "ts": 1797362571000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/minneapolis-police-chief-billy-peterson.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "Blue city council battles mayor over police budget cuts after illegal immigrant accused of killing local chief",
+        "desc": "Democratic Mayor Jacob Frey threatens a veto as the Minneapolis City Council's 2027 budget plan cuts civilian police jobs ahead of Tuesday's final vote.",
+        "link": "https://www.foxnews.com/politics/blue-city-council-battles-mayor-police-budget-cuts-illegal-immigrant-accused-killing-local-chief"
+       }
+      ]
+     },
+     {
+      "id": 11,
+      "headline": "Gun laws post-Bondi: how have they changed, and what’s left to do?",
+      "summary": "A year ago this week, 15 victims were killed, and many more injured, at a community Chanukah celebration at Bondi Beach in New South Wales. A 16th victim injured in the shootings died last month. It was Australia’s deadliest mass shooting since the Port Arthur massacre in Tasmania in 1996. The horror of this antisemitic terrorist attack prompted Prime Minister Anthony Albanese to convene an emerge",
+      "ts": 1797361283000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Conversation",
+        "lean": "centre",
+        "title": "Gun laws post-Bondi: how have they changed, and what’s left to do?",
+        "desc": "A year ago this week, 15 victims were killed, and many more injured, at a community Chanukah celebration at Bondi Beach in New South Wales. A 16th victim injured in the shootings died last month. It was Australia’s deadliest mass shooting since the Port Arthur massacre in Tasmania in 1996. The horror of this antisemitic terrorist attack prompted Prime Minister Anthony Albanese to convene an emerge",
+        "link": "https://theconversation.com/gun-laws-post-bondi-how-have-they-changed-and-whats-left-to-do-298985"
+       }
+      ]
+     },
+     {
+      "id": 12,
       "headline": "Obama, quick to comment on George Floyd, is silent on Jacky Liang killing",
       "summary": "Former President Barack Obama, who quickly addressed George Floyd's death in 2020, has not yet spoken out about the deadly November 2026 attack against Jacky Liang.",
       "ts": 1797360941000,
@@ -303,111 +438,6 @@
         "link": "https://www.foxnews.com/politics/obama-quick-comment-george-floyd-silent-jacky-liang-killing"
        }
       ]
-     },
-     {
-      "id": 8,
-      "headline": "Mamdani blames NY law for shielding 12-year-old subway beating suspect — a law his fellow Dems could change",
-      "summary": "Sen. Steve Chan says New York Mayor Zohran Mamdani pushed youth-offender protections that shield a 12-year-old suspect in chef Jacky Liang's killing.",
-      "ts": 1797357388000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/nyc-thanksgiving-eve-attack_1_.png?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Mamdani blames NY law for shielding 12-year-old subway beating suspect — a law his fellow Dems could change",
-        "desc": "Sen. Steve Chan says New York Mayor Zohran Mamdani pushed youth-offender protections that shield a 12-year-old suspect in chef Jacky Liang's killing.",
-        "link": "https://www.foxnews.com/politics/mamdani-blames-ny-law-shielding-12-year-old-subway-beating-suspect-law-fellow-dems-could-change"
-       }
-      ]
-     },
-     {
-      "id": 9,
-      "headline": "Hochul signs law allowing prosecutors and judges to get around mandatory minimum sentences in some cases",
-      "summary": "New York Gov. Kathy Hochul signed a plea-deal law days before Jacky Liang's deadly Brooklyn subway attack, and one teen's case could test it.",
-      "ts": 1797356191000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/kathy-hochul-12-15.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Hochul signs law allowing prosecutors and judges to get around mandatory minimum sentences in some cases",
-        "desc": "New York Gov. Kathy Hochul signed a plea-deal law days before Jacky Liang's deadly Brooklyn subway attack, and one teen's case could test it.",
-        "link": "https://www.foxnews.com/politics/hochul-signs-law-allowing-prosecutors-judges-get-around-mandatory-minimum-sentences-some-cases"
-       }
-      ]
-     },
-     {
-      "id": 10,
-      "headline": "Russia breaks down how Trump could end Ukraine war after Biden, Europe fell short: ‘Much more realistic’",
-      "summary": "Kirill Dmitriev says Trump's team is driving a \"much more realistic\" peace plan, as a Christmas ceasefire and a prisoner exchange of 3,400 take shape.",
-      "ts": 1797353278000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/putin-g20-video-link.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Russia breaks down how Trump could end Ukraine war after Biden, Europe fell short: ‘Much more realistic’",
-        "desc": "Kirill Dmitriev says Trump's team is driving a \"much more realistic\" peace plan, as a Christmas ceasefire and a prisoner exchange of 3,400 take shape.",
-        "link": "https://www.foxnews.com/politics/russia-breaks-down-how-trump-could-end-ukraine-war-after-biden-europe-fell-short-much-more-realistic"
-       }
-      ]
-     },
-     {
-      "id": 11,
-      "headline": "Revealed: Who will lose access to the NDIS in the next four years",
-      "summary": "Officials are still wrangling over the health minister’s ambitious overhaul of the NDIS, but more than 23,000 children already left the scheme in the last financial year.",
-      "ts": 1797351600000,
-      "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/8830046b424871fe067d1c13e9236cd0b404aab36ba52e5433481577c80e63b2",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Federal Politics",
-        "lean": "left",
-        "title": "Revealed: Who will lose access to the NDIS in the next four years",
-        "desc": "Officials are still wrangling over the health minister’s ambitious overhaul of the NDIS, but more than 23,000 children already left the scheme in the last financial year.",
-        "link": "https://www.theage.com.au/politics/federal/revealed-who-will-lose-access-to-the-ndis-in-the-next-four-years-20261216-p61mkn.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
-       }
-      ]
-     },
-     {
-      "id": 12,
-      "headline": "‘Sickening’ Pelosi tribute from President Bush sparks conservative firestorm",
-      "summary": "George W. Bush praised outgoing Rep. Nancy Pelosi in a video statement played at George Washington University, drawing swift criticism on social media.",
-      "ts": 1797351433000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/bush-pelosi-hug.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "‘Sickening’ Pelosi tribute from President Bush sparks conservative firestorm",
-        "desc": "George W. Bush praised outgoing Rep. Nancy Pelosi in a video statement played at George Washington University, drawing swift criticism on social media.",
-        "link": "https://www.foxnews.com/politics/sickening-pelosi-tribute-president-bush-sparks-conservative-firestorm"
-       }
-      ]
      }
     ]
    },
@@ -417,34 +447,6 @@
     "stories": [
      {
       "id": 13,
-      "headline": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "ts": 1797360560000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-        "desc": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-        "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
-       },
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-        "desc": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs. Increases in traffic from AI bots and scrapers are making th",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
-       }
-      ]
-     },
-     {
-      "id": 14,
       "headline": "Google’s Lyria 4 lays out a song’s structure before generating it",
       "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song. ",
       "ts": 1797358337000,
@@ -472,7 +474,70 @@
       ]
      },
      {
+      "id": 14,
+      "headline": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "summary": "You can mount the 15-inch Skylight Calendar on a wall or prop it up on a kitchen counter, like so. | Image: Skylight Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy",
+      "ts": 1797366600000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+        "desc": "You can mount the 15-inch Skylight Calendar on a wall or prop it up on a kitchen counter, like so. | Image: Skylight Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy",
+        "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal"
+       }
+      ]
+     },
+     {
       "id": 15,
+      "headline": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "summary": "Cases of the parasitic flies have tripled since the start of November.",
+      "ts": 1797363878000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+        "desc": "Cases of the parasitic flies have tripled since the start of November.",
+        "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
+       }
+      ]
+     },
+     {
+      "id": 16,
+      "headline": "Grand Theft Auto VI on PS5 is discounted for the first time",
+      "summary": "The redemption code will come in the form of a tracking number. | Image: Rockstar Games Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version for $69.99, which is $10 off the usual ",
+      "ts": 1797363185000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+        "desc": "The redemption code will come in the form of a tracking number. | Image: Rockstar Games Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version for $69.99, which is $10 off the usual ",
+        "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale"
+       }
+      ]
+     },
+     {
+      "id": 17,
       "headline": "Bluesky gets an edit button",
       "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images or video, you can edit alt text. The edit history on a post is also public, meaning you can check and compare edits wit",
       "ts": 1797362136000,
@@ -493,7 +558,7 @@
       ]
      },
      {
-      "id": 16,
+      "id": 18,
       "headline": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
       "summary": "Unlike most pairs of wireless earbuds, the charging case for Anker’s Soundcore Liberty 5 Pro features a nifty little screen. | Image: The Verge If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally r",
       "ts": 1797361476000,
@@ -512,48 +577,6 @@
         "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale"
        }
       ]
-     },
-     {
-      "id": 17,
-      "headline": "Of course the Avengers sat down with Kai Cenat",
-      "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led to a steady stream of interview clips hitting the internet. Most of these video interviews - espe",
-      "ts": 1797361200000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&strip=all&crop=36.183750915527%2C14.69395382032%2C63.816249084473%2C85.30604617968&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "Of course the Avengers sat down with Kai Cenat",
-        "desc": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led to a steady stream of interview clips hitting the internet. Most of these video interviews - espe",
-        "link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers"
-       }
-      ]
-     },
-     {
-      "id": 18,
-      "headline": "AI is getting smarter — and better at hiding what it’s up to",
-      "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the",
-      "ts": 1797361200000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "AI is getting smarter — and better at hiding what it’s up to",
-        "desc": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
-       }
-      ]
      }
     ]
    },
@@ -563,6 +586,34 @@
     "stories": [
      {
       "id": 19,
+      "headline": "Woolworths faces stock crisis as investigators target ‘criminal gangs’",
+      "summary": "The country’s largest supermarket chain has been unable to use critical logistics systems for more than a week amid a huge hack that has suppliers worried.",
+      "ts": 1797366290000,
+      "img": "https://static.ffx.io/images/$zoom_0.2684%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_111/t_crop_custom/q_86%2Cf_auto/5e609d4d7a03ad8ed9f521303e542e89ebe065df",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Investigators probing whether ‘criminal gangs’ are behind Woolworths attacks",
+        "desc": "Home Affairs Minister Tony Burke met with retailers and major suppliers in a closed-door meeting to respond to the attacks that have crippled the supermarket giant.",
+        "link": "https://www.theage.com.au/business/companies/investigators-probing-whether-criminal-gangs-are-behind-woolworths-attacks-20261216-p61mrn.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+       },
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Woolworths faces stock crisis as investigators target ‘criminal gangs’",
+        "desc": "The country’s largest supermarket chain has been unable to use critical logistics systems for more than a week amid a huge hack that has suppliers worried.",
+        "link": "https://www.afr.com/companies/retail/woolworths-faces-stock-crisis-as-investigators-target-criminal-gangs-20261216-p61mkq?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 20,
       "headline": "Warren Buffett will donate fortune to employees as well as charity",
       "summary": "Warren Buffett's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.",
       "ts": 1797285244000,
@@ -590,32 +641,11 @@
       ]
      },
      {
-      "id": 20,
-      "headline": "SA businesses hunt savings with 'cheaper serviettes' and offshoring",
-      "summary": "Small South Australian business owners say they are under increasing pressure to save every dollar they can with people spending less and a \"mountain of red tape\" to deal with.",
-      "ts": 1797361734000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/bb2875c5699f978b23a254bfe5edff42?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "SA businesses hunt savings with 'cheaper serviettes' and offshoring",
-        "desc": "Small South Australian business owners say they are under increasing pressure to save every dollar they can with people spending less and a \"mountain of red tape\" to deal with.",
-        "link": "https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974"
-       }
-      ]
-     },
-     {
       "id": 21,
-      "headline": "ASX set for losses as Wall Street declines",
-      "summary": "Stocks wavered on Wall Street as trading for big technology companies remained unsteady amid worries about AI profits, inflation and interest rates.",
-      "ts": 1797358560000,
-      "img": "https://static.ffx.io/images/$zoom_0.2789%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_66%2C$y_0/t_crop_custom/q_86%2Cf_auto/b0113c39752e95c518f279f4e0e7376552c803a9",
+      "headline": "Upskilling unicorn Go1 reveals heavy loss in Australia",
+      "summary": "Go1 is now profitable internationally, but sustained investment in R&D in home market has led to net loss of more than $150 million in Australia over two years.",
+      "ts": 1797368009000,
+      "img": "https://static.ffx.io/images/$zoom_0.295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_758%2C$y_237/t_crop_custom/q_86%2Cf_auto/dc902d3b5e00bab81626e4046dc09651cf7e3e21",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -623,20 +653,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "ASX set for losses as Wall Street declines",
-        "desc": "Stocks wavered on Wall Street as trading for big technology companies remained unsteady amid worries about AI profits, inflation and interest rates.",
-        "link": "https://www.theage.com.au/business/markets/asx-set-for-losses-as-wall-street-declines-20261216-p61mra.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Upskilling unicorn Go1 reveals heavy loss in Australia",
+        "desc": "Go1 is now profitable internationally, but sustained investment in R&D in home market has led to net loss of more than $150 million in Australia over two years.",
+        "link": "https://www.afr.com/technology/upskilling-unicorn-go1-reveals-heavy-loss-in-australia-20261216-p61mij?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 22,
-      "headline": "How this 11th-century estate reinvented itself as a wellness retreat",
-      "summary": "Where many stately homes in the UK have turned to garden tours and high teas to pay the bills, Broughton is offering moon bathing in the rain and crystal beds.",
-      "ts": 1797357600000,
-      "img": "https://static.ffx.io/images/$zoom_0.2648%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_95/t_crop_custom/q_86%2Cf_auto/abbe1aeeb8b82b7301d78bee7153847d03f8a135",
+      "headline": "PM welcomes Trump’s AI guardrail shift as ‘positive step’",
+      "summary": "Anthony Albanese has warned fellow G20 leaders they will lose the support of their populations if they let artificial intelligence rip in their societies.",
+      "ts": 1797367672000,
+      "img": "https://static.ffx.io/images/$zoom_0.2238%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/0b0a8079643471844feb800623c7e2bab34fdff4",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -646,18 +676,18 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "How this 11th-century estate reinvented itself as a wellness retreat",
-        "desc": "Where many stately homes in the UK have turned to garden tours and high teas to pay the bills, Broughton is offering moon bathing in the rain and crystal beds.",
-        "link": "https://www.afr.com/life-and-luxury/travel/how-this-11th-century-estate-reinvented-itself-as-a-wellness-retreat-20261216-p60e83?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "PM welcomes Trump’s AI guardrail shift as ‘positive step’",
+        "desc": "Anthony Albanese has warned fellow G20 leaders they will lose the support of their populations if they let artificial intelligence rip in their societies.",
+        "link": "https://www.afr.com/politics/federal/a-positive-step-pm-welcomes-trump-s-change-of-heart-on-ai-20261216-p61mr4?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 23,
-      "headline": "What wins over 30 years – family home upgrade or geared shares?",
-      "summary": "With CGT and negative gearing changes starting next year, we weigh the benefits of a tax-free home upgrade against borrowing to invest in shares.",
-      "ts": 1797357600000,
-      "img": "https://static.ffx.io/images/$zoom_0.3309%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/f8e17e02c6f96eab3cb371cfd26f6994a5dcae41fdbd4621f1209bdd8eb2be52",
+      "headline": "ASX to fall; Dow slides as investor angst persists",
+      "summary": "Australian shares to open lower; Wall Street hit by broad selling wave; Barron’s tips potential further 20pc drop for Nvidia; US rates headed higher. Follow live.",
+      "ts": 1797367080000,
+      "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/32437f5c8bfd2415073fd80dd4a01c4703486a1ff5b291a29ca1a62bfda7c344",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -667,18 +697,18 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "What wins over 30 years – family home upgrade or geared shares?",
-        "desc": "With CGT and negative gearing changes starting next year, we weigh the benefits of a tax-free home upgrade against borrowing to invest in shares.",
-        "link": "https://www.afr.com/wealth/personal-finance/what-wins-over-30-years-family-home-upgrade-or-geared-shares-20261216-p61byo?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "ASX to fall; Dow slides as investor angst persists",
+        "desc": "Australian shares to open lower; Wall Street hit by broad selling wave; Barron’s tips potential further 20pc drop for Nvidia; US rates headed higher. Follow live.",
+        "link": "https://www.afr.com/markets/equity-markets/asx-to-fall-dow-slides-as-investor-angst-persists-20261216-p61mr7?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 24,
-      "headline": "Mining heir has quietly been buying up big in Perth real estate",
-      "summary": "The granddaughter of iron ore pioneer Peter Wright has bought office buildings, heritage pubs and vacant land in an aggressive property portfolio expansion.",
-      "ts": 1797357600000,
-      "img": "https://static.ffx.io/images/$zoom_1.1767%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_56/t_crop_custom/q_86%2Cf_auto/4ca87f6f21d35ce83a2ea0b57d6f6ceae6683a2b1d7fbe5ce5ef9dd946e4683a",
+      "headline": "Electric vehicle tax break blows out by $1.8b",
+      "summary": "A generous incentive for EVs will cost the budget more than $11 billion over the next four years, despite attempts to rein it in.",
+      "ts": 1797366377000,
+      "img": "https://static.ffx.io/images/$zoom_0.41906493055555555%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_198%2C$y_132/t_crop_custom/q_86%2Cf_auto/e9145257cdc5ef49d450a254b5c06d01c9293a13d57cfcd1071784df5d30f79c",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -688,9 +718,9 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Mining heir has quietly been buying up big in Perth real estate",
-        "desc": "The granddaughter of iron ore pioneer Peter Wright has bought office buildings, heritage pubs and vacant land in an aggressive property portfolio expansion.",
-        "link": "https://www.afr.com/property/commercial/mining-heir-has-quietly-been-buying-up-big-in-perth-real-estate-20261216-p61jb2?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Electric vehicle tax break blows out by $1.8b",
+        "desc": "A generous incentive for EVs will cost the budget more than $11 billion over the next four years, despite attempts to rein it in.",
+        "link": "https://www.afr.com/policy/energy-and-climate/electric-vehicle-tax-break-blows-out-by-1-8-billion-20261215-p61mos?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      }
@@ -702,10 +732,10 @@
     "stories": [
      {
       "id": 25,
-      "headline": "Big-money Pakistan Super League offers have rocked foundations - Fleming",
-      "summary": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
-      "ts": 1797336406000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abc2/live/c185a370-f87c-11f1-9aef-8f395e25563d.jpg",
+      "headline": "Prince William criticises football finance regulations",
+      "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
+      "ts": 1797366936000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f96/live/58f8d650-f8c3-11f1-a579-c307dab33d90.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -715,32 +745,18 @@
        {
         "outlet": "BBC Sport",
         "lean": "centre",
-        "title": "Big-money Pakistan Super League offers have rocked foundations - Fleming",
-        "desc": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Mitch Marsh set to earn $13m after signing richest deal in Pakistan Super League history",
-        "desc": "The Aussie veteran will get paid a staggering amount over the next three years.",
-        "link": "https://7news.com.au/sport/cricket/mitch-marsh-set-to-earn-13m-after-signing-richest-deal-in-pakistan-super-league-history-c-23298777"
-       },
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Mitch Marsh signs huge T20 contract worth reported $13m in Pakistan",
-        "desc": "The deal would make the Australian T20 captain the highest-paid player in PSL history.",
-        "link": "https://www.abc.net.au/news/2026-12-15/mitch-marsh-signs-huge-t20-contract-worth-reported-13m/107500092"
+        "title": "Prince William criticises football finance regulations",
+        "desc": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
       "id": 26,
-      "headline": "David Warner criticises 'narrative' as he reveals personal toll of Sandpaper saga",
-      "summary": "Speaking for the first time since he was pulled from Fox Cricket's television coverage, David Warner has revealed the personal toll of the recent rehashing of Sandpapergate.",
-      "ts": 1797305226000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/cb92ec2d29178a916cb2d52069304ebd?impolicy=wcms_crop_resize&cropH=2127&cropW=3782&xPos=0&yPos=197&width=862&height=485",
+      "headline": "Fowler goal drought officially over after 48-hour wait",
+      "summary": "It took two days, but the WSL confirms Mary Fowler's goal drought is officially over.",
+      "ts": 1797365949000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/ebbf86f6f0569a3f79e156171d5e6d63?impolicy=wcms_crop_resize&cropH=2566&cropW=4562&xPos=0&yPos=115&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -750,80 +766,17 @@
        {
         "outlet": "ABC Sport",
         "lean": "centre",
-        "title": "David Warner criticises 'narrative' as he reveals personal toll of Sandpaper saga",
-        "desc": "Speaking for the first time since he was pulled from Fox Cricket's television coverage, David Warner has revealed the personal toll of the recent rehashing of Sandpapergate.",
-        "link": "https://www.abc.net.au/news/2026-12-15/dave-warner-pat-cummins-usman-khawaja-sandpaper/107502148"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "David Warner ‘still mates’ with Pat Cummins despite ongoing fallout to sandpaper scandal",
-        "desc": "The former opener had a ‘good conversation’ with the captain.",
-        "link": "https://7news.com.au/sport/cricket/david-warner-still-mates-with-pat-cummins-despite-ongoing-fallout-to-sandpaper-scandal-c-23300059"
+        "title": "Fowler goal drought officially over after 48-hour wait",
+        "desc": "It took two days, but the WSL confirms Mary Fowler's goal drought is officially over.",
+        "link": "https://www.abc.net.au/news/2026-12-16/mary-fowler-goal-manchester-city-crystal-palace-wsl/107504690"
        }
       ]
      },
      {
       "id": 27,
-      "headline": "Cruz Hewitt earns dream grand slam debut with wildcard entry at Australian Open",
-      "summary": "The son of former world No.1 Lleyton has broken through after failing to qualify the past two years.",
-      "ts": 1797281289000,
-      "img": "https://images.7news.com.au/publication/C-23298633/005c7b81eb31771fd19f5ae5015fad2e3e1a7a1f-16x9-x0y2w1280h720.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Cruz Hewitt earns dream grand slam debut with wildcard entry at Australian Open",
-        "desc": "The son of former world No.1 Lleyton has broken through after failing to qualify the past two years.",
-        "link": "https://7news.com.au/sport/tennis/cruz-hewitt-earns-dream-grand-slam-debut-with-wildcard-entry-at-australian-open-c-23298633"
-       },
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Lleyton Hewitt's son awarded wildcard spot in Australian Open",
-        "desc": "Cruz Hewitt will make his hotly anticipated Australian Open main draw debut in 2027 after being awarded a prized wildcard.",
-        "link": "https://www.abc.net.au/news/2026-12-15/cruz-hewitt-granted-wildcard-to-first-australian-open-main-draw/107499946"
-       }
-      ]
-     },
-     {
-      "id": 28,
-      "headline": "Saints snap up forward Bailee Martin with AFLW top pick",
-      "summary": "AFLW number one draft pick Bailee Martin wants to march straight into St Kilda's forward line and help lift the struggling Saints back up the ladder.",
-      "ts": 1797277136000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/410c388e6a0469098e87be8ba69a9621?impolicy=wcms_crop_resize&cropH=2571&cropW=4570&xPos=0&yPos=238&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Sport",
-        "lean": "centre",
-        "title": "Saints snap up forward Bailee Martin with AFLW top pick",
-        "desc": "AFLW number one draft pick Bailee Martin wants to march straight into St Kilda's forward line and help lift the struggling Saints back up the ladder.",
-        "link": "https://www.abc.net.au/news/2026-12-15/aflw-top-draft-pick-bailee-martin-st-kilda-saints/107499928"
-       },
-       {
-        "outlet": "7News Sport",
-        "lean": "centre",
-        "title": "Saints snap up forward Bailee Martin with prized AFLW top pick",
-        "desc": "The 18-year-old rising star is expected to slot straight into St Kilda’s struggling forward line.",
-        "link": "https://7news.com.au/sport/aflw/saints-snap-up-forward-bailee-martin-with-prized-aflw-top-pick-c-23297783"
-       }
-      ]
-     },
-     {
-      "id": 29,
       "headline": "Hockey and equestrian miss out on automatic 2032 Olympics spots",
       "summary": "Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.",
-      "ts": 1797361871000,
+      "ts": 1797365009000,
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d33/live/b5d804a0-f8b8-11f1-906a-7134ca70d12f.jpg",
       "divergent": null,
       "left_view": null,
@@ -841,7 +794,28 @@
       ]
      },
      {
-      "id": 30,
+      "id": 28,
+      "headline": "McGrath stars in Aussie ODI win over Sri Lanka",
+      "summary": "Tahlia McGrath claims her first international five-wicket haul, spearheading Australia's dominant ODI win over Sri Lanka.",
+      "ts": 1797363238000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/0e1a9b71b4f69beabe634a50a3b50730?impolicy=wcms_crop_resize&cropH=1020&cropW=1813&xPos=0&yPos=296&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "McGrath stars in Aussie ODI win over Sri Lanka",
+        "desc": "Tahlia McGrath claims her first international five-wicket haul, spearheading Australia's dominant ODI win over Sri Lanka.",
+        "link": "https://www.abc.net.au/news/2026-12-16/cricket-australia-defeats-sri-lanka-odi-tahlia-mcgrath/107504634"
+       }
+      ]
+     },
+     {
+      "id": 29,
       "headline": "Senedd welcomes WRU plan to review cutting region",
       "summary": "A Senedd committee tells the Welsh Rugby Union that it welcomes the governing body reviewing the decision to cut a professional side.",
       "ts": 1797360735000,
@@ -860,6 +834,27 @@
         "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmq8lnzyj8v8o?at_medium=RSS&at_campaign=rss"
        }
       ]
+     },
+     {
+      "id": 30,
+      "headline": "Root 'grateful' for grandfather's influence",
+      "summary": "England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.",
+      "ts": 1797356589000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5cd/live/298627f0-f8ab-11f1-94a5-a7bbb50a8a75.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC Sport",
+        "lean": "centre",
+        "title": "Root 'grateful' for grandfather's influence",
+        "desc": "England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.",
+        "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss"
+       }
+      ]
      }
     ]
    },
@@ -869,10 +864,10 @@
     "stories": [
      {
       "id": 31,
-      "headline": "From ‘One Piece’ To ‘JoJo’s Bizarre Adventure’: The Broad Museum To Celebrate The Art Of Manga With Landmark Los Angeles Exhibition",
-      "summary": "The Broad in downtown Los Angeles will host the Southern California debut of Art of Manga, the first large-scale exhibition in the Americas dedicated to exploring the Japanese art form and its global cultural influence, opening May 22 and running through October 10, 2027. The exhibition, which premiered at the de Young Museum in San […]",
-      "ts": 1797359954000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/The-Art-of-Manga.jpg",
+      "headline": "Oscar Shortlists Analysis: Why ‘The Odyssey’ Is Still The One To Beat",
+      "summary": "As expected, Christopher Nolan’s The Odyssey comfortably leads all films in the just-released Oscar Shortlists. The epic tale based on a 3,000-year-old literary masterpiece is mentioned in seven categories — the most it could possibly get from the 12 categories shortlists: Cinematography, Sound, Visual Effects, Makeup & Hairstyling, Original Score, Original Song and Casting. This […]",
+      "ts": 1797367609000,
+      "img": "https://deadline.com/wp-content/uploads/2023/01/GettyImages-2999807.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -882,25 +877,32 @@
        {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "From ‘One Piece’ To ‘JoJo’s Bizarre Adventure’: The Broad Museum To Celebrate The Art Of Manga With Landmark Los Angeles Exhibition",
-        "desc": "The Broad in downtown Los Angeles will host the Southern California debut of Art of Manga, the first large-scale exhibition in the Americas dedicated to exploring the Japanese art form and its global cultural influence, opening May 22 and running through October 10, 2027. The exhibition, which premiered at the de Young Museum in San […]",
-        "link": "https://deadline.com/2026/12/the-broad-art-of-manga-exhibition-los-angeles-2027-1237250935/"
+        "title": "Oscar Shortlists Analysis: Why ‘The Odyssey’ Is Still The One To Beat",
+        "desc": "As expected, Christopher Nolan’s The Odyssey comfortably leads all films in the just-released Oscar Shortlists. The epic tale based on a 3,000-year-old literary masterpiece is mentioned in seven categories — the most it could possibly get from the 12 categories shortlists: Cinematography, Sound, Visual Effects, Makeup & Hairstyling, Original Score, Original Song and Casting. This […]",
+        "link": "https://deadline.com/2026/12/oscar-shortlists-analysis-2027-1237251034/"
        },
        {
-        "outlet": "Anime News Network",
+        "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "Jujutsu Kaisen, One Piece Manga Rank on NYT December Bestseller List",
-        "desc": "The first volume of Gege Akutami's Jujutsu Kaisen manga ranked at #7 on The New York Times' monthly Graphic Books and Manga bestseller list released in...",
-        "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-14/jujutsu-kaisen-one-piece-manga-rank-on-nyt-december-bestseller-list/.244779"
+        "title": "Avengers: Doomsday Tracking For All-Time Box Office Record Opening Weekend",
+        "desc": "Avengers: Doomsday is expected to bring chaos to theaters, as new projections put it on track for an all-time box office record for its opening.",
+        "link": "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-record-projections/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
+        "desc": "SPOILER ALERT: This article discusses several key possible plot points in “Avengers: Doomsday,” the Marvel movie set to hit theaters this Friday. An offshore gambling site said Tuesday it was “forced” to suspend most wagers for Marvel’s “Avengers: Doomsday” after unusual activity led it to suspect key plot points have been made public. According to […]",
+        "link": "https://variety.com/2026/film/news/avengers-doomsday-betting-suspended-plot-leaks-1236975682/"
        }
       ]
      },
      {
       "id": 32,
-      "headline": "‘S.W.A.T. Exiles’ Renewed for Season 2 at Starz After Solid Premiere",
-      "summary": "“S.W.A.T.” continues to live on. The spinoff series “S.W.A.T. Exiles,” which was originally ordered to series by Sony Pictures Television without a home — before eventually landing at Starz — has now been picked up for a second season. Sony had already committed to a second season before the show even launched, and Starz has […]",
-      "ts": 1797357600000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/swatex-106_-Hate-Crime_Zyra-Gorecki-Cassidy-Reed-Freddy-Miyares-Ethan-Cole-Lucy-Barrett-Sammy-Sam-Bishop-Adain-Bradley-Malik-Anderson-Shemar-Moore-Daniel-Hondo-Harrelson.jpg",
+      "headline": "Shawn Hatosy Joins Elisabeth Moss In ‘The Break-In’ Peacock Drama Series",
+      "summary": "Shawn Hatosy is set to star opposite fellow Emmy winner Elisabeth Moss in The Break-In, Peacock’s new drama series written and executive produced by All Her Fault creator/executive producer Megan Gallagher and produced by Carnival Films, the company behind the hit Peacock limited series starring Sarah Snook. In The Break-In, adapted from the domestic mystery […]",
+      "ts": 1797366672000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Shawn-Hatosy-.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -908,27 +910,27 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "‘S.W.A.T. Exiles’ Renewed for Season 2 at Starz After Solid Premiere",
-        "desc": "“S.W.A.T.” continues to live on. The spinoff series “S.W.A.T. Exiles,” which was originally ordered to series by Sony Pictures Television without a home — before eventually landing at Starz — has now been picked up for a second season. Sony had already committed to a second season before the show even launched, and Starz has […]",
-        "link": "https://variety.com/2026/tv/news/swat-exiles-renewed-season-2-starz-1236974611/"
-       },
-       {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "Starz Picks Up Season 2 Of ‘S.W.A.T. Exiles’",
-        "desc": "Hondo and his team are back after Starz acquired the second season of S.W.A.T. Exiles. Starz struck a deal with Sony Pictures Television, which renewed the show earlier this summer as part of its unorthodox approach to the spin-off. The cable network premiered the ten-episode drama series, which stars and is exec produced by Shemar […]",
-        "link": "https://deadline.com/2026/12/starz-season-2-swat-exiles-1237250167/"
+        "title": "Shawn Hatosy Joins Elisabeth Moss In ‘The Break-In’ Peacock Drama Series",
+        "desc": "Shawn Hatosy is set to star opposite fellow Emmy winner Elisabeth Moss in The Break-In, Peacock’s new drama series written and executive produced by All Her Fault creator/executive producer Megan Gallagher and produced by Carnival Films, the company behind the hit Peacock limited series starring Sarah Snook. In The Break-In, adapted from the domestic mystery […]",
+        "link": "https://deadline.com/2026/12/shawn-hatosy-cast-elisabeth-moss-the-break-peacock-1237251066/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "‘The Pitt’ Star Shawn Hatosy Joins Elisabeth Moss in ‘The Break-In’ Limited Series at Peacock",
+        "desc": "Shawn Hatosy has joined the upcoming Peacock limited series “The Break-In,” Variety has learned. Hatosy will star alongside previously announced lead Elisabeth Moss. The show is based on the Katherine Faulkner novel of the same name and hails from much of the same team behind the Peacock series “All Her Fault.” The official logline for […]",
+        "link": "https://variety.com/2026/tv/news/the-pitt-shawn-hatosy-elisabeth-moss-the-break-in-peacock-1236975603/"
        }
       ]
      },
      {
       "id": 33,
-      "headline": "The Gilded Age’s Real-Life Connection To Tiffany & Co. Explained",
-      "summary": "The fourth season of HBO’s popular historical drama, The Gilded Age, has a connection to the luxury jewelry and design house, Tiffany & Co.",
-      "ts": 1797362119000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-gilded-age-tiffany-jewelry-1.jpg",
+      "headline": "High Potential Season 3 Unveils Morgan’s New Hunt For Wagner’s Killer",
+      "summary": "High Potential is coming back for its third season in January, and to get fans ready, ABC has released a trailer that teases shocking developments.",
+      "ts": 1797366047000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/kaitlin-olson-as-morgan-and-daniel-sunjata-as-karadec-in-high-potential.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -938,60 +940,25 @@
        {
         "outlet": "Screen Rant",
         "lean": "centre",
-        "title": "The Gilded Age’s Real-Life Connection To Tiffany & Co. Explained",
-        "desc": "The fourth season of HBO’s popular historical drama, The Gilded Age, has a connection to the luxury jewelry and design house, Tiffany & Co.",
-        "link": "https://screenrant.com/gilded-age-tiffany-collaboration/"
+        "title": "High Potential Season 3 Unveils Morgan’s New Hunt For Wagner’s Killer",
+        "desc": "High Potential is coming back for its third season in January, and to get fans ready, ABC has released a trailer that teases shocking developments.",
+        "link": "https://screenrant.com/high-potential-season-3-trailer-wagner-killer-hunt-morgan/"
+       },
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "New Digimon TV Anime's Video Unveils Cast, Staff, Digimon Crest Azul Title, April 4 Debut",
+        "desc": "New series stars Reiji Kawashima, Marina Inoue, more; debuts on April 4",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-15/new-digimon-tv-anime-video-unveils-cast-staff-digimon-crest-azul-title-april-4-debut/.244807"
        }
       ]
      },
      {
       "id": 34,
-      "headline": "Project Hail Mary Ending Explained: What Happens To Grace (And The Big Secret About His Mission)",
-      "summary": "Project Hail Mary's ending comes with a major reveal about Grace and the reason for his mission into space, all while paying off his emotional growth.",
-      "ts": 1797361803000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/project-hail-mary-ending.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "Project Hail Mary Ending Explained: What Happens To Grace (And The Big Secret About His Mission)",
-        "desc": "Project Hail Mary's ending comes with a major reveal about Grace and the reason for his mission into space, all while paying off his emotional growth.",
-        "link": "https://screenrant.com/project-hail-mary-ending-explained/"
-       }
-      ]
-     },
-     {
-      "id": 35,
-      "headline": "Prime Video’s R-Rated Bestselling Novel Adaptation Officially Returns In Just 2 Months",
-      "summary": "Prime Video's upcoming romantic comedy sequel has received a major update, more than three years after the first installment's successful release.",
-      "ts": 1797361598000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/nicholas-galitzine-singing-in-red-white-and-royal-blue.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "Prime Video’s R-Rated Bestselling Novel Adaptation Officially Returns In Just 2 Months",
-        "desc": "Prime Video's upcoming romantic comedy sequel has received a major update, more than three years after the first installment's successful release.",
-        "link": "https://screenrant.com/red-white-royal-wedding-prime-video-release-date/"
-       }
-      ]
-     },
-     {
-      "id": 36,
-      "headline": "Oscars Shortlists Announced in 12 Categories: ‘The Odyssey’ and ‘La Bola Negra’ Dominate",
-      "summary": "The Academy of Motion Picture Arts and Sciences has unveiled its shortlists in 12 categories for the 99th Oscars, offering the first official look at which films are still standing as awards season heads into the holidays. The lists narrow the field in animated short film, casting, cinematography, documentary feature, documentary short, international feature, live […]",
-      "ts": 1797361415000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/the-odyssey-la-bola-negra.jpg",
+      "headline": "Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’",
+      "summary": "Johnny Depp has been pretty quiet for a while. He has mostly stayed out of the spotlight since his high-profile legal battle against Amber Heard, making arthouse films outside of Hollywood. And for “Ebenezer,” his first major production in eight years, he has stayed in the Scrooge character off screen, avoiding questions from press. That […]",
+      "ts": 1797365772000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/P108UPK1-e1797363188311.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1001,9 +968,65 @@
        {
         "outlet": "Variety",
         "lean": "centre",
-        "title": "Oscars Shortlists Announced in 12 Categories: ‘The Odyssey’ and ‘La Bola Negra’ Dominate",
-        "desc": "The Academy of Motion Picture Arts and Sciences has unveiled its shortlists in 12 categories for the 99th Oscars, offering the first official look at which films are still standing as awards season heads into the holidays. The lists narrow the field in animated short film, casting, cinematography, documentary feature, documentary short, international feature, live […]",
-        "link": "https://variety.com/2026/film/awards/oscars-shortlists-2027-full-list-1236975202/"
+        "title": "Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’",
+        "desc": "Johnny Depp has been pretty quiet for a while. He has mostly stayed out of the spotlight since his high-profile legal battle against Amber Heard, making arthouse films outside of Hollywood. And for “Ebenezer,” his first major production in eight years, he has stayed in the Scrooge character off screen, avoiding questions from press. That […]",
+        "link": "https://variety.com/2026/tv/news/johnny-depp-netflix-documentary-1236975596/"
+       },
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "Johnny Depp Docuseries Set At Netflix",
+        "desc": "Johnny Depp is to open his personal archive for a four-part docuseries for Netflix. Allen Hughes, the Menace II Society filmmaker who has directed docs including The Defiant Ones and Dear Mama, will direct the series. Hughes and his brother Albert worked with Depp on the 2001 film From Hell. Depp will sit for interviews […]",
+        "link": "https://deadline.com/2026/12/johnny-depp-docuseries-netflix-1237251011/"
+       }
+      ]
+     },
+     {
+      "id": 35,
+      "headline": "Crunchyroll Announces Massive Winter 2027 Anime Lineup",
+      "summary": "The biggest dedicated streaming platform has massive series coming for 2027, including multiple big returns and a potential mainstream sensation.",
+      "ts": 1797364819000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/crunchyroll-winter-2027-lineup-with-green-yuri.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "Crunchyroll Announces Massive Winter 2027 Anime Lineup",
+        "desc": "The biggest dedicated streaming platform has massive series coming for 2027, including multiple big returns and a potential mainstream sensation.",
+        "link": "https://screenrant.com/crunchyroll-winter-2027-lineup/"
+       },
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "Crunchyroll Announces Release Schedule for Winter 2027 Season",
+        "desc": "The Guy She Was Interested In Wasn't a Guy at All, Sekiro: No Defeat, Mashle: Magic and Muscles Season 3, more anime",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816"
+       }
+      ]
+     },
+     {
+      "id": 36,
+      "headline": "Why There Are No New NCIS, New York, & Origins Tonight (Dec 15) & When They Return For Fresh Episodes",
+      "summary": "NCIS, NCIS: New York, and NCIS: Origins are all set tor return early in 2027 on CBS after their holiday break, which leaves no new episodes this week.",
+      "ts": 1797368418000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3258040_ncor_s3_1368b.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "Why There Are No New NCIS, New York, & Origins Tonight (Dec 15) & When They Return For Fresh Episodes",
+        "desc": "NCIS, NCIS: New York, and NCIS: Origins are all set tor return early in 2027 on CBS after their holiday break, which leaves no new episodes this week.",
+        "link": "https://screenrant.com/ncis-new-york-origins-no-new-episode-december-15-2026-reason-return-when/"
        }
       ]
      }
@@ -1012,38 +1035,38 @@
   ],
   "sourcesOk": [
    "The Age",
-   "ABC News",
-   "BBC World",
-   "BBC Tech",
-   "Fox News",
-   "Fox News Politics",
-   "Ars Technica",
-   "The Verge",
-   "The Age Federal Politics",
-   "The Conversation",
-   "AFR",
    "Crikey",
+   "Ars Technica",
    "The Age Business",
-   "Fox Business",
-   "Variety",
+   "AFR",
    "Deadline",
-   "Anime News Network",
-   "ABC Sport",
-   "BBC Sport",
-   "ABC Business",
-   "Screen Rant",
-   "SBS News",
-   "Daily Mail Australia",
+   "The Verge",
+   "ABC News",
    "7News",
-   "7News Sport"
+   "Variety",
+   "Fox Business",
+   "ABC Business",
+   "ABC Sport",
+   "Anime News Network",
+   "Fox News",
+   "The Age Federal Politics",
+   "Fox News Politics",
+   "The Conversation",
+   "BBC World",
+   "BBC Sport",
+   "BBC Tech",
+   "Screen Rant",
+   "Daily Mail Australia",
+   "SBS News"
   ],
   "sourcesFailed": [
    "Guardian Australia",
    "Guardian AU Politics",
    "Guardian Tech",
    "Guardian AU Business",
+   "Guardian Film",
    "Guardian AU Sport",
-   "Guardian Film"
+   "7News Sport"
   ]
  },
  "releases": {
@@ -1234,15 +1257,15 @@
   {
    "title": "The Voice of Hind Rajab (2025) - Free to Stream @ SBS On Demand",
    "link": "https://www.ozbargain.com.au/node/989070",
-   "votes": 191,
-   "neg": 1,
+   "votes": 211,
+   "neg": 0,
    "category": "Entertainment",
    "ts": 1797328937000
   },
   {
    "title": "Jimmy Choo Rose Passion Eau de Parfum 100ml $29.99 (RRP $191) + Delivery ($0 C&C/ in-Store) @ Chemist Warehouse",
    "link": "https://www.ozbargain.com.au/node/988960",
-   "votes": 150,
+   "votes": 154,
    "neg": 0,
    "category": "Health & Beauty",
    "ts": 1797292137000
@@ -1258,15 +1281,23 @@
   {
    "title": "Quilton 3-Ply Toilet Tissue 48 Pack (1 x 48 Rolls) $22.99 ($20.69 S&S) + Delivery ($0 Prime / $59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/989049",
-   "votes": 92,
+   "votes": 97,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1797319304000
   },
   {
+   "title": "$2 off $15, $4 off $30, $8 off $69, $14 off $109, $25 off $209, $40 off $329 (in USD) Spend on Selected Items @ AliExpress",
+   "link": "https://www.ozbargain.com.au/node/989052",
+   "votes": 81,
+   "neg": 0,
+   "category": "Other",
+   "ts": 1797321648000
+  },
+  {
    "title": "Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs",
    "link": "https://www.ozbargain.com.au/node/988988",
-   "votes": 77,
+   "votes": 79,
    "neg": 0,
    "category": "Computing",
    "ts": 1797299988000
@@ -1274,82 +1305,74 @@
   {
    "title": "Free 'Beach Passport' Training Course + 150 Qantas Points for Completion @ Surf Life Saving Australia",
    "link": "https://www.ozbargain.com.au/node/988986",
-   "votes": 76,
+   "votes": 77,
    "neg": 0,
    "category": "Sports & Outdoors",
    "ts": 1797299337000
   },
   {
-   "title": "$2 off $15, $4 off $30, $8 off $69, $14 off $109, $25 off $209, $40 off $329 (in USD) Spend on Selected Items @ AliExpress",
-   "link": "https://www.ozbargain.com.au/node/989052",
-   "votes": 74,
-   "neg": 0,
-   "category": "Other",
-   "ts": 1797321648000
-  },
-  {
    "title": "High Interest Savings Account 6.55% p.a. Interest on Balance up to $250K for 4 Months (No Hoops, New Customers Only) @ Rabobank",
    "link": "https://www.ozbargain.com.au/node/989002",
-   "votes": 64,
+   "votes": 69,
    "neg": 0,
    "category": "Financial",
    "ts": 1797304333000
   },
   {
-   "title": "8 Pieces Wicked Boneless for $8.95 Pickup @ KFC (Online/App Order Required)",
-   "link": "https://www.ozbargain.com.au/node/988998",
-   "votes": 54,
-   "neg": 0,
-   "category": "Dining & Takeaway",
-   "ts": 1797303522000
-  },
-  {
-   "title": "Place a Ban on All Credit Checks 21 Day Start, Can Be Extended @ Experian",
+   "title": "Free 21-Day Credit Check Ban, Extendable to 12 Months @ Experian",
    "link": "https://www.ozbargain.com.au/node/989067",
-   "votes": 53,
+   "votes": 60,
    "neg": 1,
    "category": "Financial",
    "ts": 1797327374000
   },
   {
+   "title": "8 Pieces Wicked Boneless for $8.95 Pickup @ KFC (Online/App Order Required)",
+   "link": "https://www.ozbargain.com.au/node/988998",
+   "votes": 55,
+   "neg": 0,
+   "category": "Dining & Takeaway",
+   "ts": 1797303522000
+  },
+  {
    "title": "Ryobi 36V HP Brushless 1200 PSI Pressure Washer Tool Only $149 (Was $349) Delivered (C&C/In-Store) + $60 eGift Card @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/988975",
-   "votes": 51,
+   "votes": 52,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1797295460000
   },
   {
-   "title": "Bluey's Supermarket Playset $39, Disney 50cm Large Plush Pooh & Others $19 + Delivery ($0 with OnePass/C&C/in-Store) @ Target",
-   "link": "https://www.ozbargain.com.au/node/989005",
-   "votes": 48,
-   "neg": 0,
-   "category": "Toys & Kids",
-   "ts": 1797305281000
-  },
-  {
-   "title": "Tefal Inicio Sandwich Press 4-Slice GC27B8 $49.97 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/988999",
-   "votes": 46,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1797303603000
-  },
-  {
    "title": "[Back Order] Apple Mac Mini M6, 16GB RAM, 256GB SSD $1281.55 Delivered @ Mwave",
    "link": "https://www.ozbargain.com.au/node/989056",
-   "votes": 45,
+   "votes": 50,
    "neg": 0,
    "category": "Computing",
    "ts": 1797323398000
   },
   {
-   "title": "$10 Promo Credit on $250 Amazon Gift Card Spend in 1 Transaction (First 5,000 Orders) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/989030",
-   "votes": 45,
+   "title": "Bluey's Supermarket Playset $39, Disney 50cm Large Plush Pooh & Others $19 + Delivery ($0 with OnePass/C&C/in-Store) @ Target",
+   "link": "https://www.ozbargain.com.au/node/989005",
+   "votes": 49,
    "neg": 0,
-   "category": "Other",
-   "ts": 1797312095000
+   "category": "Toys & Kids",
+   "ts": 1797305281000
+  },
+  {
+   "title": "Claude Duet US$500/Week Promotional Credit for Eligible Paid Pro, Max, Ultra & Team Plans Until 8 Jan 2027 @ Claude",
+   "link": "https://www.ozbargain.com.au/node/988985",
+   "votes": 47,
+   "neg": 0,
+   "category": "Computing",
+   "ts": 1797299327000
+  },
+  {
+   "title": "[Used] Toshiba Portege X30: Intel Core i7-8550U, 16GB RAM, 256GB SSD, FHD Touchscreen, Win11 $239 Delivered & More @ corporatepc",
+   "link": "https://www.ozbargain.com.au/node/988970",
+   "votes": 46,
+   "neg": 0,
+   "category": "Computing",
+   "ts": 1797294257000
   }
  ],
  "carried": {}
