@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T22:53:56.791Z",
+ "generatedAt": "2026-12-17T23:00:24.392Z",
  "markets": {
   "items": [
    {
@@ -8,7 +8,7 @@
     "name": "S&P/ASX 200 index",
     "fmt": "index",
     "price": 8724.4,
-    "chgPct": 0.02981260027433983,
+    "chgPct": -1.2887071858220085,
     "high52": 9296.7,
     "off52": -6.155947809437769
    },
@@ -18,7 +18,7 @@
     "name": "Global Shares ETF",
     "fmt": "aud",
     "price": 86.48,
-    "chgPct": -0.0000038817454434127475,
+    "chgPct": 1.1343677225316646,
     "high52": 88.31,
     "off52": -2.0722454988110046
    },
@@ -28,7 +28,7 @@
     "name": "Australia 200 ETF",
     "fmt": "aud",
     "price": 146.18,
-    "chgPct": 0.0000050104112216409145,
+    "chgPct": 0.09586874849609338,
     "high52": 155.03,
     "off52": -5.708572534348187
    },
@@ -38,7 +38,7 @@
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
     "price": 60.2,
-    "chgPct": -0.0000012673412634780442,
+    "chgPct": 2.2418459713642496,
     "high52": 65.18,
     "off52": -7.640380484811297
    },
@@ -48,7 +48,7 @@
     "name": "Semiconductor ETF",
     "fmt": "aud",
     "price": 31.44,
-    "chgPct": -0.0000016986565102949065,
+    "chgPct": 5.080213635795991,
     "high52": 47.78,
     "off52": -34.19840937630808
    },
@@ -57,10 +57,10 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6448,
-    "chgPct": 0.2768413702415959,
+    "price": 0.6449,
+    "chgPct": 0.2923929895608004,
     "high52": 0.7277,
-    "off52": -11.392057166414729
+    "off52": -11.378315239796617
    }
   ],
   "failed": [],
@@ -99,20 +99,20 @@
     "chgPct": 4.004355090792844
    },
    {
+    "sym": "WOW.AX",
+    "name": "Woolworths",
+    "market": "ASX",
+    "price": 35.76,
+    "currency": "AUD",
+    "chgPct": -3.8709697134577956
+   },
+   {
     "sym": "META",
     "name": "Meta",
     "market": "US",
     "price": 703.8,
     "currency": "USD",
     "chgPct": 3.8190951425859785
-   },
-   {
-    "sym": "AMZN",
-    "name": "Amazon",
-    "market": "US",
-    "price": 259.43,
-    "currency": "USD",
-    "chgPct": 3.6517667342051072
    }
   ]
  },
@@ -125,6 +125,41 @@
     "stories": [
      {
       "id": 0,
+      "headline": "Philippines VP Sara Duterte impeached, barred from politics for life",
+      "summary": "The daughter of former president Rodrigo Duterte had been the frontrunner to become president in 2028, until now.",
+      "ts": 1797548099000,
+      "img": "https://assets.sbs.com.au/dims4/default/3fd6c9d/2147483647/strip/false/crop/1600x735+0+166/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F5e%2Fa7%2F4d5d334f4b36ab4913c4c9fd6415%2F20261218156747658992-original.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Philippines VP Sara Duterte impeached, barred from politics for life",
+        "desc": "The daughter of former president Rodrigo Duterte had been the frontrunner to become president in 2028, until now.",
+        "link": "https://www.sbs.com.au/news/article/philippines-vp-sara-duterte-impeached-barred-from-politics-for-life/h0lqss6ow"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "desc": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+        "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Philippine senators vote to oust Vice President Sara Duterte",
+        "desc": "The court found Duterte guilty of amassing unexplained wealth.",
+        "link": "https://7news.com.au/news/crime/philippine-senators-vote-to-oust-vice-president-sara-duterte-c-23314342"
+       }
+      ]
+     },
+     {
+      "id": 1,
       "headline": "Antisemitism royal commission to deliver final report one year after Bondi attack",
       "summary": "Almost 350 witnesses and more than 20,000 submissions have informed a landmark report, but some findings will remain out of public view.",
       "ts": 1797547115000,
@@ -159,7 +194,7 @@
       ]
      },
      {
-      "id": 1,
+      "id": 2,
       "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "ts": 1797546097000,
@@ -194,7 +229,7 @@
       ]
      },
      {
-      "id": 2,
+      "id": 3,
       "headline": "Fans in awe as golf great Rory McIlroy pulls off freak shot with putter: ‘Can’t stop watching’",
       "summary": "‘Now that is something I have never seen in my life.’",
       "ts": 1797544404000,
@@ -229,7 +264,7 @@
       ]
      },
      {
-      "id": 3,
+      "id": 4,
       "headline": "Republicans and Democrats unite to override Donald Trump’s last-minute Epstein files veto",
       "summary": "The major act of defiance followed chaos in the chamber at midnight after the president attempted to block a bill that would force the release of more files on Jeffrey Epstein.",
       "ts": 1797542651000,
@@ -264,7 +299,7 @@
       ]
      },
      {
-      "id": 4,
+      "id": 5,
       "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
       "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
       "ts": 1797542550000,
@@ -299,7 +334,7 @@
       ]
      },
      {
-      "id": 5,
+      "id": 6,
       "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
       "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "ts": 1797542429000,
@@ -330,34 +365,6 @@
         "title": "Republicans chastise Trump's commerce secretary over Nvidia scandal",
         "desc": "Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, with one responding to his evidence by saying: \"Anybody with a brain above a single cell organism knows that's not true.\"",
         "link": "https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342"
-       }
-      ]
-     },
-     {
-      "id": 6,
-      "headline": "Live: Coles says 'shop early' but only for what you need, US markets soar, Aussie dollar recovers",
-      "summary": "Coles has urged customers to only buy what they need. Wall Street soared boosted by AI firms and the Aussie dollar has recovered slightly. Follow the day's events and insights from our business reporters on the ABC News live markets blog.",
-      "ts": 1797547697000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/e1e9f93d047e35984ad8e62a2ee1395b?impolicy=wcms_crop_resize&cropH=1406&cropW=2500&xPos=0&yPos=130&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Coles issues urgent advice to Aussie shoppers as Woolworths cyberattack puts unprecedented pressure on supplies",
-        "desc": "Coles has warned it may struggle to keep up with Christmas demand.",
-        "link": "https://www.dailymail.com/news/article-16378275/coles-woolworths-supply-issues.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Live: Coles says 'shop early' but only for what you need, US markets soar, Aussie dollar recovers",
-        "desc": "Coles has urged customers to only buy what they need. Wall Street soared boosted by AI firms and the Aussie dollar has recovered slightly. Follow the day's events and insights from our business reporters on the ABC News live markets blog.",
-        "link": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
        }
       ]
      }
@@ -968,7 +975,7 @@
      {
       "id": 31,
       "headline": "Guy Ritchie Sets New Peacock TV Series With ’80s Icon",
-      "summary": "Eddie Murphy and Guy Ritchie are teaming up to bring audiences a brand-new Peacock drama series, marking an interesting collaboration.",
+      "summary": "Guy Ritchie sets a new Peacock TV series alongside an iconic star from the 1980s, marking an interesting collaboration between the two talents.",
       "ts": 1797547786000,
       "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/guy-ritchie-at-the-london-premiere-of-mobland.jpg",
       "divergent": null,
@@ -981,7 +988,7 @@
         "outlet": "Screen Rant",
         "lean": "centre",
         "title": "Guy Ritchie Sets New Peacock TV Series With ’80s Icon",
-        "desc": "Eddie Murphy and Guy Ritchie are teaming up to bring audiences a brand-new Peacock drama series, marking an interesting collaboration.",
+        "desc": "Guy Ritchie sets a new Peacock TV series alongside an iconic star from the 1980s, marking an interesting collaboration between the two talents.",
         "link": "https://screenrant.com/eddie-murphy-guy-ritchie-the-chairman-peacock-order/"
        },
        {
@@ -1093,6 +1100,27 @@
      },
      {
       "id": 35,
+      "headline": "Prime Video's Chris Evans Action Movie With Near-Perfect RT Audience Score Has One Of Its Best Casts",
+      "summary": "Chris Evans' action movie is climbing Prime Video's charts as Avengers: Doomsday deals with controversy, and it has one of the streamer's best casts.",
+      "ts": 1797548073000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/chris-evans-looking-confused-as-he-is-interrogated-in-red-one.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "Prime Video's Chris Evans Action Movie With Near-Perfect RT Audience Score Has One Of Its Best Casts",
+        "desc": "Chris Evans' action movie is climbing Prime Video's charts as Avengers: Doomsday deals with controversy, and it has one of the streamer's best casts.",
+        "link": "https://screenrant.com/prime-video-red-one-action-movie-cast-best/"
+       }
+      ]
+     },
+     {
+      "id": 36,
       "headline": "‘Gilded Age’ Hits New Viewership High With Season 4 Penultimate Episode",
       "summary": "In what is almost becoming a cliche at this point, “The Gilded Age” has once again hit a new series high in viewership. Season 4 Episode 7 of the hit HBO period drama pulled in 5.4 million U.S. viewers across all platforms in its first three days of availability. That beats the previous high of […]",
       "ts": 1797547463000,
@@ -1111,57 +1139,36 @@
         "link": "https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/"
        }
       ]
-     },
-     {
-      "id": 36,
-      "headline": "Marva Nabili, Iranian American Director of ‘The Sealed Soil,’ Dies at 85",
-      "summary": "Marva Nabili, an Iranian American filmmaker, died at her home in New York City on Nov. 21. She was 85. Born in Tehran in 1941, Nabili was a director, screenwriter, painter and poet. Her work reflected her interest in individual freedom, cultural identity and the quiet struggles of people living within restrictive societies. She directed […]",
-      "ts": 1797547443000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/DarrenPhotoofMarva.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Marva Nabili, Iranian American Director of ‘The Sealed Soil,’ Dies at 85",
-        "desc": "Marva Nabili, an Iranian American filmmaker, died at her home in New York City on Nov. 21. She was 85. Born in Tehran in 1941, Nabili was a director, screenwriter, painter and poet. Her work reflected her interest in individual freedom, cultural identity and the quiet struggles of people living within restrictive societies. She directed […]",
-        "link": "https://variety.com/2026/film/news/marva-nabili-dead-sealed-soil-1236978404/"
-       }
-      ]
      }
     ]
    }
   ],
   "sourcesOk": [
-   "Crikey",
    "The Age",
-   "ABC News",
+   "Crikey",
+   "BBC World",
+   "7News",
    "The Age Federal Politics",
    "Fox News Politics",
-   "BBC World",
-   "Ars Technica",
    "Fox News",
+   "ABC News",
+   "The Conversation",
    "The Age Business",
    "The Verge",
-   "AFR",
-   "The Conversation",
-   "Deadline",
-   "ABC Sport",
-   "Variety",
-   "Fox Business",
+   "Ars Technica",
    "BBC Tech",
+   "AFR",
    "BBC Sport",
+   "Fox Business",
+   "Deadline",
+   "7News Sport",
+   "Variety",
    "ABC Business",
    "Screen Rant",
-   "7News",
+   "ABC Sport",
    "SBS News",
    "Daily Mail Australia",
-   "Anime News Network",
-   "7News Sport"
+   "Anime News Network"
   ],
   "sourcesFailed": [
    "Guardian Australia",
@@ -1236,7 +1243,7 @@
    {
     "title": "Crystal Lake",
     "year": "2026",
-    "rating": 7.5,
+    "rating": 7.8,
     "genres": [
      "Drama",
      "Horror",
