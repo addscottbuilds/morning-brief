@@ -6,7 +6,7 @@ paid services required once deployed to GitHub Pages.
 **Sections:** GPS-local weather with rain chart (Open-Meteo) · ASX/FX watchlist
 + big-mover board (Yahoo Finance) · cross-spectrum news digest with genre tabs
 and narrative-split detection · sport scores, fixtures and ladders (AFL,
-Premier League, F1 — ESPN) · word of the day with pronunciation audio ·
+Premier League, cricket, BBL and F1 — ESPN) · word of the day with pronunciation audio ·
 OzBargain deals sheet (pull down) · time-sensitive countdowns · focus
 checklist · daily Wordle, 5×5 mini crossword and Connections.
 
@@ -48,7 +48,9 @@ checklist · daily Wordle, 5×5 mini crossword and Connections.
 
 The daily refresh validates the candidate before overwriting `data/data.json`.
 It requires a current Sydney preparation time, a market list and at least one
-readable news headline. After Pages deploys, the same workflow reads the public
+readable news headline. Before writing to main, the refresh checks for a newer
+valid edition and retries a concurrent write without merging generated JSON.
+A superseded run skips its own deployment. After Pages deploys, the same workflow reads the public
 digest up to four times. Only a readable current edition at least as new as
 the build lets the workflow continue to an eligible notification.
 

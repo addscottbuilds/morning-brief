@@ -1,6 +1,6 @@
 // Install a coherent app shell for offline use. The digest checks the network
 // and keeps a readable saved copy if that check fails.
-const CACHE = "morning-brief-v50";
+const CACHE = "morning-brief-v51";
 const SHELL = [
   "./edition-v34.html",
   "./css/edition-base.css",
@@ -10,7 +10,8 @@ const SHELL = [
   "./js/config.js",
   "./js/edition-theme.js",
   "./js/news-redesign.js?v=47",
-  "./js/edition-app.js?v=45",
+  "./js/bbl.js",
+  "./js/edition-app.js?v=46",
   "./js/wordle-edition.js",
   "./js/crossword-edition.js",
   "./js/connections.js",
