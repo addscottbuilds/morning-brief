@@ -35,6 +35,10 @@
       link.addEventListener("click", updateLink);
       const offerEdition = () => { updateLink(); link.hidden = false; };
 
+      // An older controller can serve this page but never answer the edition
+      // check. Keep a direct route available even if registration stalls.
+      const recovery = setTimeout(offerEdition, 3500);
+
       function checkEdition() {
         const controller = workers.controller;
         if (!controller || ready) return;
@@ -45,9 +49,10 @@
           channel.port1.close();
           if (data !== "morning-brief-edition-ready" || ready) return;
           ready = true;
+          clearTimeout(recovery);
           const editing = document.activeElement?.matches("input, textarea, select, [contenteditable]:not([contenteditable=false])");
           if (!interacted && !editing && !document.querySelector("dialog[open]") && Date.now() - started < 10000) {
-            location.reload();
+            location.replace(editionURL());
           } else {
             offerEdition();
           }
@@ -56,13 +61,17 @@
           controller.postMessage("morning-brief-edition-check", [channel.port2]);
         } catch {
           clearTimeout(timeout);
+          clearTimeout(timeout);
           channel.port1.close();
+          offerEdition();
         }
       }
       workers.addEventListener("controllerchange", checkEdition);
-      workers.register("sw.js", { updateViaCache: "none" }).then(checkEdition).catch(() => {
-        if (!workers.controller) offerEdition();
-      });
+      try {
+        workers.register("sw.js", { updateViaCache: "none" }).then(checkEdition, offerEdition);
+      } catch {
+        offerEdition();
+      }
     }, { once: true });
   })();
 </script>

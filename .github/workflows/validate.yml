@@ -12,4 +12,4 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: node --test tests/publication.test.mjs tests/push.test.mjs .github/morning-brief-timer/worker.test.mjs
+      - run: node --test tests/*.test.mjs .github/morning-brief-timer/worker.test.mjs
