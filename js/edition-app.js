@@ -1359,7 +1359,7 @@
   // Sept 2026; month queries (dates=YYYYMM) still work. Fetch every month the
   // window touches (padded a day for timezone edges), merge, and let the
   // caller filter to the exact window.
-  async function espnWindow(path, from, to) {
+  async function espnWindow(path, from, to, timeout = 0) {
     const lo = new Date(from.getTime() - 86400000), hi = new Date(to.getTime() + 86400000);
     const months = [];
     for (let y = lo.getUTCFullYear(), m = lo.getUTCMonth();
@@ -1368,12 +1368,14 @@
       months.push(`${y}${String(m + 1).padStart(2, "0")}`);
     }
     const pages = await Promise.all(months.map(async ym => {
+      const controller = timeout ? new AbortController() : null;
+      const abort = controller ? setTimeout(() => controller.abort(), timeout) : null;
       try {
-        const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/${path}/scoreboard?dates=${ym}`);
+        const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/${path}/scoreboard?dates=${ym}`, controller ? { signal: controller.signal } : undefined);
         if (!r.ok) return null;
         const { events } = await r.json();
         return Array.isArray(events) ? events : null;
-      } catch { return null; }
+      } catch { return null; } finally { if (abort !== null) clearTimeout(abort); }
     }));
     const byId = new Map();
     for (const page of pages) for (const event of page || []) byId.set(String(event.id), event);
@@ -1389,7 +1391,7 @@
       const teams = lg.type === "cricket" ? e.competitors : e.competitions?.[0]?.competitors;
       const scores = (teams || []).slice(0, 2).map(team => {
         const name = team.team?.abbreviation || team.abbreviation || team.displayName;
-        const score = team.score;
+        const score = lg.key === "bbl" ? (team.score || "").split(" (")[0] : team.score;
         return name && (Number.isFinite(score) || (typeof score === "string" && score.trim()))
           ? name + " " + score : "";
       });
@@ -1403,7 +1405,7 @@
     let anyLive = false, failed = 0;
     const checkedEvents = new Map();
 
-    // Australia matches always; Big Bash / Ashes / World Cups by name; plus
+    // Australia matches always; Ashes / World Cups by name; plus
     // any international between two full-member nations so the section has
     // life when Australia is between series.
     async function cricketBlock(lg) {
@@ -1413,7 +1415,11 @@
       const leagues = data?.sports?.[0]?.leagues;
       if (!Array.isArray(leagues)) throw new Error("Invalid cricket scores");
       const evs = [];
-      for (const l of leagues) for (const e of l.events || []) evs.push({ e, league: l.name || "" });
+      await bbl; // only use generic BBL results if the dedicated feed had none
+      for (const l of leagues) {
+        if (bblAvailable && MorningBriefBbl.isLeague(l)) continue; // shown in its dedicated block
+        for (const e of l.events || []) evs.push({ e, league: l.name || "" });
+      }
       const isAus = t => /^Australia( Women| A)?$/.test(t);
       const isNation = t => CRICKET_NATIONS.some(n => t === n || t === n + " Women");
       const marquee = /big bash|bbl|ashes|world cup|champions trophy/i;
@@ -1433,6 +1439,28 @@
       return `<div class="sport-league"><div class="sport-lg-label">${esc(lg.label)}</div><div class="wc-list">${rows.join("")}</div></div>`;
     }
 
+    async function bblBlock() {
+      const label = "Big Bash League (BBL)";
+      const lg = { key: "bbl", label, type: "cricket" };
+      const shell = html => `<div class="sport-league"><div class="sport-lg-label">${label}</div>${html}</div>`;
+      const noData = '<div class="muted-cell">BBL scores and fixtures are temporarily unavailable.</div>';
+      try {
+        const { results, upcoming, incomplete } = await MorningBriefBbl.load(espnWindow);
+        if (!results.length && !upcoming.length) return incomplete ? shell(noData) : "";
+        bblAvailable = true;
+        const rows = (events, title) => events.length ? `<div class="sport-lg-label">${title}</div><div class="wc-list">${events.map(e => {
+          checkedEvents.set(e.id, { e, lg });
+          return cricketRow(e, "BBL");
+        }).join("")}</div>` : "";
+        return shell(rows(results, "Recent results") + rows(upcoming, "Upcoming games") +
+          (incomplete && (results.length < 2 || upcoming.length < 2) ? '<div class="muted-cell">Some BBL matches may be unavailable.</div>' : ""));
+      } catch {
+        return shell(noData);
+      }
+    }
+
+    let bblAvailable = false;
+    const bbl = bblBlock();
     const blocks = await Promise.all((CFG.sports || []).map(async lg => {
       if (lg.type === "cricket") {
         try {
@@ -1472,7 +1500,7 @@
       return `<div class="sport-league"><div class="sport-lg-label">${esc(lg.label)}</div><div class="wc-list">${rows.join("")}</div></div>`;
     }));
 
-    const html = blocks.filter(Boolean).join("");
+    const html = [...blocks, await bbl].filter(Boolean).join("");
     $("sport-section").hidden=false;
     if (failed) {
       const message = failed === 1 ? "One league check was incomplete." : failed + " league checks were incomplete.";

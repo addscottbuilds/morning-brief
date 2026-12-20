@@ -36,7 +36,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     outputs:
-      prepared_at: ${{ steps.edition.outputs.prepared_at }}
+      publish: ${{ steps.publish.outputs.publish }}
+      prepared_at: ${{ steps.publish.outputs.prepared_at }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -50,25 +51,15 @@ jobs:
           # and narrative-divergence analysis. Without it the digest still
           # ships with clustered headlines grouped by outlet lean.
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      - name: Identify the verified edition
-        id: edition
-        run: |
-          stamp=$(node scripts/verify-edition.mjs)
-          echo "prepared_at=$stamp" >> "$GITHUB_OUTPUT"
-      - name: Commit and push
-        run: |
-          git config user.name "morning-brief-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add data/data.json
-          git diff --cached --quiet || git commit -m "Daily data refresh"
-          # another run may have committed the push marker since checkout
-          git pull --rebase
-          git push
+      - name: Compare and publish the verified digest
+        id: publish
+        run: node scripts/publish-digest.mjs
 
   # Deploy from this workflow directly — commits made with GITHUB_TOKEN don't
   # trigger the push-based deploy workflow, and this skips the shared queue.
   prepare_pages:
     needs: refresh
+    if: needs.refresh.outputs.publish == 'true'
     runs-on: ubuntu-latest
     env:
       PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
@@ -134,7 +125,11 @@ jobs:
   # separate daily markers. A temporary failure remains eligible for recovery.
   push:
     needs: [refresh, deploy]
-    if: ${{ github.event_name != 'workflow_dispatch' || inputs.notify }}
+    if: >-
+      ${{ !cancelled() && needs.refresh.result == 'success'
+      && (needs.deploy.result == 'success'
+        || (needs.refresh.outputs.publish == 'false' && needs.deploy.result == 'skipped'))
+      && (github.event_name != 'workflow_dispatch' || inputs.notify) }}
     runs-on: ubuntu-latest
     concurrency:
       group: morning-push
