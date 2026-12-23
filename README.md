@@ -20,10 +20,11 @@ checklist · daily Wordle, 5×5 mini crossword and Connections.
 - With an optional `ANTHROPIC_API_KEY` repo secret, Claude writes neutral
   summaries and flags stories where left/right coverage genuinely diverges
   (who believes what + common ground). Without it, the digest still works with
-  clustered headlines grouped by outlet lean. The news builder retains recent
-  editorial stories without per-category or per-feed story-count limits. It puts
-  corroborated reporting first and only groups articles when their headlines
-  and supporting event details agree with every member of the group.
+  clustered headlines grouped by outlet lean. The news builder considers all recent
+  editorial stories, groups articles only when event details agree across every
+  member, then curates a readable shortlist by freshness, topic relevance,
+  impact and independent coverage. The reading budget expands on busy news days
+  rather than filling a fixed quota on quiet days.
 - Puzzles are fully offline: answers rotate daily through a pre-shuffled
   Wordle list, a validated bank of 5×5 word squares (`data/crosswords.json` —
   every row *and* column is a real word), and a Connections bank
