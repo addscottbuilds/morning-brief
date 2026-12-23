@@ -1,0 +1,84 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { clusterCategory, sameStory } from "../scripts/news-clustering.mjs";
+
+const fixture = JSON.parse(readFileSync(new URL("./fixtures/news-regression-2026-12-24.json", import.meta.url)));
+const titles = group => group.sources.map(source => source.title);
+const pair = (a,b) => sameStory(a,b);
+const separate = items => {
+  const stories = clusterCategory(items);
+  assert.equal(stories.length, items.length);
+  assert.ok(stories.every(s => s.sources.length === 1 && !s.hasBothSides));
+};
+
+test("Dec 24: the priest, Russell Brand and Christmas social media story are not the same event", () => separate(fixture.top[0]));
+test("Dec 24: separate Sydney-Hobart features, and unrelated policy announcements from the same meeting", () => {
+  separate(fixture.top[2]);
+  separate(fixture.top[3]);
+});
+test("Dec 24: the same movie name does not establish the same story; trailers aren't sufficient either", () => {
+  separate(fixture.entertainment[0]);
+  separate(fixture.entertainment[1]);
+});
+test("Dec 24: morning and previous-session market reports remain separate", () => separate(fixture.business[0]));
+test("Dec 24: genuine coverage across publishers remains joined", () => {
+  for (const items of [fixture.top[1], fixture.tech[0], fixture.business[1], fixture.sports[1], fixture.entertainment[2]]) {
+    const stories = clusterCategory(items);
+    assert.equal(stories.length, 1, items.map(x => x.title).join(" | "));
+    assert.equal(stories[0].sources.length, items.length);
+    assert.deepEqual(new Set(titles(stories[0])), new Set(items.map(x => x.title)));
+  }
+});
+test("Dec 24: distinct tennis story is excluded from the genuine doping story", () => {
+  const stories = clusterCategory(fixture.sports[0]);
+  assert.equal(stories.length, 2);
+  assert.ok(stories.some(s => s.sources.length === 2 && s.sources.every(x => /doping/.test(x.title))));
+});
+const article = (i, title, desc = "", extra = {}) => ({
+  title, desc, outlet: "Publisher " + i, lean: i % 2 ? "left" : "right",
+  link: "https://example.com/" + i, ts: 100 + i, ...extra,
+});
+test("complete linkage rejects a bridge that overlaps two different events", () => {
+  const a = article(0, "New coastal rail station opens at Bayside with electric trains", "Bayside station opens for passengers after years of construction.");
+  const b = article(1, "Electric trains at Bayside station open as coastal rail station welcomes passengers; rival airport rail station opens", "Bayside station welcomes passengers and airport rail station opens for travellers.");
+  const c = article(2, "Rival airport rail station opens to travellers", "Airport rail station opens for travellers at the terminal.");
+  assert.ok(pair(a,b));
+  assert.ok(pair(b,c));
+  assert.equal(pair(a,c), false);
+  const groups = clusterCategory([a,b,c]);
+  assert.equal(groups.length, 2);
+  assert.ok(groups.every(g => g.sources.length < 3));
+  assert.deepEqual(clusterCategory([c,b,a]), groups);
+});
+test("retains all fresh editorial stories, including single-publisher reporting past the old limits", () => {
+  const items = Array.from({length: 80}, (_, i) => article(i, "Discovery " + String(i) + " — unique subject " + String.fromCharCode(0x400+i), "",
+    { outlet: "One publisher" }));
+  // Different article URLs/titles and no supporting event overlap.
+  const stories = clusterCategory(items);
+  assert.equal(stories.length, 80);
+  assert.equal(stories[0].ts, 179);
+  assert.equal(stories.at(-1).ts, 100);
+});
+test("canonical duplicates merge and retain only the latest article per outlet", () => {
+  const a = article(1, "Regional council approves library redesign", "A new library is approved.", { link: "https://www.example.com/library?utm_source=rss" });
+  const b = {...a, title:"New library approved by council", ts: 999, link: "https://example.com/library?utm_source=homepage"};
+  assert.equal(clusterCategory([a,b]).length,1);
+  assert.equal(clusterCategory([a,b])[0].sources[0].title,b.title);
+});
+test("clearly labelled advertising and missing article links are not news", () => {
+  const stories = clusterCategory([article(1,"Sponsored: Shop our offers"),article(2,"A genuine new research result"),article(3,"Missing link","",{link:""}),article(4,"Advertorial - Buy this now")]);
+  assert.equal(stories.length,1);
+  assert.equal(stories[0].headline,"A genuine new research result");
+});
+test("same person plus related headlines appended to a listicle must not merge", () => {
+  separate([
+    article(1, "Hollywood remembers extraordinary Clint Eastwood after death aged 96", "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."),
+    article(2, "Clint Eastwood's 10 best movies, from Dirty Harry to Unforgiven", "The late Hollywood icon acted in and directed memorable action films. Clint Eastwood dies aged 96. Arnold Schwarzenegger leads tributes."),
+  ]);
+});
+test("publisher news surfaces before secondary features without removing either", () => {
+  const s=clusterCategory([article(4,"10 best movies of the year"),article(1,"Regional council adopts climate plan")]);
+  assert.equal(s.length,2);
+  assert.equal(s[0].headline,"Regional council adopts climate plan");
+});
