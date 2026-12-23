@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import Parser from "rss-parser";
 import { clusterCategory, isEditorialItem } from "./news-clustering.mjs";
+import { curateCategory } from "./news-curation.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -261,8 +262,9 @@ async function buildNews() {
   }));
 
   let nextId = 0;
+  const newsNow = Date.now();
   const categories = CATEGORIES.map(c => {
-    const stories = clusterCategory(itemsByCat.get(c.key));
+    const stories = curateCategory(clusterCategory(itemsByCat.get(c.key)), c.key, newsNow);
     for (const s of stories) s.id = nextId++;
     return { key: c.key, label: c.label, stories };
   });
