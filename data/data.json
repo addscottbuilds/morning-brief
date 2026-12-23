@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T23:00:51.699Z",
+ "generatedAt": "2026-12-23T23:33:18.503Z",
  "markets": {
   "items": [
    {
@@ -7,65 +7,73 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 8968.5,
-    "chgPct": 2.050455711767877,
+    "price": 9023.4,
+    "chgPct": 1.6686782257685575,
     "high52": 9296.7,
-    "off52": -3.530284939817362
+    "off52": -2.9397528155151944
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 88.66,
-    "chgPct": -0.4938254564043497,
-    "high52": 89.18,
-    "off52": -0.5830903790087578
+    "price": 89.55,
+    "chgPct": 1.0038307028301872,
+    "high52": 89.55,
+    "off52": 0
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 150.17,
-    "chgPct": 0.9953578144414619,
+    "price": 151,
+    "chgPct": 0.5527081582040861,
     "high52": 155.03,
-    "off52": -3.13487712055732
+    "off52": -2.5994968715732445
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 61.43,
-    "chgPct": -1.4439303780130481,
+    "price": 62.52,
+    "chgPct": 1.7743768344607742,
     "high52": 65.18,
-    "off52": -5.753298557839838
+    "off52": -4.08100644369439
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 31.04,
-    "chgPct": -2.848202632893247,
+    "price": 31.85,
+    "chgPct": 2.609533055997645,
     "high52": 47.78,
-    "off52": -35.03557974047719
+    "off52": -33.34030975303474
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6503,
-    "chgPct": 0.1429469032965705,
+    "price": 0.6505,
+    "chgPct": 0.1737459028055004,
     "high52": 0.7277,
-    "off52": -10.636251202418583
+    "off52": -10.608767349182362
    }
   ],
   "failed": [],
-  "note": "SEMI is 35% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
+  "note": "SEMI is 33% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
+   {
+    "sym": "FMG.AX",
+    "name": "Fortescue",
+    "market": "ASX",
+    "price": 14.15,
+    "currency": "AUD",
+    "chgPct": 4.659759770012138
+   },
    {
     "sym": "NFLX",
     "name": "Netflix",
@@ -162,27 +170,6 @@
      },
      {
       "id": 3,
-      "headline": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
-      "summary": "Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.",
-      "ts": 1798052272000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/c2441d2abf39c2567cb9323ee289bf88?impolicy=wcms_crop_resize&cropH=861&cropW=1531&xPos=0&yPos=0&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
-        "desc": "Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.",
-        "link": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096"
-       }
-      ]
-     },
-     {
-      "id": 4,
       "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
       "ts": 1798024141000,
@@ -210,7 +197,7 @@
       ]
      },
      {
-      "id": 5,
+      "id": 4,
       "headline": "Man charged after 14-year-old girl allegedly sexually assaulted at popular Perth beach",
       "summary": "The 14-year-old fled the alleged attack and sought help from a member of the public, sparking a police investigation.",
       "ts": 1798066416000,
@@ -238,7 +225,7 @@
       ]
      },
      {
-      "id": 6,
+      "id": 5,
       "headline": "Adults, children missing in 'treacherous' waters off Tasmania's east coast",
       "summary": "A major air and sea search is underway for five people, including three children, off Tasmania's east coast after their boat did not return yesterday.",
       "ts": 1798059943000,
@@ -266,7 +253,7 @@
       ]
      },
      {
-      "id": 7,
+      "id": 6,
       "headline": "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
       "summary": "Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.",
       "ts": 1798054594000,
@@ -294,7 +281,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 7,
       "headline": "NASA chief says Space Force will need to guard lunar base as space grows less peaceful",
       "summary": "NASA Administrator Jared Isaacman says the Space Force must protect astronauts and lunar activity as China and Russia deploy military assets in space.",
       "ts": 1798064985000,
@@ -315,7 +302,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 8,
       "headline": "Star sailor Jackson returns to Sydney to Hobart hunting more success",
       "summary": "Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.",
       "ts": 1798055465000,
@@ -343,7 +330,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 9,
       "headline": "What is MERS, how does it spread and why are the cases in China unusual?",
       "summary": "China has recorded its first MERS cases in more than a decade, with authorities investigating the source of the infections.",
       "ts": 1798014359000,
@@ -367,6 +354,27 @@
         "title": "Deadly MERS virus detected in China, killing one as experts investigate three unexplained infections",
         "desc": "The unusual infections have prompted investigations by the World Health Organisation.",
         "link": "https://7news.com.au/news/public-health/deadly-mers-virus-detected-in-china-killing-one-as-experts-investigate-three-unexplained-infections-c-23336660"
+       }
+      ]
+     },
+     {
+      "id": 10,
+      "headline": "Police working to identify crash victim after fatal rollover near Darwin",
+      "summary": "A man has died in a single-vehicle rollover on a major Darwin road in the early hours of Christmas Eve, with investigators currently working to formally identify the victim.",
+      "ts": 1798067634000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/19393aa6147c45d917d9a91689b184e7?impolicy=wcms_crop_resize&cropH=1825&cropW=3244&xPos=760&yPos=801&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Police working to identify crash victim after fatal rollover near Darwin",
+        "desc": "A man has died in a single-vehicle rollover on a major Darwin road in the early hours of Christmas Eve, with investigators currently working to formally identify the victim.",
+        "link": "https://www.abc.net.au/news/2026-12-24/man-dies-palmerston-crash-near-gateway-shopping-centre-rollover/107534224"
        }
       ]
      },
@@ -559,27 +567,6 @@
      },
      {
       "id": 19,
-      "headline": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "ts": 1797981284000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-        "desc": "Historically, NASA has moved quickly to address issues with the cooling system.",
-        "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
-       }
-      ]
-     },
-     {
-      "id": 20,
       "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "ts": 1798062513000,
@@ -600,7 +587,7 @@
       ]
      },
      {
-      "id": 21,
+      "id": 20,
       "headline": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
       "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial Starlink service as separate from the Space Data Netwo",
       "ts": 1798062044000,
@@ -621,7 +608,7 @@
       ]
      },
      {
-      "id": 22,
+      "id": 21,
       "headline": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
       "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously - even though Tesla had once promised this would be a common practice by now.",
       "ts": 1798060162000,
@@ -642,7 +629,7 @@
       ]
      },
      {
-      "id": 23,
+      "id": 22,
       "headline": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
       "ts": 1798059650000,
@@ -663,7 +650,7 @@
       ]
      },
      {
-      "id": 24,
+      "id": 23,
       "headline": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "summary": "Without good prompts, AI writes too many words too quickly.",
       "ts": 1798050632000,
@@ -682,6 +669,27 @@
         "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
        }
       ]
+     },
+     {
+      "id": 24,
+      "headline": "US AI regulations, from principles to (a lack of) actions",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "ts": 1798041667000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "US AI regulations, from principles to (a lack of) actions",
+        "desc": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+        "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+       }
+      ]
      }
     ]
    },
@@ -692,7 +700,7 @@
      {
       "id": 25,
       "headline": "Trump trade watchdog urges new tariff hit to Australian lamb",
-      "summary": "The US International Trade Commission has recommended a new four-year regime of tariff and quota restrictions on lamb imports to protect the domestic industry.",
+      "summary": "The US International Trade Commission has recommended a four-year regime of tariff and quota restrictions on lamb imports to protect America’s domestic industry.",
       "ts": 1798066670000,
       "img": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_6/t_crop_custom/q_86%2Cf_auto/610a03b1106a97d572724de5724dc1363086bccc417143a317e839f5ba0e90d6",
       "divergent": null,
@@ -705,7 +713,7 @@
         "outlet": "AFR",
         "lean": "centre",
         "title": "Trump trade watchdog urges new tariff hit to Australian lamb",
-        "desc": "The US International Trade Commission has recommended a new four-year regime of tariff and quota restrictions on lamb imports to protect the domestic industry.",
+        "desc": "The US International Trade Commission has recommended a four-year regime of tariff and quota restrictions on lamb imports to protect America’s domestic industry.",
         "link": "https://www.afr.com/world/north-america/trump-trade-watchdog-urges-new-tariff-hit-to-australian-lamb-20261224-p61ol2?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
@@ -782,9 +790,9 @@
      },
      {
       "id": 29,
-      "headline": "ASX to rise; ART and AGL establish $5b renewables platform",
-      "summary": "Australian shares to gain; G8’s exclusivity ends without Majority Capital deal; Fortescue ends CMRG iron ore talks; US and China extend trade truce. Follow live.",
-      "ts": 1798065281000,
+      "headline": "ASX rises; ART and AGL establish $5b renewables platform",
+      "summary": "Shares open higher; G8’s exclusivity ends without Majority Capital deal; Fortescue ends CMRG iron ore talks; Woodside offloads 11 per cent Browse stake to XRG. Follow live.",
+      "ts": 1798068429000,
       "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/80433ead51bcd7d99db98a1b7ad1079744c68b1dbc127630477e9c0ec5f0d40a",
       "divergent": null,
       "left_view": null,
@@ -795,14 +803,35 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "ASX to rise; ART and AGL establish $5b renewables platform",
-        "desc": "Australian shares to gain; G8’s exclusivity ends without Majority Capital deal; Fortescue ends CMRG iron ore talks; US and China extend trade truce. Follow live.",
+        "title": "ASX rises; ART and AGL establish $5b renewables platform",
+        "desc": "Shares open higher; G8’s exclusivity ends without Majority Capital deal; Fortescue ends CMRG iron ore talks; Woodside offloads 11 per cent Browse stake to XRG. Follow live.",
         "link": "https://www.afr.com/markets/equity-markets/asx-to-rise-wall-st-higher-as-trading-volume-thins-20261224-p61ol3?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 30,
+      "headline": "ASX to rise as tech rally boosts Wall Street; US and China extend trade truce",
+      "summary": "US stocks climbed overnight in a tech-led rally as data showed economic growth remains strong, with investors also cheering the extension of the trade truce between the US and China.",
+      "ts": 1798064514000,
+      "img": "https://static.ffx.io/images/$zoom_1%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_666%2C$y_687/t_crop_custom/q_86%2Cf_auto/5be9958d44cd13273ffab8cfbcfc0cdf744fe79d",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "ASX to rise as tech rally boosts Wall Street; US and China extend trade truce",
+        "desc": "US stocks climbed overnight in a tech-led rally as data showed economic growth remains strong, with investors also cheering the extension of the trade truce between the US and China.",
+        "link": "https://www.theage.com.au/business/markets/asx-to-rise-as-tech-rally-boosts-wall-street-us-and-china-extend-trade-truce-20261224-p61olt.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+       }
+      ]
+     },
+     {
+      "id": 31,
       "headline": "Bad news for travellers: Aussie dollar tipped to weaken further in 2027",
       "summary": "The exchange rate with the US dollar has lost about 10 per cent since the middle of the year, as markets bet the Reserve Bank will start cutting interest rates in 2027.",
       "ts": 1798052400000,
@@ -819,34 +848,6 @@
         "title": "Bad news for travellers: Aussie dollar tipped to weaken further in 2027",
         "desc": "The exchange rate with the US dollar has lost about 10 per cent since the middle of the year, as markets bet the Reserve Bank will start cutting interest rates in 2027.",
         "link": "https://www.theage.com.au/business/the-economy/bad-news-for-travellers-aussie-dollar-tipped-to-weaken-further-in-2027-20261224-p61mu3.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       }
-      ]
-     },
-     {
-      "id": 31,
-      "headline": "ASX jumps despite Wall Street retreat, oil prices rise, Coles sales soar — as it happened",
-      "summary": "The ASX made a solid gain of almost 1 per cent despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices.",
-      "ts": 1797984244000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/2bcc5de27112144035164dd51dacf77e?impolicy=wcms_crop_resize&cropH=530&cropW=942&xPos=0&yPos=14&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "ASX bounces higher in broad advance; oil prices jump",
-        "desc": "The Australian sharemarket finished Wednesday’s session higher after a broadbased rally, shrugging off a negative lead from Wall Street.",
-        "link": "https://www.theage.com.au/business/markets/asx-set-to-edge-up-wall-street-stutters-as-tech-companies-fall-20261223-p61od4.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       },
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "ASX jumps despite Wall Street retreat, oil prices rise, Coles sales soar — as it happened",
-        "desc": "The ASX made a solid gain of almost 1 per cent despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices.",
-        "link": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
        }
       ]
      }
@@ -942,6 +943,27 @@
      },
      {
       "id": 35,
+      "headline": "Final Aussies knocked out of PDC World Darts Championship",
+      "summary": "There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.",
+      "ts": 1798056193000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/87ec5dee002cca5cb68c78a9dae76870?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Sport",
+        "lean": "centre",
+        "title": "Final Aussies knocked out of PDC World Darts Championship",
+        "desc": "There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.",
+        "link": "https://www.abc.net.au/news/2026-12-24/damon-heta-raymond-smith-out-pdc-world-darts-championship/107534012"
+       }
+      ]
+     },
+     {
+      "id": 36,
       "headline": "AFL icon Tony Modra makes ‘emotional’ return to work after near-death truck accident",
       "summary": "The AFL legend is back behind the wheel again six months after the life-threatening incident.",
       "ts": 1797999851000,
@@ -968,7 +990,7 @@
     "label": "Entertainment",
     "stories": [
      {
-      "id": 36,
+      "id": 37,
       "headline": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
       "summary": "Warner Bros. Pictures, Clockwork and New Line Cinema have added and rescheduled several films on their calendars heading into the new year, including “The Conjuring” spinoff “The Revenge of La Llorona,” Mary Bronstein’s “Nasty” and an untitled M. Night Shyamalan blockbuster. New Line has re-dated “The Revenge of La Llorona” for May 2027 after previously […]",
       "ts": 1798056008000,
@@ -996,7 +1018,7 @@
       ]
      },
      {
-      "id": 37,
+      "id": 38,
       "headline": "North American Anime, Manga Releases, December 20-26",
       "summary": "Kaguya-sama: Love is War -Stairway to Adulthood-, CITY The Animation anime; I Want to Hold Aono-kun So Badly I Could Die, The Legendary Witch is Reborn as an Oppressed Princess manga ship",
       "ts": 1798063200000,
@@ -1017,7 +1039,7 @@
       ]
      },
      {
-      "id": 38,
+      "id": 39,
       "headline": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
       "summary": "Anime gets new browser game in 2027",
       "ts": 1798041899000,
@@ -1038,7 +1060,7 @@
       ]
      },
      {
-      "id": 39,
+      "id": 40,
       "headline": "Inazuma Eleven RE Game Delays Release",
       "summary": "Remake game originally slated for release in 2026 for Switch, Switch 2, PS5, PC",
       "ts": 1798065000000,
@@ -1059,7 +1081,7 @@
       ]
      },
      {
-      "id": 40,
+      "id": 41,
       "headline": "X-Files Companion Series’ Revival Gets New Status Update After Original Star’s Death",
       "summary": "Chris Carter offers an encouraging update on his plans for the revival of his X-Files companion series following the death of star Lance Henriksen.",
       "ts": 1798063664000,
@@ -1080,7 +1102,7 @@
       ]
      },
      {
-      "id": 41,
+      "id": 42,
       "headline": "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)",
       "summary": "Christmas has come early for Mary Bronstein. The director’s latest film “Nasty” will keep its title, despite recent opposition from Universal Pictures and its forthcoming Christmas comedy “Naughty.” Variety told you a month ago that Bronstein’s next movie – a Jenna Ortega vehicle about an Olympic hopeful with a nightmare coach in Rose Byrne – […]",
       "ts": 1798055700000,
@@ -1105,30 +1127,30 @@
   ],
   "sourcesOk": [
    "The Age",
-   "Crikey",
-   "The Age Federal Politics",
-   "Fox News",
-   "The Conversation",
    "ABC News",
+   "BBC World",
+   "Crikey",
    "Ars Technica",
-   "Fox News Politics",
-   "The Verge",
+   "BBC Tech",
    "The Age Business",
+   "AFR",
+   "The Conversation",
+   "The Verge",
+   "Fox News",
+   "Fox News Politics",
+   "ABC Sport",
+   "The Age Federal Politics",
+   "BBC Sport",
    "Variety",
    "Deadline",
-   "AFR",
-   "7News",
    "ABC Business",
-   "Fox Business",
    "Anime News Network",
-   "BBC World",
-   "BBC Tech",
-   "BBC Sport",
-   "ABC Sport",
+   "Fox Business",
+   "7News Sport",
    "Daily Mail Australia",
    "Screen Rant",
    "SBS News",
-   "7News Sport"
+   "7News"
   ],
   "sourcesFailed": [
    "Guardian Australia",
@@ -1347,31 +1369,31 @@
   {
    "title": "[PC, Steam] Free - CyberArena @ Steam",
    "link": "https://www.ozbargain.com.au/node/990133",
-   "votes": 105,
+   "votes": 107,
    "neg": 0,
    "category": "Gaming",
    "ts": 1797998814000
   },
   {
-   "title": "Gerber 16-Piece Cook Set $48.99 (RRP $299), Gerber Cutting Board Set $27.99 (RRP $174.99) + Delivery @ Anaconda",
-   "link": "https://www.ozbargain.com.au/node/990188",
-   "votes": 80,
-   "neg": 1,
-   "category": "Sports & Outdoors",
-   "ts": 1798054468000
-  },
-  {
    "title": "[PC, Epic] Free - Fortune Seller @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/990183",
-   "votes": 73,
+   "votes": 87,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798038374000
   },
   {
+   "title": "Gerber 16-Piece Cook Set $48.99 (RRP $299), Gerber Cutting Board Set $27.99 (RRP $174.99) + Delivery @ Anaconda",
+   "link": "https://www.ozbargain.com.au/node/990188",
+   "votes": 82,
+   "neg": 1,
+   "category": "Sports & Outdoors",
+   "ts": 1798054468000
+  },
+  {
    "title": "Ozito 1000W 1160psi High Pressure Washer HPW-1160 $49.89 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/990131",
-   "votes": 69,
+   "votes": 70,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1797997948000
@@ -1379,7 +1401,7 @@
   {
    "title": "Nothing over $30 Sitewide + $10 Delivery ($0 C&C/$145 Order) @ General Pants Co",
    "link": "https://www.ozbargain.com.au/node/990155",
-   "votes": 67,
+   "votes": 69,
    "neg": 0,
    "category": "Fashion & Apparel",
    "ts": 1798010555000
@@ -1387,7 +1409,7 @@
   {
    "title": "Razer Viper V3 Pro Wireless Gaming Mouse - Black (AP Packaging) $99 (Was $279) + Delivery ($0 C&C/ in-Store) @ Centre Com",
    "link": "https://www.ozbargain.com.au/node/990160",
-   "votes": 61,
+   "votes": 62,
    "neg": 0,
    "category": "Computing",
    "ts": 1798015934000
@@ -1401,9 +1423,17 @@
    "ts": 1798000057000
   },
   {
+   "title": "26% to 40% off Almost Everything Storewide (Online Only from 12.01am AEST 25 Dec, In-Store & Online 26-27 Dec) @ Supercheap Auto",
+   "link": "https://www.ozbargain.com.au/node/990195",
+   "votes": 47,
+   "neg": 0,
+   "category": "Automotive",
+   "ts": 1798059261000
+  },
+  {
    "title": "JAYO 3D Printer Filament PETG Black 5x 1.1kg A$49.12 Delivered ($8.93/kg) @ AWTECH Store AliExpress",
    "link": "https://www.ozbargain.com.au/node/990169",
-   "votes": 38,
+   "votes": 39,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1798024750000
@@ -1417,17 +1447,9 @@
    "ts": 1798006537000
   },
   {
-   "title": "26% to 40% off Almost Everything Storewide (Online Only from 12.01am AEST 25 Dec, In-Store & Online 26-27 Dec) @ Supercheap Auto",
-   "link": "https://www.ozbargain.com.au/node/990195",
-   "votes": 36,
-   "neg": 0,
-   "category": "Automotive",
-   "ts": 1798059261000
-  },
-  {
    "title": "ASUS TUF BE6500 Dual-Band WiFi 7 Router $219, ASUS TUF BE9400 Tri-Band WiFi7 Router $349 Shipped @ Amazon AU & Computer Alliance",
    "link": "https://www.ozbargain.com.au/node/990134",
-   "votes": 36,
+   "votes": 37,
    "neg": 0,
    "category": "Computing",
    "ts": 1797999681000
@@ -1435,7 +1457,7 @@
   {
    "title": "DeWalt 18V XR Brushless Hammer Drill (DCD796N-XE) + Bonus 5.0Ah Battery & Charger $149 (Was $299) Delivered / C&C @ Sydney Tools",
    "link": "https://www.ozbargain.com.au/node/990181",
-   "votes": 30,
+   "votes": 35,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1798035683000
