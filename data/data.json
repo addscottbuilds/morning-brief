@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:00:34.142Z",
+ "generatedAt": "2026-12-24T00:43:25.019Z",
  "markets": {
   "items": [
    {
@@ -7,80 +7,88 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 9013.2,
-    "chgPct": 1.553752530586838,
+    "price": 9012.9,
+    "chgPct": 1.3756146491630976,
     "high52": 9296.7,
-    "off52": -3.0494691664784277
+    "off52": -3.052696117977358
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 89.48,
-    "chgPct": 0.9248774013316117,
+    "price": 89.42,
+    "chgPct": 0.8572031429042523,
     "high52": 89.6,
-    "off52": -0.13392857142856066
+    "off52": -0.20089285714284894
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 150.86,
-    "chgPct": 0.4594804817660252,
+    "price": 150.89,
+    "chgPct": 0.47945784100273636,
     "high52": 155.03,
-    "off52": -2.6898019738115124
+    "off52": -2.670450880474756
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 62.43,
-    "chgPct": 1.6278686144495484,
+    "price": 62.39,
+    "chgPct": 1.562753850000119,
     "high52": 65.18,
-    "off52": -4.219085609082551
+    "off52": -4.280454127032842
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 31.8,
-    "chgPct": 2.448450586521979,
+    "price": 31.74,
+    "chgPct": 2.2551516231511757,
     "high52": 47.78,
-    "off52": -33.44495604855588
+    "off52": -33.57053160318125
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6505,
-    "chgPct": -0.0046178135167246875,
+    "price": 0.6506,
+    "chgPct": 0.010754266757905945,
     "high52": 0.7277,
-    "off52": -10.608767349182362
+    "off52": -10.595025422564252
    }
   ],
   "failed": [],
-  "note": "SEMI is 33% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
+  "note": "SEMI is 34% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
   "movers": [
    {
     "sym": "FMG.AX",
     "name": "Fortescue",
     "market": "ASX",
-    "price": 14.24,
+    "price": 14.2,
     "currency": "AUD",
-    "chgPct": 5.325440220846136
+    "chgPct": 5.0295822426976855
    },
    {
-    "sym": "NFLX",
-    "name": "Netflix",
+    "sym": "NVDA",
+    "name": "Nvidia",
     "market": "US",
-    "price": 64.75,
+    "price": 140.81,
     "currency": "USD",
-    "chgPct": 2.663707488988063
+    "chgPct": 4.357820828129461
+   },
+   {
+    "sym": "AVGO",
+    "name": "Broadcom",
+    "market": "US",
+    "price": 399.65,
+    "currency": "USD",
+    "chgPct": 2.7536374482866894
    }
   ]
  },
@@ -170,6 +178,27 @@
      },
      {
       "id": 3,
+      "headline": "Breaking: Victorian Coalition's adult crime, adult time laws pass parliament",
+      "summary": "The Victorian government's much-anticipated youth justice law changes have passed, increasing the number of offences where juveniles can be tried as adults.",
+      "ts": 1798072804000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/471b12bf37d5c86badffb7138ec0191a?impolicy=wcms_crop_resize&cropH=1213&cropW=2157&xPos=0&yPos=1&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Breaking: Victorian Coalition's adult crime, adult time laws pass parliament",
+        "desc": "The Victorian government's much-anticipated youth justice law changes have passed, increasing the number of offences where juveniles can be tried as adults.",
+        "link": "https://www.abc.net.au/news/2026-12-24/vic-spring-street-walk-out-adult-crime-adult-time/107534420"
+       }
+      ]
+     },
+     {
+      "id": 4,
       "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
       "ts": 1798024141000,
@@ -197,7 +226,7 @@
       ]
      },
      {
-      "id": 4,
+      "id": 5,
       "headline": "Man charged after 14-year-old girl allegedly sexually assaulted at popular Perth beach",
       "summary": "The 14-year-old fled the alleged attack and sought help from a member of the public, sparking a police investigation.",
       "ts": 1798066416000,
@@ -225,63 +254,7 @@
       ]
      },
      {
-      "id": 5,
-      "headline": "Adults, children missing in 'treacherous' waters off Tasmania's east coast",
-      "summary": "A major air and sea search is underway for five people, including three children, off Tasmania's east coast after their boat did not return yesterday.",
-      "ts": 1798059943000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/27feb156b594da7ad92c4074be0f82ae?impolicy=wcms_crop_resize&cropH=1701&cropW=3024&xPos=0&yPos=931&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Frantic search underway for five people, including three children, as boat goes missing off the Aussie coast",
-        "desc": "A relative alerted authorities after the boat did not return.",
-        "link": "https://www.dailymail.com/news/article-16391801/boat-search-tasmania-coles-bay-st-helens.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Adults, children missing in 'treacherous' waters off Tasmania's east coast",
-        "desc": "A major air and sea search is underway for five people, including three children, off Tasmania's east coast after their boat did not return yesterday.",
-        "link": "https://www.abc.net.au/news/2026-12-24/search-for-overdue-boat-off-tasmania-east-coast/107533156"
-       }
-      ]
-     },
-     {
       "id": 6,
-      "headline": "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
-      "summary": "Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.",
-      "ts": 1798054594000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/7b17ded63633be46d52547a35127f448?impolicy=wcms_crop_resize&cropH=1447&cropW=2572&xPos=0&yPos=0&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
-        "desc": "Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.",
-        "link": "https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052"
-       },
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Sydney set for coldest Christmas in 14 years",
-        "desc": "Sydney is forecast to experience its coldest Christmas Day in 14 years, as other parts of the country brace for severe storms.",
-        "link": "https://www.theage.com.au/national/sydney-set-for-coldest-christmas-in-14-years-20261224-p61old.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 7,
       "headline": "Man killed in Christmas Eve crash on major Darwin road",
       "summary": "A man has died in a single-vehicle rollover on a major Darwin road in the early hours of Christmas Eve, with investigators currently working to formally identify the victim.",
       "ts": 1798067634000,
@@ -302,7 +275,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 7,
       "headline": "NASA chief says Space Force will need to guard lunar base as space grows less peaceful",
       "summary": "NASA Administrator Jared Isaacman says the Space Force must protect astronauts and lunar activity as China and Russia deploy military assets in space.",
       "ts": 1798064985000,
@@ -323,7 +296,7 @@
       ]
      },
      {
-      "id": 9,
+      "id": 8,
       "headline": "Star sailor Jackson returns to Sydney to Hobart hunting more success",
       "summary": "Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.",
       "ts": 1798055465000,
@@ -351,7 +324,70 @@
       ]
      },
      {
+      "id": 9,
+      "headline": "Three people dead, two others injured in Texas warehouse collapse",
+      "summary": "A local official said the warehouse fell ‘in a matter of seconds.’",
+      "ts": 1798065046000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Three people dead, two others injured in Texas warehouse collapse",
+        "desc": "A local official said the warehouse fell ‘in a matter of seconds.’",
+        "link": "https://7news.com.au/news/united-states/three-people-dead-two-others-injured-in-texas-warehouse-collapse-c-23337951"
+       }
+      ]
+     },
+     {
       "id": 10,
+      "headline": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
+      "summary": "President Donald Trump signed two resolutions striking down California Air Resources Board vessel rules that Republicans say cost $4.8 billion.",
+      "ts": 1798063914000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/1200/675/resized-trumpoval-gettyimages-2219202087-594x594-1.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
+        "desc": "President Donald Trump signed two resolutions striking down California Air Resources Board vessel rules that Republicans say cost $4.8 billion.",
+        "link": "https://www.foxnews.com/politics/trump-blocks-newsoms-green-agenda-climate-tax-californias-gas-price-battle-continues"
+       }
+      ]
+     },
+     {
+      "id": 11,
+      "headline": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+      "summary": "Donald Trump and Gadi Eisenkot reportedly agreed to expand their Iran strategy beyond nuclear weapons, and Eisenkot vowed chemical weapons use will pay a price.",
+      "ts": 1798059413000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/iran-missile.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+        "desc": "Donald Trump and Gadi Eisenkot reportedly agreed to expand their Iran strategy beyond nuclear weapons, and Eisenkot vowed chemical weapons use will pay a price.",
+        "link": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight"
+       }
+      ]
+     },
+     {
+      "id": 12,
       "headline": "What is MERS, how does it spread and why are the cases in China unusual?",
       "summary": "China has recorded its first MERS cases in more than a decade, with authorities investigating the source of the infections.",
       "ts": 1798014359000,
@@ -377,27 +413,6 @@
         "link": "https://7news.com.au/news/public-health/deadly-mers-virus-detected-in-china-killing-one-as-experts-investigate-three-unexplained-infections-c-23336660"
        }
       ]
-     },
-     {
-      "id": 11,
-      "headline": "Three people dead, two others injured in Texas warehouse collapse",
-      "summary": "A local official said the warehouse fell ‘in a matter of seconds.’",
-      "ts": 1798065046000,
-      "img": null,
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Three people dead, two others injured in Texas warehouse collapse",
-        "desc": "A local official said the warehouse fell ‘in a matter of seconds.’",
-        "link": "https://7news.com.au/news/united-states/three-people-dead-two-others-injured-in-texas-warehouse-collapse-c-23337951"
-       }
-      ]
      }
     ]
    },
@@ -406,7 +421,7 @@
     "label": "Politics",
     "stories": [
      {
-      "id": 12,
+      "id": 13,
       "headline": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
       "summary": "President Donald Trump signed two resolutions striking down California Air Resources Board vessel rules that Republicans say cost $4.8 billion.",
       "ts": 1798063914000,
@@ -427,7 +442,7 @@
       ]
      },
      {
-      "id": 13,
+      "id": 14,
       "headline": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
       "summary": "Federal prosecutors probing the Dobbs leak face limits after the Supreme Court reportedly invoked judicial deliberative privilege in an October memo.",
       "ts": 1798034413000,
@@ -448,7 +463,7 @@
       ]
      },
      {
-      "id": 14,
+      "id": 15,
       "headline": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
       "summary": "The Office of the Director of National Intelligence released a ruling finding FBI searches of intercepted communications broke FISA Section 702 rules.",
       "ts": 1798020504000,
@@ -469,7 +484,7 @@
       ]
      },
      {
-      "id": 15,
+      "id": 16,
       "headline": "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown",
       "summary": "The Trump administration says 36,000 truck drivers were sidelined over failed English proficiency requirements, part of a crackdown on foreign truckers.",
       "ts": 1798057292000,
@@ -496,7 +511,7 @@
     "label": "Tech",
     "stories": [
      {
-      "id": 16,
+      "id": 17,
       "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as repo",
       "ts": 1798042041000,
@@ -524,7 +539,7 @@
       ]
      },
      {
-      "id": 17,
+      "id": 18,
       "headline": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
       "summary": "Feared China crackdown on rare earths could slow chip production globally.",
       "ts": 1798046523000,
@@ -545,7 +560,7 @@
       ]
      },
      {
-      "id": 18,
+      "id": 19,
       "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "ts": 1798070042000,
@@ -566,7 +581,7 @@
       ]
      },
      {
-      "id": 19,
+      "id": 20,
       "headline": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
       "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial Starlink service as separate from the Space Data Netwo",
       "ts": 1798062044000,
@@ -587,7 +602,7 @@
       ]
      },
      {
-      "id": 20,
+      "id": 21,
       "headline": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
       "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously - even though Tesla had once promised this would be a common practice by now.",
       "ts": 1798060162000,
@@ -608,7 +623,7 @@
       ]
      },
      {
-      "id": 21,
+      "id": 22,
       "headline": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
       "ts": 1798059650000,
@@ -629,7 +644,7 @@
       ]
      },
      {
-      "id": 22,
+      "id": 23,
       "headline": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "summary": "Without good prompts, AI writes too many words too quickly.",
       "ts": 1798050632000,
@@ -650,7 +665,7 @@
       ]
      },
      {
-      "id": 23,
+      "id": 24,
       "headline": "US AI regulations, from principles to (a lack of) actions",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
       "ts": 1798041667000,
@@ -677,7 +692,7 @@
     "label": "Business",
     "stories": [
      {
-      "id": 24,
+      "id": 25,
       "headline": "Trump trade watchdog urges new tariff hit to Australian lamb",
       "summary": "The US International Trade Commission has recommended a four-year regime of tariff and quota restrictions on lamb imports to protect America’s domestic industry.",
       "ts": 1798066670000,
@@ -698,7 +713,7 @@
       ]
      },
      {
-      "id": 25,
+      "id": 26,
       "headline": "Coles trumpets sales boost as losses mount for Woolworths",
       "summary": "Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.",
       "ts": 1798000993000,
@@ -726,7 +741,7 @@
       ]
      },
      {
-      "id": 26,
+      "id": 27,
       "headline": "US economy grew at a 4.3% pace in third quarter",
       "summary": "The Commerce Department released its final reading of third-quarter GDP, finding that the economy grew at a rate of 4.3% in the three-month period covering July, August and September.",
       "ts": 1798033280000,
@@ -747,7 +762,7 @@
       ]
      },
      {
-      "id": 27,
+      "id": 28,
       "headline": "Fed's favored inflation gauge remained elevated in November",
       "summary": "The Commerce Department reported that the personal consumption expenditures (PCE) index remained elevated in November as high inflation prompts a rate hike debate.",
       "ts": 1798032891000,
@@ -768,7 +783,28 @@
       ]
      },
      {
-      "id": 28,
+      "id": 29,
+      "headline": "ASX’s Santa rally gathers steam as year-end buying fuels shares",
+      "summary": "The local market has surged nearly 4 per cent in six trading sessions as a flurry of year-end buying fuels a powerful Santa rally.",
+      "ts": 1798072796000,
+      "img": "https://static.ffx.io/images/$zoom_0.30257142857142855%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_59/t_crop_custom/q_86%2Cf_jpg/b8bbc9064f6344747ec7d49a9894c821f5e8aaec",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "ASX’s Santa rally gathers steam as year-end buying fuels shares",
+        "desc": "The local market has surged nearly 4 per cent in six trading sessions as a flurry of year-end buying fuels a powerful Santa rally.",
+        "link": "https://www.afr.com/markets/equity-markets/asx-s-santa-rally-gathers-steam-as-year-end-buying-fuels-shares-20261224-p61ome?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 30,
       "headline": "ASX rises; Woodside offloads Browse stake to XRG",
       "summary": "Shares gain; G8’s exclusivity ends without Majority Capital deal; Fortescue ends CMRG iron ore talks; ART and AGL establish $5b renewables platform. Follow live.",
       "ts": 1798068767000,
@@ -789,9 +825,9 @@
       ]
      },
      {
-      "id": 29,
-      "headline": "ASX to rise as tech rally boosts Wall Street; US and China extend trade truce",
-      "summary": "US stocks climbed overnight in a tech-led rally as data showed economic growth remains strong, with investors also cheering the extension of the trade truce between the US and China.",
+      "id": 31,
+      "headline": "ASX rises as tech rally boosts Wall Street; Fortescue jumps on China deal",
+      "summary": "The Australian sharemarket opened higher for a shortened Christmas Eve session after a US-China deal to extend their trade truce to July 2027 sparked a Wall Street tech rally",
       "ts": 1798064514000,
       "img": "https://static.ffx.io/images/$zoom_1%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_666%2C$y_687/t_crop_custom/q_86%2Cf_auto/5be9958d44cd13273ffab8cfbcfc0cdf744fe79d",
       "divergent": null,
@@ -803,30 +839,9 @@
        {
         "outlet": "The Age Business",
         "lean": "left",
-        "title": "ASX to rise as tech rally boosts Wall Street; US and China extend trade truce",
-        "desc": "US stocks climbed overnight in a tech-led rally as data showed economic growth remains strong, with investors also cheering the extension of the trade truce between the US and China.",
+        "title": "ASX rises as tech rally boosts Wall Street; Fortescue jumps on China deal",
+        "desc": "The Australian sharemarket opened higher for a shortened Christmas Eve session after a US-China deal to extend their trade truce to July 2027 sparked a Wall Street tech rally",
         "link": "https://www.theage.com.au/business/markets/asx-to-rise-as-tech-rally-boosts-wall-street-us-and-china-extend-trade-truce-20261224-p61olt.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       }
-      ]
-     },
-     {
-      "id": 30,
-      "headline": "Bad news for travellers: Aussie dollar tipped to weaken further in 2027",
-      "summary": "The exchange rate with the US dollar has lost about 10 per cent since the middle of the year, as markets bet the Reserve Bank will start cutting interest rates in 2027.",
-      "ts": 1798052400000,
-      "img": "https://static.ffx.io/images/$zoom_0.2648%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_jpg/bd7178d230b33036eeb0267e38dacafb979ff2b4",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "Bad news for travellers: Aussie dollar tipped to weaken further in 2027",
-        "desc": "The exchange rate with the US dollar has lost about 10 per cent since the middle of the year, as markets bet the Reserve Bank will start cutting interest rates in 2027.",
-        "link": "https://www.theage.com.au/business/the-economy/bad-news-for-travellers-aussie-dollar-tipped-to-weaken-further-in-2027-20261224-p61mu3.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        }
       ]
      }
@@ -837,7 +852,7 @@
     "label": "Sports",
     "stories": [
      {
-      "id": 31,
+      "id": 32,
       "headline": "Star sailor Jackson returns to Sydney to Hobart hunting more success",
       "summary": "Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.",
       "ts": 1798055465000,
@@ -865,7 +880,7 @@
       ]
      },
      {
-      "id": 32,
+      "id": 33,
       "headline": "Santillan given record seven-year ban over doping offences",
       "summary": "Japan's Akira Santillan receives a record seven-year suspension by the International Tennis Integrity Agency for doping offences.",
       "ts": 1798011633000,
@@ -900,7 +915,7 @@
       ]
      },
      {
-      "id": 33,
+      "id": 34,
       "headline": "Veteran Aussie tennis champion John Peers set to retire after Australian Open",
       "summary": "‘The kid in this photo could never have imagined where this game would take him.’",
       "ts": 1798062819000,
@@ -921,7 +936,7 @@
       ]
      },
      {
-      "id": 34,
+      "id": 35,
       "headline": "Former Aussie tennis player Dayne Kelly hit with two-year doping ban",
       "summary": "The tennis journeyman has admitted to the ‘use, possession and trafficking of prohibited substances’.",
       "ts": 1798070366000,
@@ -942,7 +957,7 @@
       ]
      },
      {
-      "id": 35,
+      "id": 36,
       "headline": "Final Aussies knocked out of PDC World Darts Championship",
       "summary": "There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.",
       "ts": 1798056193000,
@@ -963,7 +978,7 @@
       ]
      },
      {
-      "id": 36,
+      "id": 37,
       "headline": "AFL icon Tony Modra makes ‘emotional’ return to work after near-death truck accident",
       "summary": "The AFL legend is back behind the wheel again six months after the life-threatening incident.",
       "ts": 1797999851000,
@@ -990,7 +1005,7 @@
     "label": "Entertainment",
     "stories": [
      {
-      "id": 37,
+      "id": 38,
       "headline": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
       "summary": "Warner Bros. Pictures, Clockwork and New Line Cinema have added and rescheduled several films on their calendars heading into the new year, including “The Conjuring” spinoff “The Revenge of La Llorona,” Mary Bronstein’s “Nasty” and an untitled M. Night Shyamalan blockbuster. New Line has re-dated “The Revenge of La Llorona” for May 2027 after previously […]",
       "ts": 1798056008000,
@@ -1018,7 +1033,7 @@
       ]
      },
      {
-      "id": 38,
+      "id": 39,
       "headline": "North American Anime, Manga Releases, December 20-26",
       "summary": "Kaguya-sama: Love is War -Stairway to Adulthood-, CITY The Animation anime; I Want to Hold Aono-kun So Badly I Could Die, The Legendary Witch is Reborn as an Oppressed Princess manga ship",
       "ts": 1798063200000,
@@ -1039,7 +1054,7 @@
       ]
      },
      {
-      "id": 39,
+      "id": 40,
       "headline": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
       "summary": "Anime gets new browser game in 2027",
       "ts": 1798041899000,
@@ -1060,7 +1075,7 @@
       ]
      },
      {
-      "id": 40,
+      "id": 41,
       "headline": "Inazuma Eleven RE Game Delays Release",
       "summary": "Remake game originally slated for release in 2026 for Switch, Switch 2, PS5, PC",
       "ts": 1798065000000,
@@ -1077,27 +1092,6 @@
         "title": "Inazuma Eleven RE Game Delays Release",
         "desc": "Remake game originally slated for release in 2026 for Switch, Switch 2, PS5, PC",
         "link": "https://www.animenewsnetwork.com/news/2026-12-23/inazuma-eleven-re-game-delays-release/.245182"
-       }
-      ]
-     },
-     {
-      "id": 41,
-      "headline": "X-Files Companion Series’ Revival Gets New Status Update After Original Star’s Death",
-      "summary": "Chris Carter offers an encouraging update on his plans for the revival of his X-Files companion series following the death of star Lance Henriksen.",
-      "ts": 1798063664000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/lance-henriksen-s-frank-looking-in-thought-while-kneeling-in-millennium.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "X-Files Companion Series’ Revival Gets New Status Update After Original Star’s Death",
-        "desc": "Chris Carter offers an encouraging update on his plans for the revival of his X-Files companion series following the death of star Lance Henriksen.",
-        "link": "https://screenrant.com/x-files-millennium-companion-revival-script-update-lance-henriksen-death-chris-carter/"
        }
       ]
      },
@@ -1121,41 +1115,62 @@
         "link": "https://variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975/"
        }
       ]
+     },
+     {
+      "id": 43,
+      "headline": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
+      "summary": "Kazuya Nakai, Aki Toyosaki, Kaede Hondo return in Clayman's Revenge",
+      "ts": 1797994800000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
+        "desc": "Kazuya Nakai, Aki Toyosaki, Kaede Hondo return in Clayman's Revenge",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127"
+       }
+      ]
      }
     ]
    }
   ],
   "sourcesOk": [
    "The Age",
-   "Crikey",
-   "BBC World",
-   "The Age Federal Politics",
-   "Fox News",
    "ABC News",
+   "Crikey",
+   "Fox News",
    "Fox News Politics",
-   "7News",
-   "The Conversation",
    "Ars Technica",
-   "The Age Business",
-   "The Verge",
+   "The Age Federal Politics",
    "BBC Tech",
-   "AFR",
+   "The Age Business",
+   "BBC World",
    "ABC Business",
-   "Variety",
-   "Deadline",
+   "The Conversation",
+   "AFR",
    "ABC Sport",
    "Fox Business",
-   "BBC Sport",
+   "Variety",
+   "Deadline",
+   "7News",
    "Screen Rant",
-   "SBS News",
    "Anime News Network",
+   "BBC Sport",
+   "The Verge",
+   "SBS News",
    "Daily Mail Australia",
    "7News Sport"
   ],
   "sourcesFailed": [
    "Guardian Australia",
-   "Guardian AU Politics",
    "Guardian Tech",
+   "Guardian AU Politics",
    "Guardian AU Business",
    "Guardian AU Sport",
    "Guardian Film"
@@ -1359,17 +1374,9 @@
    "ts": 1656491849000
   },
   {
-   "title": "Custom Black T-Shirt A$11.30 Shipped @ Sticker Mule",
-   "link": "https://www.ozbargain.com.au/node/990118",
-   "votes": 114,
-   "neg": 0,
-   "category": "Fashion & Apparel",
-   "ts": 1797990787000
-  },
-  {
    "title": "[PC, Steam] Free - CyberArena @ Steam",
    "link": "https://www.ozbargain.com.au/node/990133",
-   "votes": 107,
+   "votes": 110,
    "neg": 0,
    "category": "Gaming",
    "ts": 1797998814000
@@ -1377,23 +1384,15 @@
   {
    "title": "[PC, Epic] Free - Fortune Seller @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/990183",
-   "votes": 95,
+   "votes": 107,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798038374000
   },
   {
-   "title": "Gerber 16-Piece Cook Set $48.99 (RRP $299), Gerber Cutting Board Set $27.99 (RRP $174.99) + Delivery @ Anaconda",
-   "link": "https://www.ozbargain.com.au/node/990188",
-   "votes": 82,
-   "neg": 1,
-   "category": "Sports & Outdoors",
-   "ts": 1798054468000
-  },
-  {
    "title": "Ozito 1000W 1160psi High Pressure Washer HPW-1160 $49.89 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/990131",
-   "votes": 70,
+   "votes": 71,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1797997948000
@@ -1401,7 +1400,7 @@
   {
    "title": "Nothing over $30 Sitewide + $10 Delivery ($0 C&C/$145 Order) @ General Pants Co",
    "link": "https://www.ozbargain.com.au/node/990155",
-   "votes": 69,
+   "votes": 70,
    "neg": 0,
    "category": "Fashion & Apparel",
    "ts": 1798010555000
@@ -1409,7 +1408,7 @@
   {
    "title": "Razer Viper V3 Pro Wireless Gaming Mouse - Black (AP Packaging) $99 (Was $279) + Delivery ($0 C&C/ in-Store) @ Centre Com",
    "link": "https://www.ozbargain.com.au/node/990160",
-   "votes": 62,
+   "votes": 63,
    "neg": 0,
    "category": "Computing",
    "ts": 1798015934000
@@ -1417,7 +1416,7 @@
   {
    "title": "26% to 40% off Almost Everything Storewide (Online Only from 12.01am AEST 25 Dec, In-Store & Online 26-27 Dec) @ Supercheap Auto",
    "link": "https://www.ozbargain.com.au/node/990195",
-   "votes": 53,
+   "votes": 61,
    "neg": 0,
    "category": "Automotive",
    "ts": 1798059261000
@@ -1431,12 +1430,12 @@
    "ts": 1798000057000
   },
   {
-   "title": "JAYO 3D Printer Filament PETG Black 5x 1.1kg A$49.12 Delivered ($8.93/kg) @ AWTECH Store AliExpress",
-   "link": "https://www.ozbargain.com.au/node/990169",
-   "votes": 42,
+   "title": "DeWalt 18V XR Brushless Hammer Drill (DCD796N-XE) + Bonus 5.0Ah Battery & Charger $149 (Was $299) Delivered / C&C @ Sydney Tools",
+   "link": "https://www.ozbargain.com.au/node/990181",
+   "votes": 41,
    "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1798024750000
+   "category": "Home & Garden",
+   "ts": 1798035683000
   },
   {
    "title": "Free US$0.70 (~A$1.08) Cashback for Search & Click-through at Trivago (1 Transaction Per Day Per Member) @ TopCashback US",
@@ -1445,14 +1444,6 @@
    "neg": 0,
    "category": "Travel",
    "ts": 1798006537000
-  },
-  {
-   "title": "DeWalt 18V XR Brushless Hammer Drill (DCD796N-XE) + Bonus 5.0Ah Battery & Charger $149 (Was $299) Delivered / C&C @ Sydney Tools",
-   "link": "https://www.ozbargain.com.au/node/990181",
-   "votes": 37,
-   "neg": 0,
-   "category": "Home & Garden",
-   "ts": 1798035683000
   },
   {
    "title": "ASUS TUF BE6500 Dual-Band WiFi 7 Router $219, ASUS TUF BE9400 Tri-Band WiFi7 Router $349 Shipped @ Amazon AU & Computer Alliance",
@@ -1469,6 +1460,30 @@
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1798008576000
+  },
+  {
+   "title": "Ninja SLUSHi Professional Frozen Drink Maker $198 + Delivery ($0 C&C/In-Store) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/990204",
+   "votes": 22,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1798064529000
+  },
+  {
+   "title": "Google Pixel 9 Pro Fold 256GB Obsidian or Porcelain $969 Delivered @ Qantas Marketplace",
+   "link": "https://www.ozbargain.com.au/node/990202",
+   "votes": 21,
+   "neg": 0,
+   "category": "Mobile",
+   "ts": 1798062899000
+  },
+  {
+   "title": "10% Cashback on $100, $250 & $500 Uber Gift Cards (Also Redeemable at Uber Eats) @ ShopBack",
+   "link": "https://www.ozbargain.com.au/node/990234",
+   "votes": 20,
+   "neg": 0,
+   "category": "Other",
+   "ts": 1798069148000
   }
  ],
  "carried": {}
