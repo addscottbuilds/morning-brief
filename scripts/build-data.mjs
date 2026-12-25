@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import Parser from "rss-parser";
 import { clusterCategory, isEditorialItem } from "./news-clustering.mjs";
-import { curateCategory } from "./news-curation.mjs";
+import { curateCategory, routeArticle, NEWS_LOOKBACK_HOURS } from "./news-curation.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -232,7 +232,7 @@ async function buildNews() {
   });
   const itemsByCat = new Map(CATEGORIES.map(c => [c.key, []]));
   const ok = [], failed = [];
-  const cutoff = Date.now() - 36 * 3600 * 1000;
+  const cutoff = Date.now() - NEWS_LOOKBACK_HOURS * 3600 * 1000;
 
   await Promise.all(FEEDS.map(async f => {
     let body = "";
@@ -250,7 +250,9 @@ async function buildNews() {
           link: /^https?:\/\//i.test(it.link || "") ? it.link : "", ts, // no javascript: hrefs
           img: itemImage(it, f.outlet),
         };
-        if (isEditorialItem(item)) itemsByCat.get(f.cat).push(item);
+        if (isEditorialItem(item)) {
+          for (const cat of routeArticle(item, f.cat)) itemsByCat.get(cat).push(item);
+        }
       }
       ok.push(f.outlet);
     } catch (e) {
