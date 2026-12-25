@@ -82,3 +82,30 @@ test("publisher news surfaces before secondary features without removing either"
   assert.equal(s.length,2);
   assert.equal(s[0].headline,"Regional council adopts climate plan");
 });
+
+test("Boxing Day: identical publisher articles routed from multiple feeds count once",()=>{
+  const a=article(1,"Sale of Meta smart glasses banned in Netherlands","Meta said it would appeal.",{outlet:"BBC Tech"});
+  const b={...a,outlet:"BBC World",link:"https://example.com/bbc-duplicate"};
+  const c=article(2,"Dutch court bans sale of Meta smart glasses over personal privacy concerns","The Dutch court ruled on the sale of the product.",{outlet:"Guardian Tech"});
+  const d=article(3,"Meta ordered to stop selling smart glasses in the Netherlands","A Dutch court ordered the company to halt sales.",{outlet:"The Verge"});
+  const e=article(4,"Smart glasses privacy concerns rise after Netherlands survey","Meta glasses featured in the survey.");
+  const groups=clusterCategory([a,b,c,d,e]);
+  assert.equal(groups.length,2);
+  assert.equal(groups.find(g=>g.sources.length>1).sources.length,3);
+});
+test("Boxing Day: same competition withdrawal matches, unrelated team selection remains separate",()=>{
+  const a=article(1,"Former world No.4 Jack Draper withdraws from Australian Open","The 25-year-old was set to return from injury.");
+  const b=article(2,"Jack Draper to miss Australian Open as he continues recovery from arm injury","Jack Draper will miss the upcoming Australian Open.");
+  const c=article(3,"Draper will not make injury comeback in Australia","Jack Draper decides against making a January comeback from injury at Australian Open.");
+  assert.equal(clusterCategory([a,b,c]).length,1);
+  const injury=article(4,"Matt Renshaw ruled out of Boxing Day Test as Cummins and Hazlewood near return","Renshaw will miss the Test due to injury.");
+  const lineup=article(5,"Pat Cummins and Josh Hazlewood confirmed starters as Aussies make four changes for Boxing Day Test","Captain Pat Cummins and Josh Hazlewood confirmed starters.");
+  assert.equal(sameStory(injury,lineup),false);
+});
+test("same Christmas address and AI warning joins, unrelated royal event does not",()=>{
+  const a=article(1,"King Charles warns of artificial intelligence dangers in historic Christmas address","The message warned of AI risks.");
+  const b=article(2,"King’s Christmas address warns against letting white heat of AI eclipse light of humanity","The address discussed AI.");
+  const c=article(3,"King Charles visits children after Christmas address","The visit took place at a hospital.");
+  assert.equal(sameStory(a,b),true);
+  assert.equal(sameStory(a,c),false);
+});

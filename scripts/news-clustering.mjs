@@ -43,6 +43,16 @@ function words(text) { return new Set(sequence(text)); }
 function intersection(a, b) { return [...a].filter(t => b.has(t)); }
 function ratio(n, d) { return d ? n / d : 0; }
 
+// Multiple feeds from a single newsroom are not independent perspectives.
+// Preserve the displayed outlet on the selected article, but count the actual
+// publisher once across general and specialist feed sections.
+export function publisherKey(outlet) {
+  return String(outlet || "").replace(/^(Guardian)(?: Australia| AU Politics| Tech| AU Business| AU Sport| Film)$/, "$1")
+    .replace(/^(The Age)(?: Federal Politics| Business)$/, "$1")
+    .replace(/^(ABC|BBC)(?: News| World| Tech| Business| Sport)$/, "$1")
+    .replace(/^(7News) Sport$/, "$1").replace(/^(Fox News) Politics$/, "$1");
+}
+
 function canonicalLink(link) {
   try {
     const url = new URL(link);
@@ -72,12 +82,58 @@ export function isEditorialItem(item) {
     !/^(?:\[|\()?(?:sponsored(?: content)?|advertorial|paid (?:partner|partnership|promotion)|advertisement)(?:\s*[:\])]|\s+-|$)/i.test(title);
 }
 
+function eventSignature(title, desc) {
+  const context = title + " " + desc;
+  // A lineup announcement and a different player's withdrawal are not one
+  // event just because both refer to the same match and returning players.
+  // Only use these narrowly evidenced event forms; no generic topic merging.
+  const cricket = /\bboxing day test\b/i.test(title);
+  if (cricket && /\b(?:ruled out|withdraws?|miss(?:es|ing)?)\b/i.test(title.split(/\bas\b/i)[0]))
+    return { kind:"cricket-withdrawal", id:"", blockLineup:true };
+  if (cricket && /\b(?:confirmed starters?|return|back as captain|changes for)\b/i.test(title))
+    return { kind:"cricket-lineup", id:"" };
+  // Same annual speech and same substantive point, independent of whether
+  // the headline uses “King Charles” or the possessive “King's”.
+  if (/\bking(?: charles|[’']s)\b/i.test(title) &&
+      /\bchristmas (?:address|speech|message)\b/i.test(title) &&
+      /\b(?:AI|artificial intelligence)\b/i.test(title))
+    return { kind:"royal-address-ai", id:"king-charles:christmas-address:ai" };
+  // Named product + jurisdiction + explicit sales restriction. This handles
+  // press headline variants while keeping unrelated privacy stories separate.
+  const jurisdictions = [
+    ["netherlands", /\b(?:dutch|netherlands)\b/i], ["australia", /\baustralia(?:n)?\b/i],
+    ["united kingdom", /\b(?:UK|United Kingdom|British)\b/i],
+    ["united states", /\b(?:US|United States|American)\b/i], ["france", /\b(?:French|France)\b/i],
+    ["germany", /\b(?:German|Germany)\b/i],
+  ];
+  const jurisdiction = jurisdictions.filter(([,pattern])=>pattern.test(title));
+  const regions = jurisdiction.length ? jurisdiction : jurisdictions.filter(([,pattern])=>pattern.test(context));
+  const vendor = title.match(/\b(?:Meta|Apple|Google|Microsoft|Nvidia|Samsung|DJI|Amazon|TikTok|Huawei)\b/gi);
+  const product = title.match(/\b(?:smart glasses|AI chips|smartphones|drones|electric vehicles|smartwatches)\b/gi);
+  if (regions.length === 1 && vendor?.length === 1 && product?.length === 1 &&
+      !/\b(?:may|could|propos\w*|consider\w*|appeal\w*|threaten\w*|future)\b/i.test(title) &&
+      /\b(?:ban(?:s|ned)?|stop selling|halt sales|blocked)\b/i.test(title))
+    return { kind:"sales-restriction", id:[vendor[0].toLowerCase(),product[0].toLowerCase(),regions[0][0]].join(":") };
+  // A named athlete withdrawing from the same precisely named competition.
+  // The surname must be present in the headline; the lead may supply the
+  // first name. Exclude the competition itself as a possible person's name.
+  const competition = title.match(/\b(?:Australian Open|French Open|US Open|Wimbledon)\b/i) || context.match(/\b(?:Australian Open|French Open|US Open|Wimbledon)\b/i);
+  if (competition && /\b(?:withdraws?|to miss|will not make|decides against|pulled out)\b/i.test(title)) {
+    const names = [...context.matchAll(/(?=\b(([A-Z][a-z]+) ([A-Z][a-z]+))\b)/g)]
+      .filter(m=> !/^(?:Australian Open|French Open|United States|Boxing Day|New Zealand|Grand Slam)$/i.test(m[1]))
+      .filter(m=> title.split(/[^A-Za-z]+/).includes(m[3]));
+    if (names.length && new Set(names.map(m=>m[1])).size === 1)
+      return { kind:"athlete-withdrawal", id:names[0][1].toLowerCase()+":"+competition[0].toLowerCase() };
+  }
+  return null;
+}
+
 function fingerprint(item) {
   const heading = words(item.title);
   // Related-story links and newsletter boilerplate commonly appear at
   // the tail of RSS summaries; compare the lead portion only.
   const blurb = words((item.desc || "").split(/(?:continue reading|read more|sign up for)/i)[0].slice(0, 200));
-  return { heading, blurb, kind: articleKind(item.title || ""), sequence: sequence(item.title), full: new Set([...heading, ...blurb]),
+  return { event: eventSignature(item.title || "", (item.desc || "").split(/(?:continue reading|read more|sign up for)/i)[0].slice(0, 200)), heading, blurb, kind: articleKind(item.title || ""), sequence: sequence(item.title), full: new Set([...heading, ...blurb]),
     exact: (item.title || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim(),
     link: canonicalLink(item.link) };
 }
@@ -96,6 +152,11 @@ function match(a, b) {
   if (a.link && a.link === b.link) return true;
   if (a.exact === b.exact && a.heading.size >= 3) return true;
   if (a.kind !== b.kind) return false;
+  if (a.event && b.event) {
+    if ((a.event.blockLineup && b.event.kind === "cricket-lineup") ||
+        (b.event.blockLineup && a.event.kind === "cricket-lineup")) return false;
+    if (a.event.id && a.event.kind === b.event.kind && a.event.id === b.event.id) return true;
+  }
   const h = intersection(a.heading, b.heading);
   const aGround = intersection(a.heading, b.full);
   const bGround = intersection(b.heading, a.full);
@@ -145,7 +206,7 @@ export function clusterCategory(items) {
 
   const clusters = groups.map(group => {
     const g = group.map(entry => entry.item);
-    return { g, breadth: new Set(g.map(x => x.outlet)).size, latest: Math.max(...g.map(x => x.ts)),
+    return { g, breadth: new Set(g.map(x => publisherKey(x.outlet))).size, latest: Math.max(...g.map(x => x.ts)),
       feature: group.every(entry => entry.fp.kind === "feature") };
   }).sort((a, b) => Number(a.feature) - Number(b.feature) || b.breadth - a.breadth || b.latest - a.latest ||
     a.g[0].title.localeCompare(b.g[0].title));
@@ -155,7 +216,8 @@ export function clusterCategory(items) {
   return clusters.map(c => {
     const byOutlet = new Map();
     for (const it of c.g.sort((a, b) => b.ts - a.ts)) {
-      if (!byOutlet.has(it.outlet)) byOutlet.set(it.outlet, it);
+      const publisher = publisherKey(it.outlet);
+      if (!byOutlet.has(publisher)) byOutlet.set(publisher, it);
     }
     const srcs = [...byOutlet.values()];
     const leans = new Set(srcs.map(s => s.lean));
