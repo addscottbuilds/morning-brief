@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import Parser from "rss-parser";
 import { clusterCategory, isEditorialItem } from "./news-clustering.mjs";
-import { curateCategory, routeArticle, NEWS_LOOKBACK_HOURS } from "./news-curation.mjs";
+import { curateEdition, routeArticle, NEWS_LOOKBACK_HOURS, GOOD_NEWS_LOOKBACK_HOURS } from "./news-curation.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -106,13 +106,13 @@ async function buildMarkets() {
 // ------------------------------------------------------------------- news --
 // Lean tags follow common media-bias ratings (AllSides-style). Feeds fail
 // gracefully — a dead feed is skipped and reported in sourcesFailed.
-// `cat` routes each feed into a tab: top | politics | tech | business.
+// A source section supplies candidate topics; each event is published once.
 const CATEGORIES = [
   { key: "top", label: "Top" },
   { key: "politics", label: "Politics" },
   { key: "tech", label: "Tech" },
   { key: "business", label: "Business" },
-  { key: "sports", label: "Sports" },
+  { key: "good", label: "Good News" },
   { key: "entertainment", label: "Entertainment" },
 ];
 
@@ -143,11 +143,11 @@ const FEEDS = [
   { outlet: "ABC Business", lean: "centre", cat: "business", url: "https://www.abc.net.au/news/feed/51892/rss.xml" },
   { outlet: "AFR", lean: "centre", cat: "business", url: "https://www.afr.com/rss/feed.xml" },
   { outlet: "Fox Business", lean: "right", cat: "business", url: "https://moxie.foxbusiness.com/google-publisher/latest.xml" },
-  // Sports
-  { outlet: "Guardian AU Sport", lean: "left", cat: "sports", url: "https://www.theguardian.com/au/sport/rss" },
-  { outlet: "BBC Sport", lean: "centre", cat: "sports", url: "https://feeds.bbci.co.uk/sport/rss.xml" },
-  { outlet: "ABC Sport", lean: "centre", cat: "sports", url: "https://www.abc.net.au/news/feed/2942460/rss.xml" },
-  { outlet: "7News Sport", lean: "centre", cat: "sports", url: "https://7news.com.au/sport/feed" },
+  // Solutions and positive developments; mainstream reports can qualify too.
+  // These are non-partisan specialist feeds, not political balance claims.
+  { outlet: "Good News Network", lean: "centre", cat: "good", url: "https://www.goodnewsnetwork.org/feed/" },
+  { outlet: "Reasons to be Cheerful", lean: "centre", cat: "good", url: "https://reasonstobecheerful.world/feed/" },
+  { outlet: "Good Good Good", lean: "centre", cat: "good", url: "https://www.goodgoodgood.co/articles/rss.xml" },
   // Entertainment: movies, shows, anime
   { outlet: "Variety", lean: "centre", cat: "entertainment", url: "https://variety.com/feed/" },
   { outlet: "Deadline", lean: "centre", cat: "entertainment", url: "https://deadline.com/feed/" },
@@ -230,9 +230,11 @@ async function buildNews() {
       ],
     },
   });
-  const itemsByCat = new Map(CATEGORIES.map(c => [c.key, []]));
+  const items = [];
   const ok = [], failed = [];
-  const cutoff = Date.now() - NEWS_LOOKBACK_HOURS * 3600 * 1000;
+  const now = Date.now();
+  const cutoff = now - NEWS_LOOKBACK_HOURS * 3600 * 1000;
+  const goodCutoff = now - GOOD_NEWS_LOOKBACK_HOURS * 3600 * 1000;
 
   await Promise.all(FEEDS.map(async f => {
     let body = "";
@@ -242,7 +244,7 @@ async function buildNews() {
       for (const it of feed.items || []) {
         const date = it.isoDate || it.pubDate;
         const ts = date ? Date.parse(date) : NaN;
-        if (!Number.isFinite(ts) || ts < cutoff) continue;
+        if (!Number.isFinite(ts) || ts < (f.cat === "good" ? goodCutoff : cutoff) || ts > now + 5 * 60000) continue;
         const item = {
           outlet: f.outlet, lean: f.lean,
           title: stripHtml(it.title).slice(0, 200),
@@ -251,7 +253,7 @@ async function buildNews() {
           img: itemImage(it, f.outlet),
         };
         if (isEditorialItem(item)) {
-          for (const cat of routeArticle(item, f.cat)) itemsByCat.get(cat).push(item);
+          items.push({ ...item, nativeCategory: f.cat, categories: routeArticle(item, f.cat) });
         }
       }
       ok.push(f.outlet);
@@ -263,13 +265,9 @@ async function buildNews() {
     }
   }));
 
-  let nextId = 0;
-  const newsNow = Date.now();
-  const categories = CATEGORIES.map(c => {
-    const stories = curateCategory(clusterCategory(itemsByCat.get(c.key)), c.key, newsNow);
-    for (const s of stories) s.id = nextId++;
-    return { key: c.key, label: c.label, stories };
-  });
+  // Group the entire feed pool once, then allocate the event to a single
+  // tab. Top takes precedence and downstream tabs refill from unused events.
+  const categories = curateEdition(clusterCategory(items, { includeRouting: true }), CATEGORIES, now);
 
   let mode = "basic";
   const allStories = categories.flatMap(c => c.stories);

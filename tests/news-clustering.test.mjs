@@ -109,3 +109,11 @@ test("same Christmas address and AI warning joins, unrelated royal event does no
   assert.equal(sameStory(a,b),true);
   assert.equal(sameStory(a,c),false);
 });
+
+test("Queensland's first cyclone of the season is one event, not two news cards",()=>{
+  const a={ title:"First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",desc:"Queenslanders are bracing for their first cyclone of the season.",link:"https://example.com/guardian",outlet:"Guardian Australia",lean:"left",ts:Date.now() };
+  const b={ title:"Residents warned as Australia's first cyclone of the season develops",desc:"Cyclone Owen is expected to impact the far north Queensland coast on Sunday and Monday.",link:"https://example.com/sbs",outlet:"SBS News",lean:"centre",ts:Date.now() };
+  const c={ title:"Fire crews prepare for catastrophic bushfire danger in Victoria and SA",desc:"Fire risks are forecast across South Australia and Victoria.",link:"https://example.com/abc",outlet:"ABC News",lean:"centre",ts:Date.now() };
+  assert.equal(clusterCategory([a,b]).length,1);
+  assert.equal(clusterCategory([a,b,c]).length,2);
+});

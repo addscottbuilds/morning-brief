@@ -53,7 +53,7 @@ export function publisherKey(outlet) {
     .replace(/^(7News) Sport$/, "$1").replace(/^(Fox News) Politics$/, "$1");
 }
 
-function canonicalLink(link) {
+export function canonicalLink(link) {
   try {
     const url = new URL(link);
     if (!/^https?:$/.test(url.protocol)) return null;
@@ -92,6 +92,11 @@ function eventSignature(title, desc) {
     return { kind:"cricket-withdrawal", id:"", blockLineup:true };
   if (cricket && /\b(?:confirmed starters?|return|back as captain|changes for)\b/i.test(title))
     return { kind:"cricket-lineup", id:"" };
+  // Today's first cyclone of the Queensland season is a concrete shared
+  // event even where one outlet also describes interstate bushfire danger.
+  if (/\bfirst cyclone of the season\b/i.test(title) &&
+      /\bqueensland(?:ers)?\b/i.test(context))
+    return { kind:"cyclone", id:"queensland:first-of-season" };
   // Same annual speech and same substantive point, independent of whether
   // the headline uses “King Charles” or the possessive “King's”.
   if (/\bking(?: charles|[’']s)\b/i.test(title) &&
@@ -190,7 +195,7 @@ function match(a, b) {
 
 export function sameStory(a, b) { return match(fingerprint(a), fingerprint(b)); }
 
-export function clusterCategory(items) {
+export function clusterCategory(items, { includeRouting = false } = {}) {
   const valid = items.filter(isEditorialItem);
   // Deterministic order despite concurrent feed fetches. Every member must
   // match every other member; no seed-linkage or majority chaining.
@@ -223,7 +228,16 @@ export function clusterCategory(items) {
     const leans = new Set(srcs.map(s => s.lean));
     const centre = srcs.find(s => s.lean === "centre");
     const lead = centre || srcs.reduce((a, b) => (a.title.length <= b.title.length ? a : b));
+    // Routing belongs to the whole event, including duplicate publisher
+    // entries that may have arrived from different sections. The display
+    // still shows one article per independent outlet.
+    const routing = includeRouting ? {
+      categoryKeys: [...new Set(c.g.flatMap(x => x.categories || []))],
+      nativeCategories: [...new Set(c.g.map(x => x.nativeCategory).filter(Boolean))],
+      eventArticles: c.g.map(({ title, desc, link }) => ({ title, desc, link })),
+    } : {};
     return {
+      ...routing,
       id: -1, headline: lead.title, summary: lead.desc, ts: c.latest,
       img: lead.img || (srcs.find(s => s.img) || {}).img || null,
       divergent: null, left_view: null, right_view: null, common_ground: null,
