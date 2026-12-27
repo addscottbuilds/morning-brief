@@ -123,3 +123,7 @@ changing this fallback or retiring its assets.
 Everything personal lives in `js/config.js`: fallback city, countdown
 deadlines/targets, and the puzzle epoch. News feeds and market symbols are at
 the top of `scripts/build-data.mjs`.
+
+### News curation
+
+News stories are clustered across all feeds before curation. Top takes priority, then Good News and the best-fit specialist tabs. Each event is shown once, with additional publisher coverage retained within the card. Good News focuses on concrete positive developments and notable achievements from regular reporting and three dedicated feeds; current stories are preferred, with a seven-day fallback on quiet days. The main-page sports scores and fixtures are unchanged.

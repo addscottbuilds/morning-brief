@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {curateCategory, routeArticle} from "../scripts/news-curation.mjs";
+import {curateCategory, routeArticle, curateEdition, GOOD_NEWS_LOOKBACK_HOURS} from "../scripts/news-curation.mjs";
 
 const now = Date.parse("2026-12-23T20:12:00Z");
 let id=0;
@@ -50,7 +50,7 @@ test("repeat angles on the same selected obituary or agency shutdown do not take
 test("source details stay untouched and a substantive cricket result outranks a niche comment",()=>{
   const significant=story("BBL record broken as Melbourne Stars win championship",{outlets:2});
   const comment=story("Coach happy with rookie despite mistakes",{outlets:1});
-  const selected=curateCategory([comment,significant],"sports",now);
+  const selected=curateCategory([comment,significant],"top",now);
   assert.deepEqual(selected,[significant]);
   assert.equal(selected[0].sources.length,2);
 });
@@ -66,11 +66,11 @@ test("Boxing Day: relevant single-source stories survive headline-only and 24-ho
   ];
   assert.deepEqual(new Set(curateCategory(stories,"tech",now)),new Set(stories.slice(0,4)));
 });
-test("Boxing Day: sport names and meaningful match developments can be provided by the lead",()=>{
+test("Boxing Day: ordinary sport reporting does not become Good News",()=>{
   const team=story("Pat Cummins and Josh Hazlewood confirmed starters as Aussies make four changes for Boxing Day Test",{age:20,summary:"The two bowlers are in Australia's cricket XI."});
   const bbl=story("Matt Hennig helps Renegades to victory over Hurricanes",{age:21,summary:"A Big Bash League cricket win for Melbourne."});
   const gossip=story("Sport's biggest stories ranked from worst to best",{age:1,summary:"A ranking of cricket and tennis stories."});
-  assert.deepEqual(new Set(curateCategory([team,bbl,gossip],"sports",now)),new Set([team,bbl]));
+  assert.deepEqual(curateCategory([team,bbl,gossip],"good",now),[]);
 });
 test("source count alone cannot determine age, relevance or filler eligibility",()=>{
   const title="Sale of Meta smart glasses banned in Netherlands";
@@ -86,9 +86,9 @@ test("48-hour fallback never displaces a full budget of current stories",()=>{
   assert.deepEqual(new Set(curateCategory([...fresh,older],"tech",now)),new Set(fresh));
   assert.ok(curateCategory([older],"tech",now).includes(older));
 });
-test("clear general-news technology or sport belongs in topical tabs; incidental references should not reroute",()=>{
+test("clear general-news technology belongs in a topical tab; ordinary sport and incidental references should not reroute",()=>{
   assert.deepEqual(routeArticle({title:"AI models solve a new research problem",desc:"Research advance"},"top"),["top","tech"]);
-  assert.deepEqual(routeArticle({title:"Australia confirms Boxing Day Test lineup",desc:"New cricket team"},"top"),["top","sports"]);
+  assert.deepEqual(routeArticle({title:"Australia confirms Boxing Day Test lineup",desc:"New cricket team"},"top"),["top"]);
   assert.deepEqual(routeArticle({title:"An Australian scientist discusses a family holiday",desc:"Related articles: AI models announced"},"top"),["top"]);
   assert.deepEqual(routeArticle({title:"Family explores a new cafe",desc:"A relative works in AI research"},"top"),["top"]);
 });
@@ -96,8 +96,104 @@ test("single-source significant news can extend the busy-day budget",()=>{
   const stories=Array.from({length:25},(_,i)=>story("Major international ceasefire agreement announced "+i));
   assert.equal(curateCategory(stories,"top",now).length,16);
 });
-test("the prediction and confirmation of the same lineup do not use two cards",()=>{
-  const a=story("Pat Cummins and Josh Hazlewood confirmed starters as Aussies make four changes for Boxing Day Test",{age:8,summary:"Australian cricket lineup confirmed."});
-  const b=story("Clues dropped as Pat Cummins and Josh Hazlewood firm for Boxing Day return",{age:27,summary:"The cricket squad was expected to return."});
-  assert.deepEqual(curateCategory([a,b],"sports",now),[a]);
+
+import {clusterCategory} from "../scripts/news-clustering.mjs";
+const tabs = ["top","politics","tech","business","good","entertainment"].map(key=>({key,label:key}));
+function article(title, nativeCategory, desc="", {outlet="ABC News",link,age=1}={}) {
+  return { title, desc, nativeCategory, categories:routeArticle({title,desc},nativeCategory), outlet,
+    lean:"centre", link:link||"https://example.com/"+id++, ts:now-age*3600000 };
+}
+const edition = items => curateEdition(clusterCategory(items,{includeRouting:true}),tabs,now);
+const tab = (e,k) => e.find(c=>c.key===k).stories;
+test("global grouping: Top wins, keeps sources from all sections, Tech backfills",()=>{
+  const top=article("Australia announces national cyber security legislation","top","Federal parliament passes new cybersecurity rules.",{link:"https://example.com/law?utm_source=top"});
+  const same=article(top.title,"tech",top.desc,{link:"https://example.com/law?utm_source=tech",outlet:"ABC News"});
+  const other=article("Australia announces national cyber security legislation","politics",top.desc,{outlet:"BBC World"});
+  // Use deliberately distinct titles for separate stories.
+  const fresh=[
+    "Nvidia introduces compact AI accelerator",
+    "Apple releases iPhone security patch",
+    "Google unveils on-device language model",
+    "Engineers test battery cooling systems",
+    "Quantum computer corrects errors",
+    "Spacecraft flies past distant comet",
+    "Intel manufactures new semiconductor",
+    "Robotic gripper handles fragile objects",
+  ].map((title,i)=>article(title,"tech","Engineering research "+i,{outlet:"Ars Technica"}));
+  const e=edition([top,same,other,...fresh]);
+  const selected=tab(e,"top").find(s=>s.headline===top.title);
+  assert.ok(selected);
+  assert.equal(selected.sources.length,2);
+  assert.equal(tab(e,"tech").length,8);
+  assert.ok(!tab(e,"tech").some(s=>s.headline===top.title));
+  assert.ok(!tab(e,"politics").some(s=>s.headline===top.title));
+  assert.equal(new Set(e.flatMap(c=>c.stories.map(s=>s.id))).size,e.flatMap(c=>c.stories).length);
+  assert.ok(!("categoryKeys" in selected));
+});
+test("an event outside Top goes to one best fitting specialist tab, preserving the other tab's replacement",()=>{
+  const chip=article("Nvidia's new AI chip increases company earnings","tech","Sales and company profits increased.");
+  const same=article(chip.title,"business",chip.desc,{outlet:"Fox Business",link:chip.link});
+  const business=article("Central bank cuts interest rates","business","Mortgage rates fall.");
+  const e=edition([chip,same,business]);
+  assert.equal(e.flatMap(c=>c.stories).filter(s=>s.headline===chip.title).length,1);
+  assert.ok(tab(e,"business").some(s=>s.headline===business.title));
+});
+test("Good News focuses on concrete accomplishments, rejects ordinary sports, bad news and evergreen fluff",()=>{
+  const good=[
+    story("Bhutan becomes 48th nation to eradicate malaria"),
+    story("Volunteers rescue motorists from a frozen lake"),
+    story("Scientists uncover ancient mosaic floor in Greece"),
+    story("Wisconsin students can attend university tuition-free"),
+    story("Teen donates 20,000 winter items to families"),
+    story("L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools"),
+    story("Largest wind farm starts powering one million homes",{age:70}),
+  ];
+  const no=[
+    story("Good News in History, December 27"),
+    story("Annual report: Reasons to be Cheerful"),
+    story("Doctors warn new cancer treatment could fail"),
+    story("Scientists discover alarming new cancer risk"),
+    story("Cricket team wins match in comfortable victory"),
+    story("Gus Atkinson rescues England with bat in second Test",{summary:"The cricket team recovered from a deficit."}),
+    story("Vinyl revival: UK record sales rise 10%"),
+    story("Telstra services being restored after mobile user issue"),
+    story("Government promises to restore forests"),
+    story("Police recovered a body from river"),
+    story("Seven-time snooker world champion faces bankruptcy threat"),
+    story("The postcode lottery behind Australia’s summer power bills",{summary:"Some households could save hundreds."}),
+    story("Colorado authorities arrest man over murder",{summary:"Investigators recovered evidence."}),
+    story("Why we built a 40ft garden in the shape of a vulva",{summary:"The garden aims to save wildlife."}),
+    story("Rescue workers fail to save motorists"),
+    story("Bhutan eradicates malaria",{age:GOOD_NEWS_LOOKBACK_HOURS+1}),
+  ];
+  assert.deepEqual(new Set(curateCategory([...no,...good],"good",now)),new Set(good));
+});
+test("Good News can be discovered in a mainstream feed and Top still takes precedence",()=>{
+  const top=article("Australian scientists discover ancient fossil","top","Researchers uncover a fossil.");
+  const positive=article("Volunteers donate winter coats to families","top","A community toy drive delivered supplies.");
+  const independent=article("Students can attend university tuition-free","good","New financial aid extends to more families.");
+  const e=edition([top,positive,independent]);
+  assert.ok(tab(e,"top").some(s=>s.headline===top.title));
+  assert.ok(!tab(e,"good").some(s=>s.headline===top.title));
+  assert.ok(tab(e,"good").some(s=>s.headline===positive.title));
+  assert.ok(tab(e,"good").some(s=>s.headline===independent.title));
+  assert.ok(!e.some(c=>c.key==="sports"));
+});
+test("Good News quiet-day fallback cannot displace seven recent relevant events",()=>{
+  const recent=Array.from({length:7},(_,i)=>story("Volunteers donate winter coats to families "+i));
+  const older=story("Scientists uncover ancient mosaic floor",{age:72,outlets:3});
+  assert.deepEqual(new Set(curateCategory([...recent,older],"good",now)),new Set(recent));
+  assert.ok(curateCategory([older],"good",now).includes(older));
+});
+
+test("separate complete-link groups with a matching article cannot take two tabs",()=>{
+  const a=article("Bunnings cyberattack much larger than first thought as warning issued to customers","top","Bunnings faces an expanded data breach.",{link:"https://example.com/bunnings?utm_source=top"});
+  const b=article(a.title,"tech",a.desc,{outlet:"BBC Tech",link:"https://example.com/bunnings?utm_source=tech"});
+  const other=article("NASA spacecraft captures first images of comet","tech","Spacecraft research.");
+  // Simulate a strict group split (a broader article in each cluster may
+  // preclude merging all members), even though a canonical source overlaps.
+  const clusters=[...clusterCategory([a],{includeRouting:true}),...clusterCategory([b],{includeRouting:true}),...clusterCategory([other],{includeRouting:true})];
+  const e=curateEdition(clusters,tabs,now);
+  assert.ok(tab(e,"top").some(s=>s.headline===a.title));
+  assert.deepEqual(titles(tab(e,"tech")),[other.title]);
 });
