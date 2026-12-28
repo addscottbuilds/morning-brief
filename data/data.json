@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T00:11:40.218Z",
+ "generatedAt": "2026-12-28T19:16:04.319Z",
  "markets": {
   "items": [
    {
@@ -57,15 +57,24 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6514,
-    "chgPct": 0.16708297156239535,
+    "price": 0.6511,
+    "chgPct": 0.12095137056229494,
     "high52": 0.7277,
-    "off52": -10.485090009619354
+    "off52": -10.526315789473683
    }
   ],
   "failed": [],
   "note": "SEMI is 34% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
-  "movers": []
+  "movers": [
+   {
+    "sym": "TSLA",
+    "name": "Tesla",
+    "market": "US",
+    "price": 383.66,
+    "currency": "USD",
+    "chgPct": -2.5055878453303393
+   }
+  ]
  },
  "news": {
   "mode": "basic",
@@ -76,10 +85,31 @@
     "stories": [
      {
       "id": 0,
-      "headline": "Melbourne man dies after Christmas Day e-scooter crash",
-      "summary": "Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.",
-      "ts": 1798415179000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/b74f950b4ec9c773dda9dc86d2de4de4?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=175&width=862&height=485",
+      "headline": "Victorian bushfire survivors say early preparation key to leaving safely",
+      "summary": "Authorities have forecast a catastrophic fire day for Victoria on Tuesday. These Victorians faced bushfires last summer and share what it was like to face fire or leave their properties.",
+      "ts": 1798482087000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/4868bef3d68efff49c8e7287a40ecd4c?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Victorian bushfire survivors say early preparation key to leaving safely",
+        "desc": "Authorities have forecast a catastrophic fire day for Victoria on Tuesday. These Victorians faced bushfires last summer and share what it was like to face fire or leave their properties.",
+        "link": "https://www.abc.net.au/news/2026-12-29/vic-bushfire-survivors-decision-evacuate-catastrophic-fires/107540492"
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "headline": "‘Envy of the golf fraternity’: How a club’s fight for survival landed it in the Supreme Court",
+      "summary": "A years-long stoush over the sale of valuable land at a Melbourne golf course has entangled some of the city’s best-known billionaires and key business identities.",
+      "ts": 1798480800000,
+      "img": "https://static.ffx.io/images/$zoom_3.53%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_jpg/53eb0dc4e4ae3438217721125b1d77c08b00b82e",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -89,23 +119,163 @@
        {
         "outlet": "The Age",
         "lean": "left",
-        "title": "Man dies after crashing his e-scooter in Christmas Day tragedy",
-        "desc": "The 45-year-old man, who wasn’t wearing a helmet while riding his electric scooter, died after crashing into a gutter.",
-        "link": "https://www.theage.com.au/national/victoria/man-dies-after-crashing-his-e-scooter-in-christmas-day-tragedy-20261228-p61oyo.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Melbourne man dies after Christmas Day e-scooter crash",
-        "desc": "Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.",
-        "link": "https://www.abc.net.au/news/2026-12-28/vic-fatal-escooter-crash-craigieburn/107539966"
+        "title": "‘Envy of the golf fraternity’: How a club’s fight for survival landed it in the Supreme Court",
+        "desc": "A years-long stoush over the sale of valuable land at a Melbourne golf course has entangled some of the city’s best-known billionaires and key business identities.",
+        "link": "https://www.theage.com.au/national/victoria/envy-of-the-golf-fraternity-how-a-club-s-fight-for-survival-landed-it-in-the-supreme-court-20261229-p61o9l.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
-      "id": 1,
-      "headline": "Cyclone Owen warning intensifies for far north Queensland",
-      "summary": "Communities between Cape Flattery and Wujal Wujal have been warned of potential dangerous and life-threatening flash flooding.",
+      "id": 2,
+      "headline": "Aussie charged almost $40 for a single pint of beer: 'Inflation is working hard'",
+      "summary": "The frustrated patron shared a photo of his receipt online after buying an extra large Peroni beer.",
+      "ts": 1798455834000,
+      "img": "https://i.dailymail.com/1s/2026/12/28/10/113305633-0-image-m-161_1798455071708.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Aussie charged almost $40 for a single pint of beer: 'Inflation is working hard'",
+        "desc": "The frustrated patron shared a photo of his receipt online after buying an extra large Peroni beer.",
+        "link": "https://www.dailymail.com/news/article-16397103/Sydney-international-airport-beer-lounge-price.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 3,
+      "headline": "E-scooter rider dies following Christmas Day crash in Craigieburn in Melbourne’s north",
+      "summary": "The 45-year-old was not wearing a helmet when he struck a gutter, police believe.",
+      "ts": 1798445020000,
+      "img": "https://images.7news.com.au/publication/C-23347045/b200c71668b2cb997985cfa20497051b383cca9d-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "E-scooter rider dies following Christmas Day crash in Craigieburn in Melbourne’s north",
+        "desc": "The 45-year-old was not wearing a helmet when he struck a gutter, police believe.",
+        "link": "https://7news.com.au/news/melbourne/e-scooter-rider-dies-following-christmas-day-crash-in-craigieburn-in-melbournes-north-c-23347045"
+       }
+      ]
+     },
+     {
+      "id": 4,
+      "headline": "Annastacia Palaszczuk's rape-accused ex Dr Reza Adib spotted at Brisbane hospital months after being banned from practising medicine",
+      "summary": "High profile obesity surgeon Dr Reza Adib has been spotted at his workplace months after being banned from practicing medicine.",
+      "ts": 1798433829000,
+      "img": "https://i.dailymail.com/1s/2026/12/28/02/113302213-0-image-m-39_1798424733289.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Annastacia Palaszczuk's rape-accused ex Dr Reza Adib spotted at Brisbane hospital months after being banned from practising medicine",
+        "desc": "High profile obesity surgeon Dr Reza Adib has been spotted at his workplace months after being banned from practicing medicine.",
+        "link": "https://www.dailymail.com/news/article-16396809/reza-adib-palaszczuk-ex-brisbane-hospital-medical-suspension.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 5,
+      "headline": "Man and girl killed after jet ski ploughs into group of swimmers near Altona Pier in Melbourne",
+      "summary": "Another adult and another child were also rushed to hospital following the incident.",
+      "ts": 1798469273000,
+      "img": "https://images.7news.com.au/publication/C-23347113/30c2bf615f81da7c1a7d19b800372d36fed3be8a-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Man and girl dead as out-of-control Jet Ski smashes into holiday crowd swimming at Altona Beach in Melbourne",
+        "desc": "A man and girl have died after a jetski hit a group of swimmers at Altona Beach in Melbourne on Monday evening.",
+        "link": "https://www.dailymail.com/news/article-16397149/jetski-crash-altona-melbourne.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Man and girl killed after jet ski ploughs into group of swimmers near Altona Pier in Melbourne",
+        "desc": "Another adult and another child were also rushed to hospital following the incident.",
+        "link": "https://7news.com.au/news/melbourne/man-and-girl-killed-after-jet-ski-ploughs-into-group-of-swimmers-near-altona-pier-in-melbourne-c-23347113"
+       },
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Two dead, two injured after jet ski hits swimmers at Melbourne beach",
+        "desc": "Four people were pulled from the water at Altona Beach but a man and girl died at the scene.",
+        "link": "https://www.abc.net.au/news/2026-12-28/two-people-dead-after-jetski-incident-altona-beach-melbourne/107541472"
+       }
+      ]
+     },
+     {
+      "id": 6,
+      "headline": "Bunnings cyberattack much larger than first thought as warning issued to all of hardware giant’s customers",
+      "summary": "The news comes as another Australian retailer revealed almost 20,000 customers may have had their credit card details stolen.",
+      "ts": 1798360071000,
+      "img": "https://images.7news.com.au/publication/C-23344386/3d0b106110a16955a425e6f7e47c596ada280def-16x9-x0y0w1920h1080.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Bunnings cyberattack much larger than first thought as warning issued to all of hardware giant’s customers",
+        "desc": "The news comes as another Australian retailer revealed almost 20,000 customers may have had their credit card details stolen.",
+        "link": "https://7news.com.au/news/crime/bunnings-cyberattack-much-larger-than-first-thought-as-warning-issued-to-all-of-hardware-giants-customers-c-23344386"
+       },
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "Bunnings email raises possibility data breach is larger than first thought",
+        "desc": "Hardware giant Bunnings has written to all customers who have shopped online with it, warning them that their personal information may have been illegally accessed in a data breach first identified earlier this month.",
+        "link": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"
+       }
+      ]
+     },
+     {
+      "id": 7,
+      "headline": "Extreme fire threat prompts evacuation plea as music festival delayed in Victoria",
+      "summary": "Emergency authorities warn people will be at risk if they don't leave early ahead of forecast catastrophic fire conditions.",
+      "ts": 1798420628000,
+      "img": "https://assets.sbs.com.au/dims4/default/4d3459e/2147483647/strip/false/crop/5429x2495+0+337/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F2b%2Fac%2F9353c0be4906b7f7be1dccb6bb2b%2Ffire-warning.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Extreme fire threat prompts evacuation plea as music festival delayed in Victoria",
+        "desc": "Emergency authorities warn people will be at risk if they don't leave early ahead of forecast catastrophic fire conditions.",
+        "link": "https://www.sbs.com.au/news/article/beyond-the-valley-festival-delayed-due-to-extreme-heat/3e56sabd1"
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "headline": "Rain intensifies as cyclone warning cancelled for far north Queensland",
+      "summary": "Communities along the Daintree and Mossman rivers have been issued a flood warning with more rain forecast for the coming days.",
       "ts": 1798409310000,
       "img": "https://assets.sbs.com.au/dims4/default/e0cf59f/2147483647/strip/false/crop/5568x2558+0+577/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff0%2F5d%2F0c9814404869b07f14ebb84ac32e%2F20260319117224312684-original.jpg",
       "divergent": null,
@@ -117,214 +287,18 @@
        {
         "outlet": "SBS News",
         "lean": "centre",
-        "title": "Cyclone Owen warning intensifies for far north Queensland",
-        "desc": "Communities between Cape Flattery and Wujal Wujal have been warned of potential dangerous and life-threatening flash flooding.",
+        "title": "Rain intensifies as cyclone warning cancelled for far north Queensland",
+        "desc": "Communities along the Daintree and Mossman rivers have been issued a flood warning with more rain forecast for the coming days.",
         "link": "https://www.sbs.com.au/news/article/cyclone-owen-warning-intensifies-for-far-north-queensland/lrc6m71hk"
-       },
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Intense rainfall and possible flash flooding expected as low intensifies into cyclone over Far North Queensland",
-        "desc": "Residents are warned intense rainfall could cause dangerous and life-threatening flash flooding.",
-        "link": "https://7news.com.au/news/weather/intense-rainfall-and-possible-flash-flooding-expected-as-low-intensifies-into-cyclone-over-far-north-queensland-c-23345016"
-       }
-      ]
-     },
-     {
-      "id": 2,
-      "headline": "Credit card details leaked in Electrolux hack, Bunnings buyers warned",
-      "summary": "The breach, discovered on Christmas Day, exposed data including names, email addresses, postal addresses, phone numbers and credit card details.",
-      "ts": 1798375487000,
-      "img": "https://static.ffx.io/images/$zoom_0.4588144726712855%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/cf078e4fb290c1568f35aa64891a2001cb6874f9",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age Federal Politics",
-        "lean": "left",
-        "title": "Credit card details leaked in Electrolux hack, Bunnings buyers warned",
-        "desc": "The breach, discovered on Christmas Day, exposed data including names, email addresses, postal addresses, phone numbers and credit card details.",
-        "link": "https://www.theage.com.au/politics/federal/credit-card-details-leaked-in-electrolux-hack-bunnings-buyers-warned-20261227-p61oxu.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Bunnings reveals more customers exposed in cyberattack - as credit card details of up to 18,000 Aussies are leaked in Electrolux hack",
-        "desc": "Australia's summer of cyber-attacks is rolling on, with appliance company Electrolux Group reporting an attack affecting the data of 18,000 customers.",
-        "link": "https://www.dailymail.com/news/article-16395717/australia-cyberattacks-bunnings-electrolux-woolworths-coles.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 3,
-      "headline": "Brisbane to swelter as downgraded FNQ cyclone threatens flash flooding",
-      "summary": "The storm that would have become Cyclone Owen could still bring more than 300mm of rain.",
-      "ts": 1798411428000,
-      "img": "https://static.ffx.io/images/$zoom_1.1089%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_143/t_crop_custom/q_86%2Cf_auto/afd8366bab32ccc451821c6a735cdfc36e504274",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Brisbane to swelter as downgraded FNQ cyclone threatens flash flooding",
-        "desc": "The storm that would have become Cyclone Owen could still bring more than 300mm of rain.",
-        "link": "https://www.theage.com.au/national/queensland/brisbane-to-swelter-as-downgraded-fnq-cyclone-threatens-flash-flooding-20261228-p61oyt.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 4,
-      "headline": "Aussie batting collapse leaves it all to do again",
-      "summary": "Dan Brettig and Adam Collins analyse more batting struggles for Australia and the influence of two hot days looming.",
-      "ts": 1798405843000,
-      "img": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/81f2349cbaddf308752473f487e754975146801b",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Aussie batting collapse leaves it all to do again",
-        "desc": "Dan Brettig and Adam Collins analyse more batting struggles for Australia and the influence of two hot days looming.",
-        "link": "https://www.theage.com.au/sport/cricket/aussie-batting-collapse-leaves-it-all-to-do-again-20261228-p61oyh.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 5,
-      "headline": "AFL rising star, 18, who moved across Australia to chase his footy dream dies after car crash",
-      "summary": "Former Collingwood star Travis Cloke said Boyden George hadn't secured a spot in this year's AFL draft but several clubs had expressed interest for next year.",
-      "ts": 1798377879000,
-      "img": "https://i.dailymail.com/1s/2026/12/27/12/113294843-0-image-m-22_1798375405467.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "AFL rising star, 18, who moved across Australia to chase his footy dream dies after car crash",
-        "desc": "Former Collingwood star Travis Cloke said Boyden George hadn't secured a spot in this year's AFL draft but several clubs had expressed interest for next year.",
-        "link": "https://www.dailymail.com/sport/afl/article-16395881/boyden-george-afl-star-death-car-crash-melbourne.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 6,
-      "headline": "Tony Popovic steps down as Socceroos coach: ‘Proud of progress’",
-      "summary": "The decision has left Football Australia scrambling to find a replacement.",
-      "ts": 1798414322000,
-      "img": "https://images.7news.com.au/publication/C-23345482/2b567f1ebd585a3b708931d75292a984f2d7c986-16x9-x0y2w1280h720.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Tony Popovic steps down as Socceroos coach: ‘Proud of progress’",
-        "desc": "The decision has left Football Australia scrambling to find a replacement.",
-        "link": "https://7news.com.au/sport/soccer/tony-popovic-steps-down-as-socceroos-coach-proud-of-progress-c-23345482"
-       },
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "Tony Popovic steps down as Socceroos head coach to take up club role",
-        "desc": "Football Australia CEO Martin Kugeler praised Popovic for his leadership and said recruitment was underway for a new coach.",
-        "link": "https://www.sbs.com.au/news/article/soceroos-head-coach-tony-popovic-to-leave-effective-immediately/3gjpfrkfd"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Popovic departs as Socceroos coach",
-        "desc": "Tony Popovic will leave his role as Socceroos coach as he looks to \"pursue a new opportunity in club football\".",
-        "link": "https://www.abc.net.au/news/2026-12-28/socceroos-tony-popovic-departs-as-coach-australia-football/107540028"
-       },
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Tony Popovic departs as Socceroos coach to take up club role",
-        "desc": "Popovic’s two-year, three-month tenure in charge of the national team has come to an end, leaving John Aloisi as the leading candidate to replace him.",
-        "link": "https://www.theage.com.au/sport/soccer/tony-popovic-departs-as-socceroos-coach-to-take-up-club-role-20261228-p61oyy.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 7,
-      "headline": "Tribeca LOYAL and InfoTrack locked in thrilling battle in Sydney to Hobart",
-      "summary": "‘Strap on in for what is going to be a pretty close morning.’",
-      "ts": 1798407222000,
-      "img": "https://images.7news.com.au/publication/C-23345219/70a1618309f7ae7efb2d0892e7254e2cb3272889-16x9-x0y2w1280h720.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Tribeca LOYAL and InfoTrack locked in thrilling battle in Sydney to Hobart",
-        "desc": "‘Strap on in for what is going to be a pretty close morning.’",
-        "link": "https://7news.com.au/sport/sailing/tribeca-loyal-and-infotrack-locked-in-thrilling-battle-in-sydney-to-hobart-c-23345219"
-       },
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Sydney to Hobart Yacht Race updates: Tribeca LOYAL has upper hand as finish nears",
-        "desc": "Light winds have slowed the race to Hobart, with the line honours winner not expected to cross the finish line until late Monday afternoon.",
-        "link": "https://www.theage.com.au/sport/sailing/sydney-to-hobart-yacht-race-live-updates-91-boats-prepare-for-81st-boxing-day-race-20261226-p61olw.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Tactical battle ahead as leading Sydney Hobart yachts approach finish",
-        "desc": "Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.",
-        "link": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978"
-       }
-      ]
-     },
-     {
-      "id": 8,
-      "headline": "Serbia's student-led movement declares victory in presidential election",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "ts": 1798405728000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Serbia's student-led movement declares victory in presidential election",
-        "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-        "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
       "id": 9,
-      "headline": "Russia and Ukraine exchange strikes as ceasefire ends",
-      "summary": "Russian strikes have killed 12 people across Ukraine, while neighbouring countries report drones entering their airspace.",
-      "ts": 1798400888000,
-      "img": "https://assets.sbs.com.au/dims4/default/1f748e8/2147483647/strip/false/crop/7506x3449+0+778/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F3f%2F37%2Fe44e4223454e854d1623e008f84b%2F20261228190104399570-original.jpg",
+      "headline": "Trump faces MAGA revolt after US president ordered 'precision strike' on Cuba and threatens 'more powerful and severe attack' as Iran war continues",
+      "summary": "Mr Trump announced today that US bombers had struck at least four sites around Havana in the early hours and threatened a 'much more powerful and severe attack' if Cuba retaliated.",
+      "ts": 1798483947000,
+      "img": "https://i.dailymail.com/1s/2026/12/28/11/113292725-0-Former_White_House_Chief_Strategist_Steve_Bannon_pictured_right_-a-2_1798456166359.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -332,20 +306,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "Russia and Ukraine exchange strikes as ceasefire ends",
-        "desc": "Russian strikes have killed 12 people across Ukraine, while neighbouring countries report drones entering their airspace.",
-        "link": "https://www.sbs.com.au/news/article/russia-and-ukraine-exchange-strikes-as-ceasefire-ends/2yhya977u"
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Trump faces MAGA revolt after US president ordered 'precision strike' on Cuba and threatens 'more powerful and severe attack' as Iran war continues",
+        "desc": "Mr Trump announced today that US bombers had struck at least four sites around Havana in the early hours and threatened a 'much more powerful and severe attack' if Cuba retaliated.",
+        "link": "https://www.dailymail.com/news/article-16397225/Trump-faces-MAGA-revolt-US-president-ordered-precision-strike-Cuba-threatens-powerful-severe-attack-Iran-war-continues.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        }
       ]
      },
      {
       "id": 10,
-      "headline": "Congo's Ebola outbreak second deadliest in the world, infecting 14,000",
-      "summary": "Violence in the Congo is making containment and treatment difficult, with over 130 attacks on health facilities since May.",
-      "ts": 1798398314000,
-      "img": "https://assets.sbs.com.au/dims4/default/e6ba2b2/2147483647/strip/false/crop/7086x3256+0+734/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F91%2F31%2F531b044a47e1b38ed5a9e081f90b%2Fafp-20261022-d4399ex-v5-highres-topshotdrcongohealthvirusebola.jpg",
+      "headline": "Gambling ads, housing rules and sheep tracking: What's changing on 1 January",
+      "summary": "New gambling advertising restrictions, housing reforms and changes to political donations are some of the key moves.",
+      "ts": 1798483026000,
+      "img": "https://assets.sbs.com.au/dims4/default/f9cf8b7/2147483647/strip/false/crop/1920x882+0+99/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F58%2Fc9%2F4cb64c4b491f8e0b464949ac5373%2Fgfx-201126-changes-in-2027-lead-image.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -355,37 +329,30 @@
        {
         "outlet": "SBS News",
         "lean": "centre",
-        "title": "Congo's Ebola outbreak second deadliest in the world, infecting 14,000",
-        "desc": "Violence in the Congo is making containment and treatment difficult, with over 130 attacks on health facilities since May.",
-        "link": "https://www.sbs.com.au/news/article/congos-ebola-outbreak-second-deadliest-in-world-infecting-14-000/br5obibjv"
+        "title": "Gambling ads, housing rules and sheep tracking: What's changing on 1 January",
+        "desc": "New gambling advertising restrictions, housing reforms and changes to political donations are some of the key moves.",
+        "link": "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
        }
       ]
      },
      {
       "id": 11,
-      "headline": "Extreme weather forces Beyond the Valley to cancel first two days",
-      "summary": "The festival was slated to run for four days but has been effectively halved by the move.",
-      "ts": 1798408810000,
-      "img": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_64/t_crop_custom/q_86%2Cf_auto/9db02e4ac92c24462b6494d9dfea836896f7a314",
+      "headline": "Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism'",
+      "summary": "The island nation of Malta welcomed a record 4.02 million tourists in 2025, and now visitors face a nightly tourist tax hike of up to 10 euros for private rentals.",
+      "ts": 1798482910000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/MALTA-OVERTOURISM-TOURIST-TAX-INCREASE-TRAVEL-EUROPE-1.jpg?ve=1&tl=1",
       "divergent": null,
       "left_view": null,
       "right_view": null,
       "common_ground": null,
-      "hasBothSides": true,
+      "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Extreme weather forces Beyond the Valley to cancel first two days",
-        "desc": "The festival was slated to run for four days but has been effectively halved by the move.",
-        "link": "https://www.theage.com.au/national/victoria/extreme-weather-forces-beyond-the-valley-to-cancel-first-two-days-20261228-p61oy7.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
+        "outlet": "Fox News",
         "lean": "right",
-        "title": "Beyond the Valley cancels first two days of festival just hours before gates open as extreme weather threatens Victoria",
-        "desc": "The event was scheduled to run from December 28 to 31, but organisers announced the change of plan on Sunday night, just hours before it was due to begin.",
-        "link": "https://www.dailymail.com/news/article-16395991/beyond-valley-festival-cancelled-extreme-weather-victoria.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism'",
+        "desc": "The island nation of Malta welcomed a record 4.02 million tourists in 2025, and now visitors face a nightly tourist tax hike of up to 10 euros for private rentals.",
+        "link": "https://www.foxnews.com/travel/popular-island-hikes-tourist-tax-up-567-locals-feel-crushed-overtourism"
        }
       ]
      },
@@ -418,6 +385,97 @@
     "stories": [
      {
       "id": 13,
+      "headline": "Trump faces firestorm over 'reckless' Cuba strikes as Republicans and Democrats turn on him over secret 'illegal' war… exposing splintering MAGA ahead of 2028",
+      "summary": "President Donald Trump's overnight strikes on Havana, Cuba, have been met with bipartisan condemnation from members of Congress.",
+      "ts": 1798482835000,
+      "img": "https://i.dailymail.com/1s/2026/12/28/14/113308137-0-image-m-12_1798467182098.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Trump faces firestorm over 'reckless' Cuba strikes as Republicans and Democrats turn on him over secret 'illegal' war… exposing splintering MAGA ahead of 2028",
+        "desc": "President Donald Trump's overnight strikes on Havana, Cuba, have been met with bipartisan condemnation from members of Congress.",
+        "link": "https://www.dailymail.com/news/article-16397547/Trump-faces-firestorm-reckless-Cuba-strikes-Republicans-Democrats-turn-secret-illegal-war-exposing-splintering-MAGA-ahead-2028.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 14,
+      "headline": "Where is Russia’s missing $7b in Australian dollars? Canberra urged to act",
+      "summary": "Penny Wong is still weighing a Senate call to use frozen Russian assets to fund the war in Ukraine as Putin escalates bombardments after a Christmas ceasefire.",
+      "ts": 1798437600000,
+      "img": "https://static.ffx.io/images/$zoom_0.1411%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_68/t_crop_custom/q_86%2Cf_auto/6676a6bd20ec2824f4c1178828a0edc9cea9c866",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "Where is Russia’s missing $7b in Australian dollars? Canberra urged to act",
+        "desc": "Penny Wong is still weighing a Senate call to use frozen Russian assets to fund the war in Ukraine as Putin escalates bombardments after a Christmas ceasefire.",
+        "link": "https://www.theage.com.au/politics/federal/where-is-russia-s-missing-7b-in-australian-dollars-canberra-urged-to-act-20261228-p61kwv.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+       }
+      ]
+     },
+     {
+      "id": 15,
+      "headline": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "ts": 1798427433000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Serbia's student-led movement declares victory in presidential election",
+        "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+        "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "id": 16,
+      "headline": "Chilling threats, condemnation follow US President Donald Trump’s announcement of strike on Cuba military facility",
+      "summary": "He has warned one thing could trigger a ‘much more powerful and severe attack’.",
+      "ts": 1798461851000,
+      "img": "https://images.7news.com.au/publication/C-23346927/8945603c362038af36f26251c08e3af4a4b95148-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
+        "desc": "China and Russia condemn Donald Trump's strikes on Cuban military installations as illegal aggression, while Germany demands the U.S. explain the threat.",
+        "link": "https://www.foxnews.com/politics/world-governments-react-trumps-cuba-strikes-skepticism-urge-no-further-escalation"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Chilling threats, condemnation follow US President Donald Trump’s announcement of strike on Cuba military facility",
+        "desc": "He has warned one thing could trigger a ‘much more powerful and severe attack’.",
+        "link": "https://7news.com.au/news/conflict/donald-trump-announces-us-strike-on-cuba-military-facility-c-23346927"
+       }
+      ]
+     },
+     {
+      "id": 17,
       "headline": "Labor loses ‘dad vote’ to One Nation while women turn from Coalition to Hanson",
       "summary": "Men were crucial to Anthony Albanese’s success at the last election. He might not be able to rely on them next time, the Resolve Political Monitor finds.",
       "ts": 1798394400000,
@@ -438,7 +496,7 @@
       ]
      },
      {
-      "id": 14,
+      "id": 18,
       "headline": "There’s a mass of speculation about Albanese’s future. It’s overblown",
       "summary": "If only there was just one dystopian future looming. But who knows, Donald Trump might yet win that Nobel Peace Prize.",
       "ts": 1798394400000,
@@ -459,7 +517,7 @@
       ]
      },
      {
-      "id": 15,
+      "id": 19,
       "headline": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
       "summary": "The Maldives' Christmas directive sparked global backlash, exposing tensions between Islam's role in law and a tourism industry worth 21% of GDP.",
       "ts": 1798388249000,
@@ -478,13 +536,19 @@
         "link": "https://www.foxnews.com/politics/christmas-uproar-exposes-clash-maldives-religious-rules-tourism-economy"
        }
       ]
-     },
+     }
+    ]
+   },
+   {
+    "key": "tech",
+    "label": "Tech",
+    "stories": [
      {
-      "id": 16,
-      "headline": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
-      "summary": "Supreme Court Justice Ketanji Brown Jackson's Japan wallet analogy in the birthright citizenship case drew fire from John Sauer over jurisdiction.",
-      "ts": 1798290005000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/brown-jackson.jpg?ve=1&tl=1",
+      "id": 20,
+      "headline": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia AI chips",
+      "summary": "The cloud-computing firm is also under scrutiny in the US over allegations advanced AI chips were smuggled into China.",
+      "ts": 1798440483000,
+      "img": "https://assets.sbs.com.au/dims4/default/cff0bb1/2147483647/strip/false/crop/6240x2867+0+646/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F77%2F98%2Ffde5ee8347c5b9888f003da2d9db%2Fgettyimages-2310452093.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -492,20 +556,34 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Fox News Politics",
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia AI chips",
+        "desc": "The cloud-computing firm is also under scrutiny in the US over allegations advanced AI chips were smuggled into China.",
+        "link": "https://www.sbs.com.au/news/article/singapore-charges-megaspeed-over-alleged-illegal-transfer-of-nvidia-ai-chips/vxfpemsoy"
+       },
+       {
+        "outlet": "Fox Business",
         "lean": "right",
-        "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
-        "desc": "Supreme Court Justice Ketanji Brown Jackson's Japan wallet analogy in the birthright citizenship case drew fire from John Sauer over jurisdiction.",
-        "link": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns"
+        "title": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
+        "desc": "Megaspeed International faces two charges in Singapore after authorities allege it conspired to illegally transfer 576 Nvidia chip servers worth over $161M.",
+        "link": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips"
+       },
+       {
+        "outlet": "BBC Tech",
+        "lean": "centre",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
      {
-      "id": 17,
-      "headline": "Trump to let chip export-control bill pass, but refuses to sign it",
-      "summary": "The president said the legislation risks “serious damage” to the US’s relationship with China; head coach Tony Popovic to depart the Socceroos. Follow updates.",
-      "ts": 1798413148000,
-      "img": "https://static.ffx.io/images/$zoom_0.4483%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_303%2C$y_0/t_crop_custom/q_86%2Cf_auto/0fcf8e39ec2ea4e485afef66bd7694c2f2ffcea0",
+      "id": 21,
+      "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last ",
+      "ts": 1798470790000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -513,11 +591,25 @@
       "hasBothSides": false,
       "sources": [
        {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "desc": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last ",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+       },
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+       },
+       {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Trump to let chip export-control bill pass, but refuses to sign it",
-        "desc": "The president said the legislation risks “serious damage” to the US’s relationship with China; head coach Tony Popovic to depart the Socceroos. Follow updates.",
-        "link": "https://www.afr.com/politics/federal/israel-kills-hezbollah-commander-as-middle-east-tensions-escalate-20261228-p61oy1?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Trump, wary of upsetting China, will ‘allow’ AI chip export curbs",
+        "desc": "Under the US Constitution, a bill becomes law without the president’s signature if he neither signs nor vetoes it within 10 working days of receiving it.",
+        "link": "https://www.afr.com/world/north-america/trump-wary-of-upsetting-china-says-he-will-allow-ai-export-curbs-20261228-p61ozn?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
        {
         "outlet": "Fox Business",
@@ -529,108 +621,11 @@
       ]
      },
      {
-      "id": 18,
-      "headline": "‘We have a chance to free Cuba’: Trump declares Havana’s drones and missiles a threat",
-      "summary": "The US president accused Cuba of building up its military arsenal as speculation about a possible American attack on the communist-led island intensified.",
-      "ts": 1798412711000,
-      "img": "https://static.ffx.io/images/$zoom_0.3737%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_28/t_crop_custom/q_86%2Cf_auto/703b7d65881e3ed100d2c90ce295f68587a87ed5",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "‘We have a chance to free Cuba’: Trump declares Havana’s drones and missiles a threat",
-        "desc": "The US president accused Cuba of building up its military arsenal as speculation about a possible American attack on the communist-led island intensified.",
-        "link": "https://www.theage.com.au/world/north-america/we-have-a-chance-to-free-cuba-trump-declares-havana-s-drones-and-missiles-a-threat-20261228-p61oz8.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
-        "desc": "President Trump says the U.S. has a chance to “free Cuba.\" He also warns Iran is “overplaying\" its hand and says he supported an Israeli strike on a top Hezbollah commander.",
-        "link": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory"
-       }
-      ]
-     },
-     {
-      "id": 19,
-      "headline": "Lauren Boebert trades Congress for Cameo, reveals surprising passion she hopes to pursue for life",
-      "summary": "Lauren Boebert says she wants to volunteer as a doula for the rest of her life after resigning from Congress, though she is not yet certified for the role.",
-      "ts": 1798411502000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/lauren-boebert.png?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News",
-        "lean": "right",
-        "title": "Lauren Boebert trades Congress for Cameo, reveals surprising passion she hopes to pursue for life",
-        "desc": "Lauren Boebert says she wants to volunteer as a doula for the rest of her life after resigning from Congress, though she is not yet certified for the role.",
-        "link": "https://www.foxnews.com/media/lauren-boebert-trades-congress-cameo-reveals-surprising-passion-pursue-life"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "tech",
-    "label": "Tech",
-    "stories": [
-     {
-      "id": 20,
-      "headline": "My eerie afternoon meeting China’s AI sex robots",
-      "summary": "For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood.",
-      "ts": 1798394400000,
-      "img": "https://static.ffx.io/images/$zoom_2.5214%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/fe1eda300053c2aec7dede7a2ee989bd728b5a965e5c0c429dec2b98687b1376",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "My eerie afternoon meeting China’s AI sex robots",
-        "desc": "For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood.",
-        "link": "https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 21,
-      "headline": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "summary": "The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed. | Photo: Cameron Faulkner / The Verge The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's mu",
-      "ts": 1798380000000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6%2C11.040267362631%2C68.799993896484%2C78.639467684466&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-        "desc": "The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed. | Photo: Cameron Faulkner / The Verge The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's mu",
-        "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
-       }
-      ]
-     },
-     {
       "id": 22,
-      "headline": "How China’s EVs became an existential threat to the US",
-      "summary": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China. | Photo: VCG via Getty Images Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getawa",
-      "ts": 1798372800000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "headline": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no evidence that customer data",
+      "ts": 1798472799000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -640,18 +635,18 @@
        {
         "outlet": "The Verge",
         "lean": "centre",
-        "title": "How China’s EVs became an existential threat to the US",
-        "desc": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China. | Photo: VCG via Getty Images Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getawa",
-        "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
+        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+        "desc": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no evidence that customer data",
+        "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
        }
       ]
      },
      {
       "id": 23,
-      "headline": "Elon Musk controls the satellite internet. Democracies are worried",
-      "summary": "Slowing down Ukraine’s satellite communications might be a bad business decision for the world’s richest man.",
-      "ts": 1798394400000,
-      "img": "https://static.ffx.io/images/$zoom_0.9806%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_23/t_crop_custom/q_86%2Cf_auto/590ef42f62f64ada72593f73e8aefd157a7bed90",
+      "headline": "Farmers hope AI will be the innovation of their lifetime for saving water",
+      "summary": "A Victorian nut grower using artificial intelligence to irrigate his trees says the technology could be the next big leap forward in farming productivity, despite a few teething issues.",
+      "ts": 1798482600000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/137b564b033fbb49add7c2a1dc2950d7?impolicy=wcms_crop_resize&cropH=2772&cropW=4928&xPos=0&yPos=0&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -659,11 +654,95 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "AFR",
+        "outlet": "ABC News",
         "lean": "centre",
-        "title": "Elon Musk controls the satellite internet. Democracies are worried",
-        "desc": "Slowing down Ukraine’s satellite communications might be a bad business decision for the world’s richest man.",
-        "link": "https://www.afr.com/world/europe/elon-musk-controls-the-satellite-internet-democracies-are-worried-20261228-p61m0s?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Farmers hope AI will be the innovation of their lifetime for saving water",
+        "desc": "A Victorian nut grower using artificial intelligence to irrigate his trees says the technology could be the next big leap forward in farming productivity, despite a few teething issues.",
+        "link": "https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676"
+       }
+      ]
+     },
+     {
+      "id": 24,
+      "headline": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "summary": "The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date. Th",
+      "ts": 1798478166000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+        "desc": "The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date. Th",
+        "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
+       }
+      ]
+     },
+     {
+      "id": 25,
+      "headline": "Big scientific publisher down for five days due to cybersecurity incident",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "ts": 1798470785000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "Big scientific publisher down for five days due to cybersecurity incident",
+        "desc": "So far, no details on what's gone wrong, or schedule for restoring access.",
+        "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+       }
+      ]
+     },
+     {
+      "id": 26,
+      "headline": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "summary": "The Echo Show 16 is now more tablet than smart display. Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But its sheer size and high cost ",
+      "ts": 1798466400000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+        "desc": "The Echo Show 16 is now more tablet than smart display. Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But its sheer size and high cost ",
+        "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display"
+       }
+      ]
+     },
+     {
+      "id": 27,
+      "headline": "2026 was the year that AI changed security forever",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "ts": 1798462838000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Ars Technica",
+        "lean": "centre",
+        "title": "2026 was the year that AI changed security forever",
+        "desc": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
        }
       ]
      }
@@ -674,95 +753,11 @@
     "label": "Business",
     "stories": [
      {
-      "id": 24,
-      "headline": "Seven-time snooker world champion Stephen Hendry - who pocketed £13m during legendary career - faces bankruptcy threat",
-      "summary": "Snooker legend Stephen Hendry is reportedly facing the threat of bankruptcy after HM Revenue and Customs launched a High Court case to reclaim unpaid debts.",
-      "ts": 1798382656000,
-      "img": "https://i.dailymail.com/1s/2026/12/27/14/113295933-0-image-m-7_1798381348977.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Seven-time snooker world champion Stephen Hendry - who pocketed £13m during legendary career - faces bankruptcy threat",
-        "desc": "Snooker legend Stephen Hendry is reportedly facing the threat of bankruptcy after HM Revenue and Customs launched a High Court case to reclaim unpaid debts.",
-        "link": "https://www.dailymail.com/sport/snooker/article-16395865/Seven-time-snooker-world-champion-Stephen-Hendry-faces-bankruptcy-threat.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 25,
-      "headline": "My $42,000 Chinese electric car won’t spark a Mad Max future",
-      "summary": "Australia, whose most distinctive contribution to automotive culture is probably the Mad Max dystopia of fuel shortages, has responded to the actual oil crisis in a much more boring way.",
-      "ts": 1798411523000,
-      "img": "https://static.ffx.io/images/$zoom_0.5549348230912475%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_76%2C$y_0/t_crop_custom/q_86%2Cf_jpg/3579e8928b17fcb899b60aab4b3d82446dbd8fe1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "My $42,000 Chinese electric car won’t spark a Mad Max future",
-        "desc": "Australia, whose most distinctive contribution to automotive culture is probably the Mad Max dystopia of fuel shortages, has responded to the actual oil crisis in a much more boring way.",
-        "link": "https://www.theage.com.au/business/companies/my-42-000-chinese-electric-car-won-t-spark-a-mad-max-future-20261228-p61o5r.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 26,
-      "headline": "Buying a fire extinguisher from the arsonists: To protect us from AI, we have to get more AI",
-      "summary": "An explosion of artificial-intelligence-enabled cyberattacks means security costs for companies are soaring, adding to Australians’ cost-of-living crunch. The AI giants will be the big winners.",
-      "ts": 1798398000000,
-      "img": "https://static.ffx.io/images/$zoom_0.4693%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_21%2C$y_0/t_crop_custom/q_86%2Cf_auto/d359f4fdfeffa59f8852cc4437c95d20bd3c6567f091ab60ce7c43255a190f70",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "Buying a fire extinguisher from the arsonists: To protect us from AI, we have to get more AI",
-        "desc": "An explosion of artificial-intelligence-enabled cyberattacks means security costs for companies are soaring, adding to Australians’ cost-of-living crunch. The AI giants will be the big winners.",
-        "link": "https://www.theage.com.au/business/companies/buying-a-fire-extinguisher-from-the-arsonists-to-protect-us-from-ai-we-have-to-get-more-ai-20261228-p61o83.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       }
-      ]
-     },
-     {
-      "id": 27,
-      "headline": "A vast outback oilfield promises to ease Australia’s fuel crisis",
-      "summary": "Energy giants and billionaires are racing to unlock Queensland’s Taroom Trough, which could transform the nation’s fuel security.",
-      "ts": 1798394400000,
-      "img": "https://static.ffx.io/images/$zoom_1.1766666666666667%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/9d3448e413828e7c299bd87ec0f9ad34b0b8fdf033e2bfe035ccdd273b971e9f",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "A vast outback oilfield promises to ease Australia’s fuel crisis",
-        "desc": "Energy giants and billionaires are racing to unlock Queensland’s Taroom Trough, which could transform the nation’s fuel security.",
-        "link": "https://www.afr.com/companies/energy/a-vast-outback-oil-field-promises-to-ease-australia-s-fuel-crisis-20261228-p61cu1?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
       "id": 28,
-      "headline": "Economic indicators for 2027 are flashing red",
-      "summary": "Prime Minister Anthony Albanese and Treasurer Jim Chalmers must surely have that sinking feeling as Australia heads into a new year.",
-      "ts": 1798394400000,
-      "img": "https://static.ffx.io/images/$zoom_0.3309%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_85/t_crop_custom/q_86%2Cf_auto/514074ed6bd5c1ae46f7d6ea3a1cdc045f1ecebffd13714f24492b376cd4f975",
+      "headline": "Australia quietly hits China with 45pc steel tariff",
+      "summary": "The decision is at odds with a recent Productivity Commission review, which concluded that low-cost Asian competition did not pose a big threat to local industry.",
+      "ts": 1798480800000,
+      "img": "https://static.ffx.io/images/$zoom_0.532953946749459%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_117%2C$y_188/t_crop_custom/q_86%2Cf_auto/0c43dfbc4c16afd941fb4272091dbaaf8810ffeb",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -772,18 +767,39 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Economic indicators for 2027 are flashing red",
-        "desc": "Prime Minister Anthony Albanese and Treasurer Jim Chalmers must surely have that sinking feeling as Australia heads into a new year.",
-        "link": "https://www.afr.com/policy/economy/economic-indicators-for-2027-are-flashing-red-20261228-p61kqz?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Australia quietly hits China with 45pc steel tariff",
+        "desc": "The decision is at odds with a recent Productivity Commission review, which concluded that low-cost Asian competition did not pose a big threat to local industry.",
+        "link": "https://www.afr.com/policy/economy/australia-quietly-hits-china-with-45pc-steel-tariff-20261229-p61p0h?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 29,
-      "headline": "Five rate hikes, AI and a fuel supply crisis: the economic year that was",
-      "summary": "From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.",
-      "ts": 1798398019000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/3f68841ba29e055158997bde2fda3c02?impolicy=wcms_crop_resize&cropH=665&cropW=1182&xPos=0&yPos=1&width=862&height=485",
+      "headline": "Eleven graphs that explain how 2026 radically transformed Australia’s economy",
+      "summary": "It was a year in which three huge global factors – inflation, AI and oil – upended the local economy.",
+      "ts": 1798477200000,
+      "img": "https://static.ffx.io/images/$zoom_0.6537%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/188bca0285d6062fd3470917d5710d3912b60768fe1aa0cfe6abd74a6b02129d",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "Eleven graphs that explain how 2026 radically transformed Australia’s economy",
+        "desc": "It was a year in which three huge global factors – inflation, AI and oil – upended the local economy.",
+        "link": "https://www.theage.com.au/politics/federal/eleven-graphs-that-explain-how-2026-radically-transformed-australia-s-economy-20261229-p61p15.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+       }
+      ]
+     },
+     {
+      "id": 30,
+      "headline": "The card or cash dilemma in the cyber attack world",
+      "summary": "While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.",
+      "ts": 1798424195000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/2e273cb2a8c4c4af6ee22191da73dd60?impolicy=wcms_crop_resize&cropH=734&cropW=1304&xPos=0&yPos=61&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -793,18 +809,60 @@
        {
         "outlet": "ABC Business",
         "lean": "centre",
-        "title": "Five rate hikes, AI and a fuel supply crisis: the economic year that was",
-        "desc": "From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.",
-        "link": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410"
+        "title": "The card or cash dilemma in the cyber attack world",
+        "desc": "While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.",
+        "link": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368"
        }
       ]
      },
      {
-      "id": 30,
-      "headline": "Economists tip house price falls in 2027. How far will they go?",
-      "summary": "The country’s top economists are expecting the downturn to end in the second half of 2027 – but real estate prices are not expected to rebound quickly.",
-      "ts": 1798397105000,
-      "img": "https://static.ffx.io/images/$zoom_1.3238%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/427f53e977e607765623594fbd212cfd9381687679d4a450a49d4f7081f83578",
+      "id": 31,
+      "headline": "Inside Stephen Hendry's wild life which has driven him to the brink of bankruptcy: From the acrimonious divorce with his childhood sweetheart he met at Pontins to the lavish spending of his £13MILLION",
+      "summary": "On Sunday, it was revealed that Hendry has the threat of bankruptcy looming over him after HM Revenue and Customs launched a High Court case to reclaim unpaid debts.",
+      "ts": 1798470216000,
+      "img": "https://i.dailymail.com/1s/2026/12/28/11/113305555-0-image-a-12_1798456261186.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Inside Stephen Hendry's wild life which has driven him to the brink of bankruptcy: From the acrimonious divorce with his childhood sweetheart he met at Pontins to the lavish spending of his £13MILLION",
+        "desc": "On Sunday, it was revealed that Hendry has the threat of bankruptcy looming over him after HM Revenue and Customs launched a High Court case to reclaim unpaid debts.",
+        "link": "https://www.dailymail.com/sport/snooker/article-16397127/Inside-Stephen-Hendrys-wild-life-story-driven-brink-bankruptcy-acrimonious-divorce-childhood-sweetheart-met-Pontins-lavish-spending-13MILLION-career-earnings.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 32,
+      "headline": "After battling Trump, Greenland faces $17b brawl with Aussie miner",
+      "summary": "The Greenland government is fighting an Australian miner’s legal claim that is four times bigger than the island nation’s economic output.",
+      "ts": 1798480800000,
+      "img": "https://static.ffx.io/images/$zoom_0.6215%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_210%2C$y_252/t_crop_custom/q_86%2Cf_auto/bbb644dee1f5b2d3b71b1e9763df7af5ad8a8435",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "After battling Trump, Greenland faces $17b brawl with Aussie miner",
+        "desc": "The Greenland government is fighting an Australian miner’s legal claim that is four times bigger than the island nation’s economic output.",
+        "link": "https://www.theage.com.au/business/companies/after-battling-trump-greenland-faces-17b-brawl-with-aussie-miner-20261229-p61owo.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 33,
+      "headline": "Popular mortgage platform struggles to return days after cyberattack",
+      "summary": "Simpology was forced to take its widely used loan lodgement software offline on December 17, but says data from only one client, AMP Bank, was compromised.",
+      "ts": 1798425000000,
+      "img": "https://static.ffx.io/images/$zoom_0.3439%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/f80b15cccf7418c9240ca86eb3f6bf4c22c63864",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -814,9 +872,30 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Economists tip house price falls in 2027. How far will they go?",
-        "desc": "The country’s top economists are expecting the downturn to end in the second half of 2027 – but real estate prices are not expected to rebound quickly.",
-        "link": "https://www.afr.com/property/residential/economists-tip-house-price-falls-in-2027-how-far-will-they-go-20261228-p61kfn?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "Popular mortgage platform struggles to return days after cyberattack",
+        "desc": "Simpology was forced to take its widely used loan lodgement software offline on December 17, but says data from only one client, AMP Bank, was compromised.",
+        "link": "https://www.afr.com/companies/financial-services/popular-mortgage-platform-struggles-to-return-days-after-cyberattack-20261228-p61p0m?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 34,
+      "headline": "Chinese company’s legal fight over Darwin port heads to Washington DC",
+      "summary": "A Chinese-company’s international legal challenge over the Port of Darwin could prove costly for Australian taxpayers, new documents reveal.",
+      "ts": 1798430941000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/27e5404d23e9d6349f2c9a08b582f626?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "Chinese company’s legal fight over Darwin port heads to Washington DC",
+        "desc": "A Chinese-company’s international legal challenge over the Port of Darwin could prove costly for Australian taxpayers, new documents reveal.",
+        "link": "https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248"
        }
       ]
      }
@@ -827,91 +906,91 @@
     "label": "Good News",
     "stories": [
      {
-      "id": 31,
-      "headline": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
-      "summary": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing scenes were shot in London’s Heathrow. SWNS News captured the tender moments this week as a quarter-million people reunited with families for the […] The post Real-life Scenes of Love",
-      "ts": 1798412682000,
-      "img": null,
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Good News Network",
-        "lean": "centre",
-        "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
-        "desc": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing scenes were shot in London’s Heathrow. SWNS News captured the tender moments this week as a quarter-million people reunited with families for the […] The post Real-life Scenes of Love",
-        "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/"
-       }
-      ]
-     },
-     {
-      "id": 32,
-      "headline": "Gold Coast police officer smashes second pull-up world record",
-      "summary": "Jade Henderson has the record for the most pull-ups in 12 hours and is awaiting official confirmation of a 24-hour attempt that could be her third world record.",
-      "ts": 1798400576000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/e04c4653be70046d4571ff4f96cc3aab?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Gold Coast police officer smashes second pull-up world record",
-        "desc": "Jade Henderson has the record for the most pull-ups in 12 hours and is awaiting official confirmation of a 24-hour attempt that could be her third world record.",
-        "link": "https://www.abc.net.au/news/2026-12-28/gold-coast-police-officer-smashes-second-pull-up-world-record/107534518"
-       }
-      ]
-     },
-     {
-      "id": 33,
-      "headline": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
-      "summary": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized swimming pools. The cumulative amount captured between November 30 and December 2 was roughly enough to meet the annual water needs of […] The post L.A. Collects 3.3Bil Gallons of Wa",
-      "ts": 1798399703000,
-      "img": null,
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Good News Network",
-        "lean": "centre",
-        "title": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
-        "desc": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized swimming pools. The cumulative amount captured between November 30 and December 2 was roughly enough to meet the annual water needs of […] The post L.A. Collects 3.3Bil Gallons of Wa",
-        "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/"
-       }
-      ]
-     },
-     {
-      "id": 34,
-      "headline": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-      "summary": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago. Covering ​​150 sq.meters, it was discovered in Mieza, inside a royal school that was constructed for Alexander the Great where the youth was taught by Aristotle in the mid-4th century BC—thought to be […] The post Greeks Uncover Ancient Mosaic F",
-      "ts": 1798389545000,
-      "img": null,
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Good News Network",
-        "lean": "centre",
-        "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-        "desc": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago. Covering ​​150 sq.meters, it was discovered in Mieza, inside a royal school that was constructed for Alexander the Great where the youth was taught by Aristotle in the mid-4th century BC—thought to be […] The post Greeks Uncover Ancient Mosaic F",
-        "link": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/"
-       }
-      ]
-     },
-     {
       "id": 35,
+      "headline": "Katie Holmes, 47, and boyfriend Jason Bard Yarmosky, 39, look loved-up after spending first Christmas together and his loving birthday tribute to her",
+      "summary": "The couple were spotted departing Madison Square Garden after watching the New York Knicks take on the Brooklyn Nets on Sunday evening.",
+      "ts": 1798476783000,
+      "img": "https://i.dailymail.com/1s/2026/12/28/15/113310287-0-image-m-8_1798473335616.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Katie Holmes, 47, and boyfriend Jason Bard Yarmosky, 39, look loved-up after spending first Christmas together and his loving birthday tribute to her",
+        "desc": "The couple were spotted departing Madison Square Garden after watching the New York Knicks take on the Brooklyn Nets on Sunday evening.",
+        "link": "https://www.dailymail.com/tvshowbiz/article-16397661/katie-holmes-jason-bard-yarmosky-new-york-romance.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 36,
+      "headline": "ASRA NOMANI: Minutes after US strikes on Havana, DSA, Singham-funded network activate 'Hands Off Cuba' protest",
+      "summary": "Minutes after U.S. F-35 jets struck the Port of Havana, the DSA posted \"HANDS OFF CUBA!\" as socialist groups rushed to mobilize protests in a dozen cities.",
+      "ts": 1798470588000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/GettyImages-2267080992-scaled.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News",
+        "lean": "right",
+        "title": "ASRA NOMANI: Minutes after US strikes on Havana, DSA, Singham-funded network activate 'Hands Off Cuba' protest",
+        "desc": "Minutes after U.S. F-35 jets struck the Port of Havana, the DSA posted \"HANDS OFF CUBA!\" as socialist groups rushed to mobilize protests in a dozen cities.",
+        "link": "https://www.foxnews.com/politics/us-strikes-havana-dsa-singham-funded-network-activate-hands-off-cuba-protest"
+       }
+      ]
+     },
+     {
+      "id": 37,
+      "headline": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+      "summary": "“I could have been Jack the Ripper and she was getting in,” said the motorist who saved a woman and her dog from an impending coyote attack. A suburb in Washington state was the stage for what could have been a tragedy red in tooth and claw, as one of Rose Adams’ neighbors found herself […] The post Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes appeared first on Good News ",
+      "ts": 1798466408000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Good News Network",
+        "lean": "centre",
+        "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+        "desc": "“I could have been Jack the Ripper and she was getting in,” said the motorist who saved a woman and her dog from an impending coyote attack. A suburb in Washington state was the stage for what could have been a tragedy red in tooth and claw, as one of Rose Adams’ neighbors found herself […] The post Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes appeared first on Good News ",
+        "link": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/"
+       }
+      ]
+     },
+     {
+      "id": 38,
+      "headline": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
+      "summary": "Malaysian actor Lee Sinje and Taiwan’s Caitlin Fang are playing a mother and her child in “The Daughter,” a Chinese-language body horror film that is now in production in Perak, Malaysia. It is the first feature from writer-director Guan Tian. The two actors, both winners at Taiwan’s Golden Horse Awards, were previously in Netflix’s “The […]",
+      "ts": 1798460897000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/The-Daughter.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
+        "desc": "Malaysian actor Lee Sinje and Taiwan’s Caitlin Fang are playing a mother and her child in “The Daughter,” a Chinese-language body horror film that is now in production in Perak, Malaysia. It is the first feature from writer-director Guan Tian. The two actors, both winners at Taiwan’s Golden Horse Awards, were previously in Netflix’s “The […]",
+        "link": "https://variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954/"
+       }
+      ]
+     },
+     {
+      "id": 39,
       "headline": "Frankston father reunites with Melbourne medical team after horror motorbike crash",
       "summary": "Paul Nation is lucky to be alive after a tractor turned right in front of his motorbike. Now he's back at The Alfred Hospital with an important message for all riders.",
       "ts": 1798319848000,
@@ -932,28 +1011,7 @@
       ]
      },
      {
-      "id": 36,
-      "headline": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-      "summary": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”. “I can’t really explain it, but I said backroads,” Gabby Ryski recalled. And that decision might have saved a life. Driving along […] The post Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-      "ts": 1798374092000,
-      "img": null,
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Good News Network",
-        "lean": "centre",
-        "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-        "desc": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”. “I can’t really explain it, but I said backroads,” Gabby Ryski recalled. And that decision might have saved a life. Driving along […] The post Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-        "link": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/"
-       }
-      ]
-     },
-     {
-      "id": 37,
+      "id": 40,
       "headline": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
       "summary": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s Tuition Promise has already covered tuition and fees for 8,462 Wisconsin students since it was founded in 2018 and is expanding to serve even […] The post Wisconsin Families Earning $100k or Less Can",
       "ts": 1798315848000,
@@ -972,6 +1030,27 @@
         "link": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/"
        }
       ]
+     },
+     {
+      "id": 41,
+      "headline": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
+      "summary": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing scenes were shot in London’s Heathrow. SWNS News captured the tender moments this week as a quarter-million people reunited with families for the […] The post Real-life Scenes of Love",
+      "ts": 1798412682000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Good News Network",
+        "lean": "centre",
+        "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
+        "desc": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing scenes were shot in London’s Heathrow. SWNS News captured the tender moments this week as a quarter-million people reunited with families for the […] The post Real-life Scenes of Love",
+        "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/"
+       }
+      ]
      }
     ]
    },
@@ -980,116 +1059,11 @@
     "label": "Entertainment",
     "stories": [
      {
-      "id": 38,
-      "headline": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
-      "summary": "The onscreen mash-up between the X-Men, Fantastic Four, Avengers and Thunderbolts –we’re talkin’ Avengers: Doomsday— continues to pay dividends to Disney as the Russo brothers directed MCU title has soared to $1.54B in its first 12 days; making it the No. 3 release currently of 2026, and the No. 15 release of all-time. The global […]",
-      "ts": 1798396601000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday-Dune-Part-Three-Jumanji-Open-World_c59690.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
-        "desc": "The onscreen mash-up between the X-Men, Fantastic Four, Avengers and Thunderbolts –we’re talkin’ Avengers: Doomsday— continues to pay dividends to Disney as the Russo brothers directed MCU title has soared to $1.54B in its first 12 days; making it the No. 3 release currently of 2026, and the No. 15 release of all-time. The global […]",
-        "link": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
-        "desc": "Disney’s Marvel sequel “Avengers: Doomsday” dominated at the box office over the Christmas weekend with $118 million from 4,020 North American theaters. The comic book epic, along with a smattering of new releases — such as Sony’s action-comedy “Jumanji: Open World,” the Focus Features gothic thriller “Werwulf,” Paramount’s tear-jerker “Mr. Irrelevant” and A24’s musical dramedy […]",
-        "link": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"
-       }
-      ]
-     },
-     {
-      "id": 39,
-      "headline": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
-      "summary": "Susumu Chiba, Yōji Ueda, Sachiko Kojima, Fūka Izumi, Nobutoshi Canna join cast",
-      "ts": 1798391058000,
-      "img": null,
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Anime News Network",
-        "lean": "centre",
-        "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
-        "desc": "Susumu Chiba, Yōji Ueda, Sachiko Kojima, Fūka Izumi, Nobutoshi Canna join cast",
-        "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267"
-       }
-      ]
-     },
-     {
-      "id": 40,
-      "headline": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
-      "summary": "Emma Watson is adding another degree to her resume. The “Harry Potter” actress shared that she’d earned her Master’s in Creative Writing from Oxford University on Thursday, the day before the first two episodes of HBO’s rebooted series premiered. Watson made the announcement on Instagram, sharing a photo from a shoot for The Shift with […]",
-      "ts": 1798407389000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2239175973.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Emma Watson reveals she's launching a bid to rival JK Rowling after completing her Master's at Oxford by founding her own literary institute after snubbing Harry Potter series",
-        "desc": "The actress cast as Hermione is set to reinvent herself as a writer and founder of her own literary institute focusing on 'writing, ethical communication and public leadership'.",
-        "link": "https://www.dailymail.com/tvshowbiz/article-16396435/Emma-Watson-launching-bid-rival-JK-Rowling-snubbing-Harry-Potter-series.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
-        "desc": "Emma Watson is adding another degree to her resume. The “Harry Potter” actress shared that she’d earned her Master’s in Creative Writing from Oxford University on Thursday, the day before the first two episodes of HBO’s rebooted series premiered. Watson made the announcement on Instagram, sharing a photo from a shoot for The Shift with […]",
-        "link": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/"
-       }
-      ]
-     },
-     {
-      "id": 41,
-      "headline": "Billie Lourd Remembers Mom Carrie Fisher 10 Years After Her Death: “My Momby’s Love Was Perfect”",
-      "summary": "A decade after Carrie Fisher’s death, Billie Lourd paid tribute to her late mother with a heartfelt statement. On Sunday, the Artificial actress opened up about how 10 years later, her grief is “forever changing,” as she posted a Christmas tree ornament featuring a childhood photo of her and her mom. “It’s been 10 years […]",
-      "ts": 1798393227000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1457110072.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Billie Lourd Remembers Mom Carrie Fisher 10 Years After Her Death: “My Momby’s Love Was Perfect”",
-        "desc": "A decade after Carrie Fisher’s death, Billie Lourd paid tribute to her late mother with a heartfelt statement. On Sunday, the Artificial actress opened up about how 10 years later, her grief is “forever changing,” as she posted a Christmas tree ornament featuring a childhood photo of her and her mom. “It’s been 10 years […]",
-        "link": "https://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
-        "desc": "Billie Lourd took to social media Sunday morning to remember her late mother, Carrie Fisher, on the 10-year anniversary of her death. The “Star Wars” actress died on Dec. 27, 2016, after suffering what was described at the time as a massive heart attack while on a flight from London to Los Angeles. Fisher’s mother, […]",
-        "link": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/"
-       }
-      ]
-     },
-     {
       "id": 42,
-      "headline": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
-      "summary": "Yūsuke Kobayashi, Konomi Kohara performed in season 2 finale on Sunday",
-      "ts": 1798361402000,
-      "img": null,
+      "headline": "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Actor Was 80",
+      "summary": "Marlin “Boots” Southerland, Yellowstone actor, stuntman, horseman and real-life cowboy, died on December 25, his daughter announced. “Today, Christmas Day of 2026, at 3:07 p.m., my father, the infamous cowboy, Marlin ‘Boots’ Southerland, passed away peacefully at the age of 80,” Tara Danielle wrote on Facebook. “He was truly a jack of all trades, and […]",
+      "ts": 1798475918000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Boots-Southerland-.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1097,20 +1071,90 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Anime News Network",
+        "outlet": "Deadline",
         "lean": "centre",
-        "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
-        "desc": "Yūsuke Kobayashi, Konomi Kohara performed in season 2 finale on Sunday",
-        "link": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260"
+        "title": "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Actor Was 80",
+        "desc": "Marlin “Boots” Southerland, Yellowstone actor, stuntman, horseman and real-life cowboy, died on December 25, his daughter announced. “Today, Christmas Day of 2026, at 3:07 p.m., my father, the infamous cowboy, Marlin ‘Boots’ Southerland, passed away peacefully at the age of 80,” Tara Danielle wrote on Facebook. “He was truly a jack of all trades, and […]",
+        "link": "https://deadline.com/2026/12/marlin-boots-southerland-dead-yellowstone-actor-1237259196/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ and ‘No Country for Old Men’ Actor, Dies at 80",
+        "desc": "Marlin “Boots” Southerland, an actor who starred in many Western tales like the series “Yellowstone” and films such as “Wyatt Earp” and “No Country for Old Men,” died on Christmas Day at 80 years old. His daughter Tara confirmed the news on his Facebook page. No cause of death or location was given. “Today, Christmas […]",
+        "link": "https://variety.com/2026/tv/news/marlin-boots-southerland-dead-dies-yellowstone-1236985137/"
        }
       ]
      },
      {
       "id": 43,
-      "headline": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
-      "summary": "Marvel’s Avengers: Doomsday has just propelled the Walt Disney Studios past the $6 billion mark at the annual global box office. Walt Disney is the first studio to pull off this milestone this year, and it’s the sixth time they’ve crossed that threshold in their history. Disney previously clicked past $6B in 2016, 2017, 2018, […]",
-      "ts": 1798385778000,
-      "img": "https://deadline.com/wp-content/uploads/2023/10/Walt-Disney-Studios.jpg",
+      "headline": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
+      "summary": "Chiaki Omigawa reprises role as Ruri Aoki from voice comic",
+      "ts": 1798479104000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
+        "desc": "Chiaki Omigawa reprises role as Ruri Aoki from voice comic",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296"
+       }
+      ]
+     },
+     {
+      "id": 44,
+      "headline": "Psyren TV Anime Delays Episodes 11-13 to March 28",
+      "summary": "Kagetora Rescue Arc to air 3 episodes on same day following delays; 4 new cast members revealed",
+      "ts": 1798478036000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "Psyren TV Anime Delays Episodes 11-13 to March 28",
+        "desc": "Kagetora Rescue Arc to air 3 episodes on same day following delays; 4 new cast members revealed",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302"
+       }
+      ]
+     },
+     {
+      "id": 45,
+      "headline": "Gridman Universe Announces 'Next Gridman Project' Anime",
+      "summary": "Okamoto directs new anime project at TRiF Studio",
+      "ts": 1798473958000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "Gridman Universe Announces 'Next Gridman Project' Anime",
+        "desc": "Okamoto directs new anime project at TRiF Studio",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-28/gridman-universe-announces-next-gridman-project-anime/.245299"
+       }
+      ]
+     },
+     {
+      "id": 46,
+      "headline": "‘Dig’ Renewed For Season 2 At Peacock",
+      "summary": "Amy Poehler will be searching for more rare statues after Dig was renewed for a second season. Peacock has renewed the ten-part comedy series, which comes from Mike Schur and Poehler. The series debuted all ten episodes on the streamer on November 23. The NBCUniversal streamer said that it had been viewed for 709M minutes […]",
+      "ts": 1798480800000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/NUP_209611_00893_RF.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1120,9 +1164,37 @@
        {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
-        "desc": "Marvel’s Avengers: Doomsday has just propelled the Walt Disney Studios past the $6 billion mark at the annual global box office. Walt Disney is the first studio to pull off this milestone this year, and it’s the sixth time they’ve crossed that threshold in their history. Disney previously clicked past $6B in 2016, 2017, 2018, […]",
-        "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/"
+        "title": "‘Dig’ Renewed For Season 2 At Peacock",
+        "desc": "Amy Poehler will be searching for more rare statues after Dig was renewed for a second season. Peacock has renewed the ten-part comedy series, which comes from Mike Schur and Poehler. The series debuted all ten episodes on the streamer on November 23. The NBCUniversal streamer said that it had been viewed for 709M minutes […]",
+        "link": "https://deadline.com/2026/12/dig-renewed-season-2-peacock-1237259145/"
+       },
+       {
+        "outlet": "Variety",
+        "lean": "centre",
+        "title": "Amy Poehler’s Peacock Comedy ‘Dig’ Renewed for Season 2",
+        "desc": "Peacock is set to unearth a second season of the Amy Poehler comedy “Dig.” The streamer announced Monday that it had ordered another 10-episode season of the show, which Poehler co-created with her “Parks and Recreation” pal Mike Schur. Poehler and Hugh Laurie star in the series, which takes place at an archaeological dig in […]",
+        "link": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914/"
+       }
+      ]
+     },
+     {
+      "id": 47,
+      "headline": "Dune: Part Three Crushes Franchise Record With Major Box Office Milestone",
+      "summary": "Dune: Part Three has been in theaters for less than two weeks, but it’s already setting major new milestones for the franchise at the box office.",
+      "ts": 1798480765000,
+      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/zendaya-as-chani-looking-up-in-dune-3.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Screen Rant",
+        "lean": "centre",
+        "title": "Dune: Part Three Crushes Franchise Record With Major Box Office Milestone",
+        "desc": "Dune: Part Three has been in theaters for less than two weeks, but it’s already setting major new milestones for the franchise at the box office.",
+        "link": "https://screenrant.com/dune-part-three-imax-franchise-record-100-million/"
        }
       ]
      }
@@ -1131,30 +1203,30 @@
   ],
   "sourcesOk": [
    "Crikey",
+   "ABC News",
    "The Age",
    "BBC World",
-   "ABC News",
+   "7News",
+   "The Age Federal Politics",
    "Fox News Politics",
    "Fox News",
+   "The Conversation",
+   "BBC Tech",
    "Ars Technica",
    "The Verge",
-   "The Conversation",
-   "The Age Federal Politics",
-   "SBS News",
-   "ABC Business",
-   "BBC Tech",
-   "Fox Business",
    "The Age Business",
-   "Good Good Good",
-   "Variety",
+   "ABC Business",
    "AFR",
-   "Good News Network",
-   "Deadline",
+   "Fox Business",
+   "Variety",
    "Reasons to be Cheerful",
+   "Deadline",
+   "Good Good Good",
+   "Good News Network",
    "Anime News Network",
+   "SBS News",
    "Screen Rant",
-   "Daily Mail Australia",
-   "7News"
+   "Daily Mail Australia"
   ],
   "sourcesFailed": [
    "Guardian Australia",
@@ -1166,6 +1238,28 @@
  },
  "releases": {
   "movies": [
+   {
+    "title": "Werwulf",
+    "year": "2026",
+    "rating": null,
+    "genres": [
+     "Horror"
+    ],
+    "overview": "In medieval Britain, a mysterious creature stalks the foggy countryside, transforming local folklore into terrifying reality as villagers face an ancient supernatural threat.",
+    "released": "2026-12-25"
+   },
+   {
+    "title": "Jumanji: Open World",
+    "year": "2026",
+    "rating": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy"
+    ],
+    "overview": "The fourth and final installment in the Jumanji franchise, it is the direct sequel to Jumanji: The Next Level, the third film in the main series.",
+    "released": "2026-12-25"
+   },
    {
     "title": "The Further Mis-Adventures of Cliff Booth",
     "year": "2026",
@@ -1201,30 +1295,6 @@
     ],
     "overview": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
     "released": "2026-12-18"
-   },
-   {
-    "title": "Ray Gunn",
-    "year": "2026",
-    "rating": 7.5,
-    "genres": [
-     "Animation",
-     "Action",
-     "Adventure"
-    ],
-    "overview": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-    "released": "2026-12-18"
-   },
-   {
-    "title": "Batman Knightfall Part 2: Knightquest",
-    "year": "2026",
-    "rating": null,
-    "genres": [
-     "Animation",
-     "Adventure",
-     "Crime"
-    ],
-    "overview": "Arkham Asylum's destruction releases Gotham's most dangerous criminals onto the streets. Batman must recapture them while being pushed to his breaking point, leading to an ultimate showdown with the formidable Bane.",
-    "released": "2026-12-15"
    }
   ],
   "shows": [
@@ -1286,6 +1356,18 @@
   ],
   "anime": [
    {
+    "title": "Spirit Circle",
+    "year": "2026",
+    "rating": 7.3,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ],
+    "overview": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ish…",
+    "released": "2026-12-27"
+   },
+   {
     "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
     "year": "2026",
     "rating": 6.8,
@@ -1330,150 +1412,138 @@
     ],
     "overview": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep.",
     "released": "2026-10-11"
-   },
-   {
-    "title": "Magic Knight Rayearth (2026)",
-    "year": "2026",
-    "rating": 6.9,
-    "genres": [
-     "Adventure",
-     "Fantasy",
-     "Mahou Shoujo"
-    ],
-    "overview": "Hikaru Shidou, Umi Ryuuzaki, and Fuu Hououji aren't from Cephiro. While on a school field trip to the Tokyo Tower, the three girls' minds are on anything but different worlds filled with magic and wonder.…",
-    "released": "2026-10-07"
    }
   ]
  },
  "wotd": {
-  "word": "metanoia",
+  "word": "quiddity",
   "phonetic": "",
   "pos": "Noun",
-  "def": "A fundamental change of mind.",
+  "def": "The essence or inherent nature of a person or thing.",
   "example": null,
-  "audio": null
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/LL-Q1860_%28eng%29-Vealhurl-quiddity.wav/LL-Q1860_%28eng%29-Vealhurl-quiddity.wav.mp3"
  },
  "commGames": null,
  "deals": [
   {
-   "title": "National Bowel Cancer Screening Program: Free Bowel Test Kits for Ages 45 ~ 74",
-   "link": "https://www.ozbargain.com.au/node/785242",
-   "votes": 300,
-   "neg": 0,
-   "category": "Health & Beauty",
-   "ts": 1688281158000
-  },
-  {
-   "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
-   "link": "https://www.ozbargain.com.au/node/990810",
-   "votes": 185,
+   "title": "[PC, Epic] Free - Two Skateboards Driving Simulator @ Epic Games",
+   "link": "https://www.ozbargain.com.au/node/990864",
+   "votes": 129,
    "neg": 0,
    "category": "Gaming",
-   "ts": 1798384997000
+   "ts": 1798432705000
   },
   {
-   "title": "Australian Grown Cherries (Various Varieties) $7.50 Per kg @ Woolworths",
-   "link": "https://www.ozbargain.com.au/node/990779",
-   "votes": 160,
-   "neg": 0,
-   "category": "Groceries",
-   "ts": 1798361368000
-  },
-  {
-   "title": "Westinghouse 10kg Front Load Washing Machine $531 (via Price-Check Button & Code) + Delivery @ The Good Guys",
-   "link": "https://www.ozbargain.com.au/node/990765",
-   "votes": 126,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1798352615000
-  },
-  {
-   "title": "EKO 75'' 4K UHD Android TV K750UATW $389 (In-Store) @ BIG W",
-   "link": "https://www.ozbargain.com.au/node/990778",
+   "title": "Free Veggie Growing Video Classes (Sign up for Access) @ Aussie Gardener",
+   "link": "https://www.ozbargain.com.au/node/710482",
    "votes": 110,
    "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1798359894000
-  },
-  {
-   "title": "TAG Heuer Carrera Chronograph Tourbillon Extreme Sport 44mm $31,999 Delivered (Free C&C) @ Gregory Jewellers",
-   "link": "https://www.ozbargain.com.au/node/990776",
-   "votes": 102,
-   "neg": 0,
-   "category": "Fashion & Apparel",
-   "ts": 1798358604000
-  },
-  {
-   "title": "Constantine (2005) - Free to Stream with Ads @ YouTube Movies & TV Channel",
-   "link": "https://www.ozbargain.com.au/node/990746",
-   "votes": 64,
-   "neg": 0,
-   "category": "Entertainment",
-   "ts": 1798343925000
-  },
-  {
-   "title": "Breville The Dual Boiler Espresso Machine BES920BSS $898.20 ($853.29 RAC WA Members) + Delivery ($0 C&C) @ Retravision",
-   "link": "https://www.ozbargain.com.au/node/990741",
-   "votes": 60,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1798341911000
-  },
-  {
-   "title": "Castrol Edge 5W-30 A3/B4 Full Synthetic Engine Oil 5L $39.99 (Member Price) + Delivery ($0 C&C/in-Store) @ Autobarn",
-   "link": "https://www.ozbargain.com.au/node/990781",
-   "votes": 59,
-   "neg": 0,
-   "category": "Automotive",
-   "ts": 1798361995000
-  },
-  {
-   "title": "Save $20 on $100 Spend @ ALDI via DoorDash",
-   "link": "https://www.ozbargain.com.au/node/990738",
-   "votes": 59,
-   "neg": 0,
-   "category": "Groceries",
-   "ts": 1798340615000
-  },
-  {
-   "title": "Montblanc Explorer Eau De Parfum for Men (100ml), Original $59.99 (RRP $152) Delivered @ Amazon AU (Excl. TAS, NT)",
-   "link": "https://www.ozbargain.com.au/node/990775",
-   "votes": 58,
-   "neg": 0,
-   "category": "Health & Beauty",
-   "ts": 1798357881000
-  },
-  {
-   "title": "Gorilla 3 Step Household Compact Ladder $88.50, 4 Step $105.50 Delivered @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/990773",
-   "votes": 58,
-   "neg": 0,
    "category": "Home & Garden",
-   "ts": 1798357555000
+   "ts": 1656914722000
   },
   {
-   "title": "Breville The Barista Express 876 $601.20, The Barista Pro 878 $679.50, Westinghouse C2.7kw H3.25kw R/C $601 @ The Good Guys",
-   "link": "https://www.ozbargain.com.au/node/990796",
-   "votes": 50,
+   "title": "Garmin Index S2 Smart Scale $89 Delivered ($0 C&C/ In-Store at Limited Stores) @ Kmart",
+   "link": "https://www.ozbargain.com.au/node/990833",
+   "votes": 96,
    "neg": 0,
    "category": "Electrical & Electronics",
-   "ts": 1798372718000
+   "ts": 1798415799000
   },
   {
-   "title": "TCL 98\" C7L SQD-Mini LED 4K UHD Google TV (2026) $3,570.30 + Free Install and Delivery ($0 within 30km) @ The Good Guys",
-   "link": "https://www.ozbargain.com.au/node/990761",
+   "title": "Ninja XXXL FlexDrawer Air Fryer, 10.4L Dual Zone $175.12 (RRP $449.99) Delivered @ Amazon AU (Excl. NT)",
+   "link": "https://www.ozbargain.com.au/node/990849",
+   "votes": 52,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1798423978000
+  },
+  {
+   "title": "Inkbird Wireless Digital BBQ Thermometer INT14BW Wi-Fi Bluetooth $119 (RRP $302.99) Delivered @ LerwayDirect via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990873",
    "votes": 49,
    "neg": 0,
    "category": "Electrical & Electronics",
-   "ts": 1798349668000
+   "ts": 1798435474000
   },
   {
-   "title": "Portal: Companion Collection (Portal 1 & 2) $6.99 @ Nintendo eShop",
-   "link": "https://www.ozbargain.com.au/node/990759",
-   "votes": 49,
+   "title": "[PS4, PS5] It Takes Two $11.99 @ PlayStation Store",
+   "link": "https://www.ozbargain.com.au/node/990891",
+   "votes": 47,
    "neg": 0,
    "category": "Gaming",
-   "ts": 1798349293000
+   "ts": 1798442286000
+  },
+  {
+   "title": "Official Sony PlayStation PS VR2 PC Adapter $29 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/990836",
+   "votes": 47,
+   "neg": 0,
+   "category": "Computing",
+   "ts": 1798417149000
+  },
+  {
+   "title": "[SA] Free Public Transport for SA Senior Card Holders, Free 14-Day Off-Peak Public Transport for Interstate Senior Card Holders",
+   "link": "https://www.ozbargain.com.au/node/710564",
+   "votes": 46,
+   "neg": 0,
+   "category": "Travel",
+   "ts": 1656946110000
+  },
+  {
+   "title": "Harmonies Board Game $32, The Crew: The Quest for Planet Nine $13.55 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990856",
+   "votes": 42,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1798429782000
+  },
+  {
+   "title": "20x Everyday Rewards Points on Selected Ultimate Gift Cards (Excl. Variable Load & $30 Students, In-Store Only) @ Woolworths",
+   "link": "https://www.ozbargain.com.au/node/990851",
+   "votes": 40,
+   "neg": 0,
+   "category": "Other",
+   "ts": 1798425067000
+  },
+  {
+   "title": "[PC, Epic] Free - Alien: Isolation @ Epic Games",
+   "link": "https://www.ozbargain.com.au/node/990933",
+   "votes": 38,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1798470147000
+  },
+  {
+   "title": "Free Printable Family Escape Room PDF @ Tidy Plan Sheets via Payhip",
+   "link": "https://www.ozbargain.com.au/node/990826",
+   "votes": 32,
+   "neg": 1,
+   "category": "Entertainment",
+   "ts": 1798412547000
+  },
+  {
+   "title": "[NSW] 10kg White Seedless Grapes $9, 6 Heads of Lettuce $6.75 @ Woolworths (Circa)",
+   "link": "https://www.ozbargain.com.au/node/990887",
+   "votes": 28,
+   "neg": 0,
+   "category": "Groceries",
+   "ts": 1798441040000
+  },
+  {
+   "title": "1/2 Price: McCain Pub Style Fries or Wedges 750g $3.15, Four'n Twenty Party Pies 24 Pack 1.12kg $8.75 @ Coles",
+   "link": "https://www.ozbargain.com.au/node/990909",
+   "votes": 26,
+   "neg": 0,
+   "category": "Groceries",
+   "ts": 1798446643000
+  },
+  {
+   "title": "EGO FN1800E 56V Power+ Cordless 450mm (17-3/4\") Misting Fan + Bonus 2.5Ah Battery Delivered $299 (Was $599) @ Sydney Tools",
+   "link": "https://www.ozbargain.com.au/node/990890",
+   "votes": 23,
+   "neg": 0,
+   "category": "Home & Garden",
+   "ts": 1798442190000
   }
  ],
  "carried": {}
