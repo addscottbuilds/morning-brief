@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T22:00:34.908Z",
+ "generatedAt": "2026-12-28T23:00:31.728Z",
  "markets": {
   "items": [
    {
@@ -8,7 +8,7 @@
     "name": "S&P/ASX 200 index",
     "fmt": "index",
     "price": 9026.9,
-    "chgPct": -0.0000043273436446633034,
+    "chgPct": 0.6511679768077119,
     "high52": 9296.7,
     "off52": -2.9021050480278063
    },
@@ -57,15 +57,24 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6513,
-    "chgPct": 0.15170577122902854,
+    "price": 0.651,
+    "chgPct": 0.10557417022892815,
     "high52": 0.7277,
-    "off52": -10.498831936237464
+    "off52": -10.540057716091795
    }
   ],
   "failed": [],
   "note": "SEMI is 34% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
-  "movers": []
+  "movers": [
+   {
+    "sym": "FMG.AX",
+    "name": "Fortescue",
+    "market": "ASX",
+    "price": 14.4,
+    "currency": "AUD",
+    "chgPct": 6.5088721334399136
+   }
+  ]
  },
  "news": {
   "mode": "basic",
@@ -76,34 +85,6 @@
     "stories": [
      {
       "id": 0,
-      "headline": "'Leaving early will save your life': Victoria and SA brace for catastrophic fire danger",
-      "summary": "People in high-risk areas in Victoria have been urged to leave immediately for regional, built-up areas or lower fire risk areas.",
-      "ts": 1798492817000,
-      "img": "https://assets.sbs.com.au/dims4/default/faf3fbb/2147483647/strip/false/crop/5568x2558+0+577/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb8%2F04%2F2383f02c470f964786e7a79f714f%2F20260128129518874790-original.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "'Leaving early will save your life': Victoria and SA brace for catastrophic fire danger",
-        "desc": "People in high-risk areas in Victoria have been urged to leave immediately for regional, built-up areas or lower fire risk areas.",
-        "link": "https://www.sbs.com.au/news/article/leaving-early-will-save-your-life-victoria-and-sa-brace-for-catastrophic-fire-danger/3vkud5383"
-       },
-       {
-        "outlet": "ABC News",
-        "lean": "centre",
-        "title": "Victorian bushfire survivors say early preparation key to leaving safely",
-        "desc": "Authorities have forecast a catastrophic fire day for Victoria today. These Victorians faced bushfires last summer and share what it was like to face a fire or leave their properties.",
-        "link": "https://www.abc.net.au/news/2026-12-29/vic-bushfire-survivors-decision-evacuate-catastrophic-fires/107540492"
-       }
-      ]
-     },
-     {
-      "id": 1,
       "headline": "Heatwave warning for Queensland as more rain on way for far north",
       "summary": "More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.",
       "ts": 1798491124000,
@@ -131,42 +112,7 @@
       ]
      },
      {
-      "id": 2,
-      "headline": "Cuba says US attack 'violation of international law' after 'precision strike' on Havana port",
-      "summary": "US President Donald Trump said the strike had destroyed \"various attack drones\" which he claimed threatened the United States.",
-      "ts": 1798492516000,
-      "img": "https://assets.sbs.com.au/dims4/default/7832996/2147483647/strip/false/crop/1154x530+0+180/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe0%2F19%2Fb8a2b49945c7978b0a760ff69d2f%2Fhavana.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": true,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "'We're not finished': Trump says after strike on Cuba",
-        "desc": "US warplanes bombed military facilities in Havana to destroy drones and other weapons, President Donald Trump said, asserting that Cuba represented a \"direct threat\" to the United States.",
-        "link": "https://www.theage.com.au/world/were-not-finished-trump-says-after-strike-on-cuba-20261229-p61p4n.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Trump faces MAGA revolt after US president ordered 'precision strike' on Cuba and threatens 'more powerful and severe attack' as Iran war continues",
-        "desc": "Mr Trump announced today that US bombers had struck at least four sites around Havana in the early hours and threatened a 'much more powerful and severe attack' if Cuba retaliated.",
-        "link": "https://www.dailymail.com/news/article-16397225/Trump-faces-MAGA-revolt-US-president-ordered-precision-strike-Cuba-threatens-powerful-severe-attack-Iran-war-continues.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       },
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "Cuba says US attack 'violation of international law' after 'precision strike' on Havana port",
-        "desc": "US President Donald Trump said the strike had destroyed \"various attack drones\" which he claimed threatened the United States.",
-        "link": "https://www.sbs.com.au/news/article/unites-states-launches-attack-on-cuba-trump-says/eouos9jun"
-       }
-      ]
-     },
-     {
-      "id": 3,
+      "id": 1,
       "headline": "Scientists rush to protect endangered frogs isolated on mountains",
       "summary": "Scattered across the tips of Far North Queensland's tallest mountains live rare frog species which scientists are hoping to protect.",
       "ts": 1798491970000,
@@ -187,7 +133,7 @@
       ]
      },
      {
-      "id": 4,
+      "id": 2,
       "headline": "Victoria braces for 'catastophic' bushfire conditions",
       "summary": "Parts of the state are being warned of dangerous conditions.",
       "ts": 1798488770000,
@@ -208,7 +154,7 @@
       ]
      },
      {
-      "id": 5,
+      "id": 3,
       "headline": "Two killed in jetski crash",
       "summary": "A man and a primary school-aged girl have died after they were struck by a jetski at Altona Pier in Melbourne",
       "ts": 1798485529000,
@@ -229,7 +175,7 @@
       ]
      },
      {
-      "id": 6,
+      "id": 4,
       "headline": "Britain is facing a cyber attack on critical systems. Is Australia prepared?",
       "summary": "Britain is racing to prepare for a growing threat of cyber attacks on its critical infrastructure. Experts warn Australia risks falling behind.",
       "ts": 1798485313000,
@@ -250,7 +196,7 @@
       ]
      },
      {
-      "id": 7,
+      "id": 5,
       "headline": "Aussie charged almost $40 for a single pint of beer: 'Inflation is working hard'",
       "summary": "The frustrated patron shared a photo of his receipt online after buying an extra large Peroni beer.",
       "ts": 1798455834000,
@@ -271,7 +217,7 @@
       ]
      },
      {
-      "id": 8,
+      "id": 6,
       "headline": "E-scooter rider dies following Christmas Day crash in Craigieburn in Melbourne’s north",
       "summary": "The 45-year-old was not wearing a helmet when he struck a gutter, police believe.",
       "ts": 1798445020000,
@@ -292,7 +238,28 @@
       ]
      },
      {
-      "id": 9,
+      "id": 7,
+      "headline": "Grave fears for AFL star Jarman Impey as search resumes after Murray River boat crash",
+      "summary": "A massive search is underway for the Hawthorn player, who failed to resurface from the Murray River after a boat crash that injured three others on Monday evening.",
+      "ts": 1798496724000,
+      "img": "https://static.ffx.io/images/$zoom_0.3019%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_192/t_crop_custom/q_86%2Cf_auto/a2ebc764354dc7e149dcf74d45343bfbff52c350",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Grave fears for AFL star Jarman Impey as search resumes after Murray River boat crash",
+        "desc": "A massive search is underway for the Hawthorn player, who failed to resurface from the Murray River after a boat crash that injured three others on Monday evening.",
+        "link": "https://www.theage.com.au/national/victoria/grave-fears-for-man-missing-after-boat-crash-on-murray-river-20261229-p61p3m.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 8,
       "headline": "Annastacia Palaszczuk's rape-accused ex Dr Reza Adib spotted at Brisbane hospital months after being banned from practising medicine",
       "summary": "High profile obesity surgeon Dr Reza Adib has been spotted at his workplace months after being banned from practicing medicine.",
       "ts": 1798433829000,
@@ -313,7 +280,7 @@
       ]
      },
      {
-      "id": 10,
+      "id": 9,
       "headline": "Extreme fire threat prompts evacuation plea as music festival delayed in Victoria",
       "summary": "Emergency authorities warn people will be at risk if they don't leave early ahead of forecast catastrophic fire conditions.",
       "ts": 1798420628000,
@@ -334,11 +301,11 @@
       ]
      },
      {
-      "id": 11,
-      "headline": "Grave fears for man missing after boat crash on Murray River",
-      "summary": "Emergency services were called to the Murray River about 6.15pm Monday after reports that four men had fallen into the water when their boat capsized.",
-      "ts": 1798494441000,
-      "img": "https://static.ffx.io/images/$zoom_0.2149%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5ccd31d94dc4b463d62d8d0c67c2d416ff462ddd",
+      "id": 10,
+      "headline": "British paraglider cheated death after crash in Morocco - only to be left stranded abroad 'because the NHS had no spare beds'",
+      "summary": "Roman Farooki, 59, was involved in a devastating paragliding accident in Morocco in November which left him believing he would never walk again - or even die.",
+      "ts": 1798493671000,
+      "img": "https://i.dailymail.com/1s/2026/12/15/19/113018895-0-image-m-33_1797361389330.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -346,11 +313,32 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Grave fears for man missing after boat crash on Murray River",
-        "desc": "Emergency services were called to the Murray River about 6.15pm Monday after reports that four men had fallen into the water when their boat capsized.",
-        "link": "https://www.theage.com.au/national/victoria/grave-fears-for-man-missing-after-boat-crash-on-murray-river-20261229-p61p3m.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "British paraglider cheated death after crash in Morocco - only to be left stranded abroad 'because the NHS had no spare beds'",
+        "desc": "Roman Farooki, 59, was involved in a devastating paragliding accident in Morocco in November which left him believing he would never walk again - or even die.",
+        "link": "https://www.dailymail.com/news/article-16357755/British-paraglider-crash-Morocco-stranded-abroad-NHS-no-beds.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 11,
+      "headline": "Rangers act on feral pigs, buffalo transforming Arnhem Land flood plains",
+      "summary": "Arnhem Land rangers say feral animals are \"wrecking our country\" and climate change is making it worse — so they've teamed up with Macquarie University to tackle the problem.",
+      "ts": 1798490028000,
+      "img": "https://live-production.wcms.abc-cdn.net.au/938645eae0dff05ed971357796369585?impolicy=wcms_crop_resize&cropH=2268&cropW=4032&xPos=0&yPos=269&width=862&height=485",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "ABC News",
+        "lean": "centre",
+        "title": "Rangers act on feral pigs, buffalo transforming Arnhem Land flood plains",
+        "desc": "Arnhem Land rangers say feral animals are \"wrecking our country\" and climate change is making it worse — so they've teamed up with Macquarie University to tackle the problem.",
+        "link": "https://www.abc.net.au/news/2026-12-29/feral-pigs-buffalo-arnhem-land-climate-change-rangers-research/107513482"
        }
       ]
      }
@@ -383,6 +371,41 @@
      },
      {
       "id": 13,
+      "headline": "Chilling threats, condemnation follow US President Donald Trump’s announcement of strike on Cuba military facility",
+      "summary": "He has warned one thing could trigger a ‘much more powerful and severe attack’.",
+      "ts": 1798487083000,
+      "img": "https://images.7news.com.au/publication/C-23346927/8945603c362038af36f26251c08e3af4a4b95148-16x9-x0y0w1280h720.png",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": true,
+      "sources": [
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Trump claims Cuba was a ‘direct threat’",
+        "desc": "The US president described the strike on Cuba as “phase one” and declared the operation “a complete success”.",
+        "link": "https://www.theage.com.au/world/north-america/trump-claims-cuba-was-a-direct-threat-20261229-p61p46.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
+        "desc": "China and Russia condemn Donald Trump's strikes on Cuban military installations as illegal aggression, while Germany demands the U.S. explain the threat.",
+        "link": "https://www.foxnews.com/politics/world-governments-react-trumps-cuba-strikes-skepticism-urge-no-further-escalation"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Chilling threats, condemnation follow US President Donald Trump’s announcement of strike on Cuba military facility",
+        "desc": "He has warned one thing could trigger a ‘much more powerful and severe attack’.",
+        "link": "https://7news.com.au/news/conflict/donald-trump-announces-us-strike-on-cuba-military-facility-c-23346927"
+       }
+      ]
+     },
+     {
+      "id": 14,
       "headline": "Where is Russia’s missing $7b in Australian dollars? Canberra urged to act",
       "summary": "Penny Wong is still weighing a Senate call to use frozen Russian assets to fund the war in Ukraine as Putin escalates bombardments after a Christmas ceasefire.",
       "ts": 1798437600000,
@@ -403,7 +426,7 @@
       ]
      },
      {
-      "id": 14,
+      "id": 15,
       "headline": "Serbia's student-led movement declares victory in presidential election",
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "ts": 1798427433000,
@@ -424,8 +447,8 @@
       ]
      },
      {
-      "id": 15,
-      "headline": "Trump hails Havana strikes a ‘success’, pushes for ‘free Cuba’",
+      "id": 16,
+      "headline": "Trump hails Havana strikes a success, pushes for ‘free Cuba’",
       "summary": "The prospect of conflict in Cuba, on top of the war with Iran, has alarmed politicians across the spectrum in the US as well as around Latin America.",
       "ts": 1798481022000,
       "img": "https://static.ffx.io/images/$zoom_0.2163%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/1febadcd32b3cdb27d6ffb93ecbdf86b1f245c0c",
@@ -438,7 +461,7 @@
        {
         "outlet": "AFR",
         "lean": "centre",
-        "title": "Trump hails Havana strikes a ‘success’, pushes for ‘free Cuba’",
+        "title": "Trump hails Havana strikes a success, pushes for ‘free Cuba’",
         "desc": "The prospect of conflict in Cuba, on top of the war with Iran, has alarmed politicians across the spectrum in the US as well as around Latin America.",
         "link": "https://www.afr.com/world/central-america/us-hits-military-targets-in-cuba-says-trump-20261228-p61p31?ref=rss&utm_medium=rss&utm_source=rss_feed"
        },
@@ -452,7 +475,7 @@
       ]
      },
      {
-      "id": 16,
+      "id": 17,
       "headline": "Labor loses ‘dad vote’ to One Nation while women turn from Coalition to Hanson",
       "summary": "Men were crucial to Anthony Albanese’s success at the last election. He might not be able to rely on them next time, the Resolve Political Monitor finds.",
       "ts": 1798394400000,
@@ -473,7 +496,7 @@
       ]
      },
      {
-      "id": 17,
+      "id": 18,
       "headline": "There’s a mass of speculation about Albanese’s future. It’s overblown",
       "summary": "If only there was just one dystopian future looming. But who knows, Donald Trump might yet win that Nobel Peace Prize.",
       "ts": 1798394400000,
@@ -492,27 +515,6 @@
         "link": "https://www.theage.com.au/politics/federal/there-s-a-mass-of-speculation-about-albanese-s-future-it-s-overblown-20261228-p61ojs.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
        }
       ]
-     },
-     {
-      "id": 18,
-      "headline": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
-      "summary": "The Maldives' Christmas directive sparked global backlash, exposing tensions between Islam's role in law and a tourism industry worth 21% of GDP.",
-      "ts": 1798388249000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tourists-maafushi-island-maldives.jpg?ve=1&tl=1",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
-        "desc": "The Maldives' Christmas directive sparked global backlash, exposing tensions between Islam's role in law and a tourism industry worth 21% of GDP.",
-        "link": "https://www.foxnews.com/politics/christmas-uproar-exposes-clash-maldives-religious-rules-tourism-economy"
-       }
-      ]
      }
     ]
    },
@@ -522,41 +524,6 @@
     "stories": [
      {
       "id": 19,
-      "headline": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia AI chips",
-      "summary": "The cloud-computing firm is also under scrutiny in the US over allegations advanced AI chips were smuggled into China.",
-      "ts": 1798440483000,
-      "img": "https://assets.sbs.com.au/dims4/default/cff0bb1/2147483647/strip/false/crop/6240x2867+0+646/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F77%2F98%2Ffde5ee8347c5b9888f003da2d9db%2Fgettyimages-2310452093.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia AI chips",
-        "desc": "The cloud-computing firm is also under scrutiny in the US over allegations advanced AI chips were smuggled into China.",
-        "link": "https://www.sbs.com.au/news/article/singapore-charges-megaspeed-over-alleged-illegal-transfer-of-nvidia-ai-chips/vxfpemsoy"
-       },
-       {
-        "outlet": "Fox Business",
-        "lean": "right",
-        "title": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
-        "desc": "Megaspeed International faces two charges in Singapore after authorities allege it conspired to illegally transfer 576 Nvidia chip servers worth over $161M.",
-        "link": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips"
-       },
-       {
-        "outlet": "BBC Tech",
-        "lean": "centre",
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
-      "id": 20,
       "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last ",
       "ts": 1798470790000,
@@ -587,6 +554,41 @@
         "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
         "desc": "Trump reversed course on Sunday, saying he will not sign the bipartisan AI chip export bill and warning it hurts U.S. farmers and relations with China.",
         "link": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+       }
+      ]
+     },
+     {
+      "id": 20,
+      "headline": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia AI chips",
+      "summary": "The cloud-computing firm is also under scrutiny in the US over allegations advanced AI chips were smuggled into China.",
+      "ts": 1798440483000,
+      "img": "https://assets.sbs.com.au/dims4/default/cff0bb1/2147483647/strip/false/crop/6240x2867+0+646/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F77%2F98%2Ffde5ee8347c5b9888f003da2d9db%2Fgettyimages-2310452093.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia AI chips",
+        "desc": "The cloud-computing firm is also under scrutiny in the US over allegations advanced AI chips were smuggled into China.",
+        "link": "https://www.sbs.com.au/news/article/singapore-charges-megaspeed-over-alleged-illegal-transfer-of-nvidia-ai-chips/vxfpemsoy"
+       },
+       {
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
+        "desc": "Megaspeed International faces two charges in Singapore after authorities allege it conspired to illegally transfer 576 Nvidia chip servers worth over $161M.",
+        "link": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips"
+       },
+       {
+        "outlet": "BBC Tech",
+        "lean": "centre",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
        }
       ]
      },
@@ -766,6 +768,34 @@
      },
      {
       "id": 29,
+      "headline": "My $42,000 Chinese EV won’t lead to a Mad Max future",
+      "summary": "People aren’t choosing China-made electric vehicles because they’re knock-offs but because they are, in the words of Ford Motor’s CEO, “far superior”.",
+      "ts": 1798495200000,
+      "img": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_68/t_crop_custom/q_86%2Cf_auto/237864aad3e3f385168059d54a2c4f23f14e49a2",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "My $42,000 Chinese EV won’t lead to a Mad Max future",
+        "desc": "People aren’t choosing China-made electric vehicles because they’re knock-offs but because they are, in the words of Ford Motor’s CEO, “far superior”.",
+        "link": "https://www.afr.com/life-and-luxury/cars-bikes-and-boats/my-42-000-chinese-ev-won-t-lead-to-a-mad-max-future-20261229-p61o4v?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "My $42,000 Chinese electric car won’t spark a Mad Max future",
+        "desc": "Australia, whose most distinctive contribution to automotive culture is probably the Mad Max dystopia of fuel shortages, has responded to the actual oil crisis in a much more boring way.",
+        "link": "https://www.theage.com.au/business/companies/my-42-000-chinese-electric-car-won-t-spark-a-mad-max-future-20261228-p61o5r.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+       }
+      ]
+     },
+     {
+      "id": 30,
       "headline": "The card or cash dilemma in the cyber attack world",
       "summary": "While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.",
       "ts": 1798424195000,
@@ -786,7 +816,28 @@
       ]
      },
      {
-      "id": 30,
+      "id": 31,
+      "headline": "Cuba’s economic collapse: Inside the steepest plunge since 1993",
+      "summary": "Cuba's economy is projected to shrink 11.5% in 2026, its worst downturn since 1993, after losing cheap Venezuelan oil as U.S. sanctions and blackouts deepen the crisis.",
+      "ts": 1798495109000,
+      "img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/havana-cuba-capitol-building-2.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "Cuba’s economic collapse: Inside the steepest plunge since 1993",
+        "desc": "Cuba's economy is projected to shrink 11.5% in 2026, its worst downturn since 1993, after losing cheap Venezuelan oil as U.S. sanctions and blackouts deepen the crisis.",
+        "link": "https://www.foxbusiness.com/economy/cubas-economic-collapse-inside-steepest-plunge-since-1993"
+       }
+      ]
+     },
+     {
+      "id": 32,
       "headline": "Inside Stephen Hendry's wild life which has driven him to the brink of bankruptcy: From the acrimonious divorce with his childhood sweetheart he met at Pontins to the lavish spending of his £13MILLION",
       "summary": "On Sunday, it was revealed that Hendry has the threat of bankruptcy looming over him after HM Revenue and Customs launched a High Court case to reclaim unpaid debts.",
       "ts": 1798470216000,
@@ -807,7 +858,7 @@
       ]
      },
      {
-      "id": 31,
+      "id": 33,
       "headline": "After battling Trump, Greenland faces $17b brawl with Aussie miner",
       "summary": "The Greenland government is fighting an Australian miner’s legal claim that is four times bigger than the island nation’s economic output.",
       "ts": 1798480800000,
@@ -824,48 +875,6 @@
         "title": "After battling Trump, Greenland faces $17b brawl with Aussie miner",
         "desc": "The Greenland government is fighting an Australian miner’s legal claim that is four times bigger than the island nation’s economic output.",
         "link": "https://www.theage.com.au/business/companies/after-battling-trump-greenland-faces-17b-brawl-with-aussie-miner-20261229-p61owo.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       }
-      ]
-     },
-     {
-      "id": 32,
-      "headline": "Popular mortgage platform struggles to return days after cyberattack",
-      "summary": "Simpology was forced to take its widely used loan lodgement software offline on December 17, but says data from only one client, AMP Bank, was compromised.",
-      "ts": 1798425000000,
-      "img": "https://static.ffx.io/images/$zoom_0.3439%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/f80b15cccf7418c9240ca86eb3f6bf4c22c63864",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Popular mortgage platform struggles to return days after cyberattack",
-        "desc": "Simpology was forced to take its widely used loan lodgement software offline on December 17, but says data from only one client, AMP Bank, was compromised.",
-        "link": "https://www.afr.com/companies/financial-services/popular-mortgage-platform-struggles-to-return-days-after-cyberattack-20261228-p61p0m?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 33,
-      "headline": "More used EVs are for sale. But are they a good buy?",
-      "summary": "Used electric vehicle (EV) sales are accelerating after years in the slow lane. Here's what to consider to avoid buying a lemon.",
-      "ts": 1798485529000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/f423fb26430faf3e54ed29e23a86b4cb?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "More used EVs are for sale. But are they a good buy?",
-        "desc": "Used electric vehicle (EV) sales are accelerating after years in the slow lane. Here's what to consider to avoid buying a lemon.",
-        "link": "https://www.abc.net.au/news/science/2026-12-29/what-to-look-for-when-buying-a-second-hand-ev/107447430"
        }
       ]
      }
@@ -1086,8 +1095,8 @@
      },
      {
       "id": 43,
-      "headline": "Daniel Lillford Dies; Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
-      "summary": "Daniel Lillford, a character actor who appeared on such shows as Trailer Park Boys and Diggstown, has died. His passing on Christmas Day was confirmed on social media by the official site for Trailer Park Boys, which is a Canadian mockumentary sitcom. It follows a trio of petty felons who plan out their scores from […]",
+      "headline": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
+      "summary": "Daniel Lillford, a character actor who appeared on such shows as Trailer Park Boys and Diggstown, has died. His passing on Christmas Day was confirmed on social media by the official site for Trailer Park Boys, a Canadian mockumentary sitcom. It follows a trio of petty felons who plan out their scores from their Sunnyvale […]",
       "ts": 1798494317000,
       "img": "https://deadline.com/wp-content/uploads/2026/12/Daniel-Lillford-.jpg",
       "divergent": null,
@@ -1099,8 +1108,8 @@
        {
         "outlet": "Deadline",
         "lean": "centre",
-        "title": "Daniel Lillford Dies; Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
-        "desc": "Daniel Lillford, a character actor who appeared on such shows as Trailer Park Boys and Diggstown, has died. His passing on Christmas Day was confirmed on social media by the official site for Trailer Park Boys, which is a Canadian mockumentary sitcom. It follows a trio of petty felons who plan out their scores from […]",
+        "title": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
+        "desc": "Daniel Lillford, a character actor who appeared on such shows as Trailer Park Boys and Diggstown, has died. His passing on Christmas Day was confirmed on social media by the official site for Trailer Park Boys, a Canadian mockumentary sitcom. It follows a trio of petty felons who plan out their scores from their Sunnyvale […]",
         "link": "https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/"
        }
       ]
@@ -1128,6 +1137,27 @@
      },
      {
       "id": 45,
+      "headline": "The Winter 2027 Anime Trailer Watch Party Premieres Tonight!",
+      "summary": "Watch all the upcoming season's anime trailers with us at 5pm Pacific/8pm Eastern.",
+      "ts": 1798494300000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Anime News Network",
+        "lean": "centre",
+        "title": "The Winter 2027 Anime Trailer Watch Party Premieres Tonight!",
+        "desc": "Watch all the upcoming season's anime trailers with us at 5pm Pacific/8pm Eastern.",
+        "link": "https://www.animenewsnetwork.com/watch/2026-12-28/the-winter-2027-anime-trailer-party-premieres-tonight/.245311"
+       }
+      ]
+     },
+     {
+      "id": 46,
       "headline": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
       "summary": "1st 2 episodes stream on Tuesday ahead of series' debut on January 5",
       "ts": 1798491845000,
@@ -1146,57 +1176,36 @@
         "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304"
        }
       ]
-     },
-     {
-      "id": 46,
-      "headline": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
-      "summary": "Chiaki Omigawa reprises role as Ruri Aoki from voice comic",
-      "ts": 1798479104000,
-      "img": null,
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Anime News Network",
-        "lean": "centre",
-        "title": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
-        "desc": "Chiaki Omigawa reprises role as Ruri Aoki from voice comic",
-        "link": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296"
-       }
-      ]
      }
     ]
    }
   ],
   "sourcesOk": [
-   "The Age",
-   "BBC World",
    "Crikey",
+   "The Age",
    "ABC News",
+   "BBC World",
+   "7News",
    "Fox News",
    "Fox News Politics",
-   "The Conversation",
    "BBC Tech",
+   "Ars Technica",
    "The Verge",
    "The Age Federal Politics",
-   "Ars Technica",
-   "AFR",
-   "7News",
    "The Age Business",
+   "The Conversation",
+   "AFR",
+   "Fox Business",
    "SBS News",
    "Good Good Good",
-   "Fox Business",
-   "ABC Business",
    "Good News Network",
    "Variety",
-   "Reasons to be Cheerful",
-   "Anime News Network",
+   "Deadline",
    "Screen Rant",
-   "Daily Mail Australia",
-   "Deadline"
+   "Reasons to be Cheerful",
+   "ABC Business",
+   "Anime News Network",
+   "Daily Mail Australia"
   ],
   "sourcesFailed": [
    "Guardian Australia",
@@ -1398,7 +1407,7 @@
   {
    "title": "[PC, Epic] Free - Two Skateboards Driving Simulator @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/990864",
-   "votes": 136,
+   "votes": 140,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798432705000
@@ -1412,20 +1421,20 @@
    "ts": 1656914722000
   },
   {
-   "title": "Garmin Index S2 Smart Scale $89 Delivered ($0 C&C/ In-Store at Limited Stores) @ Kmart",
-   "link": "https://www.ozbargain.com.au/node/990833",
-   "votes": 98,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1798415799000
-  },
-  {
    "title": "[PC, Epic] Free - Alien: Isolation @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/990933",
-   "votes": 75,
+   "votes": 92,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798470147000
+  },
+  {
+   "title": "Inkbird Wireless Digital BBQ Thermometer INT14BW Wi-Fi Bluetooth $119 (RRP $302.99) Delivered @ LerwayDirect via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990873",
+   "votes": 54,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1798435474000
   },
   {
    "title": "Ninja XXXL FlexDrawer Air Fryer, 10.4L Dual Zone $175.12 (RRP $449.99) Delivered @ Amazon AU (Excl. NT)",
@@ -1436,28 +1445,12 @@
    "ts": 1798423978000
   },
   {
-   "title": "Inkbird Wireless Digital BBQ Thermometer INT14BW Wi-Fi Bluetooth $119 (RRP $302.99) Delivered @ LerwayDirect via Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/990873",
-   "votes": 51,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1798435474000
-  },
-  {
    "title": "[PS4, PS5] It Takes Two $11.99 @ PlayStation Store",
    "link": "https://www.ozbargain.com.au/node/990891",
-   "votes": 48,
+   "votes": 49,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798442286000
-  },
-  {
-   "title": "Official Sony PlayStation PS VR2 PC Adapter $29 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
-   "link": "https://www.ozbargain.com.au/node/990836",
-   "votes": 47,
-   "neg": 0,
-   "category": "Computing",
-   "ts": 1798417149000
   },
   {
    "title": "[SA] Free Public Transport for SA Senior Card Holders, Free 14-Day Off-Peak Public Transport for Interstate Senior Card Holders",
@@ -1470,7 +1463,7 @@
   {
    "title": "Harmonies Board Game $32, The Crew: The Quest for Planet Nine $13.55 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/990856",
-   "votes": 44,
+   "votes": 45,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798429782000
@@ -1486,10 +1479,18 @@
   {
    "title": "EGO FN1800E 56V Power+ Cordless 450mm (17-3/4\") Misting Fan + Bonus 2.5Ah Battery Delivered $299 (Was $599) @ Sydney Tools",
    "link": "https://www.ozbargain.com.au/node/990890",
-   "votes": 32,
+   "votes": 33,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1798442190000
+  },
+  {
+   "title": "1/2 Price: McCain Pub Style Fries or Wedges 750g $3.15, Four'n Twenty Party Pies 24 Pack 1.12kg $8.75 @ Coles",
+   "link": "https://www.ozbargain.com.au/node/990909",
+   "votes": 30,
+   "neg": 0,
+   "category": "Groceries",
+   "ts": 1798446643000
   },
   {
    "title": "[NSW] 10kg White Seedless Grapes $9, 6 Heads of Lettuce $6.75 @ Woolworths (Circa)",
@@ -1500,20 +1501,28 @@
    "ts": 1798441040000
   },
   {
-   "title": "1/2 Price: McCain Pub Style Fries or Wedges 750g $3.15, Four'n Twenty Party Pies 24 Pack 1.12kg $8.75 @ Coles",
-   "link": "https://www.ozbargain.com.au/node/990909",
-   "votes": 28,
-   "neg": 0,
-   "category": "Groceries",
-   "ts": 1798446643000
-  },
-  {
    "title": "Petstock 25% Cashback ($30 Cap Per Item) @ ShopBack",
    "link": "https://www.ozbargain.com.au/node/990938",
-   "votes": 21,
+   "votes": 28,
    "neg": 0,
    "category": "Pets",
    "ts": 1798483946000
+  },
+  {
+   "title": "Motorola G57 4GB 128GB Android Smartphone $197 (RRP $299) Delivered @ Amazon AU Amazon",
+   "link": "https://www.ozbargain.com.au/node/990945",
+   "votes": 20,
+   "neg": 0,
+   "category": "Mobile",
+   "ts": 1798494076000
+  },
+  {
+   "title": "Dwarf Lab Dwarf Mini Smart Telescope $538.84 (RRP $709) Delivered @ DWARF LAB via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990919",
+   "votes": 19,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1798457004000
   }
  ],
  "carried": {}
