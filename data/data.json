@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:00:34.567Z",
+ "generatedAt": "2026-12-29T23:57:24.207Z",
  "markets": {
   "items": [
    {
@@ -7,74 +7,65 @@
     "label": "ASX 200",
     "name": "S&P/ASX 200 index",
     "fmt": "index",
-    "price": 9078,
-    "chgPct": 1.2209399565144674,
+    "price": 9059.7,
+    "chgPct": 0.3633540634730518,
     "high52": 9296.7,
-    "off52": -2.3524476427119376
+    "off52": -2.549291684145987
    },
    {
     "sym": "BGBL.AX",
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 89.69,
-    "chgPct": 0.43672669083353227,
-    "high52": 89.79,
-    "off52": -0.11137097672347535
+    "price": 89.53,
+    "chgPct": -0.1783949571311219,
+    "high52": 89.63,
+    "off52": -0.11156978690170069
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 151.96,
-    "chgPct": 0.482711296095085,
+    "price": 151.78,
+    "chgPct": -0.11845663721648135,
     "high52": 155.03,
-    "off52": -1.9802618847964866
+    "off52": -2.0963684448171325
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 62.41,
-    "chgPct": 0.2731335426554368,
+    "price": 62.11,
+    "chgPct": -0.4806919534459024,
     "high52": 65.18,
-    "off52": -4.249769868057702
+    "off52": -4.7100337526848834
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 31.75,
-    "chgPct": -0.06295391084511093,
+    "price": 31.25,
+    "chgPct": -1.574803149606299,
     "high52": 47.78,
-    "off52": -33.54960234407702
+    "off52": -34.59606529928841
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6498,
-    "chgPct": -0.18291874435132022,
+    "price": 0.6496,
+    "chgPct": -0.2136411454764951,
     "high52": 0.7277,
-    "off52": -10.704960835509134
+    "off52": -10.73244468874537
    }
   ],
   "failed": [],
-  "note": "SEMI is 34% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
-  "movers": [
-   {
-    "sym": "FMG.AX",
-    "name": "Fortescue",
-    "market": "ASX",
-    "price": 13.92,
-    "currency": "AUD",
-    "chgPct": -3.33333077254112
-   }
-  ]
+  "note": "SEMI is 35% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
+  "movers": []
  },
  "news": {
   "mode": "basic",
@@ -184,8 +175,8 @@
      {
       "id": 4,
       "headline": "Driver dies in car fire on Sydney Harbour Bridge",
-      "summary": "NSW Transport has confirmed that two northbound and two southbound lanes have been reopened, with delays still expected.",
-      "ts": 1798582518000,
+      "summary": "NSW Transport has confirmed that two northbound and two southbound lanes have been reopened.",
+      "ts": 1798588249000,
       "img": "https://assets.sbs.com.au/dims4/default/1b69c56/2147483647/strip/false/crop/7925x3641+0+1642/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F32%2Fb2%2F22fd1a9c4dd69b8411a922372949%2F20261230157225103722-original.jpg",
       "divergent": null,
       "left_view": null,
@@ -194,10 +185,17 @@
       "hasBothSides": true,
       "sources": [
        {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Horror on Sydney Harbour Bridge as driver is found dead inside burning car amid reports of self-harm",
+        "desc": "Emergency crews raced to the scene on Wednesday morning following reports of a car fire in the northbound lanes.",
+        "link": "https://www.dailymail.com/news/article-16400431/sydney-harbour-bridge-car-fire-driver-dead-traffic-chaos.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       },
+       {
         "outlet": "SBS News",
         "lean": "centre",
         "title": "Driver dies in car fire on Sydney Harbour Bridge",
-        "desc": "NSW Transport has confirmed that two northbound and two southbound lanes have been reopened, with delays still expected.",
+        "desc": "NSW Transport has confirmed that two northbound and two southbound lanes have been reopened.",
         "link": "https://www.sbs.com.au/news/article/drives-dies-in-car-fire-on-sydney-harbour-bridge/7nnoxacvo"
        },
        {
@@ -206,13 +204,6 @@
         "title": "One dead after car bursts into flames on Sydney Harbour Bridge",
         "desc": "The sole occupant of a car that caught fire on Wednesday morning has died. Traffic diversions are in place",
         "link": "https://www.theage.com.au/national/nsw/one-dead-after-car-bursts-into-flames-on-sydney-harbour-bridge-20261230-p61pav.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Sydney Harbour Bridge horror as car erupts in flames, leaving driver dead and traffic at a standstill",
-        "desc": "Emergency crews raced to the scene on Wednesday morning following reports of a car fire in the northbound lanes.",
-        "link": "https://www.dailymail.com/news/article-16400431/sydney-harbour-bridge-car-fire-driver-dead-traffic-chaos.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
        },
        {
         "outlet": "ABC News",
@@ -302,7 +293,7 @@
      },
      {
       "id": 8,
-      "headline": "Two major SA fires and 14 small outbreaks contained by CFS crews",
+      "headline": "Two major SA fires and a dozen small outbreaks contained by CFS crews",
       "summary": "Two blazes that burned through more than 1,000 hectares of South Australian grassland have been contained by Country Fire Service crews.",
       "ts": 1798577523000,
       "img": "https://live-production.wcms.abc-cdn.net.au/bf187dc917a3f9c5fc4ec230b4be426a?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=200&width=862&height=485",
@@ -315,7 +306,7 @@
        {
         "outlet": "ABC News",
         "lean": "centre",
-        "title": "Two major SA fires and 14 small outbreaks contained by CFS crews",
+        "title": "Two major SA fires and a dozen small outbreaks contained by CFS crews",
         "desc": "Two blazes that burned through more than 1,000 hectares of South Australian grassland have been contained by Country Fire Service crews.",
         "link": "https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456"
        }
@@ -539,10 +530,10 @@
      },
      {
       "id": 18,
-      "headline": "Cuba’s drones could threaten US forces even if they can’t reach Florida, experts warn",
-      "summary": "President Donald Trump cited Cuba's drone program for the U.S. strike on Havana, but an expert says the aircraft appear unlikely to reach Florida.",
-      "ts": 1798570545000,
-      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-orange-drone.jpg?ve=1&tl=1",
+      "headline": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+      "summary": "While Congress wields the power to declare and fund a war, there is no fast way for it to force the president’s hand without mustering a “super” majority.",
+      "ts": 1798585441000,
+      "img": "https://static.ffx.io/images/$zoom_0.3628%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_50%2C$y_0/t_crop_custom/q_86%2Cf_auto/e1f3bc9c89fd3b0589fcfb239d9ba38695627e89",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -550,11 +541,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Fox News Politics",
-        "lean": "right",
-        "title": "Cuba’s drones could threaten US forces even if they can’t reach Florida, experts warn",
-        "desc": "President Donald Trump cited Cuba's drone program for the U.S. strike on Havana, but an expert says the aircraft appear unlikely to reach Florida.",
-        "link": "https://www.foxnews.com/politics/cubas-drones-threaten-us-forces-even-if-they-cant-reach-florida-experts-warn"
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+        "desc": "While Congress wields the power to declare and fund a war, there is no fast way for it to force the president’s hand without mustering a “super” majority.",
+        "link": "https://www.afr.com/world/north-america/democrats-have-limited-options-to-quickly-halt-trump-s-cuba-campaign-20261230-p61pbl?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      }
@@ -566,8 +557,36 @@
     "stories": [
      {
       "id": 19,
+      "headline": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "summary": "Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, ",
+      "ts": 1798586685000,
+      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Verge",
+        "lean": "centre",
+        "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+        "desc": "Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, ",
+        "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+       },
+       {
+        "outlet": "Fox Business",
+        "lean": "right",
+        "title": "A vital energy corridor runs just off Cuba’s coast. Here’s what’s riding on it.",
+        "desc": "The U.S. strike on a Cuba port facility targeted drones the Trump administration says threatened LNG shipping in the Straits of Florida near Havana.",
+        "link": "https://www.foxbusiness.com/economy/vital-energy-corridor-runs-just-off-cubas-coast-heres-whats-riding-it"
+       }
+      ]
+     },
+     {
+      "id": 20,
       "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports the New York Times. In a ",
+      "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a ",
       "ts": 1798584281000,
       "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
       "divergent": null,
@@ -580,13 +599,13 @@
         "outlet": "The Verge",
         "lean": "centre",
         "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "desc": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports the New York Times. In a ",
+        "desc": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a ",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
        }
       ]
      },
      {
-      "id": 20,
+      "id": 21,
       "headline": "Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT",
       "summary": "For years, if anyone was going to cite an example of band members sticking with a group despite apparently despising each other (not counting brother acts), music fans would have named Neal Schon and Jonathan Cain, the oft-feuding, occasionally litigating guitarist and keyboardist of Journey. But the truce that has long existed on-stage, with the […]",
       "ts": 1798583252000,
@@ -607,7 +626,7 @@
       ]
      },
      {
-      "id": 21,
+      "id": 22,
       "headline": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
       "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light refresh of the Wooting Two HE, with a new chassis and flat media keys above the numpad. When Woo",
       "ts": 1798560290000,
@@ -628,7 +647,7 @@
       ]
      },
      {
-      "id": 22,
+      "id": 23,
       "headline": "PlayStation has been training AI on your personal data for months",
       "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artif",
       "ts": 1798552634000,
@@ -649,7 +668,7 @@
       ]
      },
      {
-      "id": 23,
+      "id": 24,
       "headline": "A guide to Congress’ big plans for Big Tech",
       "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narra",
       "ts": 1798549200000,
@@ -670,7 +689,7 @@
       ]
      },
      {
-      "id": 24,
+      "id": 25,
       "headline": "Claude’s office suite is a logical step toward workplace slopification",
       "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting off",
       "ts": 1798549200000,
@@ -687,27 +706,6 @@
         "title": "Claude’s office suite is a logical step toward workplace slopification",
         "desc": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting off",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
-       }
-      ]
-     },
-     {
-      "id": 25,
-      "headline": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing ",
-      "ts": 1798542689000,
-      "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=480",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Verge",
-        "lean": "centre",
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "desc": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing ",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
        }
       ]
      },
@@ -740,6 +738,27 @@
     "stories": [
      {
       "id": 27,
+      "headline": "Lithium producer IGO caps year of asset sales with $97m tax bill",
+      "summary": "The miner’s partnership with China’s Tianqi has drawn the ATO’s attention, as it ends the year slimmed down after ending its disastrous ownership of the Cosmos mine.",
+      "ts": 1798588180000,
+      "img": "https://static.ffx.io/images/$zoom_0.4413%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/67c9c6414b5240399e98ff2fedb7691f6f790a57",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Lithium producer IGO caps year of asset sales with $97m tax bill",
+        "desc": "The miner’s partnership with China’s Tianqi has drawn the ATO’s attention, as it ends the year slimmed down after ending its disastrous ownership of the Cosmos mine.",
+        "link": "https://www.afr.com/companies/mining/lithium-producer-igo-caps-year-of-asset-sales-with-97m-tax-bill-20261230-p61ejt?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 28,
       "headline": "Eleven graphs that explain how 2026 radically transformed Australia’s economy",
       "summary": "It was a year in which three huge global factors – inflation, AI and oil – upended the local economy.",
       "ts": 1798477200000,
@@ -760,7 +779,7 @@
       ]
      },
      {
-      "id": 28,
+      "id": 29,
       "headline": "Google says Gemini AI code stolen by hackers in potential world first",
       "summary": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
       "ts": 1798577221000,
@@ -795,7 +814,28 @@
       ]
      },
      {
-      "id": 29,
+      "id": 30,
+      "headline": "ASX snaps Santa rally as property stocks slump",
+      "summary": "The Australian sharemarket has opened lower after seven days of consecutive gains. Gold miners slide as US airstrikes in Cuba stoke inflation fears.",
+      "ts": 1798588596000,
+      "img": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/80433ead51bcd7d99db98a1b7ad1079744c68b1dbc127630477e9c0ec5f0d40a",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "ASX snaps Santa rally as property stocks slump",
+        "desc": "The Australian sharemarket has opened lower after seven days of consecutive gains. Gold miners slide as US airstrikes in Cuba stoke inflation fears.",
+        "link": "https://www.afr.com/markets/equity-markets/asx-snaps-santa-rally-as-property-stocks-slump-20261230-p61pbi?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 31,
       "headline": "ASX set to rise; stocks drop on Wall Street as big tech pulls back",
       "summary": "Australia’s sharemarket is expected to nudge higher, with futures pointing to a slight rise at the open.",
       "ts": 1798583683000,
@@ -816,7 +856,7 @@
       ]
      },
      {
-      "id": 30,
+      "id": 32,
       "headline": "Wall St slips with AI in focus after Google hack",
       "summary": "ASX futures were up 12 points or 0.1 per cent to 9072 near 7am (AEDT). The S&P 500 edged lower on news of the breach of Google’s Gemini AI models.",
       "ts": 1798557217000,
@@ -837,7 +877,7 @@
       ]
      },
      {
-      "id": 31,
+      "id": 33,
       "headline": "'Perfect storm' for Aussie dollar hits travellers' pockets",
       "summary": "The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.",
       "ts": 1798533105000,
@@ -854,48 +894,6 @@
         "title": "'Perfect storm' for Aussie dollar hits travellers' pockets",
         "desc": "The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.",
         "link": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776"
-       }
-      ]
-     },
-     {
-      "id": 32,
-      "headline": "NT taps sunshine and gas in $1.1 billion Beetaloo power play",
-      "summary": "The NT’s $1.1 billion power plan pairs solar and batteries with gas as Beetaloo Energy Australia stands out among its peers with plans for an AI data centre hub.",
-      "ts": 1798501853000,
-      "img": "https://static.ffx.io/images/$zoom_0.7354%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/45f8e21407ee91cc30912be595856b6ada2cfbf06a69fc86c7d9d3f3ad023e38",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "NT taps sunshine and gas in $1.1 billion Beetaloo power play",
-        "desc": "The NT’s $1.1 billion power plan pairs solar and batteries with gas as Beetaloo Energy Australia stands out among its peers with plans for an AI data centre hub.",
-        "link": "https://www.theage.com.au/business/companies/nt-taps-sunshine-and-gas-in-1-1-billion-beetaloo-power-play-20261229-p61p64.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       }
-      ]
-     },
-     {
-      "id": 33,
-      "headline": "Cuba’s economic collapse: Inside the steepest plunge since 1993",
-      "summary": "Cuba's economy is projected to shrink 11.5% in 2026, its worst downturn since 1993, after losing cheap Venezuelan oil as U.S. sanctions and blackouts deepen the crisis.",
-      "ts": 1798495109000,
-      "img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/havana-cuba-capitol-building-2.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Fox Business",
-        "lean": "right",
-        "title": "Cuba’s economic collapse: Inside the steepest plunge since 1993",
-        "desc": "Cuba's economy is projected to shrink 11.5% in 2026, its worst downturn since 1993, after losing cheap Venezuelan oil as U.S. sanctions and blackouts deepen the crisis.",
-        "link": "https://www.foxbusiness.com/economy/cubas-economic-collapse-inside-steepest-plunge-since-1993"
        }
       ]
      }
@@ -970,27 +968,6 @@
      },
      {
       "id": 37,
-      "headline": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
-      "summary": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing scenes were shot in London’s Heathrow. SWNS News captured the tender moments this week as a quarter-million people reunited with families for the […] The post Real-life Scenes of Love",
-      "ts": 1798412682000,
-      "img": null,
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Good News Network",
-        "lean": "centre",
-        "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
-        "desc": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing scenes were shot in London’s Heathrow. SWNS News captured the tender moments this week as a quarter-million people reunited with families for the […] The post Real-life Scenes of Love",
-        "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/"
-       }
-      ]
-     },
-     {
-      "id": 38,
       "headline": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
       "summary": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy companies a handsome $5 billion, when all 95 of the planned offshore turbines are assembled and operational, it will pass Hornsea One to […] The post Largest Wind Farm in the World Starts Powering 1 Million UK Homes app",
       "ts": 1798029038000,
@@ -1011,7 +988,7 @@
       ]
      },
      {
-      "id": 39,
+      "id": 38,
       "headline": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
       "summary": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s Tuition Promise has already covered tuition and fees for 8,462 Wisconsin students since it was founded in 2018 and is expanding to serve even […] The post Wisconsin Families Earning $100k or Less Can",
       "ts": 1798315848000,
@@ -1032,7 +1009,7 @@
       ]
      },
      {
-      "id": 40,
+      "id": 39,
       "headline": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
       "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was once a major public health problem in Bhutan. […] The post Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria appea",
       "ts": 1798216216000,
@@ -1051,6 +1028,27 @@
         "link": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/"
        }
       ]
+     },
+     {
+      "id": 40,
+      "headline": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+      "summary": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock. Ten winters later, the Fort Thomas, Kentucky, teen known as “The Sock Kid” is wrapping up his final clothing drive after collecting more than 20,000 winter items over the past decade for those in need. It all started when Silverton noticed an […] The post 17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Ove",
+      "ts": 1798207248000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Good News Network",
+        "lean": "centre",
+        "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+        "desc": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock. Ten winters later, the Fort Thomas, Kentucky, teen known as “The Sock Kid” is wrapping up his final clothing drive after collecting more than 20,000 winter items over the past decade for those in need. It all started when Silverton noticed an […] The post 17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Ove",
+        "link": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/"
+       }
+      ]
      }
     ]
    },
@@ -1060,6 +1058,27 @@
     "stories": [
      {
       "id": 41,
+      "headline": "Marlin “Boots” Southerland’s Cause Of Death Revealed; ‘Yellowstone’ Actor Was 80",
+      "summary": "Marlin “Boots” Southerland, who appeared on Yellowstone, died of stomach cancer on Christmas Day, his daughter Tara told TMZ. The stuntman, horseman and real-life cowboy was apparently diagnosed in September, but his cancer was already at stage 4. Southerland died at 80. Southerland is known most recently for his role as the villain Wade Morrow […]",
+      "ts": 1798585719000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Marlin-Boots-Southerland.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "Marlin “Boots” Southerland’s Cause Of Death Revealed; ‘Yellowstone’ Actor Was 80",
+        "desc": "Marlin “Boots” Southerland, who appeared on Yellowstone, died of stomach cancer on Christmas Day, his daughter Tara told TMZ. The stuntman, horseman and real-life cowboy was apparently diagnosed in September, but his cancer was already at stage 4. Southerland died at 80. Southerland is known most recently for his role as the villain Wade Morrow […]",
+        "link": "https://deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871/"
+       }
+      ]
+     },
+     {
+      "id": 42,
       "headline": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
       "summary": "Sean “Diddy” Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of 2028. The 57-year-old mogul, who is currently serving a 50-month sentence, is slated to be released from prison on January 7, 2028, up from his previous date of […]",
       "ts": 1798574683000,
@@ -1087,7 +1106,7 @@
       ]
      },
      {
-      "id": 42,
+      "id": 43,
       "headline": "Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take",
       "summary": "Broadway had a solid Christmas last week, with grosses for the 38 productions jumping a combined 12% over the previous week to land at $56,348,571. That’s about 4% better than last year’s Christmas week. Total attendance for the week ending December 27 was 341,618, about the same as the previous week but up 12% year […]",
       "ts": 1798578179000,
@@ -1108,7 +1127,7 @@
       ]
      },
      {
-      "id": 43,
+      "id": 44,
       "headline": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
       "summary": "Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part",
       "ts": 1798539053000,
@@ -1129,7 +1148,28 @@
       ]
      },
      {
-      "id": 44,
+      "id": 45,
+      "headline": "‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’",
+      "summary": "Deadline’s Read the Screenplay series spotlighting the scripts behind awards season’s buzziest movies continues with Coyote vs. Acme, which this year became Exhibit A in a case of life imitating art. The Warner Bros Animation movie, which was greenlit during the Toby Emmerich run-era of the motion picture studio in 2019 and shelved in November […]",
+      "ts": 1798586100000,
+      "img": "https://deadline.com/wp-content/uploads/2026/12/Coyote-Vs-ACME.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Deadline",
+        "lean": "centre",
+        "title": "‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’",
+        "desc": "Deadline’s Read the Screenplay series spotlighting the scripts behind awards season’s buzziest movies continues with Coyote vs. Acme, which this year became Exhibit A in a case of life imitating art. The Warner Bros Animation movie, which was greenlit during the Toby Emmerich run-era of the motion picture studio in 2019 and shelved in November […]",
+        "link": "https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/"
+       }
+      ]
+     },
+     {
+      "id": 46,
       "headline": "HBO's The Wire Cast’s 20-Year Reunion Turns Into A Racial Profiling Nightmare",
       "summary": "The Wire reunites to celebrate the 20th anniversary of one of the HBO show’s best seasons, but the occasion is marred by a call to the police.",
       "ts": 1798584948000,
@@ -1148,77 +1188,35 @@
         "link": "https://screenrant.com/the-wire-season-4-reunion-photoshoot-police-incident/"
        }
       ]
-     },
-     {
-      "id": 45,
-      "headline": "Elizabeth Holmes’ Claim Feds Hid Evidence In Theranos Fraud Trial Mocked As “Déjà Vu” By Prosecutors",
-      "summary": "We will know for sure if the Elizabeth Holmes focused You Can See Everything documentary is up for an Oscar or not before the incarcerated ex-Theranos boss knows if she’ll get a chance to vacate her fraud conviction and see her latest appeal move forward. At a short and sharp hearing today in federal court […]",
-      "ts": 1798581768000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1248457406.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Elizabeth Holmes’ Claim Feds Hid Evidence In Theranos Fraud Trial Mocked As “Déjà Vu” By Prosecutors",
-        "desc": "We will know for sure if the Elizabeth Holmes focused You Can See Everything documentary is up for an Oscar or not before the incarcerated ex-Theranos boss knows if she’ll get a chance to vacate her fraud conviction and see her latest appeal move forward. At a short and sharp hearing today in federal court […]",
-        "link": "https://deadline.com/2026/12/elizabeth-holmes-fraud-trial-latest-1237259752/"
-       }
-      ]
-     },
-     {
-      "id": 46,
-      "headline": "TV Casting Conundrums: From ‘Star Trek’ To ‘Warcraft’, ‘Clueless’ To ‘Glee’, The Biggest Roles To Be Filled In 2027",
-      "summary": "There are some major TV roles to be filled in 2027, including casts for major franchises like Star Trek, Fast & The Furious, Warhammer and Glee, as well iconic parts such as the next Doctor Who (probably) and Voldemort. Below, we run through some of the major upcoming casting decisions for the small screen. Other […]",
-      "ts": 1798565400000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/Casting-Conundrums-For-2027-TV-.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "TV Casting Conundrums: From ‘Star Trek’ To ‘Warcraft’, ‘Clueless’ To ‘Glee’, The Biggest Roles To Be Filled In 2027",
-        "desc": "There are some major TV roles to be filled in 2027, including casts for major franchises like Star Trek, Fast & The Furious, Warhammer and Glee, as well iconic parts such as the next Doctor Who (probably) and Voldemort. Below, we run through some of the major upcoming casting decisions for the small screen. Other […]",
-        "link": "https://deadline.com/2026/12/tv-casting-2027-star-trek-warcraft-glee-clueless-1237256420/"
-       }
-      ]
      }
     ]
    }
   ],
   "sourcesOk": [
-   "The Age",
    "Crikey",
-   "BBC World",
    "ABC News",
-   "Fox News",
-   "7News",
-   "Fox News Politics",
-   "The Conversation",
-   "BBC Tech",
+   "The Age",
+   "BBC World",
    "The Age Federal Politics",
+   "Fox News",
+   "Fox News Politics",
+   "BBC Tech",
    "Ars Technica",
-   "The Verge",
    "The Age Business",
+   "The Conversation",
+   "The Verge",
    "AFR",
-   "ABC Business",
    "Fox Business",
    "Reasons to be Cheerful",
-   "Good Good Good",
-   "Deadline",
    "Variety",
+   "Deadline",
+   "Good Good Good",
+   "ABC Business",
    "Good News Network",
-   "Daily Mail Australia",
-   "Screen Rant",
    "Anime News Network",
+   "7News",
+   "Screen Rant",
+   "Daily Mail Australia",
    "SBS News"
   ],
   "sourcesFailed": [
@@ -1419,20 +1417,20 @@
  "commGames": null,
  "deals": [
   {
-   "title": "Keji Pens, Exercise Book, Highlighters, Sharpener, Eraser, Pencil Case $0.10 Each + Del ($0 C&C/In-Store/OnePass) @ Officeworks",
-   "link": "https://www.ozbargain.com.au/node/991029",
-   "votes": 129,
-   "neg": 0,
-   "category": "Home & Garden",
-   "ts": 1798541458000
-  },
-  {
    "title": "[PC, Epic] Free - The Survivalists @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/991046",
-   "votes": 126,
+   "votes": 144,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798556561000
+  },
+  {
+   "title": "Keji Pens, Exercise Book, Highlighters, Sharpener, Eraser, Pencil Case $0.10 Each + Del ($0 C&C/In-Store/OnePass) @ Officeworks",
+   "link": "https://www.ozbargain.com.au/node/991029",
+   "votes": 142,
+   "neg": 0,
+   "category": "Home & Garden",
+   "ts": 1798541458000
   },
   {
    "title": "$2 off $15, $4 off $30, $8 off $65, $15 off $120, $27 off $215, $39 off $319, $55 off $449 Spend (in USD) @ AliExpress",
@@ -1443,17 +1441,9 @@
    "ts": 1798523296000
   },
   {
-   "title": "Billabong Greyman Backpack in Black $33.00 (70% Off) + $9.95 Delivery ($0 Gold/Platinum Member / $99 Order) @ MYER",
-   "link": "https://www.ozbargain.com.au/node/990974",
-   "votes": 84,
-   "neg": 0,
-   "category": "Travel",
-   "ts": 1798508768000
-  },
-  {
    "title": "30 Chicken Nuggets for $10 Pickup @ KFC (Online/App Order Required)",
    "link": "https://www.ozbargain.com.au/node/991016",
-   "votes": 79,
+   "votes": 80,
    "neg": 0,
    "category": "Dining & Takeaway",
    "ts": 1798526326000
@@ -1461,7 +1451,7 @@
   {
    "title": "Pay with PayPal for US$14 off US$140 Spend @ AliExpress",
    "link": "https://www.ozbargain.com.au/node/991025",
-   "votes": 65,
+   "votes": 67,
    "neg": 0,
    "category": "Other",
    "ts": 1798537820000
@@ -1469,34 +1459,34 @@
   {
    "title": "Duolingo Super 12mth Plan: Individual EGP£289.99 (~A$9.10) @ Duolingo (VPN Req)",
    "link": "https://www.ozbargain.com.au/node/990995",
-   "votes": 65,
+   "votes": 66,
    "neg": 0,
    "category": "Education",
    "ts": 1798515610000
   },
   {
-   "title": "Coles Mobile 365-Day Prepaid Mobile Plan: 4G 175GB $149 (Was $220) Delivered @ Coles Mobile",
-   "link": "https://www.ozbargain.com.au/node/990965",
-   "votes": 55,
+   "title": "Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/991042",
+   "votes": 60,
    "neg": 0,
-   "category": "Mobile",
-   "ts": 1798505989000
+   "category": "Books & Magazines",
+   "ts": 1798551955000
   },
   {
    "title": "NutriBullet 1200W Turbo Ultimate Pack $84 via Pay Less Button + Delivery ($0 C&C) @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/991023",
-   "votes": 54,
+   "votes": 55,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1798534648000
   },
   {
-   "title": "Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/991042",
-   "votes": 51,
+   "title": "[SUBS] Coyote vs. Acme (2026) - Movie Streaming @ Paramount+",
+   "link": "https://www.ozbargain.com.au/node/991015",
+   "votes": 52,
    "neg": 0,
-   "category": "Books & Magazines",
-   "ts": 1798551955000
+   "category": "Entertainment",
+   "ts": 1798525973000
   },
   {
    "title": "[Switch 2] Star Fox $69 (RRP $99.95) Delivered @ Amazon AU",
@@ -1507,17 +1497,9 @@
    "ts": 1798526382000
   },
   {
-   "title": "[SUBS] Coyote vs. Acme (2026) - Movie Streaming @ Paramount+",
-   "link": "https://www.ozbargain.com.au/node/991015",
-   "votes": 50,
-   "neg": 1,
-   "category": "Entertainment",
-   "ts": 1798525973000
-  },
-  {
    "title": "Philips Hue Akari LED Down Light $59 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings | Delivered @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/991028",
-   "votes": 36,
+   "votes": 40,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1798541261000
@@ -1531,12 +1513,28 @@
    "ts": 1798517202000
   },
   {
+   "title": "UA 195 Basketball Orange $5 @ Rebel",
+   "link": "https://www.ozbargain.com.au/node/991056",
+   "votes": 31,
+   "neg": 0,
+   "category": "Sports & Outdoors",
+   "ts": 1798584618000
+  },
+  {
    "title": "[Switch] Limbo $1.75 @ Nintendo eShop",
    "link": "https://www.ozbargain.com.au/node/990988",
    "votes": 28,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798513374000
+  },
+  {
+   "title": "Liquorland 20% Cashback ($40 Cap) + 10% Apple Pay Bonus Cashback ($25 Cap) @ ShopBack",
+   "link": "https://www.ozbargain.com.au/node/991052",
+   "votes": 21,
+   "neg": 0,
+   "category": "Alcohol",
+   "ts": 1798577462000
   }
  ],
  "carried": {}
