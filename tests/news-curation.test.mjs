@@ -141,7 +141,7 @@ test("an event outside Top goes to one best fitting specialist tab, preserving t
 test("Good News focuses on concrete accomplishments, rejects ordinary sports, bad news and evergreen fluff",()=>{
   const good=[
     story("Bhutan becomes 48th nation to eradicate malaria"),
-    story("Volunteers rescue motorists from a frozen lake"),
+    story("Shelter dogs find new homes"),
     story("Scientists uncover ancient mosaic floor in Greece"),
     story("Wisconsin students can attend university tuition-free"),
     story("Teen donates 20,000 winter items to families"),
@@ -164,6 +164,7 @@ test("Good News focuses on concrete accomplishments, rejects ordinary sports, ba
     story("Colorado authorities arrest man over murder",{summary:"Investigators recovered evidence."}),
     story("Why we built a 40ft garden in the shape of a vulva",{summary:"The garden aims to save wildlife."}),
     story("Rescue workers fail to save motorists"),
+    story("Volunteers rescue motorists from a frozen lake"),
     story("Bhutan eradicates malaria",{age:GOOD_NEWS_LOOKBACK_HOURS+1}),
   ];
   assert.deepEqual(new Set(curateCategory([...no,...good],"good",now)),new Set(good));
@@ -196,4 +197,49 @@ test("separate complete-link groups with a matching article cannot take two tabs
   const e=curateEdition(clusters,tabs,now);
   assert.ok(tab(e,"top").some(s=>s.headline===a.title));
   assert.deepEqual(titles(tab(e,"tech")),[other.title]);
+});
+
+test("December 30: positive words cannot override distressing primary news, even in Good News Network",()=>{
+  const bad=[
+    story("Girl killed by family weeks after police rescued her from kidnappers",{summary:"Police previously rescued the girl."}),
+    story("They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",{summary:"Coast guard members recognised for bravery."}),
+    story("Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",{summary:"The motorist prevented a coyote attack."}),
+    story("Frankston father reunites with Melbourne medical team after horror motorbike crash"),
+    story("Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake"),
+    story("Minutes after US strikes on Havana, network-funded protest gathers"),
+    story("Actor and actress reunite for body horror film"),
+    story("Celebrity and boyfriend look loved-up after spending first Christmas together"),
+    story("Scientists discover a new factor in a disease",{summary:"The results reveal alarming new cancer risk and no effective treatment."}),
+    story("Family reunites with daughter",{summary:"The family initially celebrated the reunion, but the girl was then killed."}),
+    story("Volunteers donate winter coats to families",{summary:"Volunteers gathered in the community and generously collected a large number of items over several months. ".repeat(2)+"The story centres on a fatal crash."}),
+  ];
+  assert.deepEqual(curateCategory(bad,"good",now),[]);
+  for(const s of bad) {
+    assert.ok(!routeArticle({title:s.headline,desc:s.summary},"good").includes("good"),s.headline);
+  }
+});
+test("Good News permits uplifting achievements and ordinary joy, not just stories from dedicated outlets",()=>{
+  const positive=[
+    story("Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",{summary:"Heartwarming photos capture families coming home; scenes were shot in London."}),
+    story("Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",{summary:"WHO certified Bhutan as malaria-free after decades of work."}),
+    story("Largest Wind Farm in the World Starts Powering 1 Million UK Homes",{summary:"The first turbines are now generating clean power."}),
+    story("Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free"),
+    story("Scientists uncover ancient mosaic floor in Greece"),
+    story("Gold Coast police officer smashes second pull-up world record"),
+    story("Shelter cats find new homes"),
+  ];
+  assert.deepEqual(new Set(curateCategory(positive,"good",now)),new Set(positive));
+  for(const s of positive) assert.ok(routeArticle({title:s.headline,desc:s.summary},"top").includes("good"),s.headline);
+});
+test("No positive publisher can override distressing content in other or hidden same-publisher reports",()=>{
+  const positive=story("Volunteers donate supplies to families",{summary:"A generous donation to community families."});
+  const mixed={...positive,sources:[...positive.sources,{outlet:"Another",title:"Volunteers donate supplies following fatal crash",desc:"Families receive supplies."}]};
+  const hidden={...positive,eventArticles:[{title:positive.headline,desc:positive.summary},{title:"Volunteers donate supplies following fatal crash",desc:"Families receive supplies."}]};
+  assert.deepEqual(curateCategory([mixed,hidden],"good",now),[]);
+  assert.deepEqual(curateCategory([positive],"good",now),[positive]);
+});
+test("A distressing story is not deleted from appropriate general news tabs",()=>{
+  const article=story("Australian police investigate fatal crash after rescuing motorists");
+  assert.equal(curateCategory([article],"good",now).length,0);
+  assert.equal(curateCategory([article],"top",now).length,1);
 });
