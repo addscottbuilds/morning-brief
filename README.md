@@ -6,7 +6,7 @@ paid services required once deployed to GitHub Pages.
 **Sections:** GPS-local weather with rain chart (Open-Meteo) · ASX/FX watchlist
 + big-mover board (Yahoo Finance) · cross-spectrum news digest with genre tabs
 and narrative-split detection · sport scores, fixtures and ladders (AFL,
-Premier League, cricket, BBL and F1 — ESPN) · word of the day with pronunciation audio ·
+Premier League, cricket, BBL and F1 — ESPN) · word of the day with a definition, example and pronunciation audio ·
 OzBargain deals sheet (pull down) · time-sensitive countdowns · focus
 checklist · daily Wordle, 5×5 mini crossword and Connections.
 
@@ -123,6 +123,16 @@ changing this fallback or retiring its assets.
 Everything personal lives in `js/config.js`: fallback city, countdown
 deadlines/targets, and the puzzle epoch. News feeds and market symbols are at
 the top of `scripts/build-data.mjs`.
+
+### Word of the day
+
+The original word rotation in `data/wotd-words.json` now has one concise,
+authored lesson per word in `data/wotd-lessons.json`. The Melbourne date
+selects the same word throughout the day. Meaning, part of speech and an
+example are available without any dictionary request; related words and
+selected word origins appear in the detail view. Online dictionary lookup
+only adds optional pronunciation metadata; the existing device voice is
+the fallback. Test the full rotation with `node --test tests/word-of-day.test.mjs`.
 
 ### News curation
 

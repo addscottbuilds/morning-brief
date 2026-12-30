@@ -953,6 +953,15 @@
       $("today-word-phon").textContent = w.phonetic || "";
       $("today-word-phon").hidden = !w.phonetic;
       $("today-word-definition").textContent = w.def || "";
+      const pos = $("today-word-pos"), example = $("today-word-example");
+      if (pos) {
+        pos.textContent = w.pos || "";
+        pos.hidden = !w.pos;
+      }
+      if (example) {
+        example.textContent = w.example ? "“" + w.example + "”" : "";
+        example.hidden = !w.example;
+      }
     } else {
       // An older document may finish loading after the new worker takes over.
       $("today-word-link").querySelector("strong").textContent = w.word;
@@ -964,6 +973,16 @@
     $("wotd-def").textContent = w.def;
     $("wotd-ex").hidden = !w.example;
     $("wotd-ex").textContent = w.example ? "“" + w.example + "”" : "";
+    for (const [id, value] of [
+      ["wotd-synonyms", Array.isArray(w.synonyms) ? w.synonyms.filter(s => typeof s === "string" && s.trim()).join(", ") : ""],
+      ["wotd-origin", typeof w.origin === "string" ? w.origin : ""],
+    ]) {
+      const row = $(id);
+      if (row) {
+        row.hidden = !value;
+        row.querySelector("span").textContent = value;
+      }
+    }
     const btn = $("wotd-audio");
     btn.hidden = false;
     const clip = w.audio ? new Audio(w.audio) : null;
