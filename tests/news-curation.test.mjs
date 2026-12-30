@@ -239,7 +239,64 @@ test("No positive publisher can override distressing content in other or hidden 
   assert.deepEqual(curateCategory([positive],"good",now),[positive]);
 });
 test("A distressing story is not deleted from appropriate general news tabs",()=>{
-  const article=story("Australian police investigate fatal crash after rescuing motorists");
+  const article=story("National highway closed after fatal crash, widespread transport disruption");
   assert.equal(curateCategory([article],"good",now).length,0);
   assert.equal(curateCategory([article],"top",now).length,1);
+});
+
+test("Top values public impact rather than isolated accident or celebrity headlines",()=>{
+  const large=[story("Victoria and South Australia brace for catastrophic bushfire danger",{summary:"State emergency services issue public warnings to thousands of residents."}),story("Australian households face rising electricity bills as new rules take effect"),story("Parliament passes national housing policy reform")];
+  const weak=[story("Melbourne driver dies in single-car crash"),story("Celebrity shares final photo of father before his death"),story("ASX edges higher as markets open")];
+  assert.deepEqual(new Set(curateCategory([...weak,...large],"top",now)),new Set(large));
+});
+test("Politics requires government action or public-policy substance rather than legal or politician gossip",()=>{
+  const positive=[story("Parliament passes legislation to reform housing policy"),story("Serbia's student-led movement declares victory in presidential election"),story("Foreign minister announces new travel ban")];
+  const negative=[story("Golfer's club fight lands it in Supreme Court"),story("Congress member trades politics for Cameo"),story("Electric truck fleet grounded, shares plunge after charging station fire")];
+  assert.deepEqual(new Set(curateCategory([...positive,...negative],"politics",now)),new Set(positive));
+});
+test("Tech favours engineering, science and meaningful AI/security developments without shopping or incidental AI",()=>{
+  const positive=[story("Scientists turned fish cells into lasers"),story("Engineers develop hydrogel packaging to protect fragile goods"),story("Astronauts restore cooling to International Space Station"),story("Anthropic turns off cybersecurity test after AI scanned users’ desktops"),story("New AI tool spots heart inflammation years before symptoms")];
+  const negative=[story("Amazon slashes 57 per cent off steam mop in Boxing Day sale"),story("Band members reconciled with the help of ChatGPT"),story("Military strikes put key energy shipping routes at risk"),story("New smartphone game ends service in February"),story("A celebrity's boyfriend discusses AI at a restaurant")];
+  assert.deepEqual(new Set(curateCategory([...positive,...negative],"tech",now)),new Set(positive));
+});
+test("Business admits concrete industry, household and macro developments, not celebrity bankruptcy or personal anecdotes",()=>{
+  const positive=[story("Australian steel tariffs rise after government review"),story("Lithium producer caps year of asset sales with $97m tax bill"),story("Flat Boxing Day sales signal weaker consumer spending"),story("Central bank cuts interest rates")];
+  const negative=[story("Snooker champion's wild life drives him to bankruptcy"),story("I took up swimming. Here's how it could help fix me and the economy"),story("Actor shares relationship news after filming")];
+  assert.deepEqual(new Set(curateCategory([...positive,...negative],"business",now)),new Set(positive));
+});
+test("Business chooses one ASX market-session card, with distinct corporate news retained",()=>{
+  const a=story("ASX snaps rally as property stocks slump",{age:1}), b=story("ASX edges higher as defensive stocks lead",{age:2}), c=story("Australian lithium producer reports $97m tax bill",{age:1});
+  const got=curateCategory([a,b,c],"business",now);
+  assert.equal(got.filter(s=>s.headline.startsWith("ASX")).length,1);
+  assert.ok(got.includes(c));
+});
+test("Good News recovers fresh measurable benefits without relaxing the distress veto",()=>{
+  const positive=[story("New low-cost incubators have saved thousands of newborns in 37 countries",{summary:"Portable incubators improve care in low-income hospitals."}),story("New commercial CT scanner design cuts patient radiation exposure by 90%"),story("Volunteering in America surges to highest rate on record"),story("Seoul sees return of Eurasian otters after 30 years of absence")];
+  const negative=[story("Scientists uncover 'truth' about an ancient celestial mystery"),story("Family donates supplies following a fatal crash"),story("Celebrity looks loved-up after Christmas reunion")];
+  assert.deepEqual(new Set(curateCategory([...positive,...negative],"good",now)),new Set(positive));
+});
+test("Entertainment prioritises substantive releases, franchise seasons, and film/TV industry results",()=>{
+  const important=[story("Hollywood box office passes $10bn as new films sell out"),story("Harry Potter TV series debuts to record 46 million viewers"),story("Bridgerton season 5 sets premiere date on Netflix"),story("Blue Box anime gets 3rd season"),story("Studio announces new movie adaptation"),story("Broadway box office reaches major milestone")];
+  const minor=[story("Psyren anime video unveils new ending song"),story("Celebrity shares final photo of dad after his death"),story("Actor's boyfriend looks loved-up on red carpet"),story("Screen Awards 2026: Best Anime Movies")];
+  const got=curateCategory([...important,...minor],"entertainment",now);
+  assert.deepEqual(new Set(got),new Set(important));
+});
+test("Named cyclone update is not a second card but distinct storms remain separate",()=>{
+  const a=article("Cyclone Owen warning intensifies for far north Queensland","top","Weather warning for tropical Cyclone Owen.");
+  const b=article("Brisbane braces as downgraded FNQ cyclone threatens flash flooding","top","The storm that would become Cyclone Owen may bring heavy rain.");
+  const c=article("Cyclone Hazel warning for far north Queensland","top","Tropical Cyclone Hazel brings dangerous weather.");
+  const clusters=[a,b,c].flatMap(x=>clusterCategory([x],{includeRouting:true}));
+  const got=tab(curateEdition(clusters,tabs,now),"top");
+  assert.equal(got.length,2);
+  assert.ok(got.some(s=>s.headline===c.title));
+});
+test("Specific AI-code breach is not duplicated across Top and Tech; unrelated technology stories backfill",()=>{
+  const a=article("Google suffers cyberattack affecting a national system","top","Google lost key technology associated with Gemini AI models.");
+  const b=article("Google says Gemini AI code stolen by hackers in potential world first","tech","A leading AI company reported code theft.");
+  const c=article("Scientists turned fish cells into lasers","tech","The researchers developed a new light-emitting technique.");
+  const clusters=[a,b,c].flatMap(x=>clusterCategory([x],{includeRouting:true}));
+  const e=curateEdition(clusters,tabs,now);
+  const breach=e.flatMap(x=>x.stories).filter(s=>s.headline.includes("Google"));
+  assert.equal(breach.length,1);
+  assert.ok(e.flatMap(x=>x.stories).some(s=>s.headline===c.title));
 });
