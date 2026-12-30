@@ -45,39 +45,66 @@ const crossTopic = {
   entertainment: /\b(?:box office|film premiere|movie premiere|netflix|anime|television series|oscar\w*|film director|movie cast|streaming series)\b/i,
 };
 // Require a concrete positive development or remarkable achievement, not
-// simply upbeat language. A frightening event can qualify if the reporting
-// is actually about a successful rescue/recovery. Do not infer a cure from
-// preliminary research or a future promise from a celebratory headline.
-const positiveAction = /\b(?:rescue[sd]?|sav(?:e[sd]?|ing) (?:lives|a life|motorists?|people|children|family|families|patients?|animals?|wildlife|species|forests?|habitats?)|reunite[sd]?|recover(?:ed|s) (?:from|after)|surviv(?:ed|es) (?:a |an |after)|donat(?:e[sd]?|ion[s]?)|raised [£$€]|raises? [£$€]|funded|food bank|toy drive|restor(?:ed|es|ation)|reintroduc\w*|reestablish\w*|re-establish\w*|return of (?:endangered|eurasian|native|wild)|reviv(?:ed|es|al of) (?:a |an |the )?(?:endangered|native|forest|river|habitat|species)|eradica\w*|malaria[- ]free|disease[- ]free|eliminat(?:ed|es|ion)|tuition[- ]free|free (?:school meals|education|healthcare)|access to (?:clean water|education|treatment)|clean water|captures? and stores?|collects? [\d.,]+\s*(?:bil\w*|million|gallons|tonnes|tons)|wildlife (?:returns?|thrives?|recover\w*)|(?:endangered|threatened) species (?:returns?|recover\w*|rebounds?)|poverty (?:falls?|drops?|declines?)|literacy (?:rises?|increas\w*)|(?:cancer|malaria|hiv|disease|child mortality|emissions|pollution|poverty) (?:rates? )?(?:fell|falls?|drops?|declin\w*|reduc\w*)|record[- ]breaking (?:clean energy|renewable energy|conservation)|first (?:successful|ever successful)|(?:researchers?|scientists?|engineers?|archaeologists?|astronomers?) (?:have )?(?:discover\w*|uncover\w*|developed|achiev\w*|demonstrat\w*)|(?:discover\w*|uncover\w*|unearthed) (?:an? |the )?(?:ancient|lost|new species|new planet|exoplanet|fossil|mosaic)|breakthrough (?:in|treatment|therapy)|(?:treatment|therapy|vaccine) (?:approved|successful|works|reduces?)|(?:largest|first|world's first) (?:solar|wind|renewable|clean energy)|(?:wind farm|solar farm) (?:opens?|starts?|begins?|powers?)|powers? [\d.,]+\s*(?:homes|million)|(?:(?:breaks?|smashes?|sets?|beats?|achieves?) [^|]{0,40}(?:world|olympic|paralympic) record|(?:becomes?|crowned|now (?:he|she)[’']s a) (?:the |a )?(?:world|olympic|paralympic) champion)|overturn\w* (?:the |a )?(?:wrongful|conviction)|wrongfully convicted[^|]{0,60}(?:freed|released)|(?:freed|freeing|releases?) [^|]{0,40}wrongfully convicted|(?:in NICU|in the NICU|in hospital)[^|]{0,40}(?:home|together)|(?:first christmas together|finally home after|reunited after))\b/i;
+// simply upbeat language. This is an uplifting desk, not the general news
+// desk: even a successful rescue can be distressing when its subject is a
+// frightening incident. Do not infer a cure from preliminary research or a
+// future promise from a celebratory headline.
+const positiveAction = /\b(?:sav(?:e[sd]?|ing) (?:wildlife|species|forests?|habitats?)|(?:famil(?:y|ies)|friends|siblings?|twins?|parents?|children|brothers?|sisters?|couple) [^|.!?]{0,45}reunit(?:e[sd]?|ion)|reunit(?:e[sd]?|ion) [^|.!?]{0,45}(?:famil(?:y|ies)|friends|siblings?|twins?|parents?|children|brothers?|sisters?)|(?:shelter|rescue) (?:dogs?|cats?|pets?) (?:finds?|found|gets?|got) (?:a |their )?(?:forever |new )?homes?|adopt(?:ed|ion) [^|.!?]{0,30}(?:shelter|rescue) (?:dogs?|cats?|pets?)|donat(?:e[sd]?|ion[s]?)|raised [£$€]|raises? [£$€]|food bank|toy drive|restor(?:ed|es|ation) (?:of )?(?:an? |the )?(?:native |historic |degraded )?(?:forests?|wetlands?|habitats?|rivers?|reefs?|ecosystems?|landmarks?|mosaics?|historic sites?|historic buildings?)|reintroduc\w*|reestablish\w*|re-establish\w*|return of (?:endangered|eurasian|native|wild)|reviv(?:ed|es|al of) (?:a |an |the )?(?:endangered|native|forest|river|habitat|species)|eradicat(?:ed|es) (?:malaria|polio|disease|smallpox)|(?:becomes?|became|first|\d+(?:st|nd|rd|th) nation|certified) [^|.!?]{0,45}eradicate (?:malaria|polio|disease|smallpox)|malaria[- ]free|disease[- ]free|eliminat(?:ed|es) (?:malaria|polio|disease|smallpox|pollution|emissions)|tuition[- ]free|free (?:school meals|education|healthcare)|access to (?:clean water|education|treatment)|clean water|captures? and stores?|collects? [\d.,]+\s*(?:bil\w*|million|gallons|tonnes|tons)|wildlife (?:returns?|thrives?|recover\w*)|(?:endangered|threatened) species (?:returns?|recover\w*|rebounds?)|poverty (?:falls?|drops?|declines?)|literacy (?:rises?|increas\w*)|(?:cancer|malaria|hiv|disease|child mortality|emissions|pollution|poverty) (?:rates? )?(?:fell|falls?|drops?|declin\w*|reduc\w*)|record[- ]breaking (?:clean energy|renewable energy|conservation)|first (?:successful|ever successful)|(?:researchers?|scientists?|engineers?|archaeologists?|astronomers?) (?:have )?(?:discover\w*|uncover\w*|developed|achiev\w*|demonstrat\w*)|(?:discover\w*|uncover\w*|unearthed) (?:an? |the )?(?:ancient|lost|new species|new planet|exoplanet|fossil|mosaic)|breakthrough (?:in|treatment|therapy)|(?:treatment|therapy|vaccine) (?:approved|successful|works|reduces?)|(?:largest|first|world's first) (?:solar|wind|renewable|clean energy)|(?:wind farm|solar farm) (?:opens?|starts?|begins?|powers?)|powers? [\d.,]+\s*(?:homes|million)|(?:(?:breaks?|smashes?|sets?|beats?|achieves?) [^|]{0,40}(?:world|olympic|paralympic) record|(?:becomes?|crowned|now (?:he|she)[’']s a) (?:the |a )?(?:world|olympic|paralympic) champion)|(?:in NICU|in the NICU|in hospital)[^|]{0,40}(?:home|together))\b/i;
 const negativeGood = /\b(?:fails? to|failed to|unable to|did not|does not|no evidence|false claim|scam|hoax|fake|alleged(?:ly)?|warning|warns?|faces? (?:a |an )?(?:crisis|ban|collapse|bankruptcy|criminal charges)|(?:rescue|recovery|reintroduction) (?:efforts?|attempts?) (?:fail|underway|continues?)|(?:critics|experts) warn|threatens? to|could (?:be|help|save|cure)|might (?:be|help|save|cure)|plans? to|aims? to|hopes? to|promises? to|seeks? to|calls? for|good news in history|more good news from this week|weekly roundup|annual report|horoscope|year in review|best news of)\b/i;
 const ordinarySports = /\b(?:match|fixture|lineup|transfer|injury|preview|scores?|results?|team wins|coach|league table|standings)\b/i;
+// Evaluate the full available editorial excerpt (up to 400 chars from RSS),
+// not appended publisher footer/related links. Otherwise a positive title
+// can mask a later sentence describing an entirely distressing outcome.
+function goodLead(text) {
+  return String(text || "").split(/(?:continue reading|read more|related (?:stories|articles)|sign up for|subscribe to|\bthe post\b)/i)[0].slice(0, 400);
+}
+// Serious harm or trauma is a veto, not a score penalty. This also catches
+// rescues from an accident/attack and a celebratory angle on a tragic event.
+// The nouns of constructive subjects (malaria, cancer, conservation, storms)
+// are not themselves disqualifiers; actual harm, danger or conflict is.
+const distressingGood = /\b(?:kill(?:s|ed|ing|er|ers)?|murder\w*|homicide|manslaughter|dead|death[s]?|died|dies|fatal(?:ly|ities)?|deadly|shot (?:dead|and killed|at)|gunfire|mass shooting|school shooting|shooting attack|stab(?:bed|bing)|kidnap\w*|abduct\w*|missing (?:children|child|person|people)|disappear(?:ed|ance) in|hostage\w*|rape[sd]?|rapists?|sexual assault|domestic violence|abuse[sd]?|tortur\w*|terroris\w*|attack(?:s|ed|ing)?|violence|violent|crash(?:es|ed|ing)?|collision|sinking (?:ship|boat|ferry|vessel)|(?:ship|boat|ferry|vessel) (?:sank|sinks?|went down|capsiz\w*)|capsiz\w*|drown\w*|trapped|swarmed by|impending (?:danger|attack)|evacuat\w*|injur(?:y|ies|ed)|(?:natural|humanitarian) disaster|devastat\w*|horror|horrific|traged(?:y|ies)|tragic|victims?|human remains|body recovered|recovered (?:a |the )?body|(?:war|warfare|military (?:attack|strike|action)|air ?strike\w*|missile strike|bombing|strikes? on|armed conflict|protests?|riots?|political unrest)|(?:arrest(?:s|ed)?|criminal charges|theft|robbery|fraud|bankruptcy|scam|hoax|false claim|layoffs?|job cuts?|corruption|sexual misconduct|exploitation|harassment|bully(?:ing|ied)|discrimination|forced labour|forced labor))\b/i;
+const adverseOutcome = /\b(?:alarming|no effective (?:treatment|cure)|(?:increas\w*|elevated|higher|greater) (?:risk|rates? of) (?:cancer|disease|malaria|illness|infection)|worsen\w*|(?:new|greater|heightened) threat|spread(?:ing)? of (?:a |the )?(?:disease|infection)|(?:disease|infection) spreads?|treatment fail\w*|(?:financial|humanitarian) crisis|sharp increase in (?:illness|poverty|pollution|emissions|unemployment))\b/i;
+const nonUpliftingGood = /\b(?:power bills?|energy bills?|services? (?:being|to be) restored|outage|mobile user issue|price hikes?|postcode lottery|why we|why i|how i|opinion|manifesto|alarming|dangerous|disaster risk|cancer risk|health risk|disease risk|shopping|product review|lottery numbers|celebrity gossip|giveaway|discount)\b/i;
+const celebrityOrCast = /\b(?:boyfriend|girlfriend|look loved[- ]up|red carpet|celebrity|paparazzi|co[- ]stars?|actors? reunite|actress(?:es)? reunite|reunite for (?:a |the )?(?:film|movie|series)|film (?:production|shooting)|now shooting|box office)\b/i;
+function blockedGood(title, desc) {
+  const headline = String(title || ""), lead = goodLead(desc);
+  return negativeGood.test(headline) || filler.test(headline) ||
+    distressingGood.test(headline) || distressingGood.test(lead) ||
+    adverseOutcome.test(headline) || adverseOutcome.test(lead) ||
+    nonUpliftingGood.test(headline) || celebrityOrCast.test(headline);
+}
 function positiveOutcome(title, desc) {
-  const headline = String(title || ""), lead = leadText(desc);
-  if (negativeGood.test(headline) || filler.test(headline) ||
-      /\b(?:bankruptcy|murder|homicide|arrested?|criminal charges|theft|robbery|fraud|power bills?|energy bills?|services? (?:being|to be) restored|outage|mobile user issue|price hikes?|postcode lottery|why we|why i|how i|opinion|manifesto)\b/i.test(headline) ||
-      /\b(?:alarming|deadly|dangerous|devastating|body recovered|recovered (?:a |the )?body|human remains|fatal|disaster risk|cancer risk|health risk|disease risk)\b/i.test(headline) ||
-      /\b(?:shopping|product review|lottery numbers|celebrity gossip|giveaway|discount)\b/i.test(headline)) return false;
-  // A metaphorical rescue in a cricket recap is not a human rescue.
-  if ((sport.test(headline.replace(/olympic[- ]sized/gi, "")) || /\b(?:with (?:the )?bat|second test|first test|third test|fourth test|fifth test|test innings|wickets?)\b/i.test(headline)) && !/\b(?:world record|olympic record|paralympic record|(?:becomes?|crowned) (?:the |a )?(?:world|olympic|paralympic) champion|sav(?:e[sd]?|ing) (?:lives|a life|children|motorists?|people)|donat(?:e[sd]?|ion[s]?))\b/i.test(headline)) return false;
-  // Prefer the headline; the lead can establish a real achievement if the
-  // headline does not itself announce a problem or speculative outcome.
+  const headline = String(title || ""), lead = goodLead(desc);
+  if (blockedGood(headline, lead)) return false;
+  // A metaphorical rescue in a cricket recap is not a human achievement.
+  if ((sport.test(headline.replace(/olympic[- ]sized/gi, "")) || /\b(?:with (?:the )?bat|second test|first test|third test|fourth test|fifth test|test innings|wickets?)\b/i.test(headline)) && !/\b(?:world record|olympic record|paralympic record|(?:becomes?|crowned) (?:the |a )?(?:world|olympic|paralympic) champion|donat(?:e[sd]?|ion[s]?))\b/i.test(headline)) return false;
+  // Prefer an explicit positive development. The lead can establish one if
+  // the title describes the constructive subject rather than a problem.
   if (positiveAction.test(headline)) return true;
-  if (/\b(?:dies|death|dead|killed|killing|crash|attack|war|crisis|risk|threat|cuts?|decline|loses?|banned|ban|outbreak|stolen|leaked|fails?|fears?|injured)\b/i.test(headline) || ordinarySports.test(headline)) return false;
+  if (/\b(?:crisis|risk|threat|cuts?|decline|loses?|banned|ban|outbreak|stolen|leaked|fails?|fears?)\b/i.test(headline) || ordinarySports.test(headline)) return false;
   return !negativeGood.test(lead) && positiveAction.test(lead) &&
-    /\b(?:researchers?|scientists?|engineers?|volunteers?|community|students?|families|conservation|wildlife|hospital|treatment|rescue|restoration|clean energy|renewable|discovery|milestone|achievement)\b/i.test(headline);
+    /\b(?:researchers?|scientists?|engineers?|volunteers?|community|students?|families|conservation|wildlife|hospital|treatment|restoration|clean energy|renewable|discovery|milestone|achievement)\b/i.test(headline);
+}
+
+function upliftingCluster(story, sources) {
+  const articles = [{title: story.headline, desc: story.summary}, ...sources, ...(story.eventArticles || [])];
+  // Reject the whole card if ANY matching report contains distressing content;
+  // no positive publisher or hidden same-outlet member can launder bad news.
+  return !articles.some(article => blockedGood(article.title, article.desc)) &&
+    articles.some(article => positiveOutcome(article.title, article.desc));
 }
 
 export function routeArticle(item, nativeCategory) {
-  // Retain the publisher's section as a candidate and send clearly topical
-  // general-news stories to the matching tab. Ranking still decides inclusion.
-  const categories = new Set(nativeCategory === "sports" ? [] : [nativeCategory]);
+  // Retain ordinary native sections and route clearly topical stories. Good
+  // News is opt-in on editorial evidence even for its dedicated feeds.
+  const categories = new Set(["sports", "good"].includes(nativeCategory) ? [] : [nativeCategory]);
   const title=String(item.title || ""), lead=leadText(item.desc);
   for (const [key, pattern] of Object.entries(crossTopic)) {
     if (pattern.test(title) || (pattern.test(lead) &&
         ({tech, politics, business, entertainment}[key]).test(title)))
       categories.add(key);
   }
-  if (positiveOutcome(title, lead)) categories.add("good");
+  if (positiveOutcome(title, item.desc)) categories.add("good");
   return [...categories];
 }
 
@@ -103,8 +130,7 @@ function scoreStory(story, category, now) {
   const soft = lowSignal.test(title);
   const evergreen = filler.test(title);
   const recent = age <= 8 ? 3 : age <= 16 ? 2.4 : age <= 24 ? 1.6 : age <= 36 ? 1.1 : 0.6;
-  const goodRelevant = positiveOutcome(title, story.summary) ||
-    sources.some(source => positiveOutcome(source.title, source.desc));
+  const goodRelevant = category === "good" && upliftingCluster(story, sources);
   let relevance = {top: significant || local || scale, politics: isPolitics,
     tech: isTech, business: isBusiness, good: goodRelevant, entertainment: entertainmentRelevant}[category];
   // Eligibility depends on substance and topical relevance, not outlet count.
