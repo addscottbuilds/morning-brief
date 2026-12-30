@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:00:33.867Z",
+ "generatedAt": "2026-12-30T22:18:54.171Z",
  "markets": {
   "items": [
    {
@@ -537,17 +537,17 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6473,
+    "price": 0.6478,
     "currency": "USD",
-    "asOf": "2026-12-30T21:59:44.000Z",
+    "asOf": "2026-12-30T22:17:45.000Z",
     "tradingDate": "2026-12-30",
     "session": "regular",
     "sessionStart": "2026-12-30T00:00:00.000Z",
     "sessionEnd": "2026-12-30T23:59:00.000Z",
-    "chgPct": -0.6401008028103616,
-    "weekPct": -0.49652438230495255,
-    "monthPct": -2.6279601771292183,
-    "ytdPct": -3.3592093245230936,
+    "chgPct": -0.5633513055160577,
+    "weekPct": -0.4196639809317837,
+    "monthPct": -2.5527461806647667,
+    "ytdPct": -3.2845601736846253,
     "history": [
      {
       "date": "2026-11-30",
@@ -635,12 +635,12 @@
      },
      {
       "date": "2026-12-30",
-      "price": 0.6473
+      "price": 0.6478
      }
     ],
     "low52": 0.6377,
     "high52": 0.7277,
-    "off52": -11.048509000961937
+    "off52": -10.979799367871369
    },
    {
     "sym": "^GSPC",
@@ -759,7 +759,7 @@
     "fmt": "index",
     "price": 24729.818,
     "currency": "USD",
-    "asOf": "2026-12-30T22:00:25.000Z",
+    "asOf": "2026-12-30T22:15:59.000Z",
     "tradingDate": "2026-12-30",
     "session": "outside",
     "sessionStart": "2026-12-30T14:30:00.000Z",
@@ -876,6 +876,41 @@
     "stories": [
      {
       "id": 0,
+      "headline": "Anthropic pulls hidden tracking code after user backlash",
+      "summary": "The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.",
+      "ts": 1798657671000,
+      "img": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_40/t_crop_custom/q_86%2Cf_auto/e8bb7871da04aa345d2e659a372b9169f8243fbe",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Anthropic pulls hidden tracking code after user backlash",
+        "desc": "The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.",
+        "link": "https://www.afr.com/technology/anthropic-pulls-hidden-tracking-code-after-user-backlash-20261231-p61pfu?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "Guardian Tech",
+        "lean": "left",
+        "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+        "desc": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collectin",
+        "link": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+       },
+       {
+        "outlet": "Interesting Engineering Robotics",
+        "lean": "specialist",
+        "title": "Anthropic pulls hidden Claude Desktop device check after privacy backlash",
+        "desc": "The controversy erupted after a pseudonymous developer, WJZ_P, published the module's technical analysis on GitHub.",
+        "link": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash"
+       }
+      ]
+     },
+     {
+      "id": 1,
       "headline": "New year, new rules: The big changes coming for Australians in 2027",
       "summary": "From changes to what you can claim to new limits on what you can do, there's plenty to get across in the year ahead.",
       "ts": 1798655742000,
@@ -896,7 +931,7 @@
       ]
      },
      {
-      "id": 1,
+      "id": 2,
       "headline": "Dollar to rebound even as RBA breaks with its global peers",
       "summary": "High government bond returns offer a rare lifeline, but fears of an economic downturn mean the Australian dollar’s path in 2027 is far from certain.",
       "ts": 1798653600000,
@@ -917,7 +952,49 @@
       ]
      },
      {
-      "id": 2,
+      "id": 3,
+      "headline": "Google reveals hackers stole code from two Gemini AI models",
+      "summary": "The intruders exploited an employee credential to access a cloud testing environment.",
+      "ts": 1798627200000,
+      "img": "https://images.7news.com.au/publication/C-23352183/866233c8c516a8801b203b4d01d2034f8c949e0d-16x9-x0y0w1280h720.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Tech Xplore Spotlight",
+        "lean": "specialist",
+        "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+        "desc": "An unidentified hacker accessed and copied the code from two of Google's AI models, known as Gemini 4 Hydrogen and Carbon, in a cloud-based \"testing environment,\" the tech giant said on Tuesday.",
+        "link": "https://techxplore.com/news/2026-12-hacker-stole-gemini-ai-code.html"
+       },
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Google reveals hackers stole code from two Gemini AI models",
+        "desc": "The intruders exploited an employee credential to access a cloud testing environment.",
+        "link": "https://7news.com.au/news/google-reveals-hackers-stole-code-from-two-gemini-ai-models-c-23352183"
+       },
+       {
+        "outlet": "Interesting Engineering Robotics",
+        "lean": "specialist",
+        "title": "Hackers steal Google’s Gemini code in first reported AI theft at major US firm",
+        "desc": "Hackers accessed Google's Gemini testing environment and copied code from two recently released models.",
+        "link": "https://interestingengineering.com/ai-robotics/hackers-steal-google-gemini-models-code"
+       },
+       {
+        "outlet": "ABC Business",
+        "lean": "centre",
+        "title": "Google says Gemini AI code stolen by hackers in potential world first",
+        "desc": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
+        "link": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+       }
+      ]
+     },
+     {
+      "id": 4,
       "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
       "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "ts": 1798664607000,
@@ -936,13 +1013,6 @@
         "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
        },
        {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Russia and Ukraine carry out deadly strikes",
-        "desc": "Russia and Ukraine have carried out deadly strikes towards each other just hours before a New Year ceasefire begins.",
-        "link": "https://www.theage.com.au/national/russia-and-ukraine-carry-out-deadly-strikes-20261231-p61pg9.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
         "outlet": "SBS News",
         "lean": "centre",
         "title": "Deadly strikes hit Russia and Ukraine hours before US-brokered ceasefire",
@@ -952,7 +1022,7 @@
       ]
      },
      {
-      "id": 3,
+      "id": 5,
       "headline": "US judge says President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
       "summary": "A White House spokesperson called the ruling ‘an outrageous intrusion’.",
       "ts": 1798618600000,
@@ -980,53 +1050,11 @@
       ]
      },
      {
-      "id": 4,
-      "headline": "Cyber incident leaves MyBudget clients locked out for more than a week",
-      "summary": "Frustrated clients have flooded the income management company with phone calls to complain about a lack of communication after being locked out of the service.",
-      "ts": 1798610217000,
-      "img": "https://static.ffx.io/images/$zoom_0.9230728497092133%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_57%2C$y_233/t_crop_custom/q_86%2Cf_auto/b02cd5ffe89c44a63a524312c351e27805db1a1b",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Cyber incident leaves MyBudget clients locked out for more than a week",
-        "desc": "Frustrated clients have flooded the income management company with phone calls to complain about a lack of communication after being locked out of the service.",
-        "link": "https://www.afr.com/companies/financial-services/cyber-incident-leaves-mybudget-clients-locked-out-for-more-than-a-week-20261230-p61pc8?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 5,
-      "headline": "Culture Kings warns customers personal information exposed in Yotpo cyberattack",
-      "summary": "Customers have been urged to remain vigilant against potential scams.",
-      "ts": 1798608711000,
-      "img": "https://images.7news.com.au/publication/C-23352761/1b2747b82ab7d31723dcb29664c9a3d26451a04a-16x9-x0y0w1280h720.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Culture Kings warns customers personal information exposed in Yotpo cyberattack",
-        "desc": "Customers have been urged to remain vigilant against potential scams.",
-        "link": "https://7news.com.au/news/cyber-attack/culture-kings-warns-customers-personal-information-exposed-in-yotpo-cyberattack-c-23352761"
-       }
-      ]
-     },
-     {
       "id": 6,
-      "headline": "New laws and other changes affecting Queenslanders from January 1",
-      "summary": "We’ve compiled a list of the biggest changes – both in Queensland and across the country – to come into effect in the new year.",
-      "ts": 1798657200000,
-      "img": "https://static.ffx.io/images/$zoom_0.1439%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/d6e2d3ead36f8acb38d8a140f4b6288a3568d661",
+      "headline": "‘This crisis is real’: a heartbreaking blow to beekeeping threatens Australia’s food security",
+      "summary": "The march of varroa mites through ‘the best place for beekeeping in the world’ shows why its scientific name – Varroa destructor – is so well earned Sign up for our Change by Degrees newsletter The lush hills of Eerwah Vale in the Sunshine Coast hinterland throb with life after weeks of heavy rain. But as Michael Curry prepares to open the lid on his last surviving hives in mid-November, the beeke",
+      "ts": 1798552856000,
+      "img": "https://i.guim.co.uk/img/media/d6dcf7a7f5f41b6b14d08274fb74f632ad18f0e1/679_0_5395_4315/master/5395.jpg?width=460&quality=85&auto=format&fit=max&s=5b982b7603c78621c5437a3a02b775ba",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1034,20 +1062,20 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Age",
+        "outlet": "Guardian Australia",
         "lean": "left",
-        "title": "New laws and other changes affecting Queenslanders from January 1",
-        "desc": "We’ve compiled a list of the biggest changes – both in Queensland and across the country – to come into effect in the new year.",
-        "link": "https://www.theage.com.au/national/queensland/new-laws-and-other-changes-affecting-queenslanders-from-january-1-20261231-p61p60.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        "title": "‘This crisis is real’: a heartbreaking blow to beekeeping threatens Australia’s food security",
+        "desc": "The march of varroa mites through ‘the best place for beekeeping in the world’ shows why its scientific name – Varroa destructor – is so well earned Sign up for our Change by Degrees newsletter The lush hills of Eerwah Vale in the Sunshine Coast hinterland throb with life after weeks of heavy rain. But as Michael Curry prepares to open the lid on his last surviving hives in mid-November, the beeke",
+        "link": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/30/beekeeping-varroa-mite-outbreak-australia-farming-food-security"
        }
       ]
      },
      {
       "id": 7,
-      "headline": "Ukrainians hope for respite ahead of new year ceasefire",
-      "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-      "ts": 1798655627000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
+      "headline": "Myki loophole allows thousands of Victorians to lock in half-price travel for 2027",
+      "summary": "Travel discount introduced by former Allan government for metropolitan trams, trains and buses allows for upfront purchase of yearly pass until 1 January Get our breaking news email, free app or daily news podcast Thousands of Victorians have taken advantage of a loophole enabling them to lock in half-price public transport for another year, after the discount officially ends on 1 January. More th",
+      "ts": 1798587698000,
+      "img": "https://i.guim.co.uk/img/media/47ea746709e71a39883ab772f4ff7a19e70f394f/977_0_4866_3895/master/4866.jpg?width=460&quality=85&auto=format&fit=max&s=bf89bb6fbf68177d00bc1aed0442bba2",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1055,65 +1083,16 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "Ukrainians hope for respite ahead of new year ceasefire",
-        "desc": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-        "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+        "outlet": "Guardian Australia",
+        "lean": "left",
+        "title": "Myki loophole allows thousands of Victorians to lock in half-price travel for 2027",
+        "desc": "Travel discount introduced by former Allan government for metropolitan trams, trains and buses allows for upfront purchase of yearly pass until 1 January Get our breaking news email, free app or daily news podcast Thousands of Victorians have taken advantage of a loophole enabling them to lock in half-price public transport for another year, after the discount officially ends on 1 January. More th",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/30/myki-loophole-allows-thousands-of-victorians-to-lock-in-half-price-travel-for-2027"
        }
       ]
      },
      {
       "id": 8,
-      "headline": "Waiting to cut rates could push Australia into a recession",
-      "summary": "Consensus still has monetary easing pushed out to the second half of 2027 – a timeline that could mean the damage would have already been done.",
-      "ts": 1798653600000,
-      "img": "https://static.ffx.io/images/$zoom_0.26475%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/345016895705e80308e388828b6996013207d703",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Waiting to cut rates could push Australia into a recession",
-        "desc": "Consensus still has monetary easing pushed out to the second half of 2027 – a timeline that could mean the damage would have already been done.",
-        "link": "https://www.afr.com/policy/economy/waiting-to-cut-rates-could-push-australia-into-a-recession-20261231-p61ovd?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 9,
-      "headline": "Google says Gemini AI code stolen by hackers in potential world first",
-      "summary": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
-      "ts": 1798577221000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/505218c3be944530aaddf3f2462a5fc8?impolicy=wcms_crop_resize&cropH=1687&cropW=3000&xPos=0&yPos=202&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Google says Gemini AI code stolen by hackers in potential world first",
-        "desc": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
-        "link": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
-       },
-       {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "Google says hacker stole code for two of its newest AI models",
-        "desc": "Experts said it was the first disclosed theft of AI technology from a major Silicon Valley firm.",
-        "link": "https://www.theage.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-       }
-      ]
-     },
-     {
-      "id": 10,
       "headline": "Labor leader's defiant One Nation warning to new Victorian Premier - despite crushing landslide defeat: 'You'll need us'",
       "summary": "Victorian Labor's crushed parliamentary leader has sent a warning to Jess Wilson - following the Coalition facing setbacks in Parliament.",
       "ts": 1798603831000,
@@ -1134,11 +1113,11 @@
       ]
      },
      {
-      "id": 11,
-      "headline": "Australians warned to brace for more bill shocks in 2027 as RBA faces recession balancing act",
-      "summary": "Cost-of-living pressures and an 18-year high cash rate have pummelled family budgets, and more pain could be around the corner.",
-      "ts": 1798549260000,
-      "img": "https://images.7news.com.au/publication/C-23350035/d2919cbb1e4d69e7acf8e1dad140a2e7b6d0c99d-16x9-x436y587w4397h2473.jpg",
+      "id": 9,
+      "headline": "Culture Kings warns customers personal information exposed in Yotpo cyberattack",
+      "summary": "Customers have been urged to remain vigilant against potential scams.",
+      "ts": 1798608711000,
+      "img": "https://images.7news.com.au/publication/C-23352761/1b2747b82ab7d31723dcb29664c9a3d26451a04a-16x9-x0y0w1280h720.png",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1148,9 +1127,51 @@
        {
         "outlet": "7News",
         "lean": "centre",
-        "title": "Australians warned to brace for more bill shocks in 2027 as RBA faces recession balancing act",
-        "desc": "Cost-of-living pressures and an 18-year high cash rate have pummelled family budgets, and more pain could be around the corner.",
-        "link": "https://7news.com.au/business/finance/australians-warned-to-brace-for-more-bill-shocks-in-2027-as-rba-faces-recession-balancing-act-c-23350035"
+        "title": "Culture Kings warns customers personal information exposed in Yotpo cyberattack",
+        "desc": "Customers have been urged to remain vigilant against potential scams.",
+        "link": "https://7news.com.au/news/cyber-attack/culture-kings-warns-customers-personal-information-exposed-in-yotpo-cyberattack-c-23352761"
+       }
+      ]
+     },
+     {
+      "id": 10,
+      "headline": "Waiting to cut rates could push Australia into a recession",
+      "summary": "Consensus still has monetary easing pushed out to the second half of 2027 – a timeline that could mean the damage would have already been done.",
+      "ts": 1798653600000,
+      "img": "https://static.ffx.io/images/$zoom_0.26475%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/345016895705e80308e388828b6996013207d703",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Waiting to cut rates could push Australia into a recession",
+        "desc": "Consensus still has monetary easing pushed out to the second half of 2027 – a timeline that could mean the damage would have already been done.",
+        "link": "https://www.afr.com/policy/economy/waiting-to-cut-rates-could-push-australia-into-a-recession-20261231-p61ovd?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 11,
+      "headline": "Cyber incident leaves MyBudget clients locked out for more than a week",
+      "summary": "Frustrated clients have flooded the income management company with phone calls to complain about a lack of communication after being locked out of the service.",
+      "ts": 1798610217000,
+      "img": "https://static.ffx.io/images/$zoom_0.9230728497092133%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_57%2C$y_233/t_crop_custom/q_86%2Cf_auto/b02cd5ffe89c44a63a524312c351e27805db1a1b",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Cyber incident leaves MyBudget clients locked out for more than a week",
+        "desc": "Frustrated clients have flooded the income management company with phone calls to complain about a lack of communication after being locked out of the service.",
+        "link": "https://www.afr.com/companies/financial-services/cyber-incident-leaves-mybudget-clients-locked-out-for-more-than-a-week-20261230-p61pc8?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      }
@@ -1264,120 +1285,36 @@
         "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss"
        }
       ]
-     },
-     {
-      "id": 17,
-      "headline": "The big January 1 shake-up: Every new law, fee hike and payment boost explained",
-      "summary": "Gambling restrictions finally come into force, there’s a crackdown on political donations, your battery subsidy is reduced and your passport fee increases.",
-      "ts": 1798600070000,
-      "img": "https://static.ffx.io/images/$zoom_0.5176%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_116/t_crop_custom/q_86%2Cf_auto/27abcd6afa382c31a0a51d4147bea988cbc55860",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Federal Politics",
-        "lean": "left",
-        "title": "The big January 1 shake-up: Every new law, fee hike and payment boost explained",
-        "desc": "Gambling restrictions finally come into force, there’s a crackdown on political donations, your battery subsidy is reduced and your passport fee increases.",
-        "link": "https://www.theage.com.au/politics/federal/the-big-january-1-shake-up-every-new-law-fee-hike-and-payment-boost-explained-20261230-p61mjo.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
-       }
-      ]
      }
     ]
    },
    {
-    "key": "tech",
-    "label": "Tech",
+    "key": "ai",
+    "label": "AI",
     "stories": [
      {
+      "id": 17,
+      "headline": "Did SpaceX steal Anthropic’s code to train Grok? Elon Musk pushes back on claims",
+      "summary": "SpaceX allegedly collected thousands of Claude-generated coding examples to improve Grok.",
+      "ts": 1798665737000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Interesting Engineering Robotics",
+        "lean": "specialist",
+        "title": "Did SpaceX steal Anthropic’s code to train Grok? Elon Musk pushes back on claims",
+        "desc": "SpaceX allegedly collected thousands of Claude-generated coding examples to improve Grok.",
+        "link": "https://interestingengineering.com/ai-robotics/elon-musk-spacex-anthropic-grok-code-theft"
+       }
+      ]
+     },
+     {
       "id": 18,
-      "headline": "Inside the multimillion-dollar deal between OpenAI and Sydney’s top universities",
-      "summary": "Documents obtained under freedom of information laws give a rare insight into the workings of the $852 billion company that opened the floodgates on widespread AI use through ChatGPT.",
-      "ts": 1798653600000,
-      "img": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_50/t_crop_custom/q_86%2Cf_auto/802284ded03d6d8100355d4147e5403a0f143764b058e2cb6b4716e1e89c0ef6",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age",
-        "lean": "left",
-        "title": "Inside the multimillion-dollar deal between OpenAI and Sydney’s top universities",
-        "desc": "Documents obtained under freedom of information laws give a rare insight into the workings of the $852 billion company that opened the floodgates on widespread AI use through ChatGPT.",
-        "link": "https://www.theage.com.au/national/inside-the-multimillion-dollar-deal-between-openai-and-sydney-s-top-universities-20261231-p61bmo.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 19,
-      "headline": "'The space mission that's kept me awake at night'",
-      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "ts": 1798610725000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "BBC World",
-        "lean": "centre",
-        "title": "'The space mission that's kept me awake at night'",
-        "desc": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-        "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
-      "id": 20,
-      "headline": "Anthropic pulls hidden tracking code after user backlash",
-      "summary": "The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.",
-      "ts": 1798657671000,
-      "img": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_40/t_crop_custom/q_86%2Cf_auto/e8bb7871da04aa345d2e659a372b9169f8243fbe",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Anthropic pulls hidden tracking code after user backlash",
-        "desc": "The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.",
-        "link": "https://www.afr.com/technology/anthropic-pulls-hidden-tracking-code-after-user-backlash-20261231-p61pfu?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       }
-      ]
-     },
-     {
-      "id": 21,
-      "headline": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "ts": 1798567801000,
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Ars Technica",
-        "lean": "centre",
-        "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-        "desc": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-        "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
-       }
-      ]
-     },
-     {
-      "id": 22,
       "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvid",
       "ts": 1798635600000,
@@ -1398,7 +1335,28 @@
       ]
      },
      {
-      "id": 23,
+      "id": 19,
+      "headline": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
+      "summary": "An artificial intelligence (AI) system at KAIST learned to drive by watching human drivers. It then took the wheel on virtual roads more than 30,000 times, learning from its mistakes. The researchers designed every step of its training, from identifying safety-critical scenes in 300,000 driving videos to running practice sessions in a simulator.",
+      "ts": 1798552805000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Tech Xplore Spotlight",
+        "lean": "specialist",
+        "title": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
+        "desc": "An artificial intelligence (AI) system at KAIST learned to drive by watching human drivers. It then took the wheel on virtual roads more than 30,000 times, learning from its mistakes. The researchers designed every step of its training, from identifying safety-critical scenes in 300,000 driving videos to running practice sessions in a simulator.",
+        "link": "https://techxplore.com/news/2026-12-simulated-ai-prize-global.html"
+       }
+      ]
+     },
+     {
+      "id": 20,
       "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of",
       "ts": 1798628448000,
@@ -1419,11 +1377,11 @@
       ]
      },
      {
-      "id": 24,
-      "headline": "Even AI thinks I shouldn’t write this column. I still can’t stop using it",
-      "summary": "If you’ve felt the pressure to use AI – or have just found yourself turning to it in daily life – you’re not alone. Here’s why.",
-      "ts": 1798567200000,
-      "img": "https://static.ffx.io/images/$zoom_1.0342%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_94/t_crop_custom/q_86%2Cf_auto/97928fa5c8149de65809ca38ac031d6cf450d54b",
+      "id": 21,
+      "headline": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+      "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said. Mustafa Suleyman, the chief executiv",
+      "ts": 1798631215000,
+      "img": "https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=460&quality=85&auto=format&fit=max&s=5414794569f3b2b08c47641bb3ef8f6c",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1431,20 +1389,89 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Age Business",
+        "outlet": "Guardian Australia",
         "lean": "left",
-        "title": "Even AI thinks I shouldn’t write this column. I still can’t stop using it",
-        "desc": "If you’ve felt the pressure to use AI – or have just found yourself turning to it in daily life – you’re not alone. Here’s why.",
-        "link": "https://www.theage.com.au/business/the-economy/even-ai-thinks-i-shouldn-t-write-this-column-i-still-can-t-stop-using-it-20261230-p61oxy.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+        "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+        "desc": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said. Mustafa Suleyman, the chief executiv",
+        "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "tech",
+    "label": "Tech",
+    "stories": [
+     {
+      "id": 22,
+      "headline": "China builds massive 25 MW sea wind turbine that can withstand Category 17 typhoons",
+      "summary": "Output adjusts between 22 MW and 25 MW to match wind speeds and protect the structure.",
+      "ts": 1798650820000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Interesting Engineering Energy",
+        "lean": "specialist",
+        "title": "China builds massive 25 MW sea wind turbine that can withstand Category 17 typhoons",
+        "desc": "Output adjusts between 22 MW and 25 MW to match wind speeds and protect the structure.",
+        "link": "https://interestingengineering.com/energy/china-builds-massive-25-mw-sea-wind-turbine"
+       }
+      ]
+     },
+     {
+      "id": 23,
+      "headline": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
+      "summary": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the ecological risks of nanoplastics are assessed. The findings are published in Advanced Science.",
+      "ts": 1798563603000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Phys.org Physics",
+        "lean": "specialist",
+        "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
+        "desc": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the ecological risks of nanoplastics are assessed. The findings are published in Advanced Science.",
+        "link": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html"
+       }
+      ]
+     },
+     {
+      "id": 24,
+      "headline": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing",
+      "summary": "To sustain fusion, hydrogen fuel must be heated into plasma—an electrically charged gas reaching temperatures of tens of millions of degrees.",
+      "ts": 1798646065000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Interesting Engineering Energy",
+        "lean": "specialist",
+        "title": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing",
+        "desc": "To sustain fusion, hydrogen fuel must be heated into plasma—an electrically charged gas reaching temperatures of tens of millions of degrees.",
+        "link": "https://interestingengineering.com/energy/chinas-plasma-device-boosts-particle-flux"
        }
       ]
      },
      {
       "id": 25,
-      "headline": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
-      "summary": "Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.",
-      "ts": 1798533984000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/010ce43a667b3b10b9cc498efc043051?impolicy=wcms_crop_resize&cropH=1225&cropW=2178&xPos=0&yPos=0&width=862&height=485",
+      "headline": "NASA Builds SkyFall Mission’s Heat Shield",
+      "summary": "The milestone highlights a renewed emphasis on using in-house NASA expertise to tackle ambitious missions faster and more affordably.",
+      "ts": 1798568400000,
+      "img": null,
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1452,18 +1479,95 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
-        "desc": "Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.",
-        "link": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"
-       },
+        "outlet": "NASA JPL",
+        "lean": "institutional",
+        "title": "NASA Builds SkyFall Mission’s Heat Shield",
+        "desc": "The milestone highlights a renewed emphasis on using in-house NASA expertise to tackle ambitious missions faster and more affordably.",
+        "link": "https://www.jpl.nasa.gov/news/nasa-builds-skyfall-missions-heat-shield"
+       }
+      ]
+     },
+     {
+      "id": 26,
+      "headline": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "ts": 1798567801000,
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
        {
-        "outlet": "SBS News",
+        "outlet": "Ars Technica",
         "lean": "centre",
-        "title": "Woolworths to pause facial recognition trial until systems restored",
-        "desc": "Woolworths says the trial of the technology, which has faced backlash, is needed to protect its workers and customers.",
-        "link": "https://www.sbs.com.au/news/article/woolworths-facial-recognition-trial-paused-until-cyber-attack-affected-systems-are-restored/x1gzhwi0m"
+        "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+        "desc": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+        "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
+       }
+      ]
+     },
+     {
+      "id": 27,
+      "headline": "Gold electrodes stretch to triple their original length with barely any change in resistance",
+      "summary": "Could an electronic device attached to organs that repeatedly expand and contract, such as the heart and bladder, detect abnormal signals and deliver therapeutic stimulation only when needed? Conventional metal electrodes develop cracks when stretched, making it difficult to measure biosignals accurately.",
+      "ts": 1798567205000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Tech Xplore Materials",
+        "lean": "specialist",
+        "title": "Gold electrodes stretch to triple their original length with barely any change in resistance",
+        "desc": "Could an electronic device attached to organs that repeatedly expand and contract, such as the heart and bladder, detect abnormal signals and deliver therapeutic stimulation only when needed? Conventional metal electrodes develop cracks when stretched, making it difficult to measure biosignals accurately.",
+        "link": "https://techxplore.com/news/2026-12-gold-electrodes-triple-length-resistance.html"
+       }
+      ]
+     },
+     {
+      "id": 28,
+      "headline": "How an AI ‘nowcast’ could make our flights less turbulent",
+      "summary": "A breakthrough with the Navier-Stokes problem is a big advance in our understanding of airflow Complete understanding of airflow would be a huge boost to meteorology. In 2026, AI made a breakthrough with the Navier-Stokes problem, mathematical tools to model smooth and turbulent airflow. Navier-Stokes has been one of the knottier problems of advanced mathematics, with a $1m Millennium prize offere",
+      "ts": 1798610413000,
+      "img": "https://i.guim.co.uk/img/media/46fd9b007e809f78055571d11282977eadc0c109/1578_0_4133_3307/master/4133.jpg?width=460&quality=85&auto=format&fit=max&s=c5a44a3c45ae3ba12c3d8afd66954f6e",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Guardian Australia",
+        "lean": "left",
+        "title": "How an AI ‘nowcast’ could make our flights less turbulent",
+        "desc": "A breakthrough with the Navier-Stokes problem is a big advance in our understanding of airflow Complete understanding of airflow would be a huge boost to meteorology. In 2026, AI made a breakthrough with the Navier-Stokes problem, mathematical tools to model smooth and turbulent airflow. Navier-Stokes has been one of the knottier problems of advanced mathematics, with a $1m Millennium prize offere",
+        "link": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes"
+       }
+      ]
+     },
+     {
+      "id": 29,
+      "headline": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds",
+      "summary": "With 103 degrees of freedom and more than 30 facial expressions, AGIBOT's NORA aims to bring human-like interaction to entertainment venues and retail stores.",
+      "ts": 1798639790000,
+      "img": null,
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Interesting Engineering Robotics",
+        "lean": "specialist",
+        "title": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds",
+        "desc": "With 103 degrees of freedom and more than 30 facial expressions, AGIBOT's NORA aims to bring human-like interaction to entertainment venues and retail stores.",
+        "link": "https://interestingengineering.com/ai-robotics/nora-agibot-unveils-humanoid-robot"
        }
       ]
      }
@@ -1474,7 +1578,28 @@
     "label": "Business",
     "stories": [
      {
-      "id": 26,
+      "id": 30,
+      "headline": "How CarExpert’s 2026 Australian car market predictions held up",
+      "summary": "How wrong or right were our predictions for 2026? Here’s what was spot-on and a bit spotty from our crystal balling 12 months ago.",
+      "ts": 1798668305000,
+      "img": "https://images.7news.com.au/publication/C-23354647/930c0f7464cfc753e03258a3f0e6ad486b53e289-16x9-x0y156w3000h1688.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "How CarExpert’s 2026 Australian car market predictions held up",
+        "desc": "How wrong or right were our predictions for 2026? Here’s what was spot-on and a bit spotty from our crystal balling 12 months ago.",
+        "link": "https://7news.com.au/motoring/how-carexperts-2026-australian-car-market-predictions-held-up-c-23354647"
+       }
+      ]
+     },
+     {
+      "id": 31,
       "headline": "ASX to fall, Wall Street closes lower on prospect for higher rates",
       "summary": "US stocks extended losses, cooling hopes for a Santa Claus rally, after minutes from the latest US Fed meeting signalled higher rates are on their agenda.",
       "ts": 1798648820000,
@@ -1495,7 +1620,7 @@
       ]
      },
      {
-      "id": 27,
+      "id": 32,
       "headline": "MilkRun leads Woolworths’ slow road back online",
       "summary": "The supermarket giant rescued the delivery business in 2023, and it is now providing a glimmer of hope for the wider group after the recent cyberattack.",
       "ts": 1798602008000,
@@ -1516,7 +1641,7 @@
       ]
      },
      {
-      "id": 28,
+      "id": 33,
       "headline": "They were earning up to $1,000 a week. Then Woolworths' online services went dark",
       "summary": "The Woolworths cyber attack disrupted online shopping. But behind the scenes, another group has been paying the price.",
       "ts": 1798569144000,
@@ -1537,11 +1662,11 @@
       ]
      },
      {
-      "id": 29,
-      "headline": "Australian shares flat as Santa rally runs out of air",
-      "summary": "Energy stocks continued a stellar run but the sharemarket finished roughly flat in the last full-length session of the year.",
-      "ts": 1798611027000,
-      "img": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/a1548e341dc47dcb857751a76cf9d4e7478dcd4e",
+      "id": 34,
+      "headline": "Australians warned to brace for more bill shocks in 2027 as RBA faces recession balancing act",
+      "summary": "Cost-of-living pressures and an 18-year high cash rate have pummelled family budgets, and more pain could be around the corner.",
+      "ts": 1798549260000,
+      "img": "https://images.7news.com.au/publication/C-23350035/d2919cbb1e4d69e7acf8e1dad140a2e7b6d0c99d-16x9-x436y587w4397h2473.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1549,16 +1674,37 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "The Age Business",
-        "lean": "left",
-        "title": "Australian shares flat as Santa rally runs out of air",
-        "desc": "Energy stocks continued a stellar run but the sharemarket finished roughly flat in the last full-length session of the year.",
-        "link": "https://www.theage.com.au/business/markets/asx-set-to-rise-stocks-drop-on-wall-street-big-tech-pulls-back-20261230-p61pb3.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Australians warned to brace for more bill shocks in 2027 as RBA faces recession balancing act",
+        "desc": "Cost-of-living pressures and an 18-year high cash rate have pummelled family budgets, and more pain could be around the corner.",
+        "link": "https://7news.com.au/business/finance/australians-warned-to-brace-for-more-bill-shocks-in-2027-as-rba-faces-recession-balancing-act-c-23350035"
        }
       ]
      },
      {
-      "id": 30,
+      "id": 35,
+      "headline": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
+      "summary": "Experts urge the 4 million-plus households that are on standard tariffs but do not have smart meters to take action Millions of Britons risk paying higher energy bills than they need to in the new year if they do not submit a meter reading before the price cap jumps 26% on Friday. The more than 4 million households on standard tariffs who do not have a smart meter are being urged to take action be",
+      "ts": 1798646573000,
+      "img": "https://i.guim.co.uk/img/media/883e76fa7c7b4705b8c48750b35ae48b9f6de0ce/360_0_6449_5163/master/6449.jpg?width=460&quality=85&auto=format&fit=max&s=3d0c12e1772e081eafe6db2cb4b6edab",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Guardian AU Business",
+        "lean": "left",
+        "title": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
+        "desc": "Experts urge the 4 million-plus households that are on standard tariffs but do not have smart meters to take action Millions of Britons risk paying higher energy bills than they need to in the new year if they do not submit a meter reading before the price cap jumps 26% on Friday. The more than 4 million households on standard tariffs who do not have a smart meter are being urged to take action be",
+        "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise"
+       }
+      ]
+     },
+     {
+      "id": 36,
       "headline": "Companies plan 2027 price hikes as Americans keep paying",
       "summary": "CFOs surveyed by Duke University's Fuqua School of Business plan 4% price hikes in 2027 as fuel costs, inflation and interest rates weigh on demand.",
       "ts": 1798582707000,
@@ -1577,48 +1723,6 @@
         "link": "https://www.foxbusiness.com/economy/companies-plan-2027-price-hikes-americans-keep-paying"
        }
       ]
-     },
-     {
-      "id": 31,
-      "headline": "Electric truck fleet grounded, shares plunge after Sydney charging station fire",
-      "summary": "Nationals senator Bridget McKenzie has said the government’s “blind obsession” with net zero targets may be affecting road safety.",
-      "ts": 1798525679000,
-      "img": "https://static.ffx.io/images/$zoom_0.3502%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_409/t_crop_custom/q_86%2Cf_auto/fadd51a8987a812cb104df2956c8da264ad9388b",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "The Age Federal Politics",
-        "lean": "left",
-        "title": "Electric truck fleet grounded, shares plunge after Sydney charging station fire",
-        "desc": "Nationals senator Bridget McKenzie has said the government’s “blind obsession” with net zero targets may be affecting road safety.",
-        "link": "https://www.theage.com.au/politics/federal/electric-truck-fleet-grounded-shares-plunge-after-sydney-charging-station-fire-20261229-p61p7z.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
-       }
-      ]
-     },
-     {
-      "id": 32,
-      "headline": "'Perfect storm' for Aussie dollar hits travellers' pockets",
-      "summary": "The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.",
-      "ts": 1798533105000,
-      "img": "https://live-production.wcms.abc-cdn.net.au/10d4eab19a073ad49d1f342a691ba720?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "ABC Business",
-        "lean": "centre",
-        "title": "'Perfect storm' for Aussie dollar hits travellers' pockets",
-        "desc": "The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.",
-        "link": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776"
-       }
-      ]
      }
     ]
    },
@@ -1627,7 +1731,7 @@
     "label": "Good News",
     "stories": [
      {
-      "id": 33,
+      "id": 37,
       "headline": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
       "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country’s ReWild Arabia program which seeks to restore healthy populations of 23 large wild animals on a landscape scale […] The post ReWilding Program Reintroduces Rare Caracal",
       "ts": 1798648214000,
@@ -1648,7 +1752,7 @@
       ]
      },
      {
-      "id": 34,
+      "id": 38,
       "headline": "Over 120K people have spread joy through the world’s largest happiness project",
       "summary": "Since 2021, the Big JOY Project has encouraged people to find joy and happiness in their day through 7-minute spurts",
       "ts": 1798575660000,
@@ -1669,7 +1773,7 @@
       ]
      },
      {
-      "id": 35,
+      "id": 39,
       "headline": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
       "summary": "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago. It was built specifically to address the three largest obstacles for hospitals in low and middle-income countries to getting an incubator: cost, energy use, and portability. Called the IncuNest, it […] The post New, Low-Cost Incubators H",
       "ts": 1798552845000,
@@ -1690,7 +1794,7 @@
       ]
      },
      {
-      "id": 36,
+      "id": 40,
       "headline": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
       "summary": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping kids with disabilities received […] The post San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children w",
       "ts": 1798570855000,
@@ -1711,7 +1815,7 @@
       ]
      },
      {
-      "id": 37,
+      "id": 41,
       "headline": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
       "summary": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and southeast of China took delivery of the new medical imager after it […] The post New Commercial CT Scanner Design Cuts Patien",
       "ts": 1798489832000,
@@ -1732,7 +1836,7 @@
       ]
      },
      {
-      "id": 38,
+      "id": 42,
       "headline": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
       "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was once a major public health problem in Bhutan. […] The post Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria appea",
       "ts": 1798216216000,
@@ -1753,7 +1857,7 @@
       ]
      },
      {
-      "id": 39,
+      "id": 43,
       "headline": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
       "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history. Nearly 1 in 3 Americans gave their time to help others, whether at food banks, schools, hospitals, shelters, or the countless local organizations that rely on volunteers to […] The post Volunteering ",
       "ts": 1798475432000,
@@ -1774,194 +1878,51 @@
       ]
      }
     ]
-   },
-   {
-    "key": "entertainment",
-    "label": "Entertainment",
-    "stories": [
-     {
-      "id": 40,
-      "headline": "Sidney Kimmel Dies: Film Producer, Fashion Mogul & Philanthropist Was 98",
-      "summary": "Sidney Kimmel, film financier, fashion industry icon and major philanthropist who donated more than $1 billion during his lifetime and through his estate to medical research, education and the arts, died Tuesday in Beverly Hills, according to a spokesperson for his foundation. He was 98. Once called a ‘Quiet Giant” of the fashion industry by […]",
-      "ts": 1798659005000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1457688925.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Sidney Kimmel Dies: Film Producer, Fashion Mogul & Philanthropist Was 98",
-        "desc": "Sidney Kimmel, film financier, fashion industry icon and major philanthropist who donated more than $1 billion during his lifetime and through his estate to medical research, education and the arts, died Tuesday in Beverly Hills, according to a spokesperson for his foundation. He was 98. Once called a ‘Quiet Giant” of the fashion industry by […]",
-        "link": "https://deadline.com/2026/12/sidney-kimmel-dead-crazy-rich-asians-1237260219/"
-       },
-       {
-        "outlet": "Variety",
-        "lean": "centre",
-        "title": "Sidney Kimmel, Film Financier, Fashion Mogul and Major Philanthropist, Dies at 98",
-        "desc": "Sidney Kimmel, who produced “Crazy Rich Asians,” financed 75 features after building a fortune in the fashion business and donated more than $1 billion to causes in medicine, the arts and Judaism, died Tuesday in Beverly Hills, according to a spokesman for the family. He was 98. Kimmel founded Jones New York, which became a […]",
-        "link": "https://variety.com/2026/film/news/sidney-kimmel-dead-crazy-rich-asians-1236986168/"
-       }
-      ]
-     },
-     {
-      "id": 41,
-      "headline": "Netflix's Most Underrated Shonen Jump Anime Announces Season 3, And Fans Should Get Hyped",
-      "summary": "Taiki and Chinatsu's story continues, new rivals and bonds emerge, and another major endgame romance is explored in this anime's third season.",
-      "ts": 1798667121000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/blue-box-netflix-shonen-jump-anime-season-3-confirmed-afebfc86871cfbce31fbd33e4b250eca.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "Netflix's Most Underrated Shonen Jump Anime Announces Season 3, And Fans Should Get Hyped",
-        "desc": "Taiki and Chinatsu's story continues, new rivals and bonds emerge, and another major endgame romance is explored in this anime's third season.",
-        "link": "https://screenrant.com/netflix-blue-box-shonen-jump-season-3-announcement/"
-       }
-      ]
-     },
-     {
-      "id": 42,
-      "headline": "Box Office In 2027 Will Ease From This Year’s Post-Covid High, But Don’t Blame It All On The Paramount-WB Merger",
-      "summary": "Take a breath and just brace for it. Yes, brace for it. Seriously, there’s a good chance that the 2027 domestic box office won’t be as big as this year’s post-Covid high of $10.5 billion. It doesn’t mean that theatrical is dead, Wall Street media. It doesn’t mean that people have changed their minds about […]",
-      "ts": 1798661700000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Box-Office.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Box Office In 2027 Will Ease From This Year’s Post-Covid High, But Don’t Blame It All On The Paramount-WB Merger",
-        "desc": "Take a breath and just brace for it. Yes, brace for it. Seriously, there’s a good chance that the 2027 domestic box office won’t be as big as this year’s post-Covid high of $10.5 billion. It doesn’t mean that theatrical is dead, Wall Street media. It doesn’t mean that people have changed their minds about […]",
-        "link": "https://deadline.com/2026/12/box-office-2027-preview-1237259239/"
-       }
-      ]
-     },
-     {
-      "id": 43,
-      "headline": "‘The Rookie’: Nathan Fillion Reveals Pete Davidson Return, Teases More Visits, “All Out” S9 Premiere, Talks Eclipsing ‘Castle’ Run & Who May Do ‘Dancing’",
-      "summary": "The upcoming ninth season of ABC’s The Rookie will feature a perennial fan favorite making his annual appearance and a high-profile guest star making his long-awaited return. The casting updates were shared by series star/executive producer Nathan Fillion in an interview with Deadline tied to The Rookie‘s two-part Season 9 premiere, which kicks off Jan. […]",
-      "ts": 1798654500000,
-      "img": "https://deadline.com/wp-content/uploads/2026/12/182949_0099.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "‘The Rookie’: Nathan Fillion Reveals Pete Davidson Return, Teases More Visits, “All Out” S9 Premiere, Talks Eclipsing ‘Castle’ Run & Who May Do ‘Dancing’",
-        "desc": "The upcoming ninth season of ABC’s The Rookie will feature a perennial fan favorite making his annual appearance and a high-profile guest star making his long-awaited return. The casting updates were shared by series star/executive producer Nathan Fillion in an interview with Deadline tied to The Rookie‘s two-part Season 9 premiere, which kicks off Jan. […]",
-        "link": "https://deadline.com/2026/12/the-rookie-nathan-fillion-pete-davidson-season-9-interview-1237255823/"
-       }
-      ]
-     },
-     {
-      "id": 44,
-      "headline": "You Only Have 2 Days Left To Watch Florence Pugh's Hard R-Rated Masterpiece On Streaming",
-      "summary": "Florence Pugh gives one of her greatest performances in this disturbing R-rated horror masterpiece, but it's leaving streaming in just two days.",
-      "ts": 1798667121000,
-      "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/florence-pugh-at-the-european-premiere-of-thunderbolts.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Screen Rant",
-        "lean": "centre",
-        "title": "You Only Have 2 Days Left To Watch Florence Pugh's Hard R-Rated Masterpiece On Streaming",
-        "desc": "Florence Pugh gives one of her greatest performances in this disturbing R-rated horror masterpiece, but it's leaving streaming in just two days.",
-        "link": "https://screenrant.com/florence-pugh-midsommar-movie-leave-hulu-january-2027/"
-       }
-      ]
-     },
-     {
-      "id": 45,
-      "headline": "Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart",
-      "summary": "The Italian box office rose 32% in 2026 to $697M (€658M) with Christopher Nolan’s The Odyssey, Italian comedy breakout Buen Camino and Spider-Man: Brand New Day topping the charts. Italian box office monitor Cinetel said in a release on Wednesday that preliminary data showed that more than 85.5 million tickets had been sold across 2026, […]",
-      "ts": 1798660544000,
-      "img": "https://deadline.com/wp-content/uploads/2026/01/buen-camino.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Deadline",
-        "lean": "centre",
-        "title": "Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart",
-        "desc": "The Italian box office rose 32% in 2026 to $697M (€658M) with Christopher Nolan’s The Odyssey, Italian comedy breakout Buen Camino and Spider-Man: Brand New Day topping the charts. Italian box office monitor Cinetel said in a release on Wednesday that preliminary data showed that more than 85.5 million tickets had been sold across 2026, […]",
-        "link": "https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/"
-       }
-      ]
-     }
-    ]
    }
   ],
   "sourcesOk": [
-   "The Age",
-   "Crikey",
-   "ABC News",
-   "BBC World",
-   "Fox News",
-   "BBC Tech",
-   "Fox News Politics",
-   "Ars Technica",
-   "The Age Business",
-   "The Age Federal Politics",
+   "Guardian Tech",
+   "Guardian AU Politics",
+   "Guardian AU Business",
+   "Phys.org Physics",
+   "Phys.org Space",
    "The Conversation",
+   "Guardian Australia",
+   "Fox News Politics",
+   "Crikey",
+   "Fox News",
+   "MIT News Research",
+   "NASA JPL",
    "The Verge",
    "AFR",
-   "ABC Business",
-   "Fox Business",
    "Reasons to be Cheerful",
-   "Variety",
+   "Tech Xplore Materials",
+   "Tech Xplore Spotlight",
    "Good Good Good",
-   "Deadline",
+   "Fox Business",
+   "Tech Xplore Energy",
+   "Tech Xplore Robotics",
    "Good News Network",
-   "SBS News",
    "Daily Mail Australia",
-   "Anime News Network",
-   "Screen Rant",
-   "7News"
+   "ABC Business",
+   "ABC News",
+   "BBC Tech",
+   "BBC World",
+   "IEEE Spectrum",
+   "Ars Technica",
+   "SBS News",
+   "7News",
+   "Interesting Engineering Robotics",
+   "Interesting Engineering Energy"
   ],
   "sourcesFailed": [
-   "Guardian Australia",
-   "Guardian AU Politics",
-   "Guardian Tech",
-   "Guardian AU Business",
-   "Guardian Film"
+   "The Age Federal Politics",
+   "The Age Business",
+   "The Age"
   ]
  },
  "releases": {
   "movies": [
-   {
-    "title": "Werwulf",
-    "year": "2026",
-    "rating": null,
-    "genres": [
-     "Horror"
-    ],
-    "overview": "In medieval Britain, a mysterious creature stalks the foggy countryside, transforming local folklore into terrifying reality as villagers face an ancient supernatural threat.",
-    "released": "2026-12-25"
-   },
    {
     "title": "Jumanji: Open World",
     "year": "2026",
@@ -1972,6 +1933,16 @@
      "Comedy"
     ],
     "overview": "The fourth and final installment in the Jumanji franchise, it is the direct sequel to Jumanji: The Next Level, the third film in the main series.",
+    "released": "2026-12-25"
+   },
+   {
+    "title": "Werwulf",
+    "year": "2026",
+    "rating": null,
+    "genres": [
+     "Horror"
+    ],
+    "overview": "In medieval Britain, a mysterious creature stalks the foggy countryside, transforming local folklore into terrifying reality as villagers face an ancient supernatural threat.",
     "released": "2026-12-25"
    },
    {
@@ -1987,18 +1958,6 @@
     "released": "2026-12-23"
    },
    {
-    "title": "Avengers: Doomsday",
-    "year": "2026",
-    "rating": 6.9,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Sci-Fi"
-    ],
-    "overview": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
-    "released": "2026-12-18"
-   },
-   {
     "title": "Dune: Part Three",
     "year": "2026",
     "rating": 7.9,
@@ -2009,66 +1968,69 @@
     ],
     "overview": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
     "released": "2026-12-18"
+   },
+   {
+    "title": "Ray Gunn",
+    "year": "2026",
+    "rating": 7.5,
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure"
+    ],
+    "overview": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+    "released": "2026-12-18"
    }
   ],
   "shows": [
    {
-    "title": "Crystal Lake",
+    "title": "Harry Potter",
     "year": "2026",
-    "rating": 7.5,
+    "rating": null,
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ],
+    "overview": "Plot unknown.",
+    "released": "2026-12-25"
+   },
+   {
+    "title": "Timberlake",
+    "year": "2026",
+    "rating": null,
+    "genres": [
+     "Documentary",
+     "Biography"
+    ],
+    "overview": "Four-part documentary series exploring the personal and professional life of Justin Timberlake, featuring archival footage and interviews with Timberlake, Jessica Biel, and others.",
+    "released": "2026-12-11"
+   },
+   {
+    "title": "Pride and Prejudice",
+    "year": "2026",
+    "rating": null,
     "genres": [
      "Drama",
-     "Horror",
-     "Thriller"
+     "Romance"
     ],
-    "overview": "Prequel series to Friday the 13th, follows a doomed small town where camp counselors come to die.",
-    "released": "2026-10-15"
-   },
-   {
-    "title": "VisionQuest",
-    "year": "2026",
-    "rating": 7.8,
-    "genres": [
-     "Action"
-    ],
-    "overview": "Vision is faced with many challenges while trying to regain his memory and humanity.",
-    "released": "2026-10-13"
-   },
-   {
-    "title": "Below",
-    "year": "2026",
-    "rating": 6.6,
-    "genres": [
-     "Drama",
-     "Horror",
-     "Mystery"
-    ],
-    "overview": "When a mysterious sea creature terrorizes a remote town, a fisherman must fight to protect his family, his community, and his way of life.",
-    "released": "2026-10-08"
-   },
-   {
-    "title": "Carrie",
-    "year": "2026",
-    "rating": 7.8,
-    "genres": [
-     "Drama",
-     "Horror"
-    ],
-    "overview": "After her father's sudden death, sheltered teenager Carrie White, raised by her domineering mother, enters public high school, where she faces a viral bullying scandal and the awakening of mysterious telekinetic powers.",
-    "released": "2026-10-07"
-   },
-   {
-    "title": "East of Eden",
-    "year": "2026",
-    "rating": 8.1,
-    "genres": [
-     "Drama"
-    ],
-    "overview": "In the farmlands of the Salinas Valley in California, successive generations of two families, the Trasks and the Hamiltons, are destined to reenact the fateful story of Cain and Abel.",
-    "released": "2026-10-01"
+    "overview": "Elizabeth Bennet and wealthy landowner Fitzwilliam Darcy navigate pride and prejudice as obstacles in their complex relationship before finding love and marriage.",
+    "released": "2026-12-03"
    }
   ],
   "anime": [
+   {
+    "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+    "year": "2026",
+    "rating": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "overview": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance…",
+    "released": "2026-12-31"
+   },
    {
     "title": "Spirit Circle",
     "year": "2026",
@@ -2102,32 +2064,11 @@
     ],
     "overview": "Lavinia, a mysterious vampire girl,",
     "released": "2026-12-11"
-   },
-   {
-    "title": "Devils' Crest",
-    "year": "2026",
-    "rating": 5.1,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Fantasy"
-    ],
-    "overview": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all th…",
-    "released": "2026-11-06"
-   },
-   {
-    "title": "Dragon Ball Super: Beerus",
-    "year": "2026",
-    "rating": 7.9,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Sci-Fi"
-    ],
-    "overview": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep.",
-    "released": "2026-10-11"
    }
-  ]
+  ],
+  "asOf": "2026-12-31",
+  "windowDays": 30,
+  "sourcesFailed": []
  },
  "wotd": {
   "word": "brobdingnagian",
@@ -2164,7 +2105,7 @@
   {
    "title": "[PC, Epic] Free - Another Crab's Treasure @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/991161",
-   "votes": 100,
+   "votes": 108,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798643046000
@@ -2172,7 +2113,7 @@
   {
    "title": "[PC] Free - Anna's Quest @ GOG",
    "link": "https://www.ozbargain.com.au/node/991158",
-   "votes": 87,
+   "votes": 93,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798639675000
@@ -2212,10 +2153,18 @@
   {
    "title": "[Apple Pay, Bank] 7% Cashback on $100 (OOS), 6% Cashback on $5, $50, $150, $200 & $500 ShopBack Super Swap Gift Cards @ ShopBack",
    "link": "https://www.ozbargain.com.au/node/991153",
-   "votes": 46,
+   "votes": 48,
    "neg": 0,
    "category": "Other",
    "ts": 1798635936000
+  },
+  {
+   "title": "Sigma 16mm f/1.4 DC DN Contemporary - Sony E-Mount $363.35 + (2x small $2 items) + Free Delivery @ digiDirect",
+   "link": "https://www.ozbargain.com.au/node/991123",
+   "votes": 46,
+   "neg": 0,
+   "category": "Electrical & Electronics",
+   "ts": 1798619018000
   },
   {
    "title": "Boost Mobile $300 Prepaid SIM Card Starter Pack $238 @ Cellpoint ($226.10 Price Beat @ Officeworks)",
@@ -2224,14 +2173,6 @@
    "neg": 0,
    "category": "Mobile",
    "ts": 1798609999000
-  },
-  {
-   "title": "Sigma 16mm f/1.4 DC DN Contemporary - Sony E-Mount $363.35 + (2x small $2 items) + Free Delivery @ digiDirect",
-   "link": "https://www.ozbargain.com.au/node/991123",
-   "votes": 45,
-   "neg": 0,
-   "category": "Electrical & Electronics",
-   "ts": 1798619018000
   },
   {
    "title": "Apple Music: 224% Cashback (Was 90%) – $14.99 Individual Plan, Approx. $15.54 Profit @ ShopBack",
@@ -2253,7 +2194,7 @@
    "title": "DeWALT 3-in-1 TSTAK Stackable Storage Tool Box System $129 (Was $249) Delivered/C&C/In-Store @ Sydney Tools",
    "link": "https://www.ozbargain.com.au/node/991121",
    "votes": 34,
-   "neg": 0,
+   "neg": 1,
    "category": "Home & Garden",
    "ts": 1798618000000
   },
