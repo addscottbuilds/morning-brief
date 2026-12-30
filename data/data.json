@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:40:33.879Z",
+ "generatedAt": "2026-12-30T23:00:39.364Z",
  "markets": {
   "items": [
    {
@@ -11,7 +11,7 @@
     "currency": "AUD",
     "asOf": "2026-12-30T06:18:14.000Z",
     "tradingDate": "2026-12-30",
-    "session": "outside",
+    "session": "regular",
     "sessionStart": "2026-12-30T23:00:00.000Z",
     "sessionEnd": "2026-12-31T05:12:00.000Z",
     "chgPct": -0.024234412866275257,
@@ -117,7 +117,7 @@
     "currency": "AUD",
     "asOf": "2026-12-30T05:10:23.000Z",
     "tradingDate": "2026-12-30",
-    "session": "outside",
+    "session": "regular",
     "sessionStart": "2026-12-30T23:00:00.000Z",
     "sessionEnd": "2026-12-31T05:12:00.000Z",
     "chgPct": 0.10034291018392594,
@@ -223,7 +223,7 @@
     "currency": "AUD",
     "asOf": "2026-12-30T05:10:23.000Z",
     "tradingDate": "2026-12-30",
-    "session": "outside",
+    "session": "regular",
     "sessionStart": "2026-12-30T23:00:00.000Z",
     "sessionEnd": "2026-12-31T05:12:00.000Z",
     "chgPct": 0.006576260654966859,
@@ -329,7 +329,7 @@
     "currency": "AUD",
     "asOf": "2026-12-30T05:10:23.000Z",
     "tradingDate": "2026-12-30",
-    "session": "outside",
+    "session": "regular",
     "sessionStart": "2026-12-30T23:00:00.000Z",
     "sessionEnd": "2026-12-31T05:12:00.000Z",
     "chgPct": -0.12818434162427117,
@@ -435,7 +435,7 @@
     "currency": "AUD",
     "asOf": "2026-12-30T05:10:23.000Z",
     "tradingDate": "2026-12-30",
-    "session": "outside",
+    "session": "regular",
     "sessionStart": "2026-12-30T23:00:00.000Z",
     "sessionEnd": "2026-12-31T05:12:00.000Z",
     "chgPct": -1.4173228346456623,
@@ -537,17 +537,17 @@
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6476,
+    "price": 0.6475,
     "currency": "USD",
-    "asOf": "2026-12-30T22:39:45.000Z",
+    "asOf": "2026-12-30T22:59:45.000Z",
     "tradingDate": "2026-12-30",
     "session": "regular",
     "sessionStart": "2026-12-30T00:00:00.000Z",
     "sessionEnd": "2026-12-30T23:59:00.000Z",
-    "chgPct": -0.5940511044337904,
-    "weekPct": -0.45040814148106234,
-    "monthPct": -2.5828317792505495,
-    "ytdPct": -3.3144198340200215,
+    "chgPct": -0.6094010038926512,
+    "weekPct": -0.4657802217556961,
+    "monthPct": -2.5978745785434465,
+    "ytdPct": -3.3293496641877085,
     "history": [
      {
       "date": "2026-11-30",
@@ -635,12 +635,12 @@
      },
      {
       "date": "2026-12-30",
-      "price": 0.6476
+      "price": 0.6475
      }
     ],
     "low52": 0.6377,
     "high52": 0.7277,
-    "off52": -11.007283221107611
+    "off52": -11.021025147725716
    },
    {
     "sym": "^GSPC",
@@ -876,41 +876,6 @@
     "stories": [
      {
       "id": 0,
-      "headline": "Anthropic pulls hidden tracking code after user backlash",
-      "summary": "The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.",
-      "ts": 1798657671000,
-      "img": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_40/t_crop_custom/q_86%2Cf_auto/e8bb7871da04aa345d2e659a372b9169f8243fbe",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "AFR",
-        "lean": "centre",
-        "title": "Anthropic pulls hidden tracking code after user backlash",
-        "desc": "The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.",
-        "link": "https://www.afr.com/technology/anthropic-pulls-hidden-tracking-code-after-user-backlash-20261231-p61pfu?ref=rss&utm_medium=rss&utm_source=rss_feed"
-       },
-       {
-        "outlet": "Guardian Tech",
-        "lean": "left",
-        "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-        "desc": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collectin",
-        "link": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
-       },
-       {
-        "outlet": "Interesting Engineering Robotics",
-        "lean": "specialist",
-        "title": "Anthropic pulls hidden Claude Desktop device check after privacy backlash",
-        "desc": "The controversy erupted after a pseudonymous developer, WJZ_P, published the module's technical analysis on GitHub.",
-        "link": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash"
-       }
-      ]
-     },
-     {
-      "id": 1,
       "headline": "New year, new rules: The big changes coming for Australians in 2027",
       "summary": "From changes to what you can claim to new limits on what you can do, there's plenty to get across in the year ahead.",
       "ts": 1798655742000,
@@ -931,7 +896,7 @@
       ]
      },
      {
-      "id": 2,
+      "id": 1,
       "headline": "Dollar to rebound even as RBA breaks with its global peers",
       "summary": "High government bond returns offer a rare lifeline, but fears of an economic downturn mean the Australian dollar’s path in 2027 is far from certain.",
       "ts": 1798653600000,
@@ -952,11 +917,46 @@
       ]
      },
      {
+      "id": 2,
+      "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "ts": 1798664607000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+       },
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Russia and Ukraine carry out deadly strikes",
+        "desc": "Russia and Ukraine have carried out deadly strikes towards each other just hours before a New Year ceasefire begins.",
+        "link": "https://www.theage.com.au/national/russia-and-ukraine-carry-out-deadly-strikes-20261231-p61pg9.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "SBS News",
+        "lean": "centre",
+        "title": "Deadly strikes hit Russia and Ukraine hours before US-brokered ceasefire",
+        "desc": "Attacks and accusations of violations have already raised doubts about the truce.",
+        "link": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y"
+       }
+      ]
+     },
+     {
       "id": 3,
-      "headline": "Google reveals hackers stole code from two Gemini AI models",
-      "summary": "The intruders exploited an employee credential to access a cloud testing environment.",
+      "headline": "Google says Gemini AI code stolen by hackers in potential world first",
+      "summary": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
       "ts": 1798627200000,
-      "img": "https://images.7news.com.au/publication/C-23352183/866233c8c516a8801b203b4d01d2034f8c949e0d-16x9-x0y0w1280h720.jpg",
+      "img": "https://live-production.wcms.abc-cdn.net.au/505218c3be944530aaddf3f2462a5fc8?impolicy=wcms_crop_resize&cropH=1687&cropW=3000&xPos=0&yPos=202&width=862&height=485",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -971,13 +971,6 @@
         "link": "https://techxplore.com/news/2026-12-hacker-stole-gemini-ai-code.html"
        },
        {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Google reveals hackers stole code from two Gemini AI models",
-        "desc": "The intruders exploited an employee credential to access a cloud testing environment.",
-        "link": "https://7news.com.au/news/google-reveals-hackers-stole-code-from-two-gemini-ai-models-c-23352183"
-       },
-       {
         "outlet": "Interesting Engineering Robotics",
         "lean": "specialist",
         "title": "Hackers steal Google’s Gemini code in first reported AI theft at major US firm",
@@ -990,39 +983,18 @@
         "title": "Google says Gemini AI code stolen by hackers in potential world first",
         "desc": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
         "link": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+       },
+       {
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Google says hacker stole code for two of its newest AI models",
+        "desc": "Experts said it was the first disclosed theft of AI technology from a major Silicon Valley firm.",
+        "link": "https://www.theage.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        }
       ]
      },
      {
       "id": 4,
-      "headline": "Deadly strikes hit Russia and Ukraine hours before US-brokered ceasefire",
-      "summary": "Attacks and accusations of violations have already raised doubts about the truce.",
-      "ts": 1798658990000,
-      "img": "https://assets.sbs.com.au/dims4/default/fe4bf5d/2147483647/strip/false/crop/6048x2779+0+627/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F14%2F71%2Ff0497ea84441a0216dd7de937807%2F20261231128149982881-original.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "SBS News",
-        "lean": "centre",
-        "title": "Deadly strikes hit Russia and Ukraine hours before US-brokered ceasefire",
-        "desc": "Attacks and accusations of violations have already raised doubts about the truce.",
-        "link": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y"
-       },
-       {
-        "outlet": "Guardian Australia",
-        "lean": "left",
-        "title": "Ukraine hit by huge missile and drone attack shortly before ceasefire with Russia began",
-        "desc": "Attacks came as Trump said fresh call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday. The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had",
-        "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
-       }
-      ]
-     },
-     {
-      "id": 5,
       "headline": "US judge says President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
       "summary": "A White House spokesperson called the ruling ‘an outrageous intrusion’.",
       "ts": 1798618600000,
@@ -1050,11 +1022,11 @@
       ]
      },
      {
-      "id": 6,
-      "headline": "‘This crisis is real’: a heartbreaking blow to beekeeping threatens Australia’s food security",
-      "summary": "The march of varroa mites through ‘the best place for beekeeping in the world’ shows why its scientific name – Varroa destructor – is so well earned Sign up for our Change by Degrees newsletter The lush hills of Eerwah Vale in the Sunshine Coast hinterland throb with life after weeks of heavy rain. But as Michael Curry prepares to open the lid on his last surviving hives in mid-November, the beeke",
-      "ts": 1798552856000,
-      "img": "https://i.guim.co.uk/img/media/d6dcf7a7f5f41b6b14d08274fb74f632ad18f0e1/679_0_5395_4315/master/5395.jpg?width=460&quality=85&auto=format&fit=max&s=5b982b7603c78621c5437a3a02b775ba",
+      "id": 5,
+      "headline": "Cyber incident leaves MyBudget clients locked out for more than a week",
+      "summary": "Frustrated clients have flooded the income management company with phone calls to complain about a lack of communication after being locked out of the service.",
+      "ts": 1798610217000,
+      "img": "https://static.ffx.io/images/$zoom_0.9230728497092133%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_57%2C$y_233/t_crop_custom/q_86%2Cf_auto/b02cd5ffe89c44a63a524312c351e27805db1a1b",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1062,86 +1034,37 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Guardian Australia",
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Cyber incident leaves MyBudget clients locked out for more than a week",
+        "desc": "Frustrated clients have flooded the income management company with phone calls to complain about a lack of communication after being locked out of the service.",
+        "link": "https://www.afr.com/companies/financial-services/cyber-incident-leaves-mybudget-clients-locked-out-for-more-than-a-week-20261230-p61pc8?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 6,
+      "headline": "New laws and other changes affecting Queenslanders from January 1",
+      "summary": "We’ve compiled a list of the biggest changes – both in Queensland and across the country – to come into effect in the new year.",
+      "ts": 1798657200000,
+      "img": "https://static.ffx.io/images/$zoom_0.1439%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/d6e2d3ead36f8acb38d8a140f4b6288a3568d661",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age",
         "lean": "left",
-        "title": "‘This crisis is real’: a heartbreaking blow to beekeeping threatens Australia’s food security",
-        "desc": "The march of varroa mites through ‘the best place for beekeeping in the world’ shows why its scientific name – Varroa destructor – is so well earned Sign up for our Change by Degrees newsletter The lush hills of Eerwah Vale in the Sunshine Coast hinterland throb with life after weeks of heavy rain. But as Michael Curry prepares to open the lid on his last surviving hives in mid-November, the beeke",
-        "link": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/30/beekeeping-varroa-mite-outbreak-australia-farming-food-security"
+        "title": "New laws and other changes affecting Queenslanders from January 1",
+        "desc": "We’ve compiled a list of the biggest changes – both in Queensland and across the country – to come into effect in the new year.",
+        "link": "https://www.theage.com.au/national/queensland/new-laws-and-other-changes-affecting-queenslanders-from-january-1-20261231-p61p60.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
        }
       ]
      },
      {
       "id": 7,
-      "headline": "World leaders condemn Trump's airstrikes on Cuba as international crisis deepens",
-      "summary": "World leaders have condemned the US airstrikes as illegal, while Trump has warned further military action remains on the table.",
-      "ts": 1798658569000,
-      "img": "https://images.7news.com.au/publication/C-23350469/759c67b7332958e69e92b95044217f0b416c1831-16x9-x0y0w1280h720.png",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Guardian Australia",
-        "lean": "left",
-        "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-        "desc": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The country’s president said on Wednesday that Cuba would never su",
-        "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
-       },
-       {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "World leaders condemn Trump's airstrikes on Cuba as international crisis deepens",
-        "desc": "World leaders have condemned the US airstrikes as illegal, while Trump has warned further military action remains on the table.",
-        "link": "https://7news.com.au/news/world/world-leaders-condemn-trumps-airstrikes-on-cuba-as-international-crisis-deepens-c-23350469"
-       }
-      ]
-     },
-     {
-      "id": 8,
-      "headline": "Myki loophole allows thousands of Victorians to lock in half-price travel for 2027",
-      "summary": "Travel discount introduced by former Allan government for metropolitan trams, trains and buses allows for upfront purchase of yearly pass until 1 January Get our breaking news email, free app or daily news podcast Thousands of Victorians have taken advantage of a loophole enabling them to lock in half-price public transport for another year, after the discount officially ends on 1 January. More th",
-      "ts": 1798587698000,
-      "img": "https://i.guim.co.uk/img/media/47ea746709e71a39883ab772f4ff7a19e70f394f/977_0_4866_3895/master/4866.jpg?width=460&quality=85&auto=format&fit=max&s=bf89bb6fbf68177d00bc1aed0442bba2",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Guardian Australia",
-        "lean": "left",
-        "title": "Myki loophole allows thousands of Victorians to lock in half-price travel for 2027",
-        "desc": "Travel discount introduced by former Allan government for metropolitan trams, trains and buses allows for upfront purchase of yearly pass until 1 January Get our breaking news email, free app or daily news podcast Thousands of Victorians have taken advantage of a loophole enabling them to lock in half-price public transport for another year, after the discount officially ends on 1 January. More th",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/30/myki-loophole-allows-thousands-of-victorians-to-lock-in-half-price-travel-for-2027"
-       }
-      ]
-     },
-     {
-      "id": 9,
-      "headline": "Labor leader's defiant One Nation warning to new Victorian Premier - despite crushing landslide defeat: 'You'll need us'",
-      "summary": "Victorian Labor's crushed parliamentary leader has sent a warning to Jess Wilson - following the Coalition facing setbacks in Parliament.",
-      "ts": 1798603831000,
-      "img": "https://i.dailymail.com/1s/2026/12/30/01/113336755-0-image-a-15_1798595619647.jpg",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Daily Mail Australia",
-        "lean": "right",
-        "title": "Labor leader's defiant One Nation warning to new Victorian Premier - despite crushing landslide defeat: 'You'll need us'",
-        "desc": "Victorian Labor's crushed parliamentary leader has sent a warning to Jess Wilson - following the Coalition facing setbacks in Parliament.",
-        "link": "https://www.dailymail.com/news/article-16400895/victoria-politics-labor-jess-wilson-gabrielle-williams.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-       }
-      ]
-     },
-     {
-      "id": 10,
       "headline": "Culture Kings warns customers personal information exposed in Yotpo cyberattack",
       "summary": "Customers have been urged to remain vigilant against potential scams.",
       "ts": 1798608711000,
@@ -1162,7 +1085,28 @@
       ]
      },
      {
-      "id": 11,
+      "id": 8,
+      "headline": "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes",
+      "summary": "President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks.",
+      "ts": 1798670746000,
+      "img": "https://i.dailymail.com/1s/2026/12/30/22/113353695-0-image-a-8_1798668320985.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Daily Mail Australia",
+        "lean": "right",
+        "title": "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes",
+        "desc": "President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks.",
+        "link": "https://www.dailymail.com/news/article-16402833/Trump-Vance-Rubio-Hegseth-Mar-Lago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 9,
       "headline": "Waiting to cut rates could push Australia into a recession",
       "summary": "Consensus still has monetary easing pushed out to the second half of 2027 – a timeline that could mean the damage would have already been done.",
       "ts": 1798653600000,
@@ -1183,11 +1127,11 @@
       ]
      },
      {
-      "id": 12,
-      "headline": "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes",
-      "summary": "President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks.",
-      "ts": 1798668966000,
-      "img": "https://i.dailymail.com/1s/2026/12/30/22/113353695-0-image-a-8_1798668320985.jpg",
+      "id": 10,
+      "headline": "Labor leader's defiant One Nation warning to new Victorian Premier - despite crushing landslide defeat: 'You'll need us'",
+      "summary": "Victorian Labor's crushed parliamentary leader has sent a warning to Jess Wilson - following the Coalition facing setbacks in Parliament.",
+      "ts": 1798603831000,
+      "img": "https://i.dailymail.com/1s/2026/12/30/01/113336755-0-image-a-15_1798595619647.jpg",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1197,9 +1141,30 @@
        {
         "outlet": "Daily Mail Australia",
         "lean": "right",
-        "title": "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes",
-        "desc": "President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks.",
-        "link": "https://www.dailymail.com/news/article-16402833/Trump-Vance-Rubio-Hegseth-Mar-Lago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        "title": "Labor leader's defiant One Nation warning to new Victorian Premier - despite crushing landslide defeat: 'You'll need us'",
+        "desc": "Victorian Labor's crushed parliamentary leader has sent a warning to Jess Wilson - following the Coalition facing setbacks in Parliament.",
+        "link": "https://www.dailymail.com/news/article-16400895/victoria-politics-labor-jess-wilson-gabrielle-williams.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+       }
+      ]
+     },
+     {
+      "id": 11,
+      "headline": "Australians warned to brace for more bill shocks in 2027 as RBA faces recession balancing act",
+      "summary": "Cost-of-living pressures and an 18-year high cash rate have pummelled family budgets, and more pain could be around the corner.",
+      "ts": 1798549260000,
+      "img": "https://images.7news.com.au/publication/C-23350035/d2919cbb1e4d69e7acf8e1dad140a2e7b6d0c99d-16x9-x436y587w4397h2473.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "7News",
+        "lean": "centre",
+        "title": "Australians warned to brace for more bill shocks in 2027 as RBA faces recession balancing act",
+        "desc": "Cost-of-living pressures and an 18-year high cash rate have pummelled family budgets, and more pain could be around the corner.",
+        "link": "https://7news.com.au/business/finance/australians-warned-to-brace-for-more-bill-shocks-in-2027-as-rba-faces-recession-balancing-act-c-23350035"
        }
       ]
      }
@@ -1210,7 +1175,7 @@
     "label": "Politics",
     "stories": [
      {
-      "id": 13,
+      "id": 12,
       "headline": "Trump signs ban on prediction market gambling involving war and death",
       "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the Death Bets Act (S.4035) codifies thes",
       "ts": 1798655125000,
@@ -1227,6 +1192,27 @@
         "title": "Trump signs ban on prediction market gambling involving war and death",
         "desc": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the Death Bets Act (S.4035) codifies thes",
         "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+       }
+      ]
+     },
+     {
+      "id": 13,
+      "headline": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+      "summary": "During Tuesday's United Nations Security Council meeting, António Guterres condemned the U.S. strikes on Cuba as a violation of international law.",
+      "ts": 1798565078000,
+      "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/waltz-guterres-split-photo-1.jpg?ve=1&tl=1",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "Fox News Politics",
+        "lean": "right",
+        "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+        "desc": "During Tuesday's United Nations Security Council meeting, António Guterres condemned the U.S. strikes on Cuba as a violation of international law.",
+        "link": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
        }
       ]
      },
@@ -1292,6 +1278,27 @@
         "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss"
        }
       ]
+     },
+     {
+      "id": 17,
+      "headline": "The big January 1 shake-up: Every new law, fee hike and payment boost explained",
+      "summary": "Gambling restrictions finally come into force, there’s a crackdown on political donations, your battery subsidy is reduced and your passport fee increases.",
+      "ts": 1798600070000,
+      "img": "https://static.ffx.io/images/$zoom_0.5176%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_116/t_crop_custom/q_86%2Cf_auto/27abcd6afa382c31a0a51d4147bea988cbc55860",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age Federal Politics",
+        "lean": "left",
+        "title": "The big January 1 shake-up: Every new law, fee hike and payment boost explained",
+        "desc": "Gambling restrictions finally come into force, there’s a crackdown on political donations, your battery subsidy is reduced and your passport fee increases.",
+        "link": "https://www.theage.com.au/politics/federal/the-big-january-1-shake-up-every-new-law-fee-hike-and-payment-boost-explained-20261230-p61mjo.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+       }
+      ]
      }
     ]
    },
@@ -1300,7 +1307,35 @@
     "label": "AI",
     "stories": [
      {
-      "id": 17,
+      "id": 18,
+      "headline": "Anthropic pulls hidden tracking code after user backlash",
+      "summary": "The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.",
+      "ts": 1798657671000,
+      "img": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_40/t_crop_custom/q_86%2Cf_auto/e8bb7871da04aa345d2e659a372b9169f8243fbe",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "AFR",
+        "lean": "centre",
+        "title": "Anthropic pulls hidden tracking code after user backlash",
+        "desc": "The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.",
+        "link": "https://www.afr.com/technology/anthropic-pulls-hidden-tracking-code-after-user-backlash-20261231-p61pfu?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       },
+       {
+        "outlet": "Interesting Engineering Robotics",
+        "lean": "specialist",
+        "title": "Anthropic pulls hidden Claude Desktop device check after privacy backlash",
+        "desc": "The controversy erupted after a pseudonymous developer, WJZ_P, published the module's technical analysis on GitHub.",
+        "link": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash"
+       }
+      ]
+     },
+     {
+      "id": 19,
       "headline": "Did SpaceX steal Anthropic’s code to train Grok? Elon Musk pushes back on claims",
       "summary": "SpaceX allegedly collected thousands of Claude-generated coding examples to improve Grok.",
       "ts": 1798665737000,
@@ -1321,7 +1356,28 @@
       ]
      },
      {
-      "id": 18,
+      "id": 20,
+      "headline": "Inside the multimillion-dollar deal between OpenAI and Sydney’s top universities",
+      "summary": "Documents obtained under freedom of information laws give a rare insight into the workings of the $852 billion company that opened the floodgates on widespread AI use through ChatGPT.",
+      "ts": 1798653600000,
+      "img": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_50/t_crop_custom/q_86%2Cf_auto/802284ded03d6d8100355d4147e5403a0f143764b058e2cb6b4716e1e89c0ef6",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "The Age",
+        "lean": "left",
+        "title": "Inside the multimillion-dollar deal between OpenAI and Sydney’s top universities",
+        "desc": "Documents obtained under freedom of information laws give a rare insight into the workings of the $852 billion company that opened the floodgates on widespread AI use through ChatGPT.",
+        "link": "https://www.theage.com.au/national/inside-the-multimillion-dollar-deal-between-openai-and-sydney-s-top-universities-20261231-p61bmo.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       }
+      ]
+     },
+     {
+      "id": 21,
       "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvid",
       "ts": 1798635600000,
@@ -1342,7 +1398,7 @@
       ]
      },
      {
-      "id": 19,
+      "id": 22,
       "headline": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
       "summary": "An artificial intelligence (AI) system at KAIST learned to drive by watching human drivers. It then took the wheel on virtual roads more than 30,000 times, learning from its mistakes. The researchers designed every step of its training, from identifying safety-critical scenes in 300,000 driving videos to running practice sessions in a simulator.",
       "ts": 1798552805000,
@@ -1363,7 +1419,7 @@
       ]
      },
      {
-      "id": 20,
+      "id": 23,
       "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of",
       "ts": 1798628448000,
@@ -1382,27 +1438,6 @@
         "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
        }
       ]
-     },
-     {
-      "id": 21,
-      "headline": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-      "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said. Mustafa Suleyman, the chief executiv",
-      "ts": 1798631215000,
-      "img": "https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=460&quality=85&auto=format&fit=max&s=5414794569f3b2b08c47641bb3ef8f6c",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Guardian Australia",
-        "lean": "left",
-        "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-        "desc": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said. Mustafa Suleyman, the chief executiv",
-        "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman"
-       }
-      ]
      }
     ]
    },
@@ -1411,7 +1446,7 @@
     "label": "Tech",
     "stories": [
      {
-      "id": 22,
+      "id": 24,
       "headline": "China builds massive 25 MW sea wind turbine that can withstand Category 17 typhoons",
       "summary": "Output adjusts between 22 MW and 25 MW to match wind speeds and protect the structure.",
       "ts": 1798650820000,
@@ -1432,7 +1467,7 @@
       ]
      },
      {
-      "id": 23,
+      "id": 25,
       "headline": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
       "summary": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the ecological risks of nanoplastics are assessed. The findings are published in Advanced Science.",
       "ts": 1798563603000,
@@ -1453,7 +1488,7 @@
       ]
      },
      {
-      "id": 24,
+      "id": 26,
       "headline": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing",
       "summary": "To sustain fusion, hydrogen fuel must be heated into plasma—an electrically charged gas reaching temperatures of tens of millions of degrees.",
       "ts": 1798646065000,
@@ -1474,7 +1509,7 @@
       ]
      },
      {
-      "id": 25,
+      "id": 27,
       "headline": "NASA Builds SkyFall Mission’s Heat Shield",
       "summary": "The milestone highlights a renewed emphasis on using in-house NASA expertise to tackle ambitious missions faster and more affordably.",
       "ts": 1798568400000,
@@ -1495,7 +1530,7 @@
       ]
      },
      {
-      "id": 26,
+      "id": 28,
       "headline": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
       "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
       "ts": 1798567801000,
@@ -1516,7 +1551,7 @@
       ]
      },
      {
-      "id": 27,
+      "id": 29,
       "headline": "Gold electrodes stretch to triple their original length with barely any change in resistance",
       "summary": "Could an electronic device attached to organs that repeatedly expand and contract, such as the heart and bladder, detect abnormal signals and deliver therapeutic stimulation only when needed? Conventional metal electrodes develop cracks when stretched, making it difficult to measure biosignals accurately.",
       "ts": 1798567205000,
@@ -1537,28 +1572,7 @@
       ]
      },
      {
-      "id": 28,
-      "headline": "How an AI ‘nowcast’ could make our flights less turbulent",
-      "summary": "A breakthrough with the Navier-Stokes problem is a big advance in our understanding of airflow Complete understanding of airflow would be a huge boost to meteorology. In 2026, AI made a breakthrough with the Navier-Stokes problem, mathematical tools to model smooth and turbulent airflow. Navier-Stokes has been one of the knottier problems of advanced mathematics, with a $1m Millennium prize offere",
-      "ts": 1798610413000,
-      "img": "https://i.guim.co.uk/img/media/46fd9b007e809f78055571d11282977eadc0c109/1578_0_4133_3307/master/4133.jpg?width=460&quality=85&auto=format&fit=max&s=c5a44a3c45ae3ba12c3d8afd66954f6e",
-      "divergent": null,
-      "left_view": null,
-      "right_view": null,
-      "common_ground": null,
-      "hasBothSides": false,
-      "sources": [
-       {
-        "outlet": "Guardian Australia",
-        "lean": "left",
-        "title": "How an AI ‘nowcast’ could make our flights less turbulent",
-        "desc": "A breakthrough with the Navier-Stokes problem is a big advance in our understanding of airflow Complete understanding of airflow would be a huge boost to meteorology. In 2026, AI made a breakthrough with the Navier-Stokes problem, mathematical tools to model smooth and turbulent airflow. Navier-Stokes has been one of the knottier problems of advanced mathematics, with a $1m Millennium prize offere",
-        "link": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes"
-       }
-      ]
-     },
-     {
-      "id": 29,
+      "id": 30,
       "headline": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds",
       "summary": "With 103 degrees of freedom and more than 30 facial expressions, AGIBOT's NORA aims to bring human-like interaction to entertainment venues and retail stores.",
       "ts": 1798639790000,
@@ -1577,6 +1591,27 @@
         "link": "https://interestingengineering.com/ai-robotics/nora-agibot-unveils-humanoid-robot"
        }
       ]
+     },
+     {
+      "id": 31,
+      "headline": "'The space mission that's kept me awake at night'",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "ts": 1798610725000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
+      "divergent": null,
+      "left_view": null,
+      "right_view": null,
+      "common_ground": null,
+      "hasBothSides": false,
+      "sources": [
+       {
+        "outlet": "BBC World",
+        "lean": "centre",
+        "title": "'The space mission that's kept me awake at night'",
+        "desc": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+        "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss"
+       }
+      ]
      }
     ]
    },
@@ -1585,7 +1620,7 @@
     "label": "Business",
     "stories": [
      {
-      "id": 30,
+      "id": 32,
       "headline": "How CarExpert’s 2026 Australian car market predictions held up",
       "summary": "How wrong or right were our predictions for 2026? Here’s what was spot-on and a bit spotty from our crystal balling 12 months ago.",
       "ts": 1798668305000,
@@ -1606,7 +1641,7 @@
       ]
      },
      {
-      "id": 31,
+      "id": 33,
       "headline": "ASX to fall, Wall Street closes lower on prospect for higher rates",
       "summary": "US stocks extended losses, cooling hopes for a Santa Claus rally, after minutes from the latest US Fed meeting signalled higher rates are on their agenda.",
       "ts": 1798648820000,
@@ -1627,7 +1662,7 @@
       ]
      },
      {
-      "id": 32,
+      "id": 34,
       "headline": "MilkRun leads Woolworths’ slow road back online",
       "summary": "The supermarket giant rescued the delivery business in 2023, and it is now providing a glimmer of hope for the wider group after the recent cyberattack.",
       "ts": 1798602008000,
@@ -1648,7 +1683,7 @@
       ]
      },
      {
-      "id": 33,
+      "id": 35,
       "headline": "They were earning up to $1,000 a week. Then Woolworths' online services went dark",
       "summary": "The Woolworths cyber attack disrupted online shopping. But behind the scenes, another group has been paying the price.",
       "ts": 1798569144000,
@@ -1669,11 +1704,11 @@
       ]
      },
      {
-      "id": 34,
-      "headline": "Australians warned to brace for more bill shocks in 2027 as RBA faces recession balancing act",
-      "summary": "Cost-of-living pressures and an 18-year high cash rate have pummelled family budgets, and more pain could be around the corner.",
-      "ts": 1798549260000,
-      "img": "https://images.7news.com.au/publication/C-23350035/d2919cbb1e4d69e7acf8e1dad140a2e7b6d0c99d-16x9-x436y587w4397h2473.jpg",
+      "id": 36,
+      "headline": "Australian shares flat as Santa rally runs out of air",
+      "summary": "Energy stocks continued a stellar run but the sharemarket finished roughly flat in the last full-length session of the year.",
+      "ts": 1798611027000,
+      "img": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/a1548e341dc47dcb857751a76cf9d4e7478dcd4e",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1681,16 +1716,16 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "7News",
-        "lean": "centre",
-        "title": "Australians warned to brace for more bill shocks in 2027 as RBA faces recession balancing act",
-        "desc": "Cost-of-living pressures and an 18-year high cash rate have pummelled family budgets, and more pain could be around the corner.",
-        "link": "https://7news.com.au/business/finance/australians-warned-to-brace-for-more-bill-shocks-in-2027-as-rba-faces-recession-balancing-act-c-23350035"
+        "outlet": "The Age Business",
+        "lean": "left",
+        "title": "Australian shares flat as Santa rally runs out of air",
+        "desc": "Energy stocks continued a stellar run but the sharemarket finished roughly flat in the last full-length session of the year.",
+        "link": "https://www.theage.com.au/business/markets/asx-set-to-rise-stocks-drop-on-wall-street-big-tech-pulls-back-20261230-p61pb3.html?ref=rss&utm_medium=rss&utm_source=rss_business"
        }
       ]
      },
      {
-      "id": 35,
+      "id": 37,
       "headline": "Companies plan 2027 price hikes as Americans keep paying",
       "summary": "CFOs surveyed by Duke University's Fuqua School of Business plan 4% price hikes in 2027 as fuel costs, inflation and interest rates weigh on demand.",
       "ts": 1798582707000,
@@ -1711,11 +1746,11 @@
       ]
      },
      {
-      "id": 36,
-      "headline": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-      "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠o",
-      "ts": 1798665602000,
-      "img": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=460&quality=85&auto=format&fit=max&s=3ca8122537b1a3c4fa332ab943480cde",
+      "id": 38,
+      "headline": "Electric truck fleet grounded, shares plunge after Sydney charging station fire",
+      "summary": "Nationals senator Bridget McKenzie has said the government’s “blind obsession” with net zero targets may be affecting road safety.",
+      "ts": 1798525679000,
+      "img": "https://static.ffx.io/images/$zoom_0.3502%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_409/t_crop_custom/q_86%2Cf_auto/fadd51a8987a812cb104df2956c8da264ad9388b",
       "divergent": null,
       "left_view": null,
       "right_view": null,
@@ -1723,11 +1758,11 @@
       "hasBothSides": false,
       "sources": [
        {
-        "outlet": "Guardian AU Business",
+        "outlet": "The Age Federal Politics",
         "lean": "left",
-        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-        "desc": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠o",
-        "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+        "title": "Electric truck fleet grounded, shares plunge after Sydney charging station fire",
+        "desc": "Nationals senator Bridget McKenzie has said the government’s “blind obsession” with net zero targets may be affecting road safety.",
+        "link": "https://www.theage.com.au/politics/federal/electric-truck-fleet-grounded-shares-plunge-after-sydney-charging-station-fire-20261229-p61p7z.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
        }
       ]
      }
@@ -1738,7 +1773,7 @@
     "label": "Good News",
     "stories": [
      {
-      "id": 37,
+      "id": 39,
       "headline": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
       "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country’s ReWild Arabia program which seeks to restore healthy populations of 23 large wild animals on a landscape scale […] The post ReWilding Program Reintroduces Rare Caracal",
       "ts": 1798648214000,
@@ -1759,7 +1794,7 @@
       ]
      },
      {
-      "id": 38,
+      "id": 40,
       "headline": "Over 120K people have spread joy through the world’s largest happiness project",
       "summary": "Since 2021, the Big JOY Project has encouraged people to find joy and happiness in their day through 7-minute spurts",
       "ts": 1798575660000,
@@ -1780,7 +1815,7 @@
       ]
      },
      {
-      "id": 39,
+      "id": 41,
       "headline": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
       "summary": "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago. It was built specifically to address the three largest obstacles for hospitals in low and middle-income countries to getting an incubator: cost, energy use, and portability. Called the IncuNest, it […] The post New, Low-Cost Incubators H",
       "ts": 1798552845000,
@@ -1801,7 +1836,7 @@
       ]
      },
      {
-      "id": 40,
+      "id": 42,
       "headline": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
       "summary": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping kids with disabilities received […] The post San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children w",
       "ts": 1798570855000,
@@ -1822,7 +1857,7 @@
       ]
      },
      {
-      "id": 41,
+      "id": 43,
       "headline": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
       "summary": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and southeast of China took delivery of the new medical imager after it […] The post New Commercial CT Scanner Design Cuts Patien",
       "ts": 1798489832000,
@@ -1843,7 +1878,7 @@
       ]
      },
      {
-      "id": 42,
+      "id": 44,
       "headline": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
       "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was once a major public health problem in Bhutan. […] The post Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria appea",
       "ts": 1798216216000,
@@ -1864,7 +1899,7 @@
       ]
      },
      {
-      "id": 43,
+      "id": 45,
       "headline": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
       "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history. Nearly 1 in 3 Americans gave their time to help others, whether at food banks, schools, hospitals, shelters, or the countless local organizations that rely on volunteers to […] The post Volunteering ",
       "ts": 1798475432000,
@@ -1888,44 +1923,44 @@
    }
   ],
   "sourcesOk": [
-   "Reasons to be Cheerful",
-   "Guardian AU Business",
-   "NASA JPL",
-   "Tech Xplore Robotics",
+   "The Age",
    "Crikey",
-   "MIT News Research",
-   "Phys.org Space",
-   "Tech Xplore Spotlight",
-   "Tech Xplore Energy",
-   "Guardian AU Politics",
-   "The Verge",
-   "Tech Xplore Materials",
-   "Phys.org Physics",
-   "Guardian Australia",
-   "AFR",
-   "Guardian Tech",
    "BBC World",
-   "BBC Tech",
-   "Good Good Good",
-   "7News",
    "ABC News",
-   "Good News Network",
-   "Ars Technica",
    "Fox News",
-   "ABC Business",
-   "IEEE Spectrum",
    "Fox News Politics",
-   "Fox Business",
-   "Daily Mail Australia",
+   "BBC Tech",
+   "7News",
+   "Ars Technica",
+   "The Verge",
    "The Conversation",
+   "The Age Federal Politics",
+   "The Age Business",
+   "IEEE Spectrum",
+   "MIT News Research",
    "SBS News",
+   "Phys.org Physics",
+   "Phys.org Space",
+   "Tech Xplore Robotics",
+   "Tech Xplore Materials",
+   "Tech Xplore Energy",
+   "Tech Xplore Spotlight",
+   "AFR",
+   "ABC Business",
+   "NASA JPL",
+   "Reasons to be Cheerful",
+   "Good News Network",
+   "Fox Business",
+   "Good Good Good",
+   "Daily Mail Australia",
    "Interesting Engineering Robotics",
    "Interesting Engineering Energy"
   ],
   "sourcesFailed": [
-   "The Age Business",
-   "The Age",
-   "The Age Federal Politics"
+   "Guardian Australia",
+   "Guardian AU Politics",
+   "Guardian Tech",
+   "Guardian AU Business"
   ]
  },
  "releases": {
@@ -2192,10 +2227,18 @@
   {
    "title": "10% off Ultimate Everyone (Incl. Variable), Kids, Thank You, Restaurant Choice, Uber & Uber Eats Gift Cards @ Coles",
    "link": "https://www.ozbargain.com.au/node/991097",
-   "votes": 129,
+   "votes": 132,
    "neg": 1,
    "category": "Other",
    "ts": 1798606804000
+  },
+  {
+   "title": "[PC, Epic] Free - Another Crab's Treasure @ Epic Games",
+   "link": "https://www.ozbargain.com.au/node/991161",
+   "votes": 126,
+   "neg": 0,
+   "category": "Gaming",
+   "ts": 1798643046000
   },
   {
    "title": "Free Timber Cutting Service with Timber Purchased (in-Store Only) @ Bunnings",
@@ -2206,17 +2249,9 @@
    "ts": 1719970412000
   },
   {
-   "title": "[PC, Epic] Free - Another Crab's Treasure @ Epic Games",
-   "link": "https://www.ozbargain.com.au/node/991161",
-   "votes": 118,
-   "neg": 0,
-   "category": "Gaming",
-   "ts": 1798643046000
-  },
-  {
    "title": "[PC] Free - Anna's Quest @ GOG",
    "link": "https://www.ozbargain.com.au/node/991158",
-   "votes": 97,
+   "votes": 105,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798639675000
@@ -2224,7 +2259,7 @@
   {
    "title": "AGL Energy Customers: nbn 100/20 or 500/50 $59/Month for 6 Months (New & Existing Moving Customers) @ AGL",
    "link": "https://www.ozbargain.com.au/node/991118",
-   "votes": 63,
+   "votes": 65,
    "neg": 0,
    "category": "Internet",
    "ts": 1798616352000
@@ -2256,7 +2291,7 @@
   {
    "title": "[Apple Pay, Bank] 7% Cashback on $100 (OOS), 6% Cashback on $5, $50, $150, $200 & $500 ShopBack Super Swap Gift Cards @ ShopBack",
    "link": "https://www.ozbargain.com.au/node/991153",
-   "votes": 50,
+   "votes": 53,
    "neg": 0,
    "category": "Other",
    "ts": 1798635936000
@@ -2296,7 +2331,7 @@
   {
    "title": "DeWALT 3-in-1 TSTAK Stackable Storage Tool Box System $129 (Was $249) Delivered/C&C/In-Store @ Sydney Tools",
    "link": "https://www.ozbargain.com.au/node/991121",
-   "votes": 35,
+   "votes": 37,
    "neg": 1,
    "category": "Home & Garden",
    "ts": 1798618000000
@@ -2304,7 +2339,7 @@
   {
    "title": "[PC, Steam] Humble Choice Dec - DOOM: The Dark Ages (Battle.net), Echo Point Nova, Neva, Cuisineer + More $11.18 @ Humble Bundle",
    "link": "https://www.ozbargain.com.au/node/991079",
-   "votes": 31,
+   "votes": 33,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798596046000
