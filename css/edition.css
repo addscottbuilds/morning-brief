@@ -512,7 +512,7 @@ h1:focus, h2:focus, section[tabindex]:focus { outline-offset: 6px; }
   font-size: .79rem;
 }
 #back-to-today-story { scroll-margin-block-start: 12px; }
-.today-word-details summary {
+.today-word-heading {
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
@@ -520,17 +520,20 @@ h1:focus, h2:focus, section[tabindex]:focus { outline-offset: 6px; }
   min-height: 44px;
   padding-block: 9px;
   color: var(--edition-accent);
-  cursor: pointer;
   font-weight: 700;
   font-size: .88rem;
-  list-style: none;
 }
-.today-word-details summary::-webkit-details-marker { display: none; }
-.today-word-details summary::after { content: "▾"; margin-inline-start: auto; }
-.today-word-details[open] summary::after { content: "▴"; }
 #today-word-value { color: var(--ink); font: 700 1.25rem/1.1 var(--edition-serif); overflow-wrap: anywhere; }
 #today-word-edition { flex-basis: 100%; order: 1; font-weight: 500; }
-.today-word-preview { color: var(--ink-soft); font-size: .9rem; }
+.today-word-meta { display: flex; flex-wrap: wrap; gap: .4rem .8rem; margin: 0 0 .2rem; color: var(--ink-soft); font-size: .8rem; }
+.today-word-meta:empty { display: none; }
+.today-word-meta span:first-child { font-style: italic; }
+.today-word-preview { color: var(--ink); font-size: .95rem; line-height: 1.45; margin: 0 0 .32rem; }
+.today-word-example { color: var(--ink-soft); font-style: italic; font-size: .88rem; line-height: 1.4; margin: 0 0 .3rem; }
+.wotd-word { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+.wotd-extra { font-size: .88rem; line-height: 1.45; color: var(--ink-soft); margin: .25rem 0; }
+.wotd-extra strong { color: var(--ink); }
+
 .today-extras {
   grid-column: 1/-1;
   display: grid;

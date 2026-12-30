@@ -14,7 +14,7 @@
   <link rel="icon" sizes="192x192" href="icons/sunrise-192.png">
   <script src="js/edition-theme.js"></script>
   <link rel="stylesheet" href="css/edition-base.css">
-  <link rel="stylesheet" href="css/edition.css?v=45">
+  <link rel="stylesheet" href="css/edition.css?v=46">
   <link rel="stylesheet" href="css/news-redesign.css?v=49">
   <link rel="stylesheet" href="css/games-redesign.css">
 </head>
@@ -123,6 +123,8 @@
           </div>
           <div class="wotd-def" id="wotd-def"></div>
           <div class="wotd-ex" id="wotd-ex" hidden></div>
+          <p class="wotd-extra" id="wotd-synonyms" hidden><strong>Similar words:</strong> <span></span></p>
+          <p class="wotd-extra" id="wotd-origin" hidden><strong>Origin:</strong> <span></span></p>
         </div>
       </section>
 
@@ -174,14 +176,14 @@
       </div>
 
       <section class="today-word" id="today-word" aria-labelledby="today-word-title" hidden>
-        <details class="today-word-details">
-          <summary>
-            <span id="today-word-title">Word of the day</span><strong id="today-word-value"></strong>
-            <span id="today-word-edition" class="today-word-edition" hidden></span>
-          </summary>
-          <p class="today-word-preview"><strong id="today-word-phon" hidden></strong> <span id="today-word-definition"></span></p>
-          <button type="button" class="edition-link" id="today-word-link" data-more-section="wotd-section" aria-haspopup="dialog">Pronunciation and example</button>
-        </details>
+        <div class="today-word-heading">
+          <span id="today-word-title">Word of the day</span><strong id="today-word-value"></strong>
+          <span id="today-word-edition" class="today-word-edition" hidden></span>
+        </div>
+        <p class="today-word-meta"><span id="today-word-pos" hidden></span><span id="today-word-phon" hidden></span></p>
+        <p class="today-word-preview" id="today-word-definition"></p>
+        <p class="today-word-example" id="today-word-example" hidden></p>
+        <button type="button" class="edition-link" id="today-word-link" data-more-section="wotd-section" aria-haspopup="dialog">Pronunciation and word details</button>
       </section>
 
       <section id="markets-section">
@@ -381,7 +383,7 @@
 <script src="js/config.js"></script>
 <script src="js/news-redesign.js?v=47"></script>
 <script src="js/bbl.js"></script>
-<script src="js/edition-app.js?v=46"></script>
+<script src="js/edition-app.js?v=47"></script>
 <script src="js/wordle-edition.js"></script>
 <script src="js/crossword-edition.js"></script>
 <script src="js/connections.js"></script>
