@@ -267,6 +267,11 @@ async function buildNews() {
 
   // Group the entire feed pool once, then allocate the event to a single
   // tab. Top takes precedence and downstream tabs refill from unused events.
+  if (process.env.NEWS_REPLAY_FILE) {
+    // Opt-in development fixture using the exact already-fetched candidates.
+    // The normal scheduled build never archives extra feed data.
+    writeFileSync(process.env.NEWS_REPLAY_FILE, JSON.stringify({ now, items, ok, failed }, null, 1));
+  }
   const categories = curateEdition(clusterCategory(items, { includeRouting: true }), CATEGORIES, now);
 
   let mode = "basic";
