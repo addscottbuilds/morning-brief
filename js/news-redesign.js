@@ -226,21 +226,29 @@
   }
 
   function releasePanel(releases, openDetails) {
-    const groups = releaseGroups
-      .map(([key, label]) => [key, label, releases?.[key]])
-      .filter(([, , items]) => Array.isArray(items) && items.some(item => item?.title));
-    if (!groups.length) return null;
-
+    if (!releases || typeof releases !== "object") return null;
+    // Old cached editions must not reintroduce the previous popular/old
+    // backfill. Apply the same 30-day window on the Melbourne calendar.
+    const dateParts=new Intl.DateTimeFormat("en-AU",{timeZone:"Australia/Melbourne",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
+    const part=key=>dateParts.find(p=>p.type===key).value;
+    const today=part("year")+"-"+part("month")+"-"+part("day");
+    const cutoff=new Date(Date.parse(today)-29*86400000).toISOString().slice(0,10);
+    const dateLabel=new Intl.DateTimeFormat("en-AU",{month:"short",day:"numeric",timeZone:"UTC"});
+    const groups=releaseGroups.map(([key,label])=>[key,label,(Array.isArray(releases[key])?releases[key]:[])
+      .filter(item=>item?.title && /^\d{4}-\d{2}-\d{2}$/.test(item.released||"") && item.released>=cutoff && item.released<=today && Number.isFinite(Date.parse(item.released)))
+      .sort((a,b)=>b.released.localeCompare(a.released)).slice(0,5)]);
     const panel = make("section", "news-releases");
     const title = make("h2", "news-release-heading", "Recently Released");
     title.id = "news-releases-title";
     panel.setAttribute("aria-labelledby", title.id);
-    panel.append(title);
+    panel.append(title,make("p","news-release-intro","Premiered in the past 30 days · newest first"));
 
     const board = make("div", "news-release-groups");
     for (const [key, label, items] of groups) {
       const group = make("div", "news-release-group");
+      group.dataset.releaseKind=key;
       group.append(make("h3", "", label));
+      if(!items.length)group.append(make("p","news-release-empty",releases.sourcesFailed?.includes(key)?"Release provider unavailable.":"No verified recent premieres."));
       items.forEach((item, index) => {
         if (!item?.title) return;
         const details = make("details", "news-release-item");
@@ -250,7 +258,7 @@
         const trigger = make("summary");
         trigger.dataset.newsFocus = detailKey;
         const name = make("span", "news-release-name", item.title);
-        if (item.year) name.append(make("span", "news-release-year", " (" + item.year + ")"));
+        name.append(make("span","news-release-date",dateLabel.format(new Date(item.released))));
         trigger.append(name);
         if (typeof item.rating === "number" && Number.isFinite(item.rating)) {
           const score = make("span", "news-release-rating", item.rating.toFixed(1));
@@ -267,7 +275,7 @@
       });
       board.append(group);
     }
-    panel.append(board, make("p", "news-release-source", "Ratings come from IMDb for movies and TV, and AniList for anime. Recent titles first; popular picks may fill gaps."));
+    panel.append(board, make("p", "news-release-source", "Dates are catalogue premieres, not streaming availability in Australia. Ratings are from IMDb and AniList when available."));
     return panel;
   }
 
@@ -278,6 +286,7 @@
     if(panel)list.replaceChildren(panel);
     else list.replaceChildren(make("h2","","Recently Released"),make("p","muted-cell","No recent releases are available in this edition."));
     if(focused)Array.from(list.querySelectorAll("[data-news-focus]")).find(el=>el.dataset.newsFocus===focused)?.focus({preventScroll:true});
+    return Object.fromEntries([...list.querySelectorAll("[data-release-kind]")].map(el=>[el.dataset.releaseKind,el.querySelectorAll(".news-release-item").length]));
   }
 
   function render({ list, status, category, mode, newIds, releases }) {

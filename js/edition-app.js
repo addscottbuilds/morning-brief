@@ -1086,10 +1086,10 @@
   let newsFresh = new Set(); // story ids first seen on this open
   function renderReleases(releases) {
     const board=$("release-board"),shortcut=$("today-releases");
-    if(board)window.MorningBriefNews?.renderReleaseBoard({list:board,releases});
+    const visible=board?window.MorningBriefNews?.renderReleaseBoard({list:board,releases}):{};
     if(shortcut){
       const labels=[["movies","movies"],["shows","TV series"],["anime","anime"]];
-      const counts=labels.flatMap(([key,label])=>Array.isArray(releases?.[key])&&releases[key].length?[releases[key].length+" "+label]:[]);
+      const counts=labels.flatMap(([key,label])=>visible?.[key]?[visible[key]+" "+label]:[]);
       shortcut.querySelector("span").textContent=counts.length?counts.join(" · "):"Movies, TV and anime";
     }
   }
