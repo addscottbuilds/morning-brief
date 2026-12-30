@@ -213,7 +213,7 @@
 }
 
 #page-news .news-coverage > summary,
-#page-news .news-release-item > summary {
+:is(#page-news,#releases-section) .news-release-item > summary {
   min-height: 44px;
   display: flex;
   align-items: center;
@@ -232,12 +232,12 @@
 }
 
 #page-news .news-coverage > summary::-webkit-details-marker,
-#page-news .news-release-item > summary::-webkit-details-marker {
+:is(#page-news,#releases-section) .news-release-item > summary::-webkit-details-marker {
   display: none;
 }
 
 #page-news .news-coverage > summary::after,
-#page-news .news-release-item > summary::after {
+:is(#page-news,#releases-section) .news-release-item > summary::after {
   content: "";
   display: block;
   width: 0.46rem;
@@ -249,12 +249,12 @@
 }
 
 #page-news .news-coverage[open] > summary::after,
-#page-news .news-release-item[open] > summary::after {
+:is(#page-news,#releases-section) .news-release-item[open] > summary::after {
   transform: translateY(0.12rem) rotate(225deg);
 }
 
 #page-news .news-coverage > summary:hover,
-#page-news .news-release-item > summary:hover {
+:is(#page-news,#releases-section) .news-release-item > summary:hover {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
@@ -366,26 +366,26 @@
   padding-block: 0.5rem 0.35rem;
 }
 
-#page-news .news-releases {
+:is(#page-news,#releases-section) .news-releases {
   border-block-start: 2px solid var(--rule, #d9d0c0);
   margin-block: 1rem 0.3rem;
   padding-block: 0.85rem;
   min-width: 0;
 }
 
-#page-news .news-release-heading {
+:is(#page-news,#releases-section) .news-release-heading {
   color: var(--ink, #182736);
   font: 600 1.6rem / 1.12 var(--edition-serif, Georgia, serif);
   margin: 0 0 0.7rem;
 }
 
-#page-news .news-release-groups {
+:is(#page-news,#releases-section) .news-release-groups {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 0.9rem;
 }
 
-#page-news .news-release-group {
+:is(#page-news,#releases-section) .news-release-group {
   min-width: 0;
   padding: 0.5rem 0.7rem;
   border: 1px solid var(--rule, #d9d0c0);
@@ -393,52 +393,52 @@
   background: var(--paper-raised, #fffbf4);
 }
 
-#page-news .news-release-group h3 {
+:is(#page-news,#releases-section) .news-release-group h3 {
   color: var(--ink, #182736);
   font: 750 0.85rem / 1.45 var(--edition-sans, system-ui, sans-serif);
   margin: 0.25rem 0 0.35rem;
 }
 
-#page-news .news-release-item {
+:is(#page-news,#releases-section) .news-release-item {
   border-block-start: 1px solid var(--rule, #d9d0c0);
 }
 
-#page-news .news-release-item > summary {
+:is(#page-news,#releases-section) .news-release-item > summary {
   padding-block: 0.35rem;
   color: var(--ink, #182736);
   font: 600 0.85rem / 1.4 var(--edition-sans, system-ui, sans-serif);
 }
 
-#page-news .news-release-name {
+:is(#page-news,#releases-section) .news-release-name {
   flex: 1;
   min-width: 0;
   overflow-wrap: anywhere;
 }
 
-#page-news .news-release-year,
-#page-news .news-release-genres,
-#page-news .news-release-source,
-#page-news .news-release-description {
+:is(#page-news,#releases-section) .news-release-year,
+:is(#page-news,#releases-section) .news-release-genres,
+:is(#page-news,#releases-section) .news-release-source,
+:is(#page-news,#releases-section) .news-release-description {
   color: var(--ink-soft, #4b5964);
 }
 
-#page-news .news-release-rating {
+:is(#page-news,#releases-section) .news-release-rating {
   color: var(--edition-accent, #a34e2b);
   font-variant-numeric: tabular-nums;
 }
 
-#page-news .news-release-description {
+:is(#page-news,#releases-section) .news-release-description {
   margin-block: 0 0.7rem;
   font: 500 0.83rem / 1.5 var(--edition-sans, system-ui, sans-serif);
   overflow-wrap: anywhere;
 }
 
-#page-news .news-release-genres {
+:is(#page-news,#releases-section) .news-release-genres {
   font-weight: 750;
   margin-block-end: 0.25rem;
 }
 
-#page-news .news-release-source {
+:is(#page-news,#releases-section) .news-release-source {
   margin-block-start: 0.65rem;
   font: 500 0.78rem / 1.5 var(--edition-sans, system-ui, sans-serif);
 }
@@ -501,7 +501,7 @@
   }
 
   #page-news .news-article.is-lead,
-  #page-news .news-releases,
+  :is(#page-news,#releases-section) .news-releases,
   #page-news .news-empty-state {
     grid-column: 1 / -1;
   }
@@ -516,7 +516,7 @@
     aspect-ratio: 16 / 9;
   }
 
-  #page-news .news-release-groups {
+  :is(#page-news,#releases-section) .news-release-groups {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

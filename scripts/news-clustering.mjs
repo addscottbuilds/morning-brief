@@ -51,7 +51,11 @@ export function publisherKey(outlet) {
   return String(outlet || "").replace(/^(Guardian)(?: Australia| AU Politics| Tech| AU Business| AU Sport| Film)$/, "$1")
     .replace(/^(The Age)(?: Federal Politics| Business)$/, "$1")
     .replace(/^(ABC|BBC)(?: News| World| Tech| Business| Sport)$/, "$1")
-    .replace(/^(7News) Sport$/, "$1").replace(/^(Fox News) Politics$/, "$1");
+    .replace(/^(7News) Sport$/, "$1").replace(/^(Fox News) Politics$/, "$1")
+    // Phys.org and Tech Xplore are Science X sister publications. Multiple
+    // category feeds or a cross-post aren't additional independent publishers.
+    .replace(/^(?:Phys\.org|Tech Xplore)(?: (?:Physics|Space|Energy|Materials|Robotics|Spotlight))?$/, "Science X")
+    .replace(/^Interesting Engineering (?:Energy|Robotics)$/, "Interesting Engineering");
 }
 
 export function canonicalLink(link) {
@@ -103,8 +107,21 @@ function eventSignature(title, desc) {
   // report may not mention the internal name but must describe the specific
   // fraud-prevention test and tracking; generic Anthropic patches don't match.
   if (/\banthropic\b/i.test(context) && /\b(?:pulls?|pulled|turns? off|turned off|removes?|removed|disables?|disabled|halts?|stops?|ends?|shuts? down)\b/i.test(title) &&
-      (/\bumber finch\b/i.test(context) || (/\bfraud[- ]prevention test\b/i.test(context) && /\b(?:track\w*|scann\w*|collect\w*|gather\w*|security settings)\b/i.test(context))))
+      (/\bumber finch\b/i.test(context) || (/\bhidden Claude Desktop device check\b/i.test(title) && /\bprivacy backlash\b/i.test(title)) || (/\bfraud[- ]prevention test\b/i.test(context) && /\b(?:track\w*|scann\w*|collect\w*|gather\w*|security settings)\b/i.test(context))))
     return { kind:"privacy-test-withdrawal", id:"anthropic:umber-finch" };
+  // Distinguish a tested-materials facility improvement from actual tokamak
+  // plasma-duration experiments; don't merge articles simply for "fusion".
+  if (/\b(?:SWORD|Chixiao)\b/i.test(context) && /\b(?:particle flux|material testing|plasma[- ]facing materials?)\b/i.test(context) &&
+      /\b(?:10\s*[×x]|tenfold|ten-fold|10[- ]fold|ten times)\s*/i.test(context))
+    return {kind:"fusion-material-test",id:"sword:particle-flux:tenfold"};
+  if (/\bHH[- ]?70\b/i.test(context) && /\b(?:sustain\w*|discharge|plasma operation|record)\b/i.test(context)) {
+    const duration=title.match(/\b(\d{1,2}[,.]?\d{3}) seconds\b/i)||context.match(/\b(\d{1,2}[,.]?\d{3}) seconds\b/i);
+    if(duration)return {kind:"fusion-duration",id:"hh70:"+duration[1].replace(/[,\.]/g,"")+"-seconds"};
+    if (/\b(?:5 hours (?:and )?30 minutes|5[.,]5 hours)\b/i.test(context))
+      return {kind:"fusion-duration",id:"hh70:19835-seconds"};
+    if (/\b3 hours (?:and )?9 minutes\b/i.test(context))
+      return {kind:"fusion-duration",id:"hh70:11339-seconds"};
+  }
   // Same annual speech and same substantive point, independent of whether
   // the headline uses “King Charles” or the possessive “King's”.
   if (/\bking(?: charles|[’']s)\b/i.test(title) &&
@@ -166,6 +183,7 @@ function match(a, b) {
   if (a.exact === b.exact && a.heading.size >= 3) return true;
   if (a.kind !== b.kind) return false;
   if (a.event && b.event) {
+    if (a.event.kind === "fusion-duration" && b.event.kind === "fusion-duration" && a.event.id !== b.event.id) return false;
     if ((a.event.blockLineup && b.event.kind === "cricket-lineup") ||
         (b.event.blockLineup && a.event.kind === "cricket-lineup")) return false;
     if (a.event.id && a.event.kind === b.event.kind && a.event.id === b.event.id) return true;

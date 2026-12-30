@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { clusterCategory, sameStory } from "../scripts/news-clustering.mjs";
+import { clusterCategory, sameStory, publisherKey } from "../scripts/news-clustering.mjs";
 
 const fixture = JSON.parse(readFileSync(new URL("./fixtures/news-regression-2026-12-24.json", import.meta.url)));
 const titles = group => group.sources.map(source => source.title);
@@ -132,5 +132,23 @@ test("same withdrawn Anthropic fraud-prevention test matches across headline var
   const c=article(3,"Anthropic disables experimental safety feature","A new safety filter was withdrawn after problems with accuracy.");
   assert.equal(sameStory(a,b),true);
   assert.equal(sameStory(a,c),false);
-  assert.equal(clusterCategory([a,b,c]).length,2);
+  const d=article(4,"Anthropic pulls hidden Claude Desktop device check after privacy backlash","The controversy erupted after a pseudonymous developer published the module’s technical analysis on GitHub.");
+  assert.equal(sameStory(a,d),true);
+  assert.equal(sameStory(b,d),true);
+  assert.equal(clusterCategory([a,b,c,d]).length,2);
+});
+test("Science X sister publications and specialist feed sections are not additional independent publishers",()=>{
+  assert.equal(publisherKey("Phys.org Physics"),publisherKey("Phys.org Space"));
+  assert.equal(publisherKey("Phys.org Physics"),publisherKey("Tech Xplore Robotics"));
+  assert.equal(publisherKey("Tech Xplore Energy"),publisherKey("Tech Xplore Materials"));
+  assert.notEqual(publisherKey("Tech Xplore Energy"),publisherKey("IEEE Spectrum"));
+});
+test("specific fusion facility milestone groups distinct source wording without mixing experiments",()=>{
+ const a=article(1,"China’s SWORD plasma device boosts particle flux 10× for fusion reactor testing","The facility tests candidate materials.");
+ const b=article(2,"China's Plasma Device Advances Material Testing for artificial sun","The SWORD device achieved a tenfold increase in particle flux.");
+ const c=article(3,"China's HH70 sets new fusion plasma duration record","The experimental tokamak sustained plasma for 19,835 seconds.");
+ const d=article(4,"HH70 sustains plasma for 11,339 seconds","The earlier experiment sustained superhot plasma for over three hours.");
+ assert.equal(sameStory(a,b),true);
+ assert.equal(sameStory(a,c),false);
+ assert.equal(sameStory(c,d),false);
 });

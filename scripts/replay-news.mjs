@@ -2,8 +2,8 @@
 // Usage: node scripts/replay-news.mjs /path/to/capture.json [...]
 import {readFileSync} from "node:fs";
 import {clusterCategory, canonicalLink} from "./news-clustering.mjs";
-import {routeArticle, curateEdition} from "./news-curation.mjs";
-const tabs = ["top","politics","tech","business","good","entertainment"].map(key=>({key,label:key}));
+import {routeArticle, curateEdition, NEWS_CATEGORIES} from "./news-curation.mjs";
+const tabs = NEWS_CATEGORIES;
 if (process.argv.length < 3) throw new Error("Pass at least one NEWS_REPLAY_FILE capture.");
 for (const path of process.argv.slice(2)) {
   const {now,items,ok,failed} = JSON.parse(readFileSync(path,"utf8"));

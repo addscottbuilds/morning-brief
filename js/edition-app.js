@@ -150,7 +150,7 @@
   });
   const secondarySections = {
     "markets-section": "Markets", "sport-section": "Sport", "deadlines-section": "Coming up",
-    "focus-section": "Your focus", "wotd-section": "Word of the Day", "cg-section": "Commonwealth Games",
+    "focus-section": "Your focus", "wotd-section": "Word of the Day", "cg-section": "Commonwealth Games", "releases-section": "Recently Released",
   };
   function secondaryRoute() {
     const id = location.hash === "#markets" ? "markets-section" : location.hash.slice(1);
@@ -171,13 +171,14 @@
     button.addEventListener("click", () => openSection(button.dataset.moreSection, button)));
   $("section-bank").append(...Object.keys(secondarySections).map($));
 
-  const defaultOrder=["weather-section","news-overview-section","focus-section","markets-section","sport-section","wotd-section","deadlines-section","cg-section"];
-  const todayShortcuts={"markets-section":"today-markets","sport-section":"today-sport"};
+  const defaultOrder=["weather-section","news-overview-section","focus-section","markets-section","sport-section","wotd-section","deadlines-section","cg-section","releases-section"];
+  const todayShortcuts={"markets-section":"today-markets","sport-section":"today-sport","releases-section":"today-releases"};
   const summaryControl=$("show-today-summaries");
   let sectionOrder;
   try { sectionOrder=JSON.parse(localStorage.getItem("mb_section_order_v1")); } catch {}
   summaryControl.checked = true;
   try { summaryControl.checked = localStorage.getItem("mb_today_summaries_v1") !== "false"; } catch {}
+  if(Array.isArray(sectionOrder)&&sectionOrder.length===defaultOrder.length-1&&!sectionOrder.includes("releases-section")&&new Set(sectionOrder).size===sectionOrder.length&&sectionOrder.every(id=>defaultOrder.includes(id)))sectionOrder.push("releases-section");
   if(!Array.isArray(sectionOrder)||sectionOrder.length!==defaultOrder.length||new Set(sectionOrder).size!==defaultOrder.length||sectionOrder.some(id=>!defaultOrder.includes(id)))sectionOrder=[...defaultOrder];
   function todayOrder() {
     return summaryControl.checked ? sectionOrder.filter(id => Object.hasOwn(todayShortcuts,id)) : [];
@@ -820,6 +821,7 @@
         $("mkt-body").innerHTML = '<p class="muted-cell">Market data unavailable.</p>';
         if ($("market-pulse")) $("market-pulse").hidden = true;
         $("deals-list").textContent = "Deals are unavailable until the digest loads.";
+        renderReleases(null);
         window.MorningBriefNews?.showUnavailable({ list: $("news-list"), status: $("news-results-status") });
         return;
       }
@@ -831,12 +833,12 @@
     digestWasSaved = savedResponse;
     renderDigestStatus(d, savedResponse);
     if (retainedInMemory) return;
-    releasesData = d.releases || null;
     // each section renders independently: one bad field must not leave the
     // rest of the page stuck on its loading text
     const sections = [
       ["markets", () => renderMarkets(d.markets)],
       ["news", () => renderNews(d.news)],
+      ["releases", () => renderReleases(d.releases)],
       ["wotd", () => renderWotd(d.wotd)],
       ["commGames", () => renderCommGames(d.commGames)],
       ["deals", () => renderDeals(d.deals)],
@@ -1082,13 +1084,24 @@
 
   let newsData = null;
   let newsFresh = new Set(); // story ids first seen on this open
-  let releasesData = null;
+  function renderReleases(releases) {
+    const board=$("release-board"),shortcut=$("today-releases");
+    if(board)window.MorningBriefNews?.renderReleaseBoard({list:board,releases});
+    if(shortcut){
+      const labels=[["movies","movies"],["shows","TV series"],["anime","anime"]];
+      const counts=labels.flatMap(([key,label])=>Array.isArray(releases?.[key])&&releases[key].length?[releases[key].length+" "+label]:[]);
+      shortcut.querySelector("span").textContent=counts.length?counts.join(" · "):"Movies, TV and anime";
+    }
+  }
 
   function renderNews(n) {
     // tolerate the pre-tabs data shape from a cached data.json
     if (Array.isArray(n?.stories) && !Array.isArray(n.categories)) {
       n = { ...n, categories: [{ key: "top", label: "Top", stories: n.stories }] };
     }
+    // A cached old edition may still contain the retired Entertainment news
+    // tab. Release catalogues are independent of that tab and render below.
+    if(Array.isArray(n?.categories))n={...n,categories:n.categories.filter(c=>["top","politics","ai","tech","business","good"].includes(c?.key))};
     const top = Array.isArray(n?.categories) ? n.categories.find(category => category?.key === "top") : null;
     const lead = Array.isArray(top?.stories) ? top.stories.find(story => typeof story?.headline === "string" && story.headline.trim()) : null;
     renderTodayStory(lead, n?.mode);
@@ -1196,7 +1209,6 @@
       category: newsData.categories.find(category => category.key === key),
       mode: newsData.mode,
       newIds: newsFresh,
-      releases: key === "entertainment" ? releasesData : null,
     });
   }
 
