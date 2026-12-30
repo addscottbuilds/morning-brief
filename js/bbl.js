@@ -13,7 +13,7 @@
       const game = event?.competitions?.[0];
       const status = event?.status?.type?.state || game?.status?.type?.state;
       const date = event?.date || game?.date;
-      if (!event?.id || !Number.isFinite(Date.parse(date)) || !["post", "pre"].includes(status)) continue;
+      if (!event?.id || !Number.isFinite(Date.parse(date)) || !["post", "pre", "in"].includes(status)) continue;
       const competitors = (game?.competitors || []).slice(0, 2).map(({ team, score, winner }) => ({
         displayName: team?.displayName || team?.name,
         abbreviation: team?.abbreviation,
@@ -32,6 +32,7 @@
     }
     const sorted = [...byId.values()].sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
     return {
+      live: sorted.filter(e => e.status === "in" && Date.parse(e.date) <= now),
       results: sorted.filter(e => e.status === "post" && Date.parse(e.date) <= now).slice(-2).reverse(),
       upcoming: sorted.filter(e => e.status === "pre" && Date.parse(e.date) >= now).slice(0, 2),
     };

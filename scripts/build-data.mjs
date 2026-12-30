@@ -12,6 +12,7 @@ import Parser from "rss-parser";
 import { clusterCategory, isEditorialItem } from "./news-clustering.mjs";
 import { curateEdition, routeArticle, NEWS_LOOKBACK_HOURS, GOOD_NEWS_LOOKBACK_HOURS } from "./news-curation.mjs";
 import { wordLesson, addPronunciation } from "./word-of-day.mjs";
+import { quoteSnapshot } from "./market-history.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -23,24 +24,16 @@ const SYMBOLS = [
   { sym: "NDQ.AX", label: "NDQ", name: "NASDAQ 100 ETF", fmt: "aud" },
   { sym: "SEMI.AX", label: "SEMI", name: "Semiconductor ETF", fmt: "aud" },
   { sym: "AUDUSD=X", label: "AUD/USD", name: "Exchange rate", fmt: "fx" },
+  { sym: "^GSPC", label: "S&P 500", name: "US large-cap index", fmt: "index" },
+  { sym: "^IXIC", label: "Nasdaq", name: "Nasdaq Composite", fmt: "index" },
 ];
 
 async function fetchQuote({ sym, label, name, fmt }) {
-  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=10d&interval=1d`;
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=2y&interval=1d`;
   const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" }, signal: AbortSignal.timeout(15000) });
   if (!res.ok) throw new Error(`${sym}: HTTP ${res.status}`);
   const data = (await res.json()).chart.result[0];
-  const closes = (data.indicators.quote[0].close || []).filter(v => v != null);
-  const price = data.meta.regularMarketPrice;
-  // last close in the series may be today's live price; take the close before it
-  let prev = closes.length > 1 ? closes[closes.length - 2] : null;
-  if (prev != null && Math.abs(closes[closes.length - 1] - price) > Math.abs(price) * 0.02) {
-    prev = closes[closes.length - 1]; // series lags; latest close is the previous one
-  }
-  const chgPct = prev ? ((price - prev) / prev) * 100 : null;
-  const high52 = data.meta.fiftyTwoWeekHigh || null;
-  const off52 = high52 ? ((price - high52) / high52) * 100 : null;
-  return { sym, label, name, fmt, price, chgPct, high52, off52 };
+  return { sym, label, name, fmt, ...quoteSnapshot(data) };
 }
 
 // Big-name movers: a fixed universe of ASX majors + US megacaps; anything
@@ -68,14 +61,9 @@ async function buildMovers() {
         const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" }, signal: AbortSignal.timeout(15000) });
         if (!res.ok) return;
         const d = (await res.json()).chart.result[0];
-        const closes = (d.indicators.quote[0].close || []).filter(v => v != null);
-        const price = d.meta.regularMarketPrice;
-        let prev = closes.length > 1 ? closes[closes.length - 2] : null;
-        if (prev != null && Math.abs(closes[closes.length - 1] - price) > Math.abs(price) * 0.02) {
-          prev = closes[closes.length - 1];
-        }
-        if (!prev) return;
-        found.push({ sym, name, market, price, currency: d.meta.currency, chgPct: ((price - prev) / prev) * 100 });
+        const {price,currency,chgPct,asOf}=quoteSnapshot(d);
+        if (!Number.isFinite(chgPct)) return;
+        found.push({sym,name,market,price,currency,chgPct,asOf});
       } catch { /* one symbol down — skip it */ }
     }));
   }
@@ -92,13 +80,13 @@ async function buildMarkets() {
     try { items.push(await fetchQuote(s)); }
     catch (e) { failed.push(s.label); console.error(`market fail ${s.label}: ${e.message}`); }
   }
-  // buy-plan note: which watched ETF is furthest below its 52-week high
+  // Factual distance from the 52-week high, not an assessment of value.
   let note = null;
   const etfs = items.filter(i => i.fmt === "aud" && i.off52 != null);
   if (etfs.length) {
     const dip = etfs.reduce((a, b) => (a.off52 < b.off52 ? a : b));
     if (dip.off52 <= -10) {
-      note = `${dip.label} is ${Math.abs(dip.off52).toFixed(0)}% below its 52-week high ($${dip.high52.toFixed(2)}) — the deepest discount on the watchlist.`;
+      note = `${dip.label} is ${Math.abs(dip.off52).toFixed(0)}% below its 52-week high ($${dip.high52.toFixed(2)}).`;
     }
   }
   return { items, failed, note };

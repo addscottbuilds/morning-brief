@@ -14,7 +14,7 @@
   <link rel="icon" sizes="192x192" href="icons/sunrise-192.png">
   <script src="js/edition-theme.js"></script>
   <link rel="stylesheet" href="css/edition-base.css">
-  <link rel="stylesheet" href="css/edition.css?v=46">
+  <link rel="stylesheet" href="css/edition.css?v=47">
   <link rel="stylesheet" href="css/news-redesign.css?v=49">
   <link rel="stylesheet" href="css/games-redesign.css">
 </head>
@@ -132,11 +132,16 @@
         <div class="edition-section-head"><h2>Sport</h2><span class="section-stamp" id="sport-live"></span></div>
         <p class="section-stamp" id="sport-stamp">Scores not checked yet</p>
         <div class="health-status" id="sport-health" role="status" hidden><span></span><button type="button" data-retry="sport">Try again</button></div>
-        <p class="secondary-glance" id="sport-glance">Checking scores…</p>
-        <details class="edition-disclosure" id="sport-detail" open hidden>
-          <summary>Scores and fixtures</summary>
-          <div id="sport-list"></div>
-        </details>
+        <p class="sport-glance-summary" id="sport-glance">Checking scores…</p>
+        <div id="sport-detail" hidden>
+          <nav id="sport-nav" class="sport-nav" aria-label="Sports"></nav>
+          <div id="sport-overview">
+            <div id="sport-favorites" class="sport-favorites" hidden></div>
+            <div id="sport-grid" class="sport-grid"></div>
+            <div id="sport-today" class="sport-today"></div>
+          </div>
+          <div id="sport-list" hidden></div>
+        </div>
       </section>
 
       <section id="cg-section" hidden>
@@ -190,15 +195,14 @@
         <div class="edition-section-head"><h2>Markets</h2></div>
         <p class="section-stamp" id="markets-stamp">Checking the latest published snapshot…</p>
         <p id="market-glance" class="secondary-glance" hidden></p>
-        <details class="edition-disclosure" id="market-detail" open>
-          <summary>Watchlist and market movers</summary>
-          <table>
-            <thead><tr><th>Holding / watch</th><th class="r">Last</th><th class="r">Day</th></tr></thead>
-            <tbody id="mkt-body"><tr><td colspan="3" class="muted-cell">Loading prices&hellip;</td></tr></tbody>
-          </table>
-          <div class="mkt-note" id="mkt-note" hidden></div>
+        <div id="market-pulse" class="market-pulse" hidden aria-label="Market pulse"></div>
+        <div class="market-watch" id="market-detail">
+          <h3 class="dashboard-heading">ETF watchlist</h3>
+          <p class="dashboard-caption">Price changes, not dividend-adjusted total returns. Charts cover the past 30 calendar days; dates are last reported quotes.</p>
+          <div id="mkt-body" class="market-watch-list"><p class="muted-cell">Loading prices…</p></div>
+          <div id="mkt-note" hidden></div>
           <div id="mkt-movers" hidden></div>
-        </details>
+        </div>
       </section>
 
       <section id="deadlines-section">
@@ -382,8 +386,9 @@
 
 <script src="js/config.js"></script>
 <script src="js/news-redesign.js?v=47"></script>
-<script src="js/bbl.js"></script>
-<script src="js/edition-app.js?v=47"></script>
+<script src="js/bbl.js?v=2"></script>
+<script src="js/sport-dashboard.js"></script>
+<script src="js/edition-app.js?v=48"></script>
 <script src="js/wordle-edition.js"></script>
 <script src="js/crossword-edition.js"></script>
 <script src="js/connections.js"></script>

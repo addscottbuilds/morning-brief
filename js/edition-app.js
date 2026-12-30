@@ -161,8 +161,8 @@
     $("section-bank").append(...$("section-content").children);
     $("section-content").append($(id));
     $("more-section-title").textContent = secondarySections[id];
-    if (id === "markets-section") $("market-detail").open = true;
-    if (id === "sport-section") $("sport-detail").open = true;
+    if (id === "markets-section" && $("market-detail").tagName === "DETAILS") $("market-detail").open = true;
+    if (id === "sport-section" && $("sport-detail").tagName === "DETAILS") $("sport-detail").open = true;
     if (id === "focus-section") $("focus-section").querySelector("details").open = true;
     if (id === "deadlines-section") renderDeadlines();
     openSheet("sheet-section", trigger);
@@ -817,7 +817,8 @@
         $("news-updated-line").textContent = "Digest unavailable";
         $("today-news-edition").textContent = "News unavailable";
         $("markets-stamp").textContent = "Market snapshot unavailable";
-        $("mkt-body").innerHTML = '<tr><td colspan="3">Market data unavailable.</td></tr>';
+        $("mkt-body").innerHTML = '<p class="muted-cell">Market data unavailable.</p>';
+        if ($("market-pulse")) $("market-pulse").hidden = true;
         $("deals-list").textContent = "Deals are unavailable until the digest loads.";
         window.MorningBriefNews?.showUnavailable({ list: $("news-list"), status: $("news-results-status") });
         return;
@@ -1021,40 +1022,62 @@
     $("mkt-movers").hidden = true;
     const glance = $("market-glance");
     glance.hidden = true;
+    const pulse = $("market-pulse");
     if (!quotes.length) {
-      $("mkt-body").innerHTML = '<tr><td colspan="3" class="muted-cell">No prices in this snapshot.</td></tr>';
+      if (pulse) pulse.hidden = true;
+      $("mkt-body").innerHTML = '<p class="muted-cell">No prices in this snapshot.</p>';
       sourceStatus("markets", "unavailable", "No prices were published in this edition.");
       return;
     }
     const lead = quotes.find(item => item.sym === "^AXJO") || quotes[0];
     const currency = quotes.find(item => item.fmt === "fx" && item !== lead);
-    glance.textContent = [lead, currency].filter(Boolean).map(quote => {
-      const move = Number.isFinite(quote.chgPct)
-        ? " · " + (quote.chgPct >= 0 ? "+" : "−") + Math.abs(quote.chgPct).toFixed(1) + "%" : "";
-      return quote.label + " " + fmtPrice(quote) + move;
-    }).join("\n");
+    const change = value => Number.isFinite(value) ? (value < -.005 ? "−" : value > .005 ? "+" : "") + Math.abs(value).toFixed(2) + "%" : "—";
+    const changeClass = value => !Number.isFinite(value) || Math.abs(value) < .005 ? "" : value > 0 ? "chg-up" : "chg-down";
+    const quoteTime = q => q.asOf && Number.isFinite(Date.parse(q.asOf)) ? new Date(q.asOf).toLocaleString("en-AU",{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}) : "";
+    glance.textContent = [lead, currency].filter(Boolean).map(q => q.label + " " + fmtPrice(q) + (Number.isFinite(q.chgPct) ? " · " + change(q.chgPct) : "")).join("\n");
     glance.hidden = false;
-    $("mkt-body").innerHTML = quotes.map(i => {
-      const chg = Number.isFinite(i.chgPct)
-        ? `<td class="r ${i.chgPct >= 0 ? "chg-up" : "chg-down"}">${i.chgPct >= 0 ? "+" : "−"}${Math.abs(i.chgPct).toFixed(1)}%</td>`
-        : '<td class="r">—</td>';
-      return `<tr><td>${esc(i.label)}<span class="name">${esc(i.name)}</span></td><td class="r">${fmtPrice(i)}</td>${chg}</tr>`;
-    }).join("");
-    if (m.note) {
-      $("mkt-note").hidden = false;
-      $("mkt-note").innerHTML = `<b>Buy-plan note:</b> ${esc(m.note)}`;
-    }
-    const movers = Array.isArray(m.movers) ? m.movers.filter(item => Number.isFinite(item?.price) && Number.isFinite(item?.chgPct)) : [];
-    if (movers.length) {
-      $("mkt-movers").hidden = false;
-      $("mkt-movers").innerHTML = '<h3 class="movers-h">Big movers</h3>' + movers.map(x => {
-        const up = x.chgPct >= 0;
-        const price = x.currency === "USD" ? `US$${x.price.toFixed(2)}` : `$${x.price.toFixed(2)}`;
-        return `<div class="mover"><span class="mv-name">${esc(x.name)} <span class="mv-mkt">${esc(x.market)}</span></span>` +
-          `<span class="mv-price">${price}</span>` +
-          `<span class="${up ? "chg-up" : "chg-down"} mv-chg">${up ? "+" : "−"}${Math.abs(x.chgPct).toFixed(1)}%</span></div>`;
+    if (pulse) {
+      const wanted = [["^AXJO","ASX 200"],["^GSPC","S&P 500"],["^IXIC","Nasdaq"],["AUDUSD=X","AUD/USD"]];
+      pulse.hidden = false;
+      pulse.innerHTML = wanted.map(([symbol,label]) => {
+        const q=quotes.find(x=>x.sym===symbol);
+        if(!q) return `<div class="pulse-card"><span class="pulse-label">${esc(label)}</span><strong>—</strong><small>Unavailable in this edition</small></div>`;
+        const hours=q.session==="regular"?"Regular hours at update":q.session==="outside"?"Outside regular hours":"";
+        return `<div class="pulse-card"><span class="pulse-label">${esc(label)}</span><strong>${fmtPrice(q)}</strong><span class="${changeClass(q.chgPct)} pulse-change">${change(q.chgPct)}</span>${quoteTime(q)?`<small>Quote: ${esc(quoteTime(q))}</small>`:""}${hours&&q.fmt!=="fx"?`<small>${hours}</small>`:""}</div>`;
       }).join("");
     }
+    if ($("mkt-body").tagName === "TBODY") {
+      $("mkt-body").innerHTML = quotes.map(q=>`<tr><td>${esc(q.label)}<span class="name">${esc(q.name)}</span></td><td class="r">${fmtPrice(q)}</td><td class="r ${changeClass(q.chgPct)}">${change(q.chgPct)}</td></tr>`).join("");
+      return;
+    }
+    const spark = q => {
+      const pts=Array.isArray(q.history)?q.history.filter(x=>Number.isFinite(x.price)&&Number.isFinite(Date.parse(x.date))):[];
+      if(pts.length<2)return '<span class="market-history-missing">30d chart unavailable</span>';
+      const span=Date.parse(pts.at(-1).date)-Date.parse(pts[0].date);
+      if(span<=0)return '';
+      const lo=Math.min(...pts.map(x=>x.price)),hi=Math.max(...pts.map(x=>x.price));
+      const coords=pts.map(x=>`${(2+116*(Date.parse(x.date)-Date.parse(pts[0].date))/span).toFixed(1)},${(hi>lo?30-28*(x.price-lo)/(hi-lo):16).toFixed(1)}`).join(" ");
+      const dir=pts.at(-1).price>=pts[0].price?"chg-up":"chg-down";
+      return `<div class="market-spark"><svg viewBox="0 0 120 32" role="img" aria-label="Price trend over past 30 calendar days, from ${esc(pts[0].date)} to ${esc(pts.at(-1).date)}" class="${dir}" preserveAspectRatio="none"><polyline points="${coords}" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg><small>30 days</small></div>`;
+    };
+    const range = q => {
+      if(!Number.isFinite(q.low52)||!Number.isFinite(q.high52)||q.high52<=q.low52)return "";
+      const pos=Math.max(0,Math.min(100,(q.price-q.low52)/(q.high52-q.low52)*100));
+      const format=price=>fmtPrice({...q,price});
+      return `<div class="market-range"><div class="range-heading"><span>52-week range</span><span>${format(q.low52)} – ${format(q.high52)}</span></div><div class="range-track" role="img" aria-label="Current price ${format(q.price)}, 52 week range ${format(q.low52)} to ${format(q.high52)}"><span style="left:${pos.toFixed(2)}%"></span></div></div>`;
+    };
+    const etfs=quotes.filter(q=>q.fmt==="aud");
+    $("mkt-body").innerHTML = etfs.length?etfs.map(q=>`<article class="market-watch-card"><div class="market-watch-top"><div><strong>${esc(q.label)}</strong><small>${esc(q.name)}</small></div><div class="market-price"><strong>${fmtPrice(q)}</strong><span class="${changeClass(q.chgPct)}">${change(q.chgPct)} session</span></div></div><div class="market-trends">${spark(q)}<dl class="market-returns">${[["1W",q.weekPct],["1M",q.monthPct],["YTD",q.ytdPct]].map(([label,v])=>`<div><dt>${label}</dt><dd class="${changeClass(v)}">${change(v)}</dd></div>`).join("")}</dl></div>${range(q)}${quoteTime(q)?`<small class="market-quote-time">Quote: ${esc(quoteTime(q))}</small>`:""}</article>`).join(""):'<p class="muted-cell">No ETF prices in this snapshot.</p>';
+    if (m.note) {
+      $("mkt-note").hidden = false;
+      $("mkt-note").innerHTML = `<b>Price context:</b> ${esc(m.note.replace(/ — the deepest discount on the watchlist\.?/, "."))}`;
+    }
+    const movers = Array.isArray(m.movers) ? m.movers.filter(item => Number.isFinite(item?.price) && Number.isFinite(item?.chgPct)) : [];
+    $("mkt-movers").hidden = false;
+    $("mkt-movers").innerHTML = '<h3 class="dashboard-heading">Big movers</h3>' + (movers.length?movers.map(x => {
+      const price = x.currency === "USD" ? `US$${x.price.toFixed(2)}` : `$${x.price.toFixed(2)}`;
+      return `<div class="mover"><span class="mv-name">${esc(x.name)} <span class="mv-mkt">${esc(x.market)}</span></span><span class="mv-price">${price}</span><span class="${changeClass(x.chgPct)} mv-chg">${change(x.chgPct)}</span></div>`;
+    }).join(""):'<p class="muted-cell">No large movers published in this snapshot.</p>');
   }
 
   let newsData = null;
@@ -1401,157 +1424,42 @@
     return { events: [...byId.values()], incomplete: pages.includes(null) };
   }
 
-  function recentSportScores(events) {
-    const finals = [...events.values()]
-      .filter(({ e, lg }) => (lg.type === "cricket" ? e.status : e.status?.type?.state) === "post")
-      .sort((a, b) => Date.parse(b.e.date) - Date.parse(a.e.date));
-    const results = [];
-    for (const { e, lg } of finals) {
-      const teams = lg.type === "cricket" ? e.competitors : e.competitions?.[0]?.competitors;
-      const scores = (teams || []).slice(0, 2).map(team => {
-        const name = team.team?.abbreviation || team.abbreviation || team.displayName;
-        const score = lg.key === "bbl" ? (team.score || "").split(" (")[0] : team.score;
-        return name && (Number.isFinite(score) || (typeof score === "string" && score.trim()))
-          ? name + " " + score : "";
-      });
-      if (scores.length === 2 && scores.every(Boolean)) results.push(scores.join(" · ") + " (final)");
-      if (results.length === 2) break;
-    }
-    return results;
+
+  let sportBoards = [], sportSelection = "overview";
+  let sportFavorites={afl:{id:"SYD",name:"Sydney Swans"}};
+  try{const saved=safeParse(localStorage.getItem("mb_sport_favorites_v1"));if(saved&&typeof saved==="object"&&!Array.isArray(saved))sportFavorites=saved;}catch{}
+  function renderSportFavorites(){
+    const list=$("sport-favorites");if(!list)return;
+    const favorites=sportBoards.flatMap(b=>{
+      const favorite=sportFavorites[b.lg.key];
+      if(!favorite?.name)return [];
+      const game=MorningBriefSportDashboard.favoriteGames(b,favorite)[0];
+      return game?[{b,favorite,game}]:[];
+    });
+    list.hidden=!favorites.length;
+    list.innerHTML=favorites.length?'<h3 class="dashboard-heading">My teams</h3>'+favorites.map(({b,favorite,game})=>`<button type="button" class="sport-agenda-row" data-sport-key="${esc(b.lg.key)}"><span><small>${esc(sportLabel(b.lg.key))} · ${esc(favorite.name)}</small><strong>${game?esc(game.result||game.title):"No matches in checked window"}</strong></span><span>${game?.state==="in"?'<b class="chg-up">LIVE</b>':game?.state==="pre"?esc(sportWhen(game.time)):game?"Final":""} ›</span></button>`).join(""):"";
+    list.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>showSport(b.dataset.sportKey,true)));
   }
-
-  async function loadSports() {
-    let anyLive = false, failed = 0;
-    const checkedEvents = new Map();
-
-    // Australia matches always; Ashes / World Cups by name; plus
-    // any international between two full-member nations so the section has
-    // life when Australia is between series.
-    async function cricketBlock(lg) {
-      const response = await fetch("https://site.web.api.espn.com/apis/personalized/v2/scoreboard/header?sport=cricket&lang=en&region=au");
-      if (!response.ok) throw new Error("Cricket scores unavailable");
-      const data = await response.json();
-      const leagues = data?.sports?.[0]?.leagues;
-      if (!Array.isArray(leagues)) throw new Error("Invalid cricket scores");
-      const evs = [];
-      await bbl; // only use generic BBL results if the dedicated feed had none
-      for (const l of leagues) {
-        if (bblAvailable && MorningBriefBbl.isLeague(l)) continue; // shown in its dedicated block
-        for (const e of l.events || []) evs.push({ e, league: l.name || "" });
-      }
-      const isAus = t => /^Australia( Women| A)?$/.test(t);
-      const isNation = t => CRICKET_NATIONS.some(n => t === n || t === n + " Women");
-      const marquee = /big bash|bbl|ashes|world cup|champions trophy/i;
-      const picked = evs.filter(({ e, league }) => {
-        const teams = (e.competitors || []).map(c => c.displayName || "");
-        return teams.some(isAus) || marquee.test(league + " " + (e.name || "")) ||
-          (teams.length >= 2 && teams.every(isNation));
-      }).sort((a, b) => Date.parse(a.e.date) - Date.parse(b.e.date));
-      if (!picked.length) return "";
-      if (picked.some(x => x.e.status === "in")) anyLive = true;
-      const post = picked.filter(x => x.e.status === "post").slice(-(lg.results || 3));
-      const rest = picked.filter(x => x.e.status !== "post").slice(0, lg.upcoming || 3);
-      const rows = [...post, ...rest].map(({ e, league }) => {
-        checkedEvents.set(String(e.id), { e, lg });
-        return cricketRow(e, league);
-      });
-      return `<div class="sport-league"><div class="sport-lg-label">${esc(lg.label)}</div><div class="wc-list">${rows.join("")}</div></div>`;
-    }
-
-    async function bblBlock() {
-      const label = "Big Bash League (BBL)";
-      const lg = { key: "bbl", label, type: "cricket" };
-      const shell = html => `<div class="sport-league"><div class="sport-lg-label">${label}</div>${html}</div>`;
-      const noData = '<div class="muted-cell">BBL scores and fixtures are temporarily unavailable.</div>';
-      try {
-        const { results, upcoming, incomplete } = await MorningBriefBbl.load(espnWindow);
-        if (!results.length && !upcoming.length) return incomplete ? shell(noData) : "";
-        bblAvailable = true;
-        const rows = (events, title) => events.length ? `<div class="sport-lg-label">${title}</div><div class="wc-list">${events.map(e => {
-          checkedEvents.set(e.id, { e, lg });
-          return cricketRow(e, "BBL");
-        }).join("")}</div>` : "";
-        return shell(rows(results, "Recent results") + rows(upcoming, "Upcoming games") +
-          (incomplete && (results.length < 2 || upcoming.length < 2) ? '<div class="muted-cell">Some BBL matches may be unavailable.</div>' : ""));
-      } catch {
-        return shell(noData);
-      }
-    }
-
-    let bblAvailable = false;
-    const bbl = bblBlock();
-    const blocks = await Promise.all((CFG.sports || []).map(async lg => {
-      if (lg.type === "cricket") {
-        try {
-          return await cricketBlock(lg);
-        } catch {
-          failed++;
-          return "";
-        }
-      }
-      const from = new Date(Date.now() - lg.pastH * 3600 * 1000);
-      const to = new Date(Date.now() + lg.futureD * 86400 * 1000);
-      const { events: all, incomplete } = await espnWindow(lg.path, from, to);
-      if (incomplete) failed++;
-      const isRace = lg.type === "race";
-      const when = e => Date.parse(isRace ? (raceComp(e).date || e.date) : e.date);
-      const state = isRace ? raceState : e => (e.status && e.status.type ? e.status.type.state : "pre");
-      const events = all
-        .filter(e => state(e) === "in" || (when(e) >= +from && when(e) <= +to))
-        .sort((a, b) => when(a) - when(b));
-      if (!events.length) return "";
-      if (events.some(e => state(e) === "in")) anyLive = true;
-
-      let rows;
-      if (lg.type === "race") {
-        const past = events.filter(e => state(e) === "post").slice(-1);
-        const next = events.filter(e => state(e) !== "post").slice(0, 1);
-        rows = [...past, ...next].map(raceRow);
-      } else {
-        const results = events.filter(e => state(e) === "post").slice(-(lg.results || 3));
-        const rest = events.filter(e => state(e) !== "post").slice(0, lg.upcoming || 4);
-        rows = [...results, ...rest].map(ev => {
-          checkedEvents.set(String(ev.id), { e: ev, lg });
-          return matchRow(ev);
-        });
-      }
-      if (!rows.length) return "";
-      return `<div class="sport-league"><div class="sport-lg-label">${esc(lg.label)}</div><div class="wc-list">${rows.join("")}</div></div>`;
-    }));
-
-    const html = [...blocks, await bbl].filter(Boolean).join("");
-    $("sport-section").hidden=false;
-    if (failed) {
-      const message = failed === 1 ? "One league check was incomplete." : failed + " league checks were incomplete.";
-      health("sport-health", message + " " + (sportsCheckedAt ? "Keeping results checked " + checkTime(sportsCheckedAt) + "." : "Some scores may be unavailable. Try again."));
-      sourceStatus("sport", sportsCheckedAt ? "saved" : "unavailable", message + (sportsCheckedAt ? " Showing results checked " + checkTime(sportsCheckedAt) + "." : " Available leagues are shown."));
-      if (sportsCheckedAt) {
-        $("sport-live").textContent = "";
-        return;
-      }
-    }
-    else {
-      sportsCheckedAt = new Date().toISOString();
-      health("sport-health", "");
-      sourceStatus("sport", "ready", "Checked " + checkTime(sportsCheckedAt) + ".");
-    }
-    $("sport-stamp").textContent=sportsCheckedAt?"ESPN · Checked "+checkTime(sportsCheckedAt):"ESPN · Incomplete source check";
-    $("sport-live").textContent = anyLive ? "· live" : "";
-    sportEvents.clear();
-    for (const [id, event] of checkedEvents) sportEvents.set(id, event);
-    $("sport-detail").hidden = !html;
-    if (!html) {
-      $("sport-glance").textContent = failed ? "Scores are unavailable." : "No matches in this period.";
-      $("sport-list").replaceChildren();
-      return;
-    }
-    const scores = recentSportScores(checkedEvents);
-    const summary = scores.length ? scores : ["No recent final scores."];
-    if (failed) summary.push("Some leagues are unavailable.");
-    $("sport-glance").textContent = summary.join("\n");
-    $("sport-list").innerHTML = html;
-
-    // tap a match to expand its detail panel (one open at a time)
+  function favoritePicker(board){
+    if(board.lg.type==="race")return;
+    const teams=MorningBriefSportDashboard.teamsForBoard(board),current=sportFavorites[board.lg.key];
+    const wrap=document.createElement("label");wrap.className="sport-favorite-picker";
+    const title=document.createElement("span");title.textContent="Follow team";
+    const control=document.createElement("select");control.append(new Option("No favourite team",""));
+    for(const t of teams)control.append(new Option(t.name,t.id));
+    if(current?.id&&!teams.some(t=>t.id===current.id))control.append(new Option(current.name+" (not in current window)",current.id));
+    control.value=current?.id||"";
+    control.addEventListener("change",()=>{
+      if(!control.value)delete sportFavorites[board.lg.key];
+      else{const team=teams.find(t=>t.id===control.value);if(team)sportFavorites[board.lg.key]=team;}
+      try{localStorage.setItem("mb_sport_favorites_v1",JSON.stringify(sportFavorites));}catch{}
+      renderSportFavorites();
+    });
+    wrap.append(title,control);$("sport-list").querySelector("h3")?.after(wrap);
+  }
+  const sportLabel = key => ({afl:"AFL",epl:"EPL",cricket:"Cricket",bbl:"BBL",f1:"F1"})[key] || key;
+  const sportWhen = time => new Date(time).toLocaleString("en-AU",{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+  function bindSportDetails() {
     $("sport-list").querySelectorAll(".wc-match[data-eid]").forEach(el => {
       el.addEventListener("click", async () => {
         const next = el.nextElementSibling;
@@ -1562,11 +1470,147 @@
         if (!reg) return;
         const div = document.createElement("div");
         div.className = "wc-detail";
-        div.innerHTML = `<div>Loading…</div>`;
+        div.innerHTML = "<div>Loading…</div>";
         el.after(div);
-        div.innerHTML = await buildMatchDetail(reg.e, reg.lg);
+        const result = await buildMatchDetail(reg.e, reg.lg);
+        if(div.isConnected)div.innerHTML=result;
       });
     });
+  }
+  function showSport(key,focus=false) {
+    sportSelection = key==="overview"||sportBoards.some(b=>b.lg.key===key)?key:"overview";
+    const overview = sportSelection==="overview";
+    $("sport-overview").hidden=!overview;
+    $("sport-list").hidden=overview;
+    for(const button of $("sport-nav").querySelectorAll("button")){
+      const active=button.dataset.sportKey===sportSelection;
+      button.setAttribute("aria-pressed",String(active));
+      if(active&&focus)button.focus({preventScroll:true});
+    }
+    if(!overview){
+      const b=sportBoards.find(b=>b.lg.key===sportSelection);
+      $("sport-list").innerHTML=`<h3 class="dashboard-heading">${esc(b.lg.label)}</h3>${b.html||`<p class="muted-cell">${b.incomplete?"Scores unavailable from the source.":"No results or fixtures in the checked window."}</p>`}`;
+      if(b.incomplete&&b.html)$("sport-list").insertAdjacentHTML("beforeend",'<p class="muted-cell">Some results may be unavailable.</p>');
+      favoritePicker(b);
+      bindSportDetails();
+    }else {$("sport-list").replaceChildren();renderSportFavorites();}
+    if(focus)$("sport-section").scrollIntoView({block:"start",behavior:"instant"});
+  }
+  function renderSportsDashboard(boards){
+    sportBoards=boards;
+    const {cards,agenda}=MorningBriefSportDashboard.summarize(boards);
+    const previous=document.activeElement?.dataset?.sportKey;
+    $("sport-nav").innerHTML=[{key:"overview",label:"Overview"},...cards].map(({key,label})=>`<button type="button" data-sport-key="${esc(key)}" aria-pressed="false">${esc(key==="overview"?label:sportLabel(key))}</button>`).join("");
+    $("sport-nav").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>showSport(b.dataset.sportKey,true)));
+    const result = (item,kind) => item?`<span class="sport-card-row"><small>${kind}</small><strong>${esc(item.result||item.title)}</strong>${kind==="Next"?`<span>${esc(sportWhen(item.time))}</span>`:""}</span>`:"";
+    const activeCard=c=>!!(c.latest||c.live.length||c.next);
+    $("sport-grid").innerHTML=[...cards].sort((a,b)=>Number(activeCard(b))-Number(activeCard(a))).map(c=>{
+      const live=c.live[0];
+      return `<button type="button" class="sport-card" data-sport-key="${esc(c.key)}" aria-label="View ${esc(c.label)} scores and fixtures"><span class="sport-card-title"><strong>${esc(sportLabel(c.key))}</strong><span>${live?"LIVE ›":"›"}</span></span>${live?result(live,"Live"):result(c.latest,"Latest result")}${result(c.next,"Next")}${!live&&!c.latest&&!c.next?`<span class="sport-card-empty">${c.incomplete?"Source unavailable":"No matches in window"}</span>`:""}${c.incomplete&&(live||c.latest||c.next)?'<small>Partial results</small>':""}</button>`;
+    }).join("");
+    $("sport-grid").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>showSport(b.dataset.sportKey,true)));
+    const today=MorningBriefSportDashboard.compactAgenda(agenda);
+    $("sport-today").innerHTML='<h3 class="dashboard-heading">On today · local time</h3>'+(today.length?today.map(e=>`<button type="button" class="sport-agenda-row" data-sport-key="${esc(e.key)}"><span><small>${esc(sportLabel(e.key))}</small><strong>${esc(e.result||e.title)}</strong></span><span>${e.state==="in"?'<b class="chg-up">LIVE</b>':esc(new Date(e.time).toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"}))} ›</span></button>`).join("")+(agenda.length>today.length?'<p class="dashboard-caption">'+(agenda.length-today.length)+' more games in the individual league views.</p>':""):'<p class="dashboard-caption">'+(boards.every(b=>b.incomplete)?'Today’s schedule could not be verified.':boards.some(b=>b.incomplete)?'No confirmed games today in available schedules.':'No live or upcoming games today in the checked schedules.')+'</p>');
+    $("sport-today").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>showSport(b.dataset.sportKey,true)));
+    showSport(sportSelection);
+    if(previous&&document.activeElement===document.body)$("sport-nav").querySelector('[aria-pressed="true"]')?.focus();
+  }
+  async function loadSports() {
+    let anyLive = false;
+    const checkedEvents = new Map();
+    const makeBoard=(lg,events=[],html="",incomplete=false)=>({lg,events,html,incomplete});
+    const rows=(events,heading,render,lg)=>events.length?`<h4 class="sport-group-heading">${heading}</h4><div class="wc-list">${events.map(e=>{
+      checkedEvents.set(String(e.id),{e,lg});return render(e);
+    }).join("")}</div>`:"";
+    const now=Date.now();
+    if(!window.MorningBriefSportDashboard){health("sport-health","Updating sports layout. Reopen the edition to load the new dashboard.");return;}
+    const bblLg={key:"bbl",label:"Big Bash League (BBL)",type:"cricket"};
+    let bblAvailable=false;
+    const bbl=(async()=>{
+      try{
+        const {results,upcoming,live=[],incomplete}=await MorningBriefBbl.load(espnWindow,now);
+        const all=[...results,...live,...upcoming];
+        if(all.length)bblAvailable=true;
+        if(live.length)anyLive=true;
+        const html=rows(live,"Live",e=>cricketRow(e,"BBL"),bblLg)+rows(results,"Recent results",e=>cricketRow(e,"BBL"),bblLg)+rows(upcoming,"Upcoming games",e=>cricketRow(e,"BBL"),bblLg);
+        return makeBoard(bblLg,all,html,incomplete);
+      }catch{return makeBoard(bblLg,[],"",true);}
+    })();
+    async function cricketBlock(lg){
+      const controller=new AbortController();
+      const timer=setTimeout(()=>controller.abort(),10000);
+      let response;
+      try{response=await fetch("https://site.web.api.espn.com/apis/personalized/v2/scoreboard/header?sport=cricket&lang=en&region=au",{signal:controller.signal});}
+      finally{clearTimeout(timer);}
+      if(!response.ok)throw new Error("Cricket scores unavailable");
+      const leagues=(await response.json())?.sports?.[0]?.leagues;
+      if(!Array.isArray(leagues))throw new Error("Invalid cricket scores");
+      await bbl;
+      const evs=leagues.filter(l=>!(bblAvailable&&MorningBriefBbl.isLeague(l))).flatMap(l=>(l.events||[]).map(e=>({e,league:l.name||""})));
+      const isAus=t=>/^Australia( Women| A)?$/.test(t);
+      const isNation=t=>CRICKET_NATIONS.some(n=>t===n||t===n+" Women");
+      const marquee=/big bash|bbl|ashes|world cup|champions trophy/i;
+      const picked=evs.filter(({e,league})=>{
+        const teams=(e.competitors||[]).map(c=>c.displayName||"");
+        return MorningBriefSportDashboard.normalize(e,lg)&&(teams.some(isAus)||marquee.test(league+" "+(e.name||""))||(teams.length>=2&&teams.every(isNation)));
+      }).sort((a,b)=>Date.parse(a.e.date)-Date.parse(b.e.date));
+      const labels=new Map(picked.map(({e,league})=>[String(e.id),league]));
+      const all=picked.map(x=>x.e);
+      const live=all.filter(e=>e.status==="in");
+      const post=all.filter(e=>e.status==="post").slice(-(lg.results||3)).reverse();
+      const pre=all.filter(e=>e.status==="pre"&&Date.parse(e.date)>=now).slice(0,lg.upcoming||3);
+      if(live.length)anyLive=true;
+      const render=e=>cricketRow(e,labels.get(String(e.id))||lg.label);
+      return makeBoard(lg,all,rows(live,"Live",render,lg)+rows(post,"Recent results",render,lg)+rows(pre,"Upcoming games",render,lg));
+    }
+    const blocks=await Promise.all((CFG.sports||[]).map(async lg=>{
+      try{
+        if(lg.type==="cricket")return await cricketBlock(lg);
+        const from=new Date(now-lg.pastH*3600000),to=new Date(now+lg.futureD*86400000);
+        const {events:all,incomplete}=await espnWindow(lg.path,from,to,10000);
+        const isRace=lg.type==="race";
+        const when=e=>Date.parse(isRace?(raceComp(e).date||e.date):e.date);
+        const state=e=>isRace?raceState(e):e.status?.type?.state;
+        const events=all.filter(e=>MorningBriefSportDashboard.normalize(e,lg)&&(state(e)==="in"||(when(e)>=+from&&when(e)<=+to))).sort((a,b)=>when(a)-when(b));
+        const live=events.filter(e=>state(e)==="in");
+        if(live.length)anyLive=true;
+        const post=events.filter(e=>state(e)==="post").slice(-(isRace?1:lg.results||3)).reverse();
+        const pre=events.filter(e=>state(e)==="pre"&&when(e)>=now).slice(0,isRace?1:lg.upcoming||4);
+        const render=isRace?raceRow:matchRow;
+        const html=rows(live,"Live",render,lg)+rows(post,"Recent results",render,lg)+rows(pre,"Upcoming games",render,lg);
+        return makeBoard(lg,events,html,incomplete);
+      }catch{return makeBoard(lg,[],"",true);}
+    }));
+    const bblBoard=await bbl;
+    const boards=[...blocks,bblBoard].sort((a,b)=>["afl","bbl","cricket","epl","f1"].indexOf(a.lg.key)-["afl","bbl","cricket","epl","f1"].indexOf(b.lg.key));
+    const failed=boards.filter(b=>b.incomplete).length;
+    $("sport-section").hidden=false;
+    if(failed){
+      const message=failed===1?"One league check was incomplete.":failed+" league checks were incomplete.";
+      health("sport-health",message+" "+(sportsCheckedAt?"Keeping results checked "+checkTime(sportsCheckedAt)+".":"Some scores may be unavailable. Try again."));
+      sourceStatus("sport",sportsCheckedAt?"saved":"unavailable",message+(sportsCheckedAt?" Showing results checked "+checkTime(sportsCheckedAt)+".":" Available leagues are shown."));
+      if(sportsCheckedAt){$("sport-live").textContent="";return;}
+    }else{
+      sportsCheckedAt=new Date().toISOString();
+      health("sport-health","");
+      sourceStatus("sport","ready","Checked "+checkTime(sportsCheckedAt)+".");
+    }
+    $("sport-stamp").textContent=sportsCheckedAt?"ESPN · Checked "+checkTime(sportsCheckedAt):"ESPN · Incomplete source check";
+    $("sport-live").textContent=anyLive?"· live":"";
+    sportEvents.clear();
+    for(const [id,event] of checkedEvents)sportEvents.set(id,event);
+    $("sport-detail").hidden=false;
+    const {cards}=MorningBriefSportDashboard.summarize(boards,now);
+    const summaries=cards.filter(c=>c.live.length||c.latest||c.next).slice(0,3).map(c=>{
+      const e=c.live[0]||c.latest||c.next;
+      return sportLabel(c.key)+" · "+(e.result||e.title)+(e.state==="pre"?" (next)":e.state==="in"?" (live)":" (final)");
+    });
+    $("sport-glance").textContent=summaries.length?summaries.join("\n"):failed?"Some scores unavailable.":"No matches in this period.";
+    if($("sport-nav"))renderSportsDashboard(boards);
+    else {
+      $("sport-list").innerHTML=boards.map(b=>b.html?`<div class="sport-league"><div class="sport-lg-label">${esc(b.lg.label)}</div>${b.html}</div>`:"").join("");
+      bindSportDetails();
+    }
   }
 
   // ------------------------------------------------------------ deadlines --
