@@ -14,6 +14,7 @@ import { curateEdition, routeArticle, NEWS_CATEGORIES, NEWS_LOOKBACK_HOURS, GOOD
 import { wordLesson, addPronunciation } from "./word-of-day.mjs";
 import { quoteSnapshot } from "./market-history.mjs";
 import { releaseWindow, selectRecentReleases, animeDate, RELEASE_WINDOW_DAYS } from "./releases.mjs";
+import { imdbRating, anilistRating, enrichReleaseRatings } from "./release-ratings.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -300,6 +301,8 @@ async function buildReleases() {
   const toRelease = x => ({
     title: x.name, year: (x.releaseInfo || "").slice(0, 4),
     rating: rating(x.imdbRating),
+    imdbId:x.id,
+    ratings:[imdbRating(x.id,x.imdbRating)].filter(Boolean),
     genres: (x.genres || x.genre || []).slice(0, 3),
     overview: blurb(x.description),
     released: typeof x.released==="string" ? x.released.slice(0,10) : null,
@@ -321,7 +324,7 @@ async function buildReleases() {
       // Include recently completed titles, not only currently airing ones.
       // A missing exact premiere date never qualifies.
       const q=`query { Page(perPage: 50) { media(type: ANIME, status_in: [RELEASING, FINISHED], format_in: [TV, ONA], startDate_greater: ${dateInt(window.after)}, startDate_lesser: ${dateInt(window.before)}, sort: START_DATE_DESC, popularity_greater: 3000) {
-        title { english romaji } averageScore startDate { year month day } genres description(asHtml: false)
+        id title { english romaji } averageScore stats { scoreDistribution { score amount } } startDate { year month day } genres description(asHtml: false)
       } } }`;
       const a=await fetchJson("https://graphql.anilist.co",{
         method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:q}),
@@ -331,13 +334,14 @@ async function buildReleases() {
         title:x.title?.english||x.title?.romaji,
         year:String(x.startDate?.year||""),
         rating:x.averageScore!=null?rating(x.averageScore/10):null,
+        ratings:[anilistRating(x)].filter(Boolean),
         genres:(x.genres||[]).slice(0,3),
         overview:blurb((x.description||"").split(/\n|<br>/)[0]),
         released:animeDate(x.startDate),
       }));
     }),
   ]);
-  return out;
+  return await enrichReleaseRatings(out,{request:fetchJson,omdbKey:process.env.OMDB_API_KEY||""});
 }
 
 // ------------------------------------------------------------------ deals --

@@ -225,6 +225,17 @@
     return card;
   }
 
+  function releaseRatings(item,key) {
+    if (Array.isArray(item.ratings)) return item.ratings.filter(r=>r && typeof r.source==="string" && typeof r.type==="string" &&
+      typeof r.score==="number" && Number.isFinite(r.score) && r.score>=0 &&
+      [10,100,"percent"].includes(r.scale) && r.score<=(r.scale==="percent"?100:r.scale));
+    // Cached editions predate the multi-source schema.
+    return typeof item.rating==="number"&&Number.isFinite(item.rating)?
+      [{source:key==="anime"?"AniList":"IMDb",type:key==="anime"?"Anime community":"Audience",score:item.rating,scale:10}]:[];
+  }
+  function releaseScore(r) {
+    return r.scale==="percent"?r.score+"%":(r.scale===10?r.score.toFixed(1):String(r.score))+"/"+r.scale;
+  }
   function releasePanel(releases, openDetails) {
     if (!releases || typeof releases !== "object") return null;
     // Old cached editions must not reintroduce the previous popular/old
@@ -259,23 +270,53 @@
         trigger.dataset.newsFocus = detailKey;
         const name = make("span", "news-release-name", item.title);
         name.append(make("span","news-release-date",dateLabel.format(new Date(item.released))));
-        trigger.append(name);
-        if (typeof item.rating === "number" && Number.isFinite(item.rating)) {
-          const score = make("span", "news-release-rating", item.rating.toFixed(1));
-          score.setAttribute("aria-label", "Rating " + item.rating.toFixed(1));
-          trigger.append(score);
+        const ratings=releaseRatings(item,key);
+        const summaryRatings=make("span","news-release-ratings");
+        if(!ratings.length)summaryRatings.append(make("span","news-release-unrated","No rating available"));
+        for(const r of ratings){
+          const badge=make("span","news-release-score");
+          badge.append(make("span","news-release-rating",releaseScore(r)),make("span","news-release-rating-label",r.source+" · "+r.type));
+          summaryRatings.append(badge);
         }
+        name.append(summaryRatings);
+        trigger.append(name);
         const description = make("div", "news-release-description");
         if (Array.isArray(item.genres) && item.genres.length) {
           description.append(make("p", "news-release-genres", item.genres.join(", ")));
         }
         description.append(make("p", "", item.overview || "No synopsis available."));
+        if(ratings.length){
+          const evidence=make("ul","news-release-rating-sources");
+          for(const r of ratings){
+            const row=make("li");const url=safeURL(r.url);
+            const label=r.source+" · "+(r.metric||r.type);
+            if(url){const link=make("a","",label);link.href=url;link.target="_blank";link.rel="noopener noreferrer";row.append(link);}
+            else row.append(make("span","",label));
+            if(Number.isInteger(r.count)&&r.count>0)row.append(make("span",""," · "+r.count.toLocaleString("en-AU")+" ratings"));
+            if(r.via)row.append(make("span",""," · via "+r.via));
+            evidence.append(row);
+          }
+          description.append(evidence);
+        }
         details.append(trigger, description);
         group.append(details);
       });
       board.append(group);
     }
-    panel.append(board, make("p", "news-release-source", "Dates are catalogue premieres, not streaming availability in Australia. Ratings are from IMDb and AniList when available."));
+    panel.append(board, make("p", "news-release-source", "Dates are catalogue premieres, not Australian streaming availability. Audience and anime-community ratings are user scores; critic scores are not blended with them. Rotten Tomatoes is the percentage of positive critics, not an average score."));
+    const credit=make("p","news-release-source");
+    if(groups.some(([key,,items])=>items.some(item=>releaseRatings(item,key).some(r=>r.source==="TVmaze")))){
+      const tv=make("a","","TVmaze");tv.href="https://www.tvmaze.com/api";tv.target="_blank";tv.rel="noopener noreferrer";
+      const license=make("a","","CC BY-SA 4.0");license.href="https://creativecommons.org/licenses/by-sa/4.0/";license.target="_blank";license.rel="noopener noreferrer";
+      credit.append(tv,document.createTextNode(" rating data (selected and reformatted) is licensed under "),license,document.createTextNode(". "));
+    }
+    if(groups.some(([key,,items])=>items.some(item=>releaseRatings(item,key).some(r=>r.via==="OMDb")))){
+      const od=make("a","","OMDb");od.href="https://www.omdbapi.com/";od.target="_blank";od.rel="noopener noreferrer";
+      const license=make("a","","CC BY-NC 4.0");license.href="https://creativecommons.org/licenses/by-nc/4.0/";license.target="_blank";license.rel="noopener noreferrer";
+      credit.append(od,document.createTextNode(" rating data via "),license,document.createTextNode("."));
+    }
+    if(credit.childNodes.length)panel.append(credit);
+    if(releases.ratingProviders?.omdb==="not configured")panel.append(make("p","news-release-source","Critic-rating feed not connected yet."));
     return panel;
   }
 

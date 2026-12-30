@@ -440,6 +440,36 @@
   font-variant-numeric: tabular-nums;
 }
 
+:is(#page-news,#releases-section) .news-release-ratings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .7rem;
+  margin-top: .3rem;
+}
+:is(#page-news,#releases-section) .news-release-score {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem;
+  font-size: .75rem;
+}
+:is(#page-news,#releases-section) .news-release-rating-label,
+:is(#page-news,#releases-section) .news-release-unrated {
+  font-weight: 500;
+  font-size: .70rem;
+  color: var(--ink-soft,#4b5964);
+}
+:is(#page-news,#releases-section) .news-release-rating-sources {
+  list-style: none;
+  padding: .3rem 0 0;
+  margin: 0;
+  font-size: .75rem;
+}
+:is(#page-news,#releases-section) .news-release-rating-sources a,
+:is(#page-news,#releases-section) .news-release-source a {
+  color: var(--edition-accent,#a34e2b);
+  text-decoration: underline;
+}
 :is(#page-news,#releases-section) .news-release-description {
   margin-block: 0 0.7rem;
   font: 500 0.83rem / 1.5 var(--edition-sans, system-ui, sans-serif);
