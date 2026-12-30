@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T00:50:07.349Z",
+ "generatedAt": "2026-12-30T00:59:04.396Z",
  "markets": {
   "items": [
    {
@@ -17,55 +17,64 @@
     "label": "BGBL",
     "name": "Global Shares ETF",
     "fmt": "aud",
-    "price": 89.58,
-    "chgPct": -0.12264738366811329,
+    "price": 89.57,
+    "chgPct": -0.13379689836072137,
     "high52": 89.63,
-    "off52": -0.055784893450850345
+    "off52": -0.06694187214102676
    },
    {
     "sym": "A200.AX",
     "label": "A200",
     "name": "Australia 200 ETF",
     "fmt": "aud",
-    "price": 151.6,
-    "chgPct": -0.23690885625259755,
+    "price": 151.56,
+    "chgPct": -0.26323157159395044,
     "high52": 155.03,
-    "off52": -2.2124750048377777
+    "off52": -2.2382764626201372
    },
    {
     "sym": "NDQ.AX",
     "label": "NDQ",
     "name": "NASDAQ 100 ETF",
     "fmt": "aud",
-    "price": 62.1,
-    "chgPct": -0.49671502671051904,
+    "price": 62.12,
+    "chgPct": -0.4646688801812857,
     "high52": 65.18,
-    "off52": -4.725375882172454
+    "off52": -4.694691623197313
    },
    {
     "sym": "SEMI.AX",
     "label": "SEMI",
     "name": "Semiconductor ETF",
     "fmt": "aud",
-    "price": 31.15,
-    "chgPct": -1.8897637795275635,
+    "price": 31.2,
+    "chgPct": -1.7322834645669316,
     "high52": 47.78,
-    "off52": -34.80535789033068
+    "off52": -34.70071159480955
    },
    {
     "sym": "AUDUSD=X",
     "label": "AUD/USD",
     "name": "Exchange rate",
     "fmt": "fx",
-    "price": 0.6499,
-    "chgPct": -0.2410034168800374,
+    "price": 0.6503,
+    "chgPct": -0.17960381904461106,
     "high52": 0.7277,
-    "off52": -10.691218908891024
+    "off52": -10.636251202418583
    }
   ],
   "failed": [],
   "note": "SEMI is 35% below its 52-week high ($47.78) — the deepest discount on the watchlist.",
-  "movers": []
+  "movers": [
+   {
+    "sym": "TCL.AX",
+    "name": "Transurban",
+    "market": "ASX",
+    "price": 14.925,
+    "currency": "AUD",
+    "chgPct": -2.514698948821697
+   }
+  ]
  },
  "news": {
   "mode": "basic",
@@ -1137,37 +1146,37 @@
    }
   ],
   "sourcesOk": [
-   "The Age",
-   "ABC News",
    "Crikey",
+   "The Age",
+   "Ars Technica",
+   "The Conversation",
+   "AFR",
+   "Fox News",
+   "ABC News",
+   "Fox News Politics",
+   "ABC Business",
+   "Variety",
+   "Fox Business",
+   "The Verge",
+   "Deadline",
+   "The Age Business",
    "BBC World",
    "The Age Federal Politics",
-   "7News",
-   "Fox News",
-   "Fox News Politics",
-   "The Conversation",
    "BBC Tech",
-   "The Verge",
-   "The Age Business",
-   "Ars Technica",
-   "ABC Business",
-   "AFR",
-   "Fox Business",
-   "Variety",
-   "Good Good Good",
-   "Good News Network",
-   "Deadline",
    "Reasons to be Cheerful",
    "Screen Rant",
    "Anime News Network",
+   "Daily Mail Australia",
+   "Good News Network",
    "SBS News",
-   "Daily Mail Australia"
+   "Good Good Good",
+   "7News"
   ],
   "sourcesFailed": [
    "Guardian Australia",
-   "Guardian AU Politics",
    "Guardian Tech",
    "Guardian AU Business",
+   "Guardian AU Politics",
    "Guardian Film"
   ]
  },
@@ -1363,7 +1372,7 @@
   {
    "title": "[PC, Epic] Free - The Survivalists @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/991046",
-   "votes": 162,
+   "votes": 163,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798556561000
@@ -1371,7 +1380,7 @@
   {
    "title": "Keji Pens, Exercise Book, Highlighters, Sharpener, Eraser, Pencil Case $0.10 Each + Del ($0 C&C/In-Store/OnePass) @ Officeworks",
    "link": "https://www.ozbargain.com.au/node/991029",
-   "votes": 152,
+   "votes": 155,
    "neg": 0,
    "category": "Home & Garden",
    "ts": 1798541458000
@@ -1379,7 +1388,7 @@
   {
    "title": "$2 off $15, $4 off $30, $8 off $65, $15 off $120, $27 off $215, $39 off $319, $55 off $449 Spend (in USD) @ AliExpress",
    "link": "https://www.ozbargain.com.au/node/991011",
-   "votes": 125,
+   "votes": 127,
    "neg": 0,
    "category": "Other",
    "ts": 1798523296000
@@ -1387,7 +1396,7 @@
   {
    "title": "Under Armour 195 Basketball $5 + Shipping ($0 Click & Collect) @ Rebel",
    "link": "https://www.ozbargain.com.au/node/991012",
-   "votes": 88,
+   "votes": 89,
    "neg": 0,
    "category": "Sports & Outdoors",
    "ts": 1798524434000
@@ -1395,7 +1404,7 @@
   {
    "title": "30 Chicken Nuggets for $10 Pickup @ KFC (Online/App Order Required)",
    "link": "https://www.ozbargain.com.au/node/991016",
-   "votes": 81,
+   "votes": 82,
    "neg": 0,
    "category": "Dining & Takeaway",
    "ts": 1798526326000
@@ -1403,7 +1412,7 @@
   {
    "title": "Pay with PayPal for US$14 off US$140 Spend @ AliExpress",
    "link": "https://www.ozbargain.com.au/node/991025",
-   "votes": 70,
+   "votes": 71,
    "neg": 0,
    "category": "Other",
    "ts": 1798537820000
@@ -1411,7 +1420,7 @@
   {
    "title": "[eBook] Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/991042",
-   "votes": 68,
+   "votes": 69,
    "neg": 0,
    "category": "Books & Magazines",
    "ts": 1798551955000
@@ -1435,7 +1444,7 @@
   {
    "title": "[Switch 2] Star Fox $69 (RRP $99.95) Delivered @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/991017",
-   "votes": 53,
+   "votes": 54,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798526382000
@@ -1451,31 +1460,31 @@
   {
    "title": "Philips Hue Akari LED Down Light $59 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings | Delivered @ Amazon AU (OOS)",
    "link": "https://www.ozbargain.com.au/node/991028",
-   "votes": 42,
+   "votes": 43,
    "neg": 0,
    "category": "Electrical & Electronics",
    "ts": 1798541261000
   },
   {
-   "title": "Logitech G515 Lightspeed TKL Wireless Gaming Keyboard, Black/White $125 (RRP $269) Delivered @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/991000",
-   "votes": 33,
-   "neg": 1,
-   "category": "Computing",
-   "ts": 1798517202000
-  },
-  {
    "title": "Liquorland 20% Cashback ($40 Cap) + 10% Apple Pay Bonus Cashback ($25 Cap) @ ShopBack",
    "link": "https://www.ozbargain.com.au/node/991052",
-   "votes": 30,
+   "votes": 33,
    "neg": 0,
    "category": "Alcohol",
    "ts": 1798577462000
   },
   {
+   "title": "Logitech G515 Lightspeed TKL Wireless Gaming Keyboard, Black/White $125 (RRP $269) Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/991000",
+   "votes": 34,
+   "neg": 1,
+   "category": "Computing",
+   "ts": 1798517202000
+  },
+  {
    "title": "[Switch] Limbo $1.75 @ Nintendo eShop",
    "link": "https://www.ozbargain.com.au/node/990988",
-   "votes": 28,
+   "votes": 29,
    "neg": 0,
    "category": "Gaming",
    "ts": 1798513374000
