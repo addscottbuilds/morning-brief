@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import Parser from "rss-parser";
 import { clusterCategory, isEditorialItem } from "./news-clustering.mjs";
-import { curateEdition, routeArticle, NEWS_LOOKBACK_HOURS, GOOD_NEWS_LOOKBACK_HOURS } from "./news-curation.mjs";
+import { curateEdition, routeArticle, NEWS_CATEGORIES, NEWS_LOOKBACK_HOURS, GOOD_NEWS_LOOKBACK_HOURS } from "./news-curation.mjs";
 import { wordLesson, addPronunciation } from "./word-of-day.mjs";
 import { quoteSnapshot } from "./market-history.mjs";
 
@@ -96,14 +96,7 @@ async function buildMarkets() {
 // Lean tags follow common media-bias ratings (AllSides-style). Feeds fail
 // gracefully — a dead feed is skipped and reported in sourcesFailed.
 // A source section supplies candidate topics; each event is published once.
-const CATEGORIES = [
-  { key: "top", label: "Top" },
-  { key: "politics", label: "Politics" },
-  { key: "tech", label: "Tech" },
-  { key: "business", label: "Business" },
-  { key: "good", label: "Good News" },
-  { key: "entertainment", label: "Entertainment" },
-];
+const CATEGORIES = NEWS_CATEGORIES;
 
 const FEEDS = [
   // Top stories
@@ -126,6 +119,19 @@ const FEEDS = [
   { outlet: "BBC Tech", lean: "centre", cat: "tech", url: "https://feeds.bbci.co.uk/news/technology/rss.xml" },
   { outlet: "Ars Technica", lean: "centre", cat: "tech", url: "https://feeds.arstechnica.com/arstechnica/index" },
   { outlet: "The Verge", lean: "centre", cat: "tech", url: "https://www.theverge.com/rss/index.xml" },
+  // Dedicated engineering/research reporting. Specialist labels describe
+  // subject expertise, not a political position or independent verification.
+  { outlet: "Interesting Engineering Energy", lean: "specialist", cat: "tech", url: "https://interestingengineering.com/feed/energy" },
+  { outlet: "Interesting Engineering Robotics", lean: "specialist", cat: "tech", url: "https://interestingengineering.com/feed/ai-and-robotics" },
+  { outlet: "IEEE Spectrum", lean: "specialist", cat: "tech", url: "https://spectrum.ieee.org/feeds/feed.rss" },
+  { outlet: "Phys.org Physics", lean: "specialist", cat: "tech", url: "https://phys.org/rss-feed/physics-news/" },
+  { outlet: "Phys.org Space", lean: "specialist", cat: "tech", url: "https://phys.org/rss-feed/space-news/space-exploration/" },
+  { outlet: "Tech Xplore Spotlight", lean: "specialist", cat: "tech", url: "https://techxplore.com/rss-feed/breaking/" },
+  { outlet: "Tech Xplore Energy", lean: "specialist", cat: "tech", url: "https://techxplore.com/rss-feed/energy-green-tech-news/" },
+  { outlet: "Tech Xplore Materials", lean: "specialist", cat: "tech", url: "https://techxplore.com/rss-feed/materials-manufacturing-news/" },
+  { outlet: "Tech Xplore Robotics", lean: "specialist", cat: "tech", url: "https://techxplore.com/rss-feed/robotics-news/" },
+  { outlet: "MIT News Research", lean: "institutional", cat: "tech", url: "https://news.mit.edu/rss/research" },
+  { outlet: "NASA JPL", lean: "institutional", cat: "tech", url: "https://www.jpl.nasa.gov/feeds/news/" },
   // Business
   { outlet: "Guardian AU Business", lean: "left", cat: "business", url: "https://www.theguardian.com/au/business/rss" },
   { outlet: "The Age Business", lean: "left", cat: "business", url: "https://www.theage.com.au/rss/business.xml" },
@@ -137,12 +143,7 @@ const FEEDS = [
   { outlet: "Good News Network", lean: "centre", cat: "good", url: "https://www.goodnewsnetwork.org/feed/" },
   { outlet: "Reasons to be Cheerful", lean: "centre", cat: "good", url: "https://reasonstobecheerful.world/feed/" },
   { outlet: "Good Good Good", lean: "centre", cat: "good", url: "https://www.goodgoodgood.co/articles/rss.xml" },
-  // Entertainment: movies, shows, anime
-  { outlet: "Variety", lean: "centre", cat: "entertainment", url: "https://variety.com/feed/" },
-  { outlet: "Deadline", lean: "centre", cat: "entertainment", url: "https://deadline.com/feed/" },
-  { outlet: "Screen Rant", lean: "centre", cat: "entertainment", url: "https://screenrant.com/feed/" },
-  { outlet: "Anime News Network", lean: "centre", cat: "entertainment", url: "https://www.animenewsnetwork.com/all/rss.xml" },
-  { outlet: "Guardian Film", lean: "left", cat: "entertainment", url: "https://www.theguardian.com/film/rss" },
+
 ];
 
 // Feed text is often HTML inside XML, so entities like &#8217; and &amp;
@@ -237,9 +238,9 @@ async function buildNews() {
         const item = {
           outlet: f.outlet, lean: f.lean,
           title: stripHtml(it.title).slice(0, 200),
-          desc: stripHtml(it.contentSnippet || it.content || it.summary).slice(0, 400),
+          desc: stripHtml(["specialist", "institutional"].includes(f.lean) ? (it.contentSnippet || it.summary) : (it.contentSnippet || it.content || it.summary)).slice(0, 400),
           link: /^https?:\/\//i.test(it.link || "") ? it.link : "", ts, // no javascript: hrefs
-          img: itemImage(it, f.outlet),
+          img: ["specialist", "institutional"].includes(f.lean) ? null : itemImage(it, f.outlet),
         };
         if (isEditorialItem(item)) {
           items.push({ ...item, nativeCategory: f.cat, categories: routeArticle(item, f.cat) });
@@ -540,7 +541,7 @@ async function enrichWithClaudeBatch(client, stories) {
     },
   };
 
-  const prompt = `You are the neutral editor of a personal morning news brief. Below are today's top story clusters, each with coverage from outlets tagged by their general editorial lean (left / centre / right).
+  const prompt = `You are the neutral editor of a personal morning news brief. Below are today's top story clusters, each with coverage from outlets tagged by their general editorial lean (left / centre / right) or as specialist / institutional sources without a political lean rating. Treat institutional statements as the named source’s claims, and distinguish a tested result from a proposed or future advance.
 
 For each story, return:
 - "headline": a short, strictly neutral headline (no loaded language from either side).

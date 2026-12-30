@@ -14,8 +14,8 @@
   <link rel="icon" sizes="192x192" href="icons/sunrise-192.png">
   <script src="js/edition-theme.js"></script>
   <link rel="stylesheet" href="css/edition-base.css">
-  <link rel="stylesheet" href="css/edition.css?v=48">
-  <link rel="stylesheet" href="css/news-redesign.css?v=49">
+  <link rel="stylesheet" href="css/edition.css?v=49">
+  <link rel="stylesheet" href="css/news-redesign.css?v=50">
   <link rel="stylesheet" href="css/games-redesign.css">
 </head>
 <body>
@@ -46,7 +46,7 @@
         <details class="source-help">
           <summary>How we show sources</summary>
           <p id="news-mode"></p>
-          <p>Summaries are generated or excerpted from a publisher. Read the original reporting for the full account. Outlet labels describe broad editorial positions. They do not rate individual articles.</p>
+          <p>Summaries are generated or excerpted from a publisher. Read the original reporting for the full account. Political outlet labels describe broad editorial positions. Specialist and research sources are source types, not political ratings.</p>
         </details>
       </section>
     </div>
@@ -234,6 +234,7 @@
       <div class="today-extras" id="today-extras" hidden>
         <button type="button" class="today-shortcut" id="today-markets" data-more-section="markets-section" aria-haspopup="dialog"><strong>Markets</strong><span></span></button>
         <button type="button" class="today-shortcut" id="today-sport" data-more-section="sport-section" aria-haspopup="dialog"><strong>Sport</strong><span></span></button>
+        <button type="button" class="today-shortcut" id="today-releases" data-more-section="releases-section" aria-haspopup="dialog"><strong>Recently Released</strong><span>Movies, TV and anime</span></button>
       </div>
     </div>
   </div>
@@ -303,6 +304,7 @@
     <h3>Explore</h3>
     <button type="button" class="menu-choice" data-more-section="markets-section">Markets</button>
     <button type="button" class="menu-choice" data-more-section="sport-section">Sport</button>
+    <button type="button" class="menu-choice" data-more-section="releases-section">Recently Released</button>
     <button type="button" class="menu-choice" data-more-section="wotd-section">Word of the Day</button>
     <button type="button" class="menu-choice" data-more-section="cg-section" hidden>Commonwealth Games</button>
     <button type="button" class="menu-choice" id="more-deals">Deals</button>
@@ -311,7 +313,11 @@
     <button type="button" class="menu-choice" id="more-settings">Settings</button>
   </div>
 </dialog>
-<div id="section-bank" hidden></div>
+<div id="section-bank" hidden>
+  <section id="releases-section" aria-label="Recently Released">
+    <div id="release-board"><h2>Recently Released</h2><p class="muted-cell">Checking the latest edition…</p></div>
+  </section>
+</div>
 <dialog class="sheet edition-sheet" id="sheet-section" aria-labelledby="more-section-title">
   <div class="wrap sheet-wrap">
     <div class="sheet-head"><button type="button" id="back-to-more" class="edition-link" aria-label="Back to More">← More</button><button type="button" class="sheet-close" aria-label="Close details">×</button></div>
@@ -367,7 +373,7 @@
         <label><input type="radio" name="appearance" value="night"><span>Night</span></label>
       </div>
     </fieldset>
-    <div class="set-group"><h2 class="set-h">Today</h2><label class="today-summaries"><input type="checkbox" id="show-today-summaries"> Show Markets and Sport at the bottom of Today</label><ol id="section-order"></ol><button class="page-link" id="reset-order">Reset section order</button><p id="order-feedback" role="status"></p></div><div class="set-group">
+    <div class="set-group"><h2 class="set-h">Today</h2><label class="today-summaries"><input type="checkbox" id="show-today-summaries"> Show Markets, Sport and Recently Released at the bottom of Today</label><ol id="section-order"></ol><button class="page-link" id="reset-order">Reset section order</button><p id="order-feedback" role="status"></p></div><div class="set-group">
       <div class="set-h">Notifications</div>
       <button class="page-link" id="push-btn">🔔 Set up the morning notification</button>
       <div class="sub-note" id="push-note" hidden></div>
@@ -385,10 +391,10 @@
 </dialog>
 
 <script src="js/config.js"></script>
-<script src="js/news-redesign.js?v=47"></script>
+<script src="js/news-redesign.js?v=48"></script>
 <script src="js/bbl.js?v=2"></script>
 <script src="js/sport-dashboard.js?v=2"></script>
-<script src="js/edition-app.js?v=49"></script>
+<script src="js/edition-app.js?v=50"></script>
 <script src="js/wordle-edition.js"></script>
 <script src="js/crossword-edition.js"></script>
 <script src="js/connections.js"></script>

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {curateCategory, routeArticle, curateEdition, GOOD_NEWS_LOOKBACK_HOURS} from "../scripts/news-curation.mjs";
+import {curateCategory, routeArticle, curateEdition, GOOD_NEWS_LOOKBACK_HOURS, NEWS_CATEGORIES} from "../scripts/news-curation.mjs";
 
 const now = Date.parse("2026-12-23T20:12:00Z");
 let id=0;
@@ -64,7 +64,8 @@ test("Boxing Day: relevant single-source stories survive headline-only and 24-ho
     story("I tried a $300 Negroni and unfortunately it’s very good",{age:6,summary:"A cocktail tasting, not a technology story."}),
     story("Here are 25 thoughtful digital gifts you can still pick up before Christmas",{age:30,summary:"Shopping deals on technology."}),
   ];
-  assert.deepEqual(new Set(curateCategory(stories,"tech",now)),new Set(stories.slice(0,4)));
+  assert.deepEqual(new Set(curateCategory(stories,"tech",now)),new Set([stories[1],stories[3]]));
+  assert.deepEqual(new Set(curateCategory(stories,"ai",now)),new Set([stories[0],stories[2]]));
 });
 test("Boxing Day: ordinary sport reporting does not become Good News",()=>{
   const team=story("Pat Cummins and Josh Hazlewood confirmed starters as Aussies make four changes for Boxing Day Test",{age:20,summary:"The two bowlers are in Australia's cricket XI."});
@@ -81,13 +82,13 @@ test("source count alone cannot determine age, relevance or filler eligibility",
   }
 });
 test("48-hour fallback never displaces a full budget of current stories",()=>{
-  const fresh=Array.from({length:8},(_,i)=>story("AI research discovers new result "+i,{age:5}));
+  const fresh=Array.from({length:8},(_,i)=>story("Engineers develop new thermal cooling system "+i,{age:5}));
   const older=story("National space mission announced",{age:42,outlets:3});
   assert.deepEqual(new Set(curateCategory([...fresh,older],"tech",now)),new Set(fresh));
   assert.ok(curateCategory([older],"tech",now).includes(older));
 });
 test("clear general-news technology belongs in a topical tab; ordinary sport and incidental references should not reroute",()=>{
-  assert.deepEqual(routeArticle({title:"AI models solve a new research problem",desc:"Research advance"},"top"),["top","tech"]);
+  assert.deepEqual(routeArticle({title:"AI models solve a new research problem",desc:"Research advance"},"top"),["top","ai"]);
   assert.deepEqual(routeArticle({title:"Australia confirms Boxing Day Test lineup",desc:"New cricket team"},"top"),["top"]);
   assert.deepEqual(routeArticle({title:"An Australian scientist discusses a family holiday",desc:"Related articles: AI models announced"},"top"),["top"]);
   assert.deepEqual(routeArticle({title:"Family explores a new cafe",desc:"A relative works in AI research"},"top"),["top"]);
@@ -98,7 +99,7 @@ test("single-source significant news can extend the busy-day budget",()=>{
 });
 
 import {clusterCategory} from "../scripts/news-clustering.mjs";
-const tabs = ["top","politics","tech","business","good","entertainment"].map(key=>({key,label:key}));
+const tabs = NEWS_CATEGORIES;
 function article(title, nativeCategory, desc="", {outlet="ABC News",link,age=1}={}) {
   return { title, desc, nativeCategory, categories:routeArticle({title,desc},nativeCategory), outlet,
     lean:"centre", link:link||"https://example.com/"+id++, ts:now-age*3600000 };
@@ -124,7 +125,8 @@ test("global grouping: Top wins, keeps sources from all sections, Tech backfills
   const selected=tab(e,"top").find(s=>s.headline===top.title);
   assert.ok(selected);
   assert.equal(selected.sources.length,2);
-  assert.equal(tab(e,"tech").length,8);
+  assert.equal(tab(e,"tech").length,6);
+  assert.equal(tab(e,"ai").length,2);
   assert.ok(!tab(e,"tech").some(s=>s.headline===top.title));
   assert.ok(!tab(e,"politics").some(s=>s.headline===top.title));
   assert.equal(new Set(e.flatMap(c=>c.stories.map(s=>s.id))).size,e.flatMap(c=>c.stories).length);
@@ -257,7 +259,8 @@ test("Politics requires government action or public-policy substance rather than
 test("Tech favours engineering, science and meaningful AI/security developments without shopping or incidental AI",()=>{
   const positive=[story("Scientists turned fish cells into lasers"),story("Engineers develop hydrogel packaging to protect fragile goods"),story("Astronauts restore cooling to International Space Station"),story("Anthropic turns off cybersecurity test after AI scanned users’ desktops"),story("New AI tool spots heart inflammation years before symptoms")];
   const negative=[story("Amazon slashes 57 per cent off steam mop in Boxing Day sale"),story("Band members reconciled with the help of ChatGPT"),story("Military strikes put key energy shipping routes at risk"),story("New smartphone game ends service in February"),story("A celebrity's boyfriend discusses AI at a restaurant")];
-  assert.deepEqual(new Set(curateCategory([...positive,...negative],"tech",now)),new Set(positive));
+  assert.deepEqual(new Set(curateCategory([...positive,...negative],"tech",now)),new Set(positive.slice(0,3)));
+  assert.deepEqual(new Set(curateCategory([...positive,...negative],"ai",now)),new Set(positive.slice(3)));
 });
 test("Business admits concrete industry, household and macro developments, not celebrity bankruptcy or personal anecdotes",()=>{
   const positive=[story("Australian steel tariffs rise after government review"),story("Lithium producer caps year of asset sales with $97m tax bill"),story("Flat Boxing Day sales signal weaker consumer spending"),story("Central bank cuts interest rates")];
@@ -313,15 +316,15 @@ test("Dec 30–31: topical mentions do not admit ranked fiction, athlete comment
     story("I left Australia after two years in 'survival mode'. Here's what I wish someone had warned me about - from cost of living to visas"),
     story("Australian supermarket takes cheeky swipe at major chains amid cybersecurity attacks"),
   ];
-  for(const cat of ["top","tech","politics"]) assert.deepEqual(curateCategory(bad,cat,now),[],cat);
+  for(const cat of ["top","tech","ai","politics"]) assert.deepEqual(curateCategory(bad,cat,now),[],cat);
   const controls=[
     story("Anthropic pulls hidden tracking code after user backlash",{summary:"The tool covertly sent user security settings back to Anthropic."}),
     story("Scientists tested a new AI model to detect heart inflammation"),
     story("Prime minister condemns military action in a UN security council meeting"),
     story("New Australian housing policy proposal"),
   ];
-  assert.ok(curateCategory(controls,"tech",now).includes(controls[0]));
-  assert.ok(curateCategory(controls,"tech",now).includes(controls[1]));
+  assert.ok(curateCategory(controls,"ai",now).includes(controls[0]));
+  assert.ok(curateCategory(controls,"ai",now).includes(controls[1]));
   assert.ok(curateCategory(controls,"top",now).includes(controls[2]));
   assert.ok(curateCategory(controls,"top",now).includes(controls[3]));
 });
@@ -355,7 +358,7 @@ test("actual research outranks a forecast and crowd criticism is not governmenta
   const progress=story("Scientists tested a new AI model to detect heart inflammation");
   const comment=story("‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by voters");
   const survey=story("New poll shows voters support a national housing policy");
-  const tech=curateCategory([future,progress],"tech",now);
+  const tech=curateCategory([future,progress],"ai",now);
   assert.equal(tech[0],progress);
   assert.ok(!curateCategory([comment],"politics",now).length);
   assert.ok(curateCategory([survey],"politics",now).length);
@@ -364,6 +367,76 @@ test("AI executive scandal and labour-market report don't pad the technology des
   const scandal=story("Meta AI boss apologises for using slur and calling humans stupid in leaked audio");
   const jobs=story("UK jobs being devoured by AI, says boss of recruitment firm Reed",{summary:"Job advertisements fell sharply over four years."});
   const engineering=story("Engineers develop AI model that reduces labour costs in a factory");
-  assert.deepEqual(curateCategory([scandal,jobs,engineering],"tech",now),[engineering]);
+  assert.deepEqual(curateCategory([scandal,jobs,engineering],"ai",now),[engineering]);
+  assert.deepEqual(curateCategory([scandal,jobs,engineering],"tech",now),[]);
   assert.ok(curateCategory([jobs],"business",now).includes(jobs));
+});
+
+test("Dec 30 SWORD fusion testing is a real engineering development, not a claim of electricity generation",()=>{
+  const fusion=story("China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing",{summary:"The institute reported a tenfold increase in particle flux for testing plasma-facing materials in future fusion reactors."});
+  const robotic=story("Robot fingertips can sense a sticky note's weight and tighten their grip as a glass fills",{summary:"Engineers demonstrated a new compliant tactile sensor in a real gripping test."});
+  const material=story("Gold electrodes stretch to triple their original length with barely any change in resistance",{summary:"In experiments the researchers demonstrated a stretchable conductive electrode."});
+  const entertainment=story("5 science fiction movies featuring fusion reactors better than Star Wars");
+  const speculative=story("Fusion reactor could power homes one day",{summary:"A company hopes to construct a plant eventually."});
+  const result=curateCategory([fusion,robotic,material,entertainment,speculative],"tech",now);
+  assert.ok(result.includes(fusion));
+  assert.ok(result.includes(robotic));
+  assert.ok(result.includes(material));
+  assert.ok(!result.includes(entertainment));
+  assert.ok(!result.includes(speculative));
+  assert.ok(routeArticle({title:fusion.headline,desc:fusion.summary},"tech").includes("tech"));
+});
+test("a narrow, fresh engineering result holds its own in a heavy AI news pool, without adding a quota",()=>{
+  const fusion=story("SWORD plasma device boosts particle flux 10× for fusion reactor testing",{summary:"Researchers report the test platform achieved a tenfold increase in particle flux."});
+  const energy=story("Particle-packing design boosts the performance of solid-state batteries",{summary:"Scientists demonstrated improved capacity in laboratory tests."});
+  const materials=story("Gold electrodes stretch to triple their original length",{summary:"Engineers demonstrated conductivity even while stretching electrodes."});
+  const space=story("NASA builds new heat shield for a spacecraft mission");
+  const ai=Array.from({length:30},(_,i)=>story("OpenAI launches AI model feature "+i,{outlets:2}));
+  const selected=curateCategory([...ai,fusion,energy,materials,space],"tech",now);
+  assert.ok(selected.includes(fusion));
+  assert.ok(selected.includes(energy));
+  assert.ok(selected.includes(materials));
+  assert.ok(selected.includes(space));
+  assert.ok(selected.length<=10);
+  assert.ok(!selected.some(s=>ai.includes(s)));
+  assert.ok(curateCategory([...ai,fusion,energy,materials,space],"ai",now).every(s=>ai.includes(s)));
+});
+test("engineering outlook lists, retail hype and institutional announcements are not experiments",()=>{
+  const features=[story("11 Engineering Milestones to Expect in 2027",{summary:"A list of projected future milestones."}),story("Fusion reactor shopping deals for hobbyists"),story("New quantum technology leader appointed at university")];
+  assert.ok(!curateCategory(features,"tech",now).includes(features[0]));
+});
+
+test("future wind-farm power estimates are distinct from a connected operational milestone in Good News",()=>{
+ const planned=story("Giant 1.1 GW offshore wind farm with 72 turbines to power 1.4 million Scottish homes",{summary:"The wind farm is located off Scotland's east coast."});
+ const actual=story("New offshore wind farm starts powering 1 million homes",{summary:"The project has been connected to the grid and started generating power."});
+ assert.ok(!curateCategory([planned],"good",now).length);
+ assert.ok(curateCategory([actual],"good",now).includes(actual));
+});
+test("sponsored feed articles don't become engineering breakthroughs",()=>{
+ const sponsor=story("AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",{summary:"This article is brought to you by Spotfire. Learn about their product."});
+ assert.ok(!curateCategory([sponsor],"tech",now).length);
+});
+
+test("AI and engineering desks are separate, with no Entertainment news category",()=>{
+  assert.deepEqual(NEWS_CATEGORIES.map(c=>c.key),["top","politics","ai","tech","business","good"]);
+  const ai=story("Google unveils an on-device language model",{summary:"The new AI model is designed to run on mobile hardware."});
+  const research=story("AI-assisted robot gripper handles delicate microelectronic components",{summary:"Engineers demonstrated a compliant gripper in a prototype test."});
+  const energy=story("SWORD plasma device boosts particle flux 10× for fusion reactor testing");
+  const space=story("NASA builds new heat shield for a spacecraft mission");
+  assert.ok(curateCategory([ai,research,energy,space],"ai",now).includes(ai));
+  assert.ok(!curateCategory([ai,research,energy,space],"tech",now).includes(ai));
+  assert.deepEqual(new Set(curateCategory([ai,research,energy,space],"tech",now)),new Set([research,energy,space]));
+  assert.deepEqual(routeArticle({title:"AI models solve a new research problem",desc:"Research advance"},"top"),["top","ai"]);
+});
+test("core AI source still compares multiple reports but cannot also fill the engineering tab",()=>{
+  const a=article("Anthropic launches new AI model for complex reasoning","tech","The company released a new model.",{outlet:"Ars Technica"});
+  const b=article(a.title,"ai",a.desc,{outlet:"BBC Tech"});
+  const engineering=article("New battery cooling system tested in laboratory","tech","A laboratory prototype improved temperature regulation.");
+  const movie=article("Netflix unveils a new television series","entertainment","The franchise is renewed.");
+  const e=edition([a,b,engineering,movie]);
+  assert.equal(tab(e,"ai").length,1);
+  assert.equal(tab(e,"ai")[0].sources.length,2);
+  assert.ok(!tab(e,"tech").some(s=>s.headline===a.title));
+  assert.ok(tab(e,"tech").some(s=>s.headline===engineering.title));
+  assert.ok(!e.some(c=>c.key==="entertainment"));
 });

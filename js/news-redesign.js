@@ -18,6 +18,8 @@
     ["left", "Left-leaning outlet"],
     ["centre", "Centre outlet"],
     ["right", "Right-leaning outlet"],
+    ["specialist", "Specialist outlet"],
+    ["institutional", "Research institution"],
   ]);
 
   function make(tag, className, text) {
@@ -162,7 +164,7 @@
       sources.forEach(source => list.append(sourceItem(source, key)));
       body.append(list);
       if (sources.some(source => outletLabels.has(source.lean))) {
-        body.append(make("p", "news-coverage-note", "Outlet groupings are approximate and do not rate individual articles."));
+        body.append(make("p", "news-coverage-note", "Political groupings are approximate and do not rate individual articles. Specialist and research sources are source types, not political ratings."));
       }
     }
 
@@ -230,7 +232,7 @@
     if (!groups.length) return null;
 
     const panel = make("section", "news-releases");
-    const title = make("h2", "news-release-heading", "Recent releases");
+    const title = make("h2", "news-release-heading", "Recently Released");
     title.id = "news-releases-title";
     panel.setAttribute("aria-labelledby", title.id);
     panel.append(title);
@@ -265,8 +267,17 @@
       });
       board.append(group);
     }
-    panel.append(board, make("p", "news-release-source", "Ratings come from IMDb for movies and TV, and AniList for anime."));
+    panel.append(board, make("p", "news-release-source", "Ratings come from IMDb for movies and TV, and AniList for anime. Recent titles first; popular picks may fill gaps."));
     return panel;
+  }
+
+  function renderReleaseBoard({list,releases}) {
+    const openDetails=new Set(Array.from(list.querySelectorAll("details[open][data-news-detail]"),d=>d.dataset.newsDetail));
+    const focused=list.contains(document.activeElement)?document.activeElement.dataset.newsFocus:"";
+    const panel=releasePanel(releases,openDetails);
+    if(panel)list.replaceChildren(panel);
+    else list.replaceChildren(make("h2","","Recently Released"),make("p","muted-cell","No recent releases are available in this edition."));
+    if(focused)Array.from(list.querySelectorAll("[data-news-focus]")).find(el=>el.dataset.newsFocus===focused)?.focus({preventScroll:true});
   }
 
   function render({ list, status, category, mode, newIds, releases }) {
@@ -328,5 +339,5 @@
     return true;
   }
 
-  window.MorningBriefNews = { render, showUnavailable, openStory, summaryAttribution, renderImage };
+  window.MorningBriefNews = { render, renderReleaseBoard, showUnavailable, openStory, summaryAttribution, renderImage };
 })();

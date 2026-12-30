@@ -14,6 +14,38 @@ const techSubject = /\b(?:ai|(?:large |on-device )?language models?|artificial i
 const techDevelopment = /\b(?:launch\w*|unveil\w*|releas\w*|introduc\w*|announc\w*|develop\w*|discover\w*|demonstrat\w*|test\w*|experiment\w*|study|studies|research|observ\w*|detect\w*|invent\w*|innovati\w*|prototype\w*|patent\w*|breakthrough|milestone|record|restore\w*|repair\w*|upgrad\w*|patch\w*|overhaul|design|measure\w*|reduce\w*|improv\w*|recover\w*|capture\w*|turn\w*|survive\w*|build\w*|manufactur\w*|ban\w*|regulat\w*|court|policy|export|law|chip|data breach|cyber\w*|hack\w*|vulnerab\w*|security|privacy|safety|scandal|charges?|jobs|founder myth|model\w*|electri\w*|energy storage|conservation)\b/i;
 const techSpecific = /\b(?:ai (?:model|agent|chip|system|research|tool|software|assistant|company|developer|code|infrastructure|hardware|answer)\w*|(?:large |on-device )?language models?|artificial intelligence|openai|chatgpt|anthropic|claude|gemini|nvidia|semiconductor\w*|(?:export|ai|memory) chips?|chip (?:crunch|shortage|law|exports?|smuggl\w*)|smart glasses|robot\w*|spacecraft|spaceflight|exoplanet\w*|satellit\w*|quantum(?: computing| computer| sensor| technology| processor| research| physics)?|cyber\w*|data breach|scientific (?:research|discovery)|electric vehicles?|evs|(?:space|space station) (?:mission|repair)|spacewalk\w*|astronaut\w*|nasa|spacex|hydrogel|ct scanner\w*|floating drones?|lasers?|energy storage|(?:robotic|robot) gripper)\b/i;
 const scienceAction = /\b(?:scientists?|researchers?|engineers?|astronomers?|archaeologists?|astronauts?)\b[^|.!?]{0,70}\b(?:discover\w*|uncover\w*|develop\w*|demonstrat\w*|restore\w*|repair\w*|test\w*|turn\w*|invent\w*|measure\w*|find\w*|observ\w*|achiev\w*|protect\w*)\b/i;
+// Prefer a concrete engineering or research development over a topical
+// word, prediction or promotional announcement. Domains are distinct
+// so one field (especially AI) cannot crowd out the rest of the shortlist.
+const scienceDomains = [
+  ["fusion", /\b(?:nuclear fusion|fusion (?:reactor|power|energy|plasma|technology)|tokamak\w*|stellarator\w*|artificial sun|plasma (?:device|confinement|test\w*|reactor|experiment)|particle flux|high[- ]temperature superconduct\w*)\b/i],
+  ["robotics", /\b(?:robot\w*|humanoid\w*|actuator\w*|haptic\w*|machine vision|autonomous (?:navigation|robot\w*)|driverless (?:mining|trucks?|vehicles?)|soft robotics|prosthet\w*)\b/i],
+  ["space", /\b(?:spacecraft|spaceflight|space exploration|space missions?|spacewalk\w*|satellit\w*|exoplanet\w*|nasa|jpl|artemis|mars (?:mission|rover)|moon (?:mission|base)|telescope\w*|astronom\w*)\b/i],
+  ["energy", /\b(?:battery|batteries|solid[- ]state (?:battery|batteries|electrolyte\w*)|sodium[- ]ion|lithium[- ]ion|energy storage|electroly[sz]\w*|hydrogen produc\w*|fuel cells?|solar (?:cells?|panel\w*|energy|plant)|photovoltaic\w*|wind (?:farm|turbine\w*|power)|grid[- ]scale|power grid|heat pumps?|geothermal|compressed air energy|energy efficiency)\b/i],
+  ["materials", /\b(?:materials science|metamaterial\w*|nanomaterial\w*|nanofiber\w*|nanofibre\w*|graphene|hydrogel|ceramic\w*|polymer\w*|alloy\w*|superconduct\w*|flexible electronic\w*|rare earth magnets?|3d print\w*|additive manufactur\w*|composite materials?|semiconductor materials?|electrode\w*|carbon fibers?|carbon fibres?)\b/i],
+  ["physics", /\b(?:quantum (?:comput\w*|sensor\w*|physics|device\w*|state\w*|entanglement|error correction|technolog\w*)|qubits?|particle physics|dark matter|gravitational wave\w*|neutrino\w*|exotic particles?|quarks?|photon\w*|laser\w*|magnetic whirlwinds?)\b/i],
+  ["medical-tech", /\b(?:medical (?:devices?|implant\w*|imaging)|medical robot\w*|ct scanner\w*|photon[- ]counting|prosthe\w*|biotechnolog\w*|biosensor\w*|implant\w*|drug delivery|gene edit\w*)\b/i],
+  ["engineering", /\b(?:semiconductor\w*|microfluidic\w*|microchip\w*|analog chips?|photonic\w*|transistor\w*|led\b|electromechanic\w*|electric motor\w*|power electronics|thermal management|cryogenic propellant\w*|heat shield\w*|manufacturing process\w*|aerodynamics|airflow|fluid dynamics|navier[- ]stokes|turbulen\w*|flight turbulence|weather forecast\w*)\b/i],
+];
+const researchContext=/\b(?:research\w*|scientist\w*|engineer\w*|experiment\w*|technolog\w*|device\w*|prototype\w*|material\w*|test\w*|study|studies|system\w*|design\w*|discover\w*|method|technique|breakthrough|innovation)\b/i;
+const observedProgress=/\b(?:achiev\w*|demonstrat\w*|test\w*|experiment\w*|measur\w*|built|builds?|fabricat\w*|develop\w*|design\w*|invent\w*|discover\w*|detect\w*|observ\w*|confirm\w*|report\w*|shows?|reveal\w*|boost\w*|increas\w*|improv\w*|reduc\w*|cut\w*|stretch\w*|sustain\w*|operat\w*|withstand\w*|delivers?|deliveries|deploy\w*|restor\w*|repair\w*|successfully|install\w*|launch\w*|sets? (?:a |the )?(?:new |world )?record|record[- ]breaking|prototype\w*|milestone|breakthrough)\b/i;
+const strongEvidence=/\b(?:experiment\w*|demonstrat\w*|measur\w*|tested|prototype\w*|successfully|trial results?|peer[- ]reviewed|record[- ]breaking|world record|first successful|achiev\w*|sustain\w*|increas\w*|boost\w*|reduc\w*)\b/i;
+const measurement=/\b\d+(?:[.,]\d+)?\s*(?:×|x\b|times\b|fold\b|%|per cent\b|percent\b|[kmgt]?w(?:h)?\b|seconds?\b|minutes?\b|hours?\b|degrees?\b|tesla\b|micromet\w*|nanomet\w*|mhz\b|ghz\b)/i;
+function physicalScienceEvidence(h,lead) {
+  const titleTopic=scienceDomains.find(([,pattern])=>pattern.test(h));
+  const detailTopic=scienceDomains.find(([,pattern])=>pattern.test(lead));
+  const topic=titleTopic?.[0]||(researchContext.test(h)?detailTopic?.[0]:"")||"";
+  // A list, future promise, opinion or policy proposal alone isn't a
+  // scientific result. Genuine early-stage tests remain useful when the
+  // excerpt describes what was actually done.
+  const demonstrated=/\b(?:tested|demonstrated|measured|achieved|built|operated|successfully|trial (?:showed|found)|results? (?:showed|found|demonstrated)|experiment (?:showed|found|demonstrated)|researchers (?:found|observed|developed)|first plasma)\b/i.test(h+" "+lead);
+  const futureOnly=/\b(?:could|may|might|aims? to|hopes? to|plans? to|promises?|will|expected to)\b/i.test(h)&&!demonstrated;
+  const civicOnly=/\b(?:election|parliament|bill|politicians?|sanctions?|tariffs?|stock price|shares|gossip|sale prices?)\b/i.test(h)&&!strongEvidence.test(h+" "+lead);
+  const weapons=/\b(?:weapon\w*|missile\w*|attack drones?|ballistic|fire control|warhead\w*)\b/i.test(h);
+  const advance=!!topic&&!futureOnly&&!civicOnly&&!weapons&&(observedProgress.test(h)||(researchContext.test(h)&&observedProgress.test(lead)));
+  const measured=advance&&(measurement.test(h+" "+lead)||/\b(?:tenfold|double[sd]?|doubles|triple[sd]?|triples|world record|record[- ]breaking|first successful)\b/i.test(h+" "+lead));
+  return {scienceTopic:topic,scienceAdvance:advance,measuredAdvance:measured};
+}
 const media = /\b(?:film\w*|movie\w*|cinema|director\w*|actors?|actress\w*|netflix|hbo|television|tv (?:show|series|adaptation)|anime|manga|studio\w*|disney|warner bros|streaming|oscars?|box office|cinemascore|opening weekend|broadway|series|premiere\w*|season \d+|cast|screenplay|franchise|video game\w*|theat(?:re|er))\b/i;
 const mediaEvent = /\b(?:releas\w*|premiere\w*|renew\w*|cancel\w*|announce\w*|debut\w*|adaptat\w*|gets? (?:a |\d+(?:st|nd|rd|th) )?season|gets? \d+(?:st|nd|rd|th) season|(?:new|next|final|\d+(?:st|nd|rd|th)) season|(?:new|official|first) trailer|stream\w*|box office|cinemascore|opening weekend|ratings|viewers?|million views|award\w*|oscar\w*|festival|filming|production|greenlit|acquisition|merger|budget|delays?|cast\w*|sets? [^|.!?]{0,25}date|launch\w*|record\w*|tops? [^|.!?]{0,25}(?:charts?|top 10)|earn\w* (?:million|billion))\b/i;
 const mediaMajor = /\b(?:box office|ratings|\d+(?:\.\d+)?\s*million (?:global )?(?:views|viewers)|record[- ]breaking|oscars?|golden globes|academy awards|film festival|acquisition|merger|industry|renew\w*|cancel\w*|greenlit|(?:\d+(?:st|nd|rd|th)|new|next|final) season|gets? \d+(?:st|nd|rd|th) season|premiere\w*|release date|adaptation|new (?:film|movie|series)|(?:streams?|debuts?|premieres?) [^|.!?]{0,65}(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}|trailers? (?:reveals?|unveils?) [^|.!?]{0,40}(?:debut|release)|(?:anime|series|film) (?:announced|announces|to debut|gets\b)|broadway)\b/i;
@@ -54,7 +86,8 @@ const personal = /\b(?:myki|public transport|housing (?:crisis|market|affordabil
 // because it mentions a company, researcher or title in passing.
 export function editorialEvidence(title, excerpt = "") {
   const h=String(title||""), lead=String(excerpt||""), t=h+" | "+lead;
-  const isLocal=match(local,t), isCommercial=match(commercial,h)||retailOfferHeadline(h), isEvergreen=match(evergreen,h)||rankedFeature(h);
+  const science=physicalScienceEvidence(h,lead);
+  const isLocal=match(local,t), isCommercial=match(commercial,h)||retailOfferHeadline(h), isEvergreen=match(evergreen,h)||rankedFeature(h)||/\bonly have \d+ days? left to watch\b/i.test(h)||/^\s*\d+\s+(?:[\w-]+\s+){0,5}(?:milestones|trends|predictions|innovations)\b[^|.!?]{0,60}\b(?:to expect|to watch|in 20\d\d)\b/i.test(h);
   // A public official or institution can act on an issue. A private pundit,
   // anecdote or retailer commenting on it is not itself the public event.
   const privateCommentary=(match(sportRole,t)&&match(personalReaction,h))||
@@ -65,6 +98,8 @@ export function editorialEvidence(title, excerpt = "") {
   const marketWrap=match(stockWrap,h);
   const executiveScandal=/\b(?:boss|chief|executive|founder|ceo)\b/i.test(h)&&/\bapologi[sz]\w*\b/i.test(h)&&/\b(?:slur|insult\w*|offensive comments?|leaked audio|calling (?:humans|people) [^|.!?]{0,35})\b/i.test(h);
   const labourImpact=/\b(?:jobs?|employment|workforce|labou?r market)\b/i.test(h)&&/\b(?:devour\w*|displac\w*|replac\w*|job cuts?|job losses?|drop\w*|fall\w*|eliminat\w*)\b/i.test(h)&&/\b(?:recruitment firm|job advert\w*|employment data|labou?r market|job listings)\b/i.test(t);
+  const administrativeScience=/\b(?:project (?:ends?|concludes?|wraps? up) with (?:a |the )?final (?:report|film)|honou?r awards?|award nominations?|named head|new faculty members?|fellowships?|teen mentors?)\b/i.test(h);
+  const sponsorship=/^\s*(?:this (?:article|content) is brought to you by|sponsored content|paid partnership|advertisement|advertorial)\b/i.test(lead);
   const nonTechnicalHiring=/\b(?:offers? up to|hiring|job (?:ad|advertisement|opening)|seeks?)\b/i.test(h)&&/\b(?:communications|public relations|rapid[- ]response|press officer|media relations)\b/i.test(t);
   const gossip=match(entertainmentGossip,h)||/\b(?:[’']s affair|affair with|fashion tutorial|romantic liaison)\b/i.test(h), rhetoricOnly=match(rhetoric,h);
   const hasPolicy=match(policy,h) || (match(institutions,h) && match(policy,lead));
@@ -79,10 +114,18 @@ export function editorialEvidence(title, excerpt = "") {
   const macro=match(economy,h) || (match(/\b(?:economy|economic|bank|market|cost|housing|tax|trade|retail|investment|industry|rates?)\b/i,h) && match(economy,lead));
   const corp=(match(corporate,h)&&match(corporateEvent,h)) || (match(corporate,h)&&match(corporateEvent,lead)&&match(/\b(?:business|company|industry|shares|stocks|bank|firm|airline|manufacturer|operator|producer|retailer|chain|lithium|coles|woolworths|qantas)\b/i,h));
   const isBusiness=(macro||corp||marketWrap||labourImpact)&&!personalAnecdote&&!nonTechnicalHiring;
-  const directTech=!marketWrap&&!executiveScandal&&!labourImpact&&!nonTechnicalHiring&&!gossip&&!isCommercial&&!isEvergreen&&!promoReaction&&(match(techSpecific,h) || (match(techSubject,h) && match(techDevelopment,t)) || match(scienceAction,h));
+  const directTech=!marketWrap&&!executiveScandal&&!labourImpact&&!nonTechnicalHiring&&!gossip&&!isCommercial&&!isEvergreen&&!promoReaction&&(match(techSpecific,h) || (match(techSubject,h) && match(techDevelopment,t)) || match(scienceAction,h)||science.scienceAdvance);
   const techContext=match(techSpecific,lead) && match(/\b(?:technology|tech|device|science|medical|research|innovation|engineering|energy|privacy|data|digital|satellite|space|comput\w*|network|system|design|equipment|electric|vaccine)\b/i,h) && match(techDevelopment,t);
   const incidentalAI=match(/\b(?:with (?:the )?help of|helped (?:me|him|her) (?:write|plan)|reconcil\w*|ripped to shreds)\b/i,h) && !match(/\b(?:research|study|test|model|feature|system|code|software|tool|release|patch|regulation|security|patent|hack)\b/i,h);
   const isTech=(directTech||techContext)&&!incidentalAI&&!marketWrap&&!executiveScandal&&!labourImpact&&!nonTechnicalHiring&&!gossip&&!isCommercial&&!isEvergreen&&!promoReaction && !(match(/\b(?:legal chief|leadership team|chief legal officer|board appointment)\b/i,h)&&!match(/\b(?:ai|cyber|semiconductor|engineering|software|hardware)\b/i,h));
+  // AI now has its own desk. Classify the subject, not merely whether
+  // AI was mentioned in a science article. An application to a real
+  // physical engineering / research problem belongs in the Tech desk.
+  const aiTerms=/\b(?:ai|artificial intelligence|machine learning|neural networks?|(?:large |on-device )?language models?|llms?|generative (?:ai|models?)|chatbots?|chatgpt|openai|anthropic|claude|gemini|deepseek|grok|nvidia|jensen huang|copilot|ai agents?)\b/i;
+  const coreAI=/\b(?:ai (?:models?|agents?|chatbots?|chips?|accelerators?|training|inference|systems?|research|assistants?|code|infrastructure|safety|companies)|(?:large |on-device )?language models?|llms?|generative ai|chatbots?)\b/i;
+  const aiContext=aiTerms.test(lead)&&/\b(?:models?|algorithms?|chatbots?|assistants?|training|inference|chips?|software|agents?|founder myth|technology|computing|platform)\b/i.test(h);
+  const scienceFirst=!!science.scienceTopic&&(science.scienceAdvance||/\b(?:fusion|robot\w*|airflow|turbulen\w*|batter\w*|material\w*|satellit\w*|spacecraft|grid|sensor\w*|aerodynamic\w*)\b/i.test(h))&&!coreAI.test(h);
+  const isAI=isTech&&!scienceFirst&&(aiTerms.test(h)||aiContext);
   const film=match(media,h) || (match(media,lead)&&match(/\b(?:cast|premiere|debut|show|series|franchise|film|movie|trailer|season|adaptation|streaming|director)\b/i,h));
   const mediaNews=film && (match(mediaEvent,h)||match(mediaEvent,lead));
   const importantMedia=mediaNews&&match(mediaMajor,h);
@@ -97,5 +140,5 @@ export function editorialEvidence(title, excerpt = "") {
   const speculativeScience=match(/\b(?:truth about|may reveal|could reveal|mystery of|could be)\b/i,h)&&!match(/\b(?:developed|demonstrated|confirmed|approved|tested)\b/i,h);
   const majorPolicy=hasPolicy&&!courtOnly&&!privateDispute&&(!match(/\b(?:polls?|opinion|analysis)\b/i,h)||match(/\b(?:new poll|polling shows|election result|election victory|votes? count)\b/i,h));
   const top=!privateCommentary&&!personalAnecdote&&!promoReaction&&!isEvergreen&&!nonTechnicalHiring&&any(majorPolicy,internationalImpact,safety,macro&&!routineMarket&&!marketWrap,majorScience&&!speculativeScience,match(/\b(?:major|national) defence spending|\b(?:new|major) (?:defence|defense) budget\b/i,h),match(personal,h)&&match(/\b(?:chang\w*|announce\w*|end\w*|new|lock in|warn\w*|rise|fall|cuts?|reform\w*|crisis)\b/i,h),landmarkSport,match(landmark,h)&&any(macro,corp,majorScience));
-  return {isLocal,isCommercial,isEvergreen,gossip,rhetoricOnly,privateCommentary,personalAnecdote,promoReaction,marketWrap,executiveScandal,labourImpact,nonTechnicalHiring,forecastOnly,hasPolicy,majorPolicy,governmentAction,diplomacy,internationalImpact,macro,corp,isPolitical,isBusiness,isTech,directTech,majorScience,mediaNews,importantMedia,anime,minorShow:match(showMinor,h),minorIncident,safety,publicImpact,landmarkSport,top,personal:match(personal,h),landmark:match(landmark,h),sportsOnly:match(sportsOnly,h)};
+  return {...science,isLocal,isCommercial,isEvergreen,gossip,rhetoricOnly,privateCommentary,personalAnecdote,promoReaction,marketWrap,executiveScandal,labourImpact,administrativeScience,sponsorship,nonTechnicalHiring,forecastOnly,hasPolicy,majorPolicy,governmentAction,diplomacy,internationalImpact,macro,corp,isPolitical,isBusiness,isTech,isAI,scienceFirst,directTech,majorScience,mediaNews,importantMedia,anime,minorShow:match(showMinor,h),minorIncident,safety,publicImpact,landmarkSport,top,personal:match(personal,h),landmark:match(landmark,h),sportsOnly:match(sportsOnly,h)};
 }

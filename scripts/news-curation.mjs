@@ -7,9 +7,15 @@ export const NEWS_LOOKBACK_HOURS = 48;
 // A quieter positive-news desk can draw on recent meaningful developments
 // from the past week, but only after exhausting the usual current pool.
 export const GOOD_NEWS_LOOKBACK_HOURS = 7 * 24;
+export const NEWS_CATEGORIES = [
+  {key:"top",label:"Top"},{key:"politics",label:"Politics"},
+  {key:"ai",label:"AI"},{key:"tech",label:"Tech"},
+  {key:"business",label:"Business"},{key:"good",label:"Good News"},
+];
 const POLICY = {
   top: { target: 12, busyDay: 16, minimum: 4.5 },
   politics: { target: 7, busyDay: 9, minimum: 4 },
+  ai: { target: 6, busyDay: 8, minimum: 4 },
   tech: { target: 8, busyDay: 10, minimum: 4 },
   business: { target: 7, busyDay: 9, minimum: 4 },
   good: { target: 7, busyDay: 9, minimum: 4 },
@@ -60,6 +66,10 @@ function blockedGood(title, desc) {
 function positiveOutcome(title, desc) {
   const headline = String(title || ""), lead = goodLead(desc);
   if (blockedGood(headline, lead)) return false;
+  // A planned generation capacity is not a positive outcome until a
+  // concrete installation, connection or operational milestone is reported.
+  if (/\b(?:to power|will power|set to power|expected to power|aims? to power)\b/i.test(headline) &&
+      !/\b(?:begins? generating|starts? generating|started generating|first power|first electricity|connected to (?:the )?grid|commissioned|operational|installation (?:complete|completed)|opened|starts? operations?)\b/i.test(headline+" "+lead)) return false;
   // A metaphorical rescue in a cricket recap is not a human achievement.
   if ((sport.test(headline.replace(/olympic[- ]sized/gi, "")) || /\b(?:with (?:the )?bat|second test|first test|third test|fourth test|fifth test|test innings|wickets?)\b/i.test(headline)) && !/\b(?:world record|olympic record|paralympic record|(?:becomes?|crowned) (?:the |a )?(?:world|olympic|paralympic) champion|donat(?:e[sd]?|ion[s]?))\b/i.test(headline)) return false;
   // Prefer an explicit positive development. The lead can establish one if
@@ -85,7 +95,7 @@ export function routeArticle(item, nativeCategory) {
   const title=String(item.title || ""), lead=leadText(item.desc);
   const e = editorialEvidence(title, lead);
   for (const [key, relevant] of Object.entries({
-    tech: e.isTech, politics: e.isPolitical, business: e.isBusiness,
+    ai: e.isAI, tech: e.isTech && !e.isAI, politics: e.isPolitical, business: e.isBusiness,
     entertainment: e.mediaNews
   })) if (relevant) categories.add(key);
   // Major specialist stories may deserve Top even if they did not enter a
@@ -110,9 +120,10 @@ function scoreStory(story, category, now) {
   const e = {...primary};
   // Subject/impact evidence can be reported better by another publisher.
   // Adverse quality flags remain tied to the headline actually shown.
-  for (const key of ["isLocal","hasPolicy","majorPolicy","governmentAction","diplomacy","internationalImpact","macro","corp","isPolitical","isBusiness","isTech","directTech","majorScience","mediaNews","importantMedia","safety","publicImpact","landmarkSport","top","personal","landmark"]) {
+  for (const key of ["isLocal","hasPolicy","majorPolicy","governmentAction","diplomacy","internationalImpact","macro","corp","isPolitical","isBusiness","isTech","directTech","scienceAdvance","measuredAdvance","majorScience","mediaNews","importantMedia","safety","publicImpact","landmarkSport","top","personal","landmark"]) {
     e[key] ||= otherReports.some(report=>report[key]);
   }
+  const aiStory=primary.isAI || (!primary.scienceFirst && otherReports.some(report=>report.isAI));
   const local = e.isLocal;
   const significant = e.publicImpact || e.safety || e.majorPolicy || e.landmark;
   const scale = e.landmark;
@@ -124,14 +135,15 @@ function scoreStory(story, category, now) {
   // not a news event. Explicit commercial offers, lists and personal gossip
   // stop here; real consumer/industry policy coverage is not an offer.
   if (evergreenTitle(title) || (primary.isCommercial && !(e.personal && /\b(?:myki|public transport|government rebate)\b/i.test(title))) || primary.isEvergreen ||
-      primary.gossip || primary.personalAnecdote || primary.nonTechnicalHiring || (lowSignal.test(title) && category !== "good" && !e.publicImpact) ||
+      primary.gossip || primary.sponsorship || primary.personalAnecdote || primary.nonTechnicalHiring || (lowSignal.test(title) && category !== "good" && !e.publicImpact) ||
       (speculative.test(title) && !e.safety) || (/\b(?:uncovers?|reveals?) (?:the )?truth about\b/i.test(title.replace(/['’“”"]/g, "")) && !e.hasPolicy)) return null;
   const minorIncident = primary.minorIncident && !e.safety && !e.hasPolicy;
   const relevance = {
     top: (e.top && !minorIncident || notableObituary) && !primary.gossip && !primary.privateCommentary && !primary.promoReaction,
     politics: e.isPolitical && !minorIncident && !primary.gossip && !primary.privateCommentary && !primary.promoReaction &&
       !(/\b(?:minutes after|hours after|how [^|.!?]{0,55}unfolded)\b/i.test(title) && /\b(?:strikes?|planes|military|operation)\b/i.test(title)),
-    tech: e.isTech && !minorIncident && !primary.marketWrap && !primary.executiveScandal && !primary.labourImpact && !primary.privateCommentary && !primary.promoReaction && !(primary.mediaNews && !e.majorScience &&
+    ai: aiStory && e.isTech && !minorIncident && !primary.marketWrap && !primary.executiveScandal && !primary.labourImpact && !primary.privateCommentary && !primary.promoReaction && !primary.administrativeScience,
+    tech: e.isTech && !aiStory && !minorIncident && !primary.marketWrap && !primary.executiveScandal && !primary.labourImpact && !primary.privateCommentary && !primary.promoReaction && !(primary.mediaNews && !e.majorScience &&
       !/\b(?:ai[- ]generated|ai (?:code|patent|model)|patent|cyber|security|technology|software|hardware)\b/i.test(title)) &&
       !(/\b(?:game|manga|anime)\b/i.test(title) && !/\b(?:patent|algorithm|compression|gpu|graphics|engine|ai[- ]generated|cyber|hack\w*|software|hardware)\b/i.test(title)),
     business: e.isBusiness && !minorIncident && !(primary.sportsOnly && !e.macro) && !primary.gossip,
@@ -157,10 +169,17 @@ function scoreStory(story, category, now) {
     if (primary.rhetoricOnly) score -= 2.8;
     if (/\b(?:family members|identical twins|personal passion|surprising passion|golf fraternity|christmas wishes|nightmare that may never end|secret investigative plan)\b/i.test(title)) score -= 2.5;
     if (e.majorPolicy) score += 0.5;
+  } else if (category === "ai") {
+    score += (e.directTech ? 2.1 : 0) + (e.majorScience ? 1.7 : 0) + (e.landmark ? 1.1 : 0);
+    if (/\b(?:model|training|inference|research|released|security|privacy|vulnerab\w*|code stolen|chip|accelerator|benchmark|agent)\b/i.test(headlines)) score += 1;
+    if (primary.rhetoricOnly || primary.forecastOnly) score -= 2.3;
   } else if (category === "tech") {
     score += (e.directTech ? 2 : 0) + (e.majorScience ? 2.5 : 0) +
       (e.landmark ? 1.1 : 0) + (local ? 0.5 : 0);
     if (/\b(?:engineering|robotics?|semiconductor\w*|quantum|spacewalk|spacecraft|exoplanets?|hydrogel|lasers?|battery|electric vehicles?|ct scanner)\b/i.test(headlines)) score += 1.2;
+    if (e.scienceAdvance) score += 1.25;
+    if (e.measuredAdvance) score += 1.1;
+    if (primary.administrativeScience) score -= 2.8;
     if (primary.forecastOnly) score -= 2.5;
     if (primary.rhetoricOnly || /\b(?:called humans|insult|slur|apologiz\w*)\b/i.test(title)) score -= 2.3;
   } else if (category === "business") {
@@ -186,7 +205,8 @@ function scoreStory(story, category, now) {
   // short on quiet days. All categories retain eligible single-source news.
   if (age > 36 && category !== "good" && !(significant || e.isTech && e.directTech || e.isBusiness || e.isPolitical || e.importantMedia || notableObituary)) return null;
   const theme = category === "entertainment" ? (primary.anime ? "anime" : notableObituary ? "obituary" : /\b(?:box office|ratings|merger|acquisition|industry)\b/i.test(title) ? "industry" : /\b(?:netflix|tv|television|series|season|streaming)\b/i.test(title) ? "television" : "film") :
-    category === "tech" ? (/\b(?:cyber[- ]?attack|data breach|security breach|hack\w*)\b/i.test(headlines) ? "cyber" : /\b(?:nasa|spacecraft|spacewalk|satellite|exoplanet|spacex|iss|space station)\b/i.test(headlines) ? "space" : /\b(?:ai|artificial intelligence|openai|chatgpt|anthropic|nvidia|gemini)\b/i.test(headlines) ? "ai" : "technology") :
+    category === "ai" ? (/\b(?:cyber|security|privacy|hack\w*|data breach|tracking)\b/i.test(headlines) ? "ai-security" : /\b(?:policy|regulation|law|copyright|congress|court)\b/i.test(headlines) ? "ai-policy" : /\b(?:chips?|accelerator|gpu|semiconductor|data cent(?:er|re)|infrastructure)\b/i.test(headlines) ? "ai-hardware" : /\b(?:model|agents?|chatbot|training|inference|benchmark|research)\b/i.test(headlines) ? "ai-research" : "ai-industry") :
+    category === "tech" ? (/\b(?:cyber[- ]?attack|data breach|security breach|hack\w*)\b/i.test(headlines) ? "cyber" : (primary.scienceAdvance && primary.scienceTopic ? primary.scienceTopic : (otherReports.find(report=>report.scienceAdvance && report.scienceTopic)?.scienceTopic || (/\b(?:nasa|spacecraft|spacewalk|satellite|exoplanet|spacex|iss|space station)\b/i.test(headlines) ? "space" : /\b(?:ai|artificial intelligence|openai|chatgpt|anthropic|nvidia|gemini)\b/i.test(headlines) ? "ai" : "technology")))) :
     category === "good" ? (/\b(?:malaria|health|ct scanner|incubator|treatment|medical|radiation)\b/i.test(headlines) ? "health" : /\b(?:wind|solar|water|otter|wildlife|conservation|plastic|river)\b/i.test(headlines) ? "environment" : /\b(?:donat|volunteer|famil|children|students|tuition|community|happiness)\w*\b/i.test(headlines) ? "community" : "achievement") :
     /\b(?:cyber[- ]?attack|data breach|security breach|hack\w*)\b/i.test(headlines) ? "cyber" :
     e.safety ? "safety" : e.macro ? "economy" : e.internationalImpact ? "international" :
@@ -199,7 +219,7 @@ function scoreStory(story, category, now) {
   if (category === "business" && /\basx\b/i.test(title) &&
       /\b(?:opens?|closes?|ris(?:e|es|ing)|falls?|higher|lower|edges?|jumps?|snaps?|slips?|delivers?|gathers?|rally|stocks|shares)\b/i.test(title)) repeatKey = "asx-market-session";
   const names = notableObituary ? Array.from(title.matchAll(/\b[A-Z][a-z]+\s+[A-Z][a-z]+\b/g), m => m[0].toLowerCase()) : [];
-  return { story, quality: score, score: score + Math.min(2, breadth - 1) * 0.9, breadth, theme, repeatKey, names, critical: significant && (scale || /\b(?:major|national|emergency|international ceasefire)\b/i.test(title)) && score >= 8 && age <= 36, age };
+  return { story, quality: score, score: score + Math.min(2, breadth - 1) * 0.9, breadth, publisher:publisherKey((sources.find(s=>s.title===title)||sources[0])?.outlet), theme, repeatKey, names, critical: significant && (scale || /\b(?:major|national|emergency|international ceasefire)\b/i.test(title)) && score >= 8 && age <= 36, age };
 }
 
 export function curateCategory(stories, category, now = Date.now(), { exclude = () => false, initial = [], equivalent = () => false } = {}) {
@@ -211,11 +231,16 @@ export function curateCategory(stories, category, now = Date.now(), { exclude = 
   // allow additional major stories up to a larger safety ceiling.
   const selected = initial.map(s => scoreStory(s, category, now)).filter(Boolean);
   const recentLimit = category === "good" ? 48 : 36;
-  const diversity = {top:1.6,politics:1.8,tech:1.3,business:1.1,good:0.8,entertainment:1.65}[category] || 0;
+  const diversity = {top:1.6,politics:1.8,tech:1.5,ai:1.4,business:1.1,good:0.8,entertainment:1.65}[category] || 0;
   const remaining = ranked.filter(row => row.age <= recentLimit);
   const older = ranked.filter(row => row.age > recentLimit);
-  const themeCounts = new Map();
-  for (const row of selected) if (row.theme) themeCounts.set(row.theme, (themeCounts.get(row.theme) || 0) + 1);
+  const themeCounts = new Map(), publisherCounts = new Map();
+  const record=row=>{
+    if(row.theme)themeCounts.set(row.theme,(themeCounts.get(row.theme)||0)+1);
+    if(row.publisher)publisherCounts.set(row.publisher,(publisherCounts.get(row.publisher)||0)+1);
+  };
+  const adjusted=row=>row.score-(themeCounts.get(row.theme)||0)*diversity-((category==="tech"||category==="ai")?(publisherCounts.get(row.publisher)||0)*1.5:0);
+  for (const row of selected) record(row);
   const alreadyCovered = row => selected.some(previous =>
     row.story === previous.story || equivalent(row.story, previous.story) ||
     (row.repeatKey && row.repeatKey === previous.repeatKey) ||
@@ -223,19 +248,18 @@ export function curateCategory(stories, category, now = Date.now(), { exclude = 
   while (remaining.length && selected.length < policy.target) {
     // Soft diversity across all desks; the strongest events can still win.
     // No quotas for individual publishers and no forced filler.
-    remaining.sort((a, b) => (b.score - (themeCounts.get(b.theme) || 0) * diversity) -
-      (a.score - (themeCounts.get(a.theme) || 0) * diversity));
+    remaining.sort((a,b)=>adjusted(b)-adjusted(a));
     const row = remaining.shift();
     if (alreadyCovered(row)) continue;
     selected.push(row);
-    if (row.theme) themeCounts.set(row.theme, (themeCounts.get(row.theme) || 0) + 1);
+    record(row);
   }
   // Only after exhausting worthwhile recent stories, make room for important
   // material from the preceding day. Never pad with low-signal material.
   while (older.length && selected.length < policy.target) {
-    older.sort((a,b)=>(b.score-(themeCounts.get(b.theme)||0)*diversity)-(a.score-(themeCounts.get(a.theme)||0)*diversity));
+    older.sort((a,b)=>adjusted(b)-adjusted(a));
     const row=older.shift();
-    if (!alreadyCovered(row)) { selected.push(row); if(row.theme) themeCounts.set(row.theme,(themeCounts.get(row.theme)||0)+1); }
+    if (!alreadyCovered(row)) { selected.push(row); record(row); }
   }
   for (const row of remaining) {
     if (selected.length >= policy.busyDay) break;
@@ -339,7 +363,7 @@ export function curateEdition(clusters, categories, now = Date.now()) {
         if (!row || row.quality < POLICY[k].minimum) return null;
         const native = story.nativeCategories.includes(k);
         const direct = editorialEvidence(story.headline, "");
-        const specific = {tech:direct.directTech,politics:direct.majorPolicy||direct.governmentAction,business:direct.macro||direct.corp,entertainment:direct.mediaNews}[k];
+        const specific = {ai:direct.isAI,tech:direct.directTech&&!direct.isAI,politics:direct.majorPolicy||direct.governmentAction,business:direct.macro||direct.corp,entertainment:direct.mediaNews}[k];
         return { k, fit: row.quality + (native ? 1.3 : 0) + (specific ? 1.8 : 0) };
       }).filter(Boolean).sort((a,b) => b.fit - a.fit);
     if (choices.length) preferred.get(choices[0].k).push(story);
