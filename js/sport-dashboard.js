@@ -22,8 +22,8 @@
       const name=t.team?.shortDisplayName||t.team?.displayName||t.displayName||t.team?.name||t.abbreviation;
       const short=t.team?.abbreviation||t.abbreviation||name;
       const value=t.score;
-      const score=(typeof value==="string"||typeof value==="number")?String(value).split(" (")[0]:"";
-      return {name,short,score,id:String(t.team?.id||t.id||short)};
+      const score=state!=="pre"&&(typeof value==="string"||typeof value==="number")?String(value).split(" (")[0]:"";
+      return {name,short,score,winner:t.winner===true||t.winner==="true",id:String(t.team?.id||t.id||short)};
     });
     if(teams.length!==2||teams.some(t=>!t.name))return null;
     const result=state==="pre"?"":teams.every(t=>t.score!=="" )?teams.map(t=>t.short+" "+t.score).join(" · "):statusText||"";

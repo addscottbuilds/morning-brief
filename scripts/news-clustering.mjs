@@ -1,3 +1,4 @@
+import { retailOfferHeadline, rankedFeature } from "./news-editorial.mjs";
 const STOP = new Set(["about", "after", "again", "against", "amid", "another", "australia", "australian", "because", "been", "before", "being", "between", "calls", "could", "does", "down", "during", "every", "first", "from", "have", "here", "his", "into", "just", "life", "like", "live", "made", "make", "more", "most", "much", "need", "news", "over", "part", "says", "should", "some", "such", "take", "than", "that", "their", "them", "then", "there", "these", "they", "this", "those", "through", "under", "until", "warns", "week", "were", "what", "when", "where", "which", "while", "will", "with", "without", "would", "year", "years", "your",
   // tabloid glue words — common enough to bridge unrelated stories
   "accused", "aged", "arrested", "body", "boss", "charged", "claims", "court", "dead", "death", "dies", "family", "fears", "found", "inside", "missing", "moment", "police", "report", "reveals", "revealed", "shock", "slams", "star", "update", "watch", "woman",
@@ -68,7 +69,8 @@ export function canonicalLink(link) {
 function articleKind(title) {
   // A list, review or guide is a different editorial angle from a news
   // report about the subject, even if a related-news blurb mentions the event.
-  if (/\b(?:\d+\s+(?:best|worst|top|greatest|scariest|biggest|ways to)|ranked (?:from|worst|best)|location guide|gift guide|buying guide|how to|in (?:photos|pictures)|photos of the day|your horoscope)\b/i.test(title) ||
+  if (retailOfferHeadline(title)) return "offer";
+  if (rankedFeature(title) || /\b(?:\d+\s+(?:best|worst|top|greatest|scariest|biggest|ways to)|ranked (?:from|worst|best)|location guide|gift guide|buying guide|how to|in (?:photos|pictures)|photos of the day|your horoscope)\b/i.test(title) ||
       /\b(?:review|reviews|roundup|round-up|opinion)\s*(?::|[–—-]|$)/i.test(title)) return "feature";
   return "report";
 }
@@ -97,6 +99,12 @@ function eventSignature(title, desc) {
   if (/\bfirst cyclone of the season\b/i.test(title) &&
       /\bqueensland(?:ers)?\b/i.test(context))
     return { kind:"cyclone", id:"queensland:first-of-season" };
+  // Distinct coverage of the same withdrawn, named privacy test. One
+  // report may not mention the internal name but must describe the specific
+  // fraud-prevention test and tracking; generic Anthropic patches don't match.
+  if (/\banthropic\b/i.test(context) && /\b(?:pulls?|pulled|turns? off|turned off|removes?|removed|disables?|disabled|halts?|stops?|ends?|shuts? down)\b/i.test(title) &&
+      (/\bumber finch\b/i.test(context) || (/\bfraud[- ]prevention test\b/i.test(context) && /\b(?:track\w*|scann\w*|collect\w*|gather\w*|security settings)\b/i.test(context))))
+    return { kind:"privacy-test-withdrawal", id:"anthropic:umber-finch" };
   // Same annual speech and same substantive point, independent of whether
   // the headline uses “King Charles” or the possessive “King's”.
   if (/\bking(?: charles|[’']s)\b/i.test(title) &&
@@ -163,6 +171,12 @@ function match(a, b) {
     if (a.event.id && a.event.kind === b.event.kind && a.event.id === b.event.id) return true;
   }
   const h = intersection(a.heading, b.heading);
+  // Shopping-campaign boilerplate is not product identity. Two affiliate
+  // offers need independently shared product-title terms, not just a sale.
+  if (a.kind === "offer") {
+    const promoWords = /^(?:amazon|boxing|day|sale|price|deal|cent|percent|discount|best|selling|save|plummet|plummets|slash|slashes|offer|lowest|great|top|rated|currently|exceptional|only|retailer|off)$/;
+    if (h.filter(w=>!promoWords.test(w)).length < 3) return false;
+  }
   const aGround = intersection(a.heading, b.full);
   const bGround = intersection(b.heading, a.full);
   const grounded = new Set([...aGround, ...bGround]);

@@ -1043,7 +1043,7 @@
         const q=quotes.find(x=>x.sym===symbol);
         if(!q) return `<div class="pulse-card"><span class="pulse-label">${esc(label)}</span><strong>—</strong><small>Unavailable in this edition</small></div>`;
         const hours=q.session==="regular"?"Regular hours at update":q.session==="outside"?"Outside regular hours":"";
-        return `<div class="pulse-card"><span class="pulse-label">${esc(label)}</span><strong>${fmtPrice(q)}</strong><span class="${changeClass(q.chgPct)} pulse-change">${change(q.chgPct)}</span>${quoteTime(q)?`<small>Quote: ${esc(quoteTime(q))}</small>`:""}${hours&&q.fmt!=="fx"?`<small>${hours}</small>`:""}</div>`;
+        return `<div class="pulse-card"><span class="pulse-label">${esc(label)}</span><span class="pulse-value"><strong>${fmtPrice(q)}</strong><span class="${changeClass(q.chgPct)} pulse-change">${change(q.chgPct)}</span></span>${quoteTime(q)?`<small>Quote: ${esc(quoteTime(q))}</small>`:""}${hours&&q.fmt!=="fx"?`<small>${hours}</small>`:""}</div>`;
       }).join("");
     }
     if ($("mkt-body").tagName === "TBODY") {
@@ -1337,7 +1337,11 @@
     const state = e.status; // "pre" | "in" | "post"
     const team = c => {
       const win = state === "post" && c.winner ? " wc-winner" : "";
-      return `<span class="ckt-team${win}"><span class="nm">${esc(c.displayName || "?")}</span><span class="ckt-score">${esc(c.score || "")}</span></span>`;
+      const full=state==="pre"?"":String(c.score||"");
+      const i=full.indexOf(" (");
+      const score=i<0?full:full.slice(0,i);
+      const detail=i<0?"":full.slice(i+1).replace(/^\(|\)$/g,"");
+      return `<span class="ckt-team${win}"><span class="nm">${esc(c.displayName || "?")}</span><span class="ckt-score">${esc(score)}</span>${detail?`<small class="ckt-score-detail">${esc(detail)}</small>`:""}</span>`;
     };
     const stat = state === "pre"
       ? new Date(e.date).toLocaleString("en-AU", { weekday: "short", hour: "numeric", minute: "2-digit" })
@@ -1459,6 +1463,24 @@
   }
   const sportLabel = key => ({afl:"AFL",epl:"EPL",cricket:"Cricket",bbl:"BBL",f1:"F1"})[key] || key;
   const sportWhen = time => new Date(time).toLocaleString("en-AU",{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+  function sportCompactTime(time,now=Date.now()){
+    const value=new Date(time),today=new Date(now),tomorrow=new Date(now);
+    tomorrow.setDate(today.getDate()+1);
+    const dayKey=d=>[d.getFullYear(),d.getMonth(),d.getDate()].join("-");
+    const day=dayKey(value)===dayKey(today)?"Today":dayKey(value)===dayKey(tomorrow)?"Tomorrow":value.toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"});
+    const clock=value.toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"});
+    return {day,clock};
+  }
+  function sportScoreMarkup(item){
+    if(item.teams?.length===2&&item.teams.every(t=>t.score!=="")){
+      return `<span class="sport-score-pair">${item.teams.map(t=>`<span class="sport-score-line${item.state==="post"&&t.winner?" sport-score-winner":""}"><span title="${esc(t.name)}">${esc(t.short)}</span><strong>${esc(t.score)}</strong></span>`).join("")}</span>`;
+    }
+    return `<strong class="sport-result-text">${esc(item.result||item.title)}</strong>`;
+  }
+  function sportInlineEvent(item){
+    if(item.state!=="pre"&&item.teams?.length===2&&item.teams.every(t=>t.score!==""))return `<span class="sport-inline-score">${item.teams.map(t=>`<span>${esc(t.short)} ${esc(t.score)}</span>`).join('<span class="score-separator" aria-hidden="true">·</span>')}</span>`;
+    return `<strong>${esc(item.result||item.title)}</strong>`;
+  }
   function bindSportDetails() {
     $("sport-list").querySelectorAll(".wc-match[data-eid]").forEach(el => {
       el.addEventListener("click", async () => {
@@ -1502,15 +1524,24 @@
     const previous=document.activeElement?.dataset?.sportKey;
     $("sport-nav").innerHTML=[{key:"overview",label:"Overview"},...cards].map(({key,label})=>`<button type="button" data-sport-key="${esc(key)}" aria-pressed="false">${esc(key==="overview"?label:sportLabel(key))}</button>`).join("");
     $("sport-nav").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>showSport(b.dataset.sportKey,true)));
-    const result = (item,kind) => item?`<span class="sport-card-row"><small>${kind}</small><strong>${esc(item.result||item.title)}</strong>${kind==="Next"?`<span>${esc(sportWhen(item.time))}</span>`:""}</span>`:"";
+    const result=(item,kind)=>{
+      if(!item)return "";
+      const isNext=item.state==="pre";
+      const when=isNext?sportCompactTime(item.time):null;
+      return `<span class="sport-card-event"><small>${kind}</small>${isNext?`<strong class="sport-result-text">${esc(item.title)}</strong><span class="sport-next-time"><span>${esc(when.day)}</span><span class="sport-score-clock">${esc(when.clock)}</span></span>`:sportScoreMarkup(item)}</span>`;
+    };
     const activeCard=c=>!!(c.latest||c.live.length||c.next);
-    $("sport-grid").innerHTML=[...cards].sort((a,b)=>Number(activeCard(b))-Number(activeCard(a))).map(c=>{
-      const live=c.live[0];
-      return `<button type="button" class="sport-card" data-sport-key="${esc(c.key)}" aria-label="View ${esc(c.label)} scores and fixtures"><span class="sport-card-title"><strong>${esc(sportLabel(c.key))}</strong><span>${live?"LIVE ›":"›"}</span></span>${live?result(live,"Live"):result(c.latest,"Latest result")}${result(c.next,"Next")}${!live&&!c.latest&&!c.next?`<span class="sport-card-empty">${c.incomplete?"Source unavailable":"No matches in window"}</span>`:""}${c.incomplete&&(live||c.latest||c.next)?'<small>Partial results</small>':""}</button>`;
-    }).join("");
+    const overviewCard=c=>{
+      const live=c.live[0], current=live||c.latest;
+      const title=`<span class="sport-card-title"><strong>${esc(sportLabel(c.key))}</strong><span class="sport-card-meta">${live?`<span class="sport-live-badge">Live${c.live.length>1?" · "+c.live.length:""}</span>`:""}<span aria-hidden="true">›</span></span></span>`;
+      if(!activeCard(c))return `<button type="button" class="sport-card sport-card-idle" data-sport-key="${esc(c.key)}" title="View ${esc(c.label)} scores and fixtures">${title}<span class="sport-card-empty">${c.incomplete?"Source unavailable":"No games in view"}</span></button>`;
+      return `<button type="button" class="sport-card sport-card-active" data-sport-key="${esc(c.key)}" title="View ${esc(c.label)} scores and fixtures">${title}<span class="sport-card-body${current&&c.next?"":" sport-card-single"}">${result(current,live?"Live score":"Latest result")}${result(c.next,"Next fixture")}</span>${c.incomplete?'<small class="sport-partial">Partial results</small>':""}</button>`;
+    };
+    const active=cards.filter(activeCard),idle=cards.filter(c=>!activeCard(c));
+    $("sport-grid").innerHTML=active.map(overviewCard).join("")+(idle.length?`<div class="sport-idle-row">${idle.map(overviewCard).join("")}</div>`:"");
     $("sport-grid").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>showSport(b.dataset.sportKey,true)));
     const today=MorningBriefSportDashboard.compactAgenda(agenda);
-    $("sport-today").innerHTML='<h3 class="dashboard-heading">On today · local time</h3>'+(today.length?today.map(e=>`<button type="button" class="sport-agenda-row" data-sport-key="${esc(e.key)}"><span><small>${esc(sportLabel(e.key))}</small><strong>${esc(e.result||e.title)}</strong></span><span>${e.state==="in"?'<b class="chg-up">LIVE</b>':esc(new Date(e.time).toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"}))} ›</span></button>`).join("")+(agenda.length>today.length?'<p class="dashboard-caption">'+(agenda.length-today.length)+' more games in the individual league views.</p>':""):'<p class="dashboard-caption">'+(boards.every(b=>b.incomplete)?'Today’s schedule could not be verified.':boards.some(b=>b.incomplete)?'No confirmed games today in available schedules.':'No live or upcoming games today in the checked schedules.')+'</p>');
+    $("sport-today").innerHTML='<h3 class="dashboard-heading">On today · local time</h3>'+(today.length?today.map(e=>`<button type="button" class="sport-agenda-row" data-sport-key="${esc(e.key)}"><span><small>${esc(sportLabel(e.key))}</small>${sportInlineEvent(e)}</span><span>${e.state==="in"?'<b class="chg-up">LIVE</b>':esc(new Date(e.time).toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"}))} ›</span></button>`).join("")+(agenda.length>today.length?'<p class="dashboard-caption">'+(agenda.length-today.length)+' more games in the individual league views.</p>':""):'<p class="dashboard-caption">'+(boards.every(b=>b.incomplete)?'Today’s schedule could not be verified.':boards.some(b=>b.incomplete)?'No confirmed games today in available schedules.':'No live or upcoming games today in the checked schedules.')+'</p>');
     $("sport-today").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>showSport(b.dataset.sportKey,true)));
     showSport(sportSelection);
     if(previous&&document.activeElement===document.body)$("sport-nav").querySelector('[aria-pressed="true"]')?.focus();
@@ -1596,7 +1627,7 @@
       sourceStatus("sport","ready","Checked "+checkTime(sportsCheckedAt)+".");
     }
     $("sport-stamp").textContent=sportsCheckedAt?"ESPN · Checked "+checkTime(sportsCheckedAt):"ESPN · Incomplete source check";
-    $("sport-live").textContent=anyLive?"· live":"";
+    $("sport-live").textContent=anyLive?"Live":"";
     sportEvents.clear();
     for(const [id,event] of checkedEvents)sportEvents.set(id,event);
     $("sport-detail").hidden=false;

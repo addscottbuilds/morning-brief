@@ -36,3 +36,12 @@ test("soccer packed agenda does not push BBL or a different sport out of overvie
  const agenda=[...Array.from({length:8},(_,i)=>({key:"epl",id:"e"+i})),{key:"bbl",id:"b1"},{key:"cricket",id:"c1"}];
  assert.deepEqual(api.compactAgenda(agenda).map(e=>e.id),["e0","e1","b1","c1"]);
 });
+test("a scheduled fixture ignores provider placeholder scores while a final preserves winner",()=>{
+  const lg=league("epl"), fixture=match("next","2027-01-02T03:00Z","pre");
+  assert.equal(api.normalize(fixture,lg).result,"");
+  assert.deepEqual(api.normalize(fixture,lg).teams.map(t=>t.score),["",""]);
+  const final=match("done","2026-12-30T11:00Z","post");
+  final.competitions[0].competitors[0].winner=true;
+  assert.equal(api.normalize(final,lg).teams[0].winner,true);
+  assert.equal(api.normalize(final,lg).teams[0].score,"2");
+});

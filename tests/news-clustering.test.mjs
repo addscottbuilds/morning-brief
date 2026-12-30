@@ -117,3 +117,20 @@ test("Queensland's first cyclone of the season is one event, not two news cards"
   assert.equal(clusterCategory([a,b]).length,1);
   assert.equal(clusterCategory([a,b,c]).length,2);
 });
+
+test("Dec 30: unrelated products in same retailer holiday sale do not merge",()=>{
+  const a=article(1,"Price plummets on exceptional Ninja Luxe Cafe Premier Espresso Machine in Amazon Boxing Day sale","Top rated Ninja machine at a discount in the Amazon sale.");
+  const b=article(2,"Best-selling robot vacuum is currently on sale with 76 per cent off in Amazon Australia's HUGE Boxing Day sale","The top-rated robot vacuum is available at a deep discount.");
+  assert.equal(sameStory(a,b),false);
+  assert.equal(clusterCategory([a,b]).length,2);
+  const recall=article(3,"Ninja Luxe Cafe espresso machine recalled over overheating risk","The manufacturer advised users to check the recall notice.");
+  assert.equal(sameStory(a,recall),false);
+});
+test("same withdrawn Anthropic fraud-prevention test matches across headline variants, not unrelated security fixes",()=>{
+  const a=article(1,"Anthropic pulls hidden tracking code after user backlash","The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.");
+  const b=article(2,"Anthropic turns off cybersecurity test after AI scanned users’ desktops","Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts. Anthropic turned off a fraud-prevention test from Claude Desktop.");
+  const c=article(3,"Anthropic disables experimental safety feature","A new safety filter was withdrawn after problems with accuracy.");
+  assert.equal(sameStory(a,b),true);
+  assert.equal(sameStory(a,c),false);
+  assert.equal(clusterCategory([a,b,c]).length,2);
+});
