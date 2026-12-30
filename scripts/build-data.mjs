@@ -13,6 +13,7 @@ import { clusterCategory, isEditorialItem } from "./news-clustering.mjs";
 import { curateEdition, routeArticle, NEWS_CATEGORIES, NEWS_LOOKBACK_HOURS, GOOD_NEWS_LOOKBACK_HOURS } from "./news-curation.mjs";
 import { wordLesson, addPronunciation } from "./word-of-day.mjs";
 import { quoteSnapshot } from "./market-history.mjs";
+import { releaseWindow, selectRecentReleases, animeDate, RELEASE_WINDOW_DAYS } from "./releases.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -278,8 +279,8 @@ async function buildNews() {
 }
 
 // --------------------------------------------------------------- releases --
-// New & popular movies / shows (Cinemeta, IMDb ratings) and currently
-// airing anime (AniList, no key). Shown at the top of the Entertainment tab.
+// Recent movie and TV premieres (Cinemeta/IMDb) and anime
+// premieres (AniList), independently of the news tabs.
 async function fetchJson(url, opts = {}) {
   const res = await fetch(url, { signal: AbortSignal.timeout(20000), ...opts });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -287,104 +288,55 @@ async function fetchJson(url, opts = {}) {
 }
 
 async function buildReleases() {
-  const out = { movies: [], shows: [], anime: [] };
-  const thisYear = new Date().getFullYear();
-
-  // spoiler-safe blurb: Cinemeta descriptions are official loglines; trim to
-  // the first couple of sentences anyway
+  const window=releaseWindow();
+  const out={movies:[],shows:[],anime:[],asOf:window.asOf,windowDays:RELEASE_WINDOW_DAYS,sourcesFailed:[]};
   const blurb = s => {
     const clean = (s || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
     if (clean.length <= 240) return clean || null;
     const cut = clean.slice(0, 240);
     return cut.slice(0, Math.max(cut.lastIndexOf(". ") + 1, 180)).trim() + (cut.endsWith(".") ? "" : "…");
   };
-
+  const rating=value=>value!=null&&value!==""&&Number.isFinite(Number(value))?Number(value):null;
   const toRelease = x => ({
     title: x.name, year: (x.releaseInfo || "").slice(0, 4),
-    rating: x.imdbRating ? Number(x.imdbRating) : null,
+    rating: rating(x.imdbRating),
     genres: (x.genres || x.genre || []).slice(0, 3),
     overview: blurb(x.description),
-    released: x.released ? x.released.slice(0, 10) : null,
+    released: typeof x.released==="string" ? x.released.slice(0,10) : null,
   });
-
-  try {
-    // "year" catalog = newest releases; "top" = popular (used as backfill so
-    // the board is never thin). Newest actually-released titles lead.
-    const [newest, popular] = await Promise.all([
-      fetchJson("https://cinemeta-catalogs.strem.io/year/catalog/movie/year.json"),
-      fetchJson("https://cinemeta-catalogs.strem.io/top/catalog/movie/top.json"),
-    ]);
-    const tomorrow = new Date(Date.now() + 86400000).toISOString().slice(0, 10);
-    const fresh = (newest.metas || [])
-      .filter(x => x.released && x.released.slice(0, 10) <= tomorrow)
-      .sort((a, b) => b.released.localeCompare(a.released))
-      .map(toRelease);
-    const pop = (popular.metas || [])
-      .filter(x => Number((x.releaseInfo || "").slice(0, 4)) >= thisYear - 1)
-      .map(toRelease);
-    const seen = new Set();
-    out.movies = [...fresh, ...pop]
-      .filter(x => !seen.has(x.title) && seen.add(x.title))
-      .slice(0, 5);
-  } catch (e) { console.error(`releases movies fail: ${e.message}`); }
-
-  try {
-    const [newest, popular] = await Promise.all([
-      fetchJson("https://cinemeta-catalogs.strem.io/year/catalog/series/year.json"),
-      fetchJson("https://cinemeta-catalogs.strem.io/top/catalog/series/top.json"),
-    ]);
-    const tomorrow = new Date(Date.now() + 86400000).toISOString().slice(0, 10);
-    const fresh = (newest.metas || [])
-      .filter(x => x.released && x.released.slice(0, 10) <= tomorrow)
-      .sort((a, b) => b.released.localeCompare(a.released))
-      .map(toRelease);
-    const pop = (popular.metas || []).slice(0, 20).map(toRelease);
-    // newest premieres first (at most two without ratings yet), then the
-    // best of what's currently popular to round out the list
-    const seen = new Set();
-    const dedupe = arr => arr.filter(x => !seen.has(x.title) && seen.add(x.title));
-    out.shows = [
-      ...dedupe([...fresh.filter(x => x.rating != null), ...fresh.filter(x => x.rating == null).slice(0, 2)]),
-      ...dedupe(pop.filter(x => x.rating != null)),
-    ].slice(0, 5);
-  } catch (e) { console.error(`releases shows fail: ${e.message}`); }
-
-  try {
-    // same newest-first treatment as movies: fresh premieres lead (with a
-    // popularity floor to skip obscurities), current-season hits backfill
-    const q = `query {
-      fresh: Page(perPage: 10) { media(type: ANIME, status: RELEASING, format_in: [TV, ONA], sort: START_DATE_DESC, popularity_greater: 3000) { ...f } }
-      pop: Page(perPage: 10) { media(type: ANIME, status: RELEASING, format_in: [TV, ONA], sort: POPULARITY_DESC) { ...f } }
-    }
-    fragment f on Media { title { english romaji } averageScore startDate { year month day } genres description(asHtml: false) }`;
-    const a = await fetchJson("https://graphql.anilist.co", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ query: q }),
-    });
-    const toAnime = x => ({
-      title: x.title.english || x.title.romaji,
-      year: String(x.startDate.year),
-      rating: x.averageScore ? Math.round(x.averageScore) / 10 : null,
-      genres: (x.genres || []).slice(0, 3),
-      // AniList descriptions can ramble into episode detail — keep the setup only
-      overview: blurb((x.description || "").split(/\n|<br>/)[0]),
-      released: x.startDate.year
-        ? `${x.startDate.year}-${String(x.startDate.month || 1).padStart(2, "0")}-${String(x.startDate.day || 1).padStart(2, "0")}`
-        : null,
-    });
-    const fresh = (a.data.fresh.media || []).map(toAnime);
-    const pop = (a.data.pop.media || [])
-      .filter(x => x.startDate && x.startDate.year >= thisYear - 1)
-      .map(toAnime);
-    const seenA = new Set();
-    const dedupeA = arr => arr.filter(x => !seenA.has(x.title) && seenA.add(x.title));
-    out.anime = [
-      ...dedupeA([...fresh.filter(x => x.rating != null), ...fresh.filter(x => x.rating == null).slice(0, 2)]),
-      ...dedupeA(pop),
-    ].slice(0, 5);
-  } catch (e) { console.error(`releases anime fail: ${e.message}`); }
-
+  const load = async (key, fn) => {
+    try { out[key]=selectRecentReleases(await fn(),window); }
+    catch(e) { out.sourcesFailed.push(key); console.error(`releases ${key} fail: ${e.message}`); }
+  };
+  const catalog = async kind => {
+    const data=await fetchJson(`https://cinemeta-catalogs.strem.io/year/catalog/${kind}/year.json`);
+    if(!Array.isArray(data.metas))throw new Error("Invalid catalog");
+    return data.metas.map(toRelease);
+  };
+  const dateInt=date=>Number(date.replaceAll("-",""));
+  await Promise.all([
+    load("movies",()=>catalog("movie")),
+    load("shows",()=>catalog("series")),
+    load("anime",async()=>{
+      // Include recently completed titles, not only currently airing ones.
+      // A missing exact premiere date never qualifies.
+      const q=`query { Page(perPage: 50) { media(type: ANIME, status_in: [RELEASING, FINISHED], format_in: [TV, ONA], startDate_greater: ${dateInt(window.after)}, startDate_lesser: ${dateInt(window.before)}, sort: START_DATE_DESC, popularity_greater: 3000) {
+        title { english romaji } averageScore startDate { year month day } genres description(asHtml: false)
+      } } }`;
+      const a=await fetchJson("https://graphql.anilist.co",{
+        method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:q}),
+      });
+      if(a.errors?.length||!Array.isArray(a.data?.Page?.media))throw new Error("Invalid AniList catalog");
+      return a.data.Page.media.map(x=>({
+        title:x.title?.english||x.title?.romaji,
+        year:String(x.startDate?.year||""),
+        rating:x.averageScore!=null?rating(x.averageScore/10):null,
+        genres:(x.genres||[]).slice(0,3),
+        overview:blurb((x.description||"").split(/\n|<br>/)[0]),
+        released:animeDate(x.startDate),
+      }));
+    }),
+  ]);
   return out;
 }
 

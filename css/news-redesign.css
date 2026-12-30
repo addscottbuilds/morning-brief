@@ -422,6 +422,19 @@
   color: var(--ink-soft, #4b5964);
 }
 
+:is(#page-news,#releases-section) .news-release-date {
+  display: block;
+  color: var(--ink-soft, #4b5964);
+  font-weight: 500;
+  font-size: .75rem;
+  margin-top: .15rem;
+}
+:is(#page-news,#releases-section) .news-release-intro,
+:is(#page-news,#releases-section) .news-release-empty {
+  color: var(--ink-soft, #4b5964);
+  font: 500 .78rem / 1.5 var(--edition-sans, system-ui, sans-serif);
+  margin: 0 0 .7rem;
+}
 :is(#page-news,#releases-section) .news-release-rating {
   color: var(--edition-accent, #a34e2b);
   font-variant-numeric: tabular-nums;
