@@ -124,14 +124,14 @@ function scoreStory(story, category, now) {
   // not a news event. Explicit commercial offers, lists and personal gossip
   // stop here; real consumer/industry policy coverage is not an offer.
   if (evergreenTitle(title) || (primary.isCommercial && !(e.personal && /\b(?:myki|public transport|government rebate)\b/i.test(title))) || primary.isEvergreen ||
-      primary.gossip || (lowSignal.test(title) && category !== "good" && !e.publicImpact) ||
+      primary.gossip || primary.personalAnecdote || primary.nonTechnicalHiring || (lowSignal.test(title) && category !== "good" && !e.publicImpact) ||
       (speculative.test(title) && !e.safety) || (/\b(?:uncovers?|reveals?) (?:the )?truth about\b/i.test(title.replace(/['’“”"]/g, "")) && !e.hasPolicy)) return null;
   const minorIncident = primary.minorIncident && !e.safety && !e.hasPolicy;
   const relevance = {
-    top: (e.top && !minorIncident || notableObituary) && !primary.gossip,
-    politics: e.isPolitical && !minorIncident && !primary.gossip &&
+    top: (e.top && !minorIncident || notableObituary) && !primary.gossip && !primary.privateCommentary && !primary.promoReaction,
+    politics: e.isPolitical && !minorIncident && !primary.gossip && !primary.privateCommentary && !primary.promoReaction &&
       !(/\b(?:minutes after|hours after|how [^|.!?]{0,55}unfolded)\b/i.test(title) && /\b(?:strikes?|planes|military|operation)\b/i.test(title)),
-    tech: e.isTech && !minorIncident && !(primary.mediaNews && !e.majorScience &&
+    tech: e.isTech && !minorIncident && !primary.marketWrap && !primary.executiveScandal && !primary.labourImpact && !primary.privateCommentary && !primary.promoReaction && !(primary.mediaNews && !e.majorScience &&
       !/\b(?:ai[- ]generated|ai (?:code|patent|model)|patent|cyber|security|technology|software|hardware)\b/i.test(title)) &&
       !(/\b(?:game|manga|anime)\b/i.test(title) && !/\b(?:patent|algorithm|compression|gpu|graphics|engine|ai[- ]generated|cyber|hack\w*|software|hardware)\b/i.test(title)),
     business: e.isBusiness && !minorIncident && !(primary.sportsOnly && !e.macro) && !primary.gossip,
@@ -161,6 +161,7 @@ function scoreStory(story, category, now) {
     score += (e.directTech ? 2 : 0) + (e.majorScience ? 2.5 : 0) +
       (e.landmark ? 1.1 : 0) + (local ? 0.5 : 0);
     if (/\b(?:engineering|robotics?|semiconductor\w*|quantum|spacewalk|spacecraft|exoplanets?|hydrogel|lasers?|battery|electric vehicles?|ct scanner)\b/i.test(headlines)) score += 1.2;
+    if (primary.forecastOnly) score -= 2.5;
     if (primary.rhetoricOnly || /\b(?:called humans|insult|slur|apologiz\w*)\b/i.test(title)) score -= 2.3;
   } else if (category === "business") {
     score += (e.macro ? 2.6 : 0) + (e.corp ? 1.6 : 0) +
@@ -276,6 +277,15 @@ function editionEventKeys(story) {
         /\b(?:warning|warn\w*|brace\w*|shelter|leav\w*)\b/i.test(h) &&
         /\b(?:victoria|south australia|multiple states|aussies|australia)\b/i.test(text))
       keys.add("safety:au-multistate-catastrophic-fire-warning");
+    // Two national roundups of the same New Year rule changes cover the
+    // same calendar event, but a specific state law or single policy is not
+    // equivalent. Suppress duplicate cards, never merge source attribution.
+    if (/\b(?:new year|january 1|1 january)\b/i.test(h) &&
+        /\b(?:rules|laws|changes|shake[- ]?up)\b/i.test(h) &&
+        /\b(?:big changes|new rules|every new law|what changes|what is changing|what’s changing|all the changes|changes coming)\b/i.test(h) &&
+        /\b(?:australians?|aussies?|nationwide|across australia)\b/i.test(text) &&
+        !/\b(?:queensland|victoria|nsw|new south wales|south australia|western australia|tasmania|act|northern territory)\b/i.test(h))
+      keys.add("policy:au-national-new-year-roundup");
     if (/\btariff\w*\b/i.test(h) && /\b(?:australia\w*|aussie\w*)\b/i.test(text) && /\b(?:trump|us|united states|american)\b/i.test(text) &&
         !/\b(?:australia|australian government) (?:imposes?|hits?|announces?|raises?)\b/i.test(h)) {
       for (const commodity of ["lamb","beef","wine","steel","aluminium","dairy"]) {

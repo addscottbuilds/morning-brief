@@ -20,6 +20,24 @@ const mediaMajor = /\b(?:box office|ratings|\d+(?:\.\d+)?\s*million (?:global )?
 const showMinor = /\b(?:new (?:theme|ending|opening) song|(?:ending|opening) (?:theme|song)|voice actor\b[^|.!?]{0,30}marriage|(?:episode|chapter) \d+ (?:review|recap)|read the screenplay|trailer watch party|cast(?:s|ing)? [^|.!?]{0,70}(?:more cast|voice actor)|posts? \d+(?:st|nd|rd|th) video|more cast|more staff|teaser video)\b/i;
 const entertainmentGossip = /\b(?:boyfriend|girlfriend|divorce|look loved[- ]up|candid photo|final photo|heartbreaking post|thanks? fans|remembers? (?:mom|dad|mother|father)|anniversary of (?:his|her|their) death|years? after (?:his|her|their) death|cause of death revealed|slams? (?:mom|mother|father)|(?:mom|mother|father) slams?|celebrity gossip|paparazzi|personal life|presidential rumors|presidential rumours|wild life|ripped to shreds|reconciled[^|.!?]{0,80}(?:wives|husbands|spouses|chatgpt)|(?:wife|husband|spouse|daughter|son)\s+(?:reacts|reveals|opens up)|(?:politician|lawmaker|congress\w*|mp)\b[^|.!?]{0,60}\b(?:cameo|personal passion)|holiday message|christmas wishes)\b/i;
 const commercial = /\b(?:shopping (?:guide|deal)|sale ends|deal of the day|(?:best|lowest|record low|half) price|price (?:drop|match)|(?:discount|save) (?:up to )?\d+\s*(?:%|per cent|percent)|\d+\s*(?:%|per cent|percent) off|slash\w* \d+\s*(?:%|per cent|percent)|buy one get|(?:my|our) (?:favorite|favourite|only) gadget|i tried|i tested|hands[- ]on review|product review|loyalty offer|giveaway|sponsored|advertorial)\b/i;
+// Ad copy and ranked entertainment recommendations are not developments in
+// the underlying industry. Keep these narrow: aggregate retail spending,
+// fares, actual sale restrictions and audience figures remain news.
+export function retailOfferHeadline(title) {
+  const h=String(title||"");
+  return /\b(?:price (?:plummet\w*|slash\w*|drop\w*) (?:on|for)|(?:now|currently) on sale (?:with|for|at)|deal alert|(?:save|discount) (?:up to )?\d+\s*(?:%|per cent|percent)|\d+\s*(?:%|per cent|percent) off)\b/i.test(h) &&
+    /\b(?:sale|deal|discount|coupon|cashback|amazon|retailer|shopping)\b/i.test(h);
+}
+export function rankedFeature(title) {
+  const h=String(title||"");
+  return /^\d+\s+(?:[\w-]+\s+){0,6}(?:books|films|movies|series|shows|games|gadgets|smartphones|devices|albums)\b[^|.!?]{0,90}\b(?:better than|worse than|you should|you need|to watch|to read|ranked|worth (?:watching|reading))\b/i.test(h) ||
+    /\b(?:\d+|five|six|seven|eight|nine|ten|twelve)\s+(?:[\w-]+\s+){0,4}(?:moments|stories|fails|gadgets|trends|predictions|highlights)\s+(?:of|in|from)\s+20\d\d\b/i.test(h) ||
+    /^the year\b[^|.!?]{0,80}\b(?:hacked|changed|defined|turned|transformed|dominated)\b/i.test(h);
+}
+const stockWrap = /^(?:(?:global|US|U\.S\.|Australian|Asian|European|UK|Chinese)\s+)?(?:stocks|shares|asx(?: 200)?|wall st(?:reet)?|stock markets?|s&p 500|nasdaq|dow(?: jones)?)\b[^|.!?]{0,85}\b(?:edges?|edged|falls?|fell|ris(?:e|es|ing)|rose|higher|lower|slip\w*|gain\w*|lose\w*|lost|dip\w*|drift\w*|snap\w*|plung\w*|surge\w*|rally|slump\w*|sell[- ]off|drop\w*|close\w*|open\w*|jump\w*|climb\w*|slide\w*|slides|slid|deliver\w*|gather\w*)\b/i;
+const sportRole = /\b(?:coach|commentator|pundit|sports (?:host|analyst|presenter|reporter)|former (?:player|athlete)|sportscaster)\b/i;
+const personalReaction = /\b(?:lay(?:s|ing)? into|slamm?\w*|blast\w*|criticiz\w*|criticis\w*|reacts?|hits? back|calls? out|rips? into|takes? (?:a )?(?:cheeky )?swipe)\b/i;
+const realSportMilestone = /\b(?:world record|olympic record|paralympic record|record[- ]breaking|record (?:broken|set|smashed)|(?:wins?|won|claims?|clinches?|secures?|takes?|lifts?|retains?)\b[^|.!?]{0,35}\b(?:title|championship|gold medal|world cup|ashes|test series|grand slam|(?:bbl|big bash|australian open) final)|(?:championship|title|world cup|grand slam|olympic gold|ashes|test series|bbl final)\b[^|.!?]{0,35}\b(?:win|victory|champion\w*)|crowned (?:world|olympic|national) champion)\b/i;
 const evergreen = /\b(?:podcast|cartoon|quiz|horoscope|recipe|in pictures|photos of the (?:week|day|year)|guide to buying|best of 20\d\d|(?:top|best|biggest|wildest) (?:stories|moments|games|movies|films|shows|gadgets|photos|fraud schemes) (?:of|in) 20\d\d|(?:this|the) year in (?:parliament|politics|tech|review)|year in review|year that was|the snoop:|counting down the \d+|screen awards \d{4}: best|\d+ (?:best|worst|ways to|top picks)|ranked|(?:what i|what we) learned|(?:my|our) picks)\b/i;
 const rhetoric = /\b(?:explosive showdown|blowback|ripped to shreds|sends? internet into|3-word response|sparks? outrage|wild life|shocking (?:revelation|truth)|terrifying (?:truth|reason)|exposes? (?:secret|splintering)|looks loved[- ]up|heartbreaking post|scorched earth|bombshell|jaw[- ]dropping)\b/i;
 const isolated = /\b(?:crash\w*|collision|capsiz\w*|car fire|found dead|dies|death|died|killed|murder\w*|stabbing|shooting|arrest\w*|kidnap\w*|missing (?:person|man|woman|child|teen)|victim\w*|body recovered|fighting for life|identified as|dui|grief)\b/i;
@@ -36,24 +54,35 @@ const personal = /\b(?:myki|public transport|housing (?:crisis|market|affordabil
 // because it mentions a company, researcher or title in passing.
 export function editorialEvidence(title, excerpt = "") {
   const h=String(title||""), lead=String(excerpt||""), t=h+" | "+lead;
-  const isLocal=match(local,t), isCommercial=match(commercial,h), isEvergreen=match(evergreen,h);
-  const gossip=match(entertainmentGossip,h), rhetoricOnly=match(rhetoric,h);
+  const isLocal=match(local,t), isCommercial=match(commercial,h)||retailOfferHeadline(h), isEvergreen=match(evergreen,h)||rankedFeature(h);
+  // A public official or institution can act on an issue. A private pundit,
+  // anecdote or retailer commenting on it is not itself the public event.
+  const privateCommentary=(match(sportRole,t)&&match(personalReaction,h))||
+    (/\b(?:crowd|protesters?|activists?)\b[^|.!?]{0,65}\b(?:called out|slammed|criticis\w*|criticiz\w*) by (?:voters|fans|locals)\b/i.test(h)&&!/\b(?:poll|survey|new law|policy decision|official inquiry)\b/i.test(t));
+  const forecastOnly=/\b(?:will (?:bring|deliver|lead to|create)|predicts?\b)[^|.!?]{0,100}\b(?:20\d\d|next year)\b/i.test(h)&&/\b(?:says?|predicts?|forecasts?)\b/i.test(h)&&!/\b(?:study finds?|demonstrated|trial results?|approved|announces? a new)\b/i.test(t);
+  const personalAnecdote=/^I\b/i.test(h)&&/\b(?:left|moved|quit|wish|took up|survival mode|my experience|what I learned)\b/i.test(h);
+  const promoReaction=/\b(?:cheeky swipe|takes? a swipe)\b/i.test(h)&&/\b(?:shop|retailers?|supermarket|chains?)\b/i.test(h);
+  const marketWrap=match(stockWrap,h);
+  const executiveScandal=/\b(?:boss|chief|executive|founder|ceo)\b/i.test(h)&&/\bapologi[sz]\w*\b/i.test(h)&&/\b(?:slur|insult\w*|offensive comments?|leaked audio|calling (?:humans|people) [^|.!?]{0,35})\b/i.test(h);
+  const labourImpact=/\b(?:jobs?|employment|workforce|labou?r market)\b/i.test(h)&&/\b(?:devour\w*|displac\w*|replac\w*|job cuts?|job losses?|drop\w*|fall\w*|eliminat\w*)\b/i.test(h)&&/\b(?:recruitment firm|job advert\w*|employment data|labou?r market|job listings)\b/i.test(t);
+  const nonTechnicalHiring=/\b(?:offers? up to|hiring|job (?:ad|advertisement|opening)|seeks?)\b/i.test(h)&&/\b(?:communications|public relations|rapid[- ]response|press officer|media relations)\b/i.test(t);
+  const gossip=match(entertainmentGossip,h)||/\b(?:[’']s affair|affair with|fashion tutorial|romantic liaison)\b/i.test(h), rhetoricOnly=match(rhetoric,h);
   const hasPolicy=match(policy,h) || (match(institutions,h) && match(policy,lead));
   const governmentAction=(match(institutions,h) && match(officialAction,h)) ||
     (match(institutions,h) && match(officialAction,lead) && match(policy,lead));
-  const diplomacy=match(international,h);
+  const diplomacy=match(international,h)&&!privateCommentary&&!isEvergreen;
   const civilPolicy = match(/\b(?:legislat\w*|law(?:s)?|constitution\w*|rights?|policy|tax|budget|election|parliament|government|regulat\w*|federal|state|agency|court ruling on|surveillance)\b/i, t);
   const courtOnly = match(/\b(?:court|conviction|judge|appeal)\b/i,h) && !match(institutions,h) && !civilPolicy;
   const privateDispute = match(/\b(?:golf club|golf fraternity|non-consensual world cup kiss|sports star|celebrity|christmas wishes|cameo)\b/i,h);
   const politicalResponse = match(institutions,h) && match(officialAction,h);
-  const isPolitical=(hasPolicy&&!courtOnly||governmentAction||diplomacy&&politicalResponse) && !privateDispute;
+  const isPolitical=(hasPolicy&&!courtOnly||governmentAction||diplomacy&&politicalResponse) && !privateDispute&&!privateCommentary&&!personalAnecdote&&!isEvergreen;
   const macro=match(economy,h) || (match(/\b(?:economy|economic|bank|market|cost|housing|tax|trade|retail|investment|industry|rates?)\b/i,h) && match(economy,lead));
   const corp=(match(corporate,h)&&match(corporateEvent,h)) || (match(corporate,h)&&match(corporateEvent,lead)&&match(/\b(?:business|company|industry|shares|stocks|bank|firm|airline|manufacturer|operator|producer|retailer|chain|lithium|coles|woolworths|qantas)\b/i,h));
-  const isBusiness=macro||corp;
-  const directTech=match(techSpecific,h) || (match(techSubject,h) && match(techDevelopment,t)) || match(scienceAction,h);
+  const isBusiness=(macro||corp||marketWrap||labourImpact)&&!personalAnecdote&&!nonTechnicalHiring;
+  const directTech=!marketWrap&&!executiveScandal&&!labourImpact&&!nonTechnicalHiring&&!gossip&&!isCommercial&&!isEvergreen&&!promoReaction&&(match(techSpecific,h) || (match(techSubject,h) && match(techDevelopment,t)) || match(scienceAction,h));
   const techContext=match(techSpecific,lead) && match(/\b(?:technology|tech|device|science|medical|research|innovation|engineering|energy|privacy|data|digital|satellite|space|comput\w*|network|system|design|equipment|electric|vaccine)\b/i,h) && match(techDevelopment,t);
   const incidentalAI=match(/\b(?:with (?:the )?help of|helped (?:me|him|her) (?:write|plan)|reconcil\w*|ripped to shreds)\b/i,h) && !match(/\b(?:research|study|test|model|feature|system|code|software|tool|release|patch|regulation|security|patent|hack)\b/i,h);
-  const isTech=(directTech||techContext)&&!incidentalAI && !(match(/\b(?:legal chief|leadership team|chief legal officer|board appointment)\b/i,h)&&!match(/\b(?:ai|cyber|semiconductor|engineering|software|hardware)\b/i,h));
+  const isTech=(directTech||techContext)&&!incidentalAI&&!marketWrap&&!executiveScandal&&!labourImpact&&!nonTechnicalHiring&&!gossip&&!isCommercial&&!isEvergreen&&!promoReaction && !(match(/\b(?:legal chief|leadership team|chief legal officer|board appointment)\b/i,h)&&!match(/\b(?:ai|cyber|semiconductor|engineering|software|hardware)\b/i,h));
   const film=match(media,h) || (match(media,lead)&&match(/\b(?:cast|premiere|debut|show|series|franchise|film|movie|trailer|season|adaptation|streaming|director)\b/i,h));
   const mediaNews=film && (match(mediaEvent,h)||match(mediaEvent,lead));
   const importantMedia=mediaNews&&match(mediaMajor,h);
@@ -63,10 +92,10 @@ export function editorialEvidence(title, excerpt = "") {
   const minorIncident=match(isolated,h)&&!safety&&!hasPolicy&&!match(/\b(?:coroner|inquiry|systemic|new rules)\b/i,h);
   const internationalImpact=diplomacy && !rhetoricOnly;
   const publicImpact=hasPolicy||internationalImpact||safety||macro||majorScience||match(personal,h)&&match(/\b(?:chang\w*|announce\w*|end\w*|new|lock in|warn\w*|rise|fall|cuts?|reform\w*|crisis)\b/i,h);
-  const landmarkSport=match(majorSport,h)&&match(sportOutcome,h)&&!minorIncident;
+  const landmarkSport=match(majorSport,t)&&match(sportOutcome,h)&&match(realSportMilestone,h)&&!minorIncident&&!privateCommentary;
   const routineMarket=match(/\b(?:asx|wall st(?:reet)?|stock market|s&p 500)\b/i,h) && !match(/\b(?:record|crash|plunge|surge|unprecedented|recession|market turmoil)\b/i,h);
   const speculativeScience=match(/\b(?:truth about|may reveal|could reveal|mystery of|could be)\b/i,h)&&!match(/\b(?:developed|demonstrated|confirmed|approved|tested)\b/i,h);
   const majorPolicy=hasPolicy&&!courtOnly&&!privateDispute&&(!match(/\b(?:polls?|opinion|analysis)\b/i,h)||match(/\b(?:new poll|polling shows|election result|election victory|votes? count)\b/i,h));
-  const top=any(majorPolicy,internationalImpact,safety,macro&&!routineMarket,majorScience&&!speculativeScience,match(/\b(?:major|national) defence spending|\b(?:new|major) (?:defence|defense) budget\b/i,h),match(personal,h)&&match(/\b(?:chang\w*|announce\w*|end\w*|new|lock in|warn\w*|rise|fall|cuts?|reform\w*|crisis)\b/i,h),landmarkSport,match(landmark,h)&&any(macro,corp,majorScience));
-  return {isLocal,isCommercial,isEvergreen,gossip,rhetoricOnly,hasPolicy,majorPolicy,governmentAction,diplomacy,internationalImpact,macro,corp,isPolitical,isBusiness,isTech,directTech,majorScience,mediaNews,importantMedia,anime,minorShow:match(showMinor,h),minorIncident,safety,publicImpact,landmarkSport,top,personal:match(personal,h),landmark:match(landmark,h),sportsOnly:match(sportsOnly,h)};
+  const top=!privateCommentary&&!personalAnecdote&&!promoReaction&&!isEvergreen&&!nonTechnicalHiring&&any(majorPolicy,internationalImpact,safety,macro&&!routineMarket&&!marketWrap,majorScience&&!speculativeScience,match(/\b(?:major|national) defence spending|\b(?:new|major) (?:defence|defense) budget\b/i,h),match(personal,h)&&match(/\b(?:chang\w*|announce\w*|end\w*|new|lock in|warn\w*|rise|fall|cuts?|reform\w*|crisis)\b/i,h),landmarkSport,match(landmark,h)&&any(macro,corp,majorScience));
+  return {isLocal,isCommercial,isEvergreen,gossip,rhetoricOnly,privateCommentary,personalAnecdote,promoReaction,marketWrap,executiveScandal,labourImpact,nonTechnicalHiring,forecastOnly,hasPolicy,majorPolicy,governmentAction,diplomacy,internationalImpact,macro,corp,isPolitical,isBusiness,isTech,directTech,majorScience,mediaNews,importantMedia,anime,minorShow:match(showMinor,h),minorIncident,safety,publicImpact,landmarkSport,top,personal:match(personal,h),landmark:match(landmark,h),sportsOnly:match(sportsOnly,h)};
 }

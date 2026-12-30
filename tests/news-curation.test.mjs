@@ -300,3 +300,70 @@ test("Specific AI-code breach is not duplicated across Top and Tech; unrelated t
   assert.equal(breach.length,1);
   assert.ok(e.flatMap(x=>x.stories).some(s=>s.headline===c.title));
 });
+
+test("Dec 30–31: topical mentions do not admit ranked fiction, athlete commentary or celebrity gossip",()=>{
+  const bad=[
+    story("8 Alien Invasion Books Better Than The War Of The Worlds"),
+    story("5 Cyberpunk Series On Prime Video Better Than Blade Runner 2099"),
+    story("Dan Dakich lays into Warriors coach Steve Kerr, others for criticizing President Trump's Cuba strikes"),
+    story("How Jensen Huang’s affair sparked a Chinese fashion craze",{summary:"The Nvidia CEO's affair inspired a fashion tutorial."}),
+    story("The year AI hacked it all"),
+    story("Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026"),
+    story("AI giant Anthropic offers up to $295K for job preparing rapid-response to critics",{summary:"A Washington communications job preparing responses."}),
+    story("I left Australia after two years in 'survival mode'. Here's what I wish someone had warned me about - from cost of living to visas"),
+    story("Australian supermarket takes cheeky swipe at major chains amid cybersecurity attacks"),
+  ];
+  for(const cat of ["top","tech","politics"]) assert.deepEqual(curateCategory(bad,cat,now),[],cat);
+  const controls=[
+    story("Anthropic pulls hidden tracking code after user backlash",{summary:"The tool covertly sent user security settings back to Anthropic."}),
+    story("Scientists tested a new AI model to detect heart inflammation"),
+    story("Prime minister condemns military action in a UN security council meeting"),
+    story("New Australian housing policy proposal"),
+  ];
+  assert.ok(curateCategory(controls,"tech",now).includes(controls[0]));
+  assert.ok(curateCategory(controls,"tech",now).includes(controls[1]));
+  assert.ok(curateCategory(controls,"top",now).includes(controls[2]));
+  assert.ok(curateCategory(controls,"top",now).includes(controls[3]));
+});
+test("Dec 30: routine stock wrap belongs in Business, product-sale ads do not become Tech",()=>{
+  const market=story("Stocks edge lower on renewed AI trade concerns, rising geopolitical tensions",{summary:"AI-related stocks were under pressure."});
+  const offers=[story("Price plummets on exceptional Ninja Luxe Cafe Premier Espresso Machine in Amazon Boxing Day sale"),
+    story("Best-selling robot vacuum is currently on sale with 76 per cent off in Amazon Australia's HUGE Boxing Day sale")];
+  assert.deepEqual(curateCategory([market,...offers],"tech",now),[]);
+  assert.deepEqual(curateCategory([market,...offers],"top",now),[]);
+  assert.ok(curateCategory([market,...offers],"business",now).includes(market));
+  const genuine=story("Myki loophole allows thousands of Victorians to lock in half-price travel for 2027");
+  assert.ok(curateCategory([genuine],"top",now).includes(genuine));
+});
+test("Dec 31: sports scoreboard recaps are not major public news, championship and world-record results remain",()=>{
+  const weak=[story("Thunder pulls off breathtaking catch in massive BBL win over Scorchers"),
+    story("Freak catch and ‘dumbest cricket’ help Sydney Thunder sink the Scorchers in Perth",{summary:"A regular Big Bash match in Perth."})];
+  const major=story("BBL record broken as Melbourne Stars win championship");
+  assert.deepEqual(curateCategory([...weak,major],"top",now),[major]);
+});
+test("national New Year changes roundup appears once, regional rules remain independent",()=>{
+  const a=article("New year, new rules: The big changes coming for Australians in 2027","top");
+  const b=article("The big January 1 shake-up: Every new law, fee hike and payment boost explained","politics","Australians will face changes from January 1.");
+  const c=article("New laws and other changes affecting Queenslanders from January 1","top","Queensland introduces state-specific laws.");
+  const e=curateEdition([a,b,c].flatMap(x=>clusterCategory([x],{includeRouting:true})),tabs,now);
+  const got=e.flatMap(x=>x.stories);
+  assert.equal(got.filter(s=>s.headline===a.title||s.headline===b.title).length,1);
+  assert.ok(got.some(s=>s.headline===c.title));
+});
+test("actual research outranks a forecast and crowd criticism is not governmental policy",()=>{
+  const future=story("AI will bring magical medical advances in 2027 but humans run risk of losing control, says expert");
+  const progress=story("Scientists tested a new AI model to detect heart inflammation");
+  const comment=story("‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by voters");
+  const survey=story("New poll shows voters support a national housing policy");
+  const tech=curateCategory([future,progress],"tech",now);
+  assert.equal(tech[0],progress);
+  assert.ok(!curateCategory([comment],"politics",now).length);
+  assert.ok(curateCategory([survey],"politics",now).length);
+});
+test("AI executive scandal and labour-market report don't pad the technology desk",()=>{
+  const scandal=story("Meta AI boss apologises for using slur and calling humans stupid in leaked audio");
+  const jobs=story("UK jobs being devoured by AI, says boss of recruitment firm Reed",{summary:"Job advertisements fell sharply over four years."});
+  const engineering=story("Engineers develop AI model that reduces labour costs in a factory");
+  assert.deepEqual(curateCategory([scandal,jobs,engineering],"tech",now),[engineering]);
+  assert.ok(curateCategory([jobs],"business",now).includes(jobs));
+});
