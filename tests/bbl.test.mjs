@@ -37,3 +37,9 @@ test("requests a date window crossing December/January and tolerates an incomple
   assert.equal(result.upcoming.length,1);
   assert.equal(result.incomplete,true);
 });
+test("dedicated BBL feed keeps live games separate from last two and next two",()=>{
+ const {results,live,upcoming}=bbl.select([e("finished",20,"post"),e("live",20,"in"),e("next",21,"pre")],now);
+ assert.deepEqual(results.map(x=>x.id),["bbl-finished"]);
+ assert.deepEqual(live.map(x=>x.id),["bbl-live"]);
+ assert.deepEqual(upcoming.map(x=>x.id),["bbl-next"]);
+});

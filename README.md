@@ -124,6 +124,23 @@ Everything personal lives in `js/config.js`: fallback city, countdown
 deadlines/targets, and the puzzle epoch. News feeds and market symbols are at
 the top of `scripts/build-data.mjs`.
 
+### Market and sports dashboards
+
+Markets shows a compact pulse (ASX 200, S&P 500, Nasdaq, AUD/USD) and
+individual ETF cards with price changes, 30-calendar-day charts, and a 52-week
+range. Week/month/YTD figures compare the last reported quote with the prior
+available exchange session at the relevant calendar cutoff; they are price
+changes, not dividend-adjusted total returns. Quote times and optional regular
+session hours are source-provided, not a live-status guarantee. Big movers
+remain below the watchlist.
+
+Sports defaults to a compact overview of each league's latest result, live
+match or next fixture, plus today's local-time agenda. Direct league buttons
+switch into full scorecards without scrolling past other leagues. A local-only follow-team selector uses the currently available team names; Sydney Swans is the initial AFL favourite. A league
+with no matches remains available as an explicitly empty selection. Existing
+BBL last-two/next-two results remain, with live games separately shown when
+the dedicated source reports them. Match details remain available on tap.
+
 ### Word of the day
 
 The original word rotation in `data/wotd-words.json` now has one concise,
