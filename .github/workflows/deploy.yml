@@ -8,8 +8,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -17,22 +15,38 @@ concurrency:
 
 jobs:
   prepare_pages:
+    timeout-minutes: 5
     runs-on: ubuntu-latest
     env:
       PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
     outputs:
       artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
+      source: ${{ steps.site.outputs.source }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 22
+      - name: Build the public artifact
+        id: site
+        run: |
+          node scripts/shell.mjs --pages
+          echo "source=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "Prepared $(git rev-parse HEAD) · digest $(sha256sum data/data.json | cut -d ' ' -f1)" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           name: ${{ env.PAGES_ARTIFACT_NAME }}
-          path: .
+          path: _site
 
   deploy:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    timeout-minutes: 18
     # Artifact discovery can race an upload in the same job.
     needs: prepare_pages
     environment:
@@ -40,27 +54,71 @@ jobs:
       url: ${{ steps.deployment_retry2.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ needs.prepare_pages.outputs.source }}
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 22
+      - name: Check main before deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREPARED: ${{ needs.prepare_pages.outputs.source }}
+        run: |
+          latest="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+          if [ "$latest" != "$PREPARED" ]; then
+            echo "Discarded superseded release $PREPARED. Main has advanced to $latest."
+            exit 1
+          fi
       # Retry the same immutable Pages artifact after a failed deployment;
       # never rebuild news/markets just because Pages is temporarily slow.
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         continue-on-error: true
         with:
           artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
       - name: Wait before first deployment retry
         if: steps.deployment.outcome == 'failure'
         run: sleep 30
+      - name: Check main again after 30 seconds
+        if: steps.deployment.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREPARED: ${{ needs.prepare_pages.outputs.source }}
+        run: |
+          latest="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+          if [ "$latest" != "$PREPARED" ]; then
+            echo "Discarded superseded release $PREPARED. Main has advanced to $latest."
+            exit 1
+          fi
       - id: deployment_retry
         if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         continue-on-error: true
         with:
           artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
       - name: Wait before final deployment retry
         if: steps.deployment_retry.outcome == 'failure'
         run: sleep 90
+      - name: Check main again after 90 seconds
+        if: steps.deployment_retry.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREPARED: ${{ needs.prepare_pages.outputs.source }}
+        run: |
+          latest="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+          if [ "$latest" != "$PREPARED" ]; then
+            echo "Discarded superseded release $PREPARED. Main has advanced to $latest."
+            exit 1
+          fi
       - id: deployment_retry2
         if: steps.deployment_retry.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         with:
           artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
+
+      - name: Check public shell and digest
+        env:
+          PAGE_URL: ${{ steps.deployment_retry2.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
+        run: node scripts/verify-shell.mjs "$PAGE_URL"

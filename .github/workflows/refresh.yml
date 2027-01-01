@@ -23,44 +23,62 @@ on:
         description: Optional trigger label for the run history
         type: string
 
-concurrency:
-  group: morning-brief-refresh
-  cancel-in-progress: false
-
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 jobs:
   refresh:
+    timeout-minutes: 9
+    permissions:
+      contents: write
+    concurrency:
+      group: morning-brief-refresh
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     outputs:
       publish: ${{ steps.publish.outputs.publish }}
       prepared_at: ${{ steps.publish.outputs.prepared_at }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 22
-      - run: npm ci
+      - run: npm ci --omit=dev --ignore-scripts
       - name: Build data.json
         run: node scripts/build-data.mjs
         env:
-          # Optional: add this repo secret to get AI-written neutral summaries
-          # and narrative-divergence analysis. Without it the digest still
-          # ships with clustered headlines grouped by outlet lean.
+          # Only explicitly cleared sources can use the optional summary service.
+          COMPARISON_OUTLETS: ${{ vars.COMPARISON_OUTLETS }}
+          COMPARISON_MODEL: ${{ vars.COMPARISON_MODEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           # Optional film/TV critics and audience ratings. Never put this key
           # in the generated data or a browser bundle.
           OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
       - name: Compare and publish the verified digest
         id: publish
-        run: node scripts/publish-digest.mjs
+        run: |
+          set -eu
+          git fetch origin main --no-tags
+          git diff --quiet HEAD FETCH_HEAD -- scripts js/edition-health.js js/story-tools.js package-lock.json || {
+            echo "Build inputs changed during refresh. Discarding this candidate."
+            exit 1
+          }
+          node scripts/publish-digest.mjs
+      - name: Record edition timing
+        if: always()
+        env:
+          STAGE: ${{ steps.publish.outcome }}
+          PUBLISHED: ${{ steps.publish.outputs.publish }}
+        run: |
+          echo "Origin $GITHUB_EVENT_NAME · publish step $STAGE · updated $PUBLISHED" >> "$GITHUB_STEP_SUMMARY"
+          node -e 'const d=require("./data/data.json"); console.log("Cut-off",d.sourceCutoff,"· prepared",d.generatedAt,"· elapsed",Math.round((Date.parse(d.generatedAt)-Date.parse(d.sourceCutoff))/1000),"seconds")' >> "$GITHUB_STEP_SUMMARY"
 
   # Deploy from this workflow directly — commits made with GITHUB_TOKEN don't
   # trigger the push-based deploy workflow, and this skips the shared queue.
   prepare_pages:
+    timeout-minutes: 5
     needs: refresh
     if: needs.refresh.outputs.publish == 'true'
     runs-on: ubuntu-latest
@@ -68,17 +86,32 @@ jobs:
       PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
     outputs:
       artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
+      source: ${{ steps.site.outputs.source }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 22
+      - name: Build the public artifact
+        id: site
+        run: |
+          node scripts/shell.mjs --pages
+          echo "source=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "Prepared $(git rev-parse HEAD) · digest $(sha256sum data/data.json | cut -d ' ' -f1)" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           name: ${{ env.PAGES_ARTIFACT_NAME }}
-          path: .
+          path: _site
 
   deploy:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    timeout-minutes: 18
     # Artifact discovery can race an upload in the same job.
     needs: [refresh, prepare_pages]
     environment:
@@ -89,34 +122,73 @@ jobs:
       group: pages
       cancel-in-progress: false
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ needs.prepare_pages.outputs.source }}
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 22
+      - name: Check main before deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREPARED: ${{ needs.prepare_pages.outputs.source }}
+        run: |
+          latest="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+          if [ "$latest" != "$PREPARED" ]; then
+            echo "Discarded superseded release $PREPARED. Main has advanced to $latest."
+            exit 1
+          fi
       # Retry the same immutable Pages artifact after a failed deployment;
       # never rebuild news/markets just because Pages is temporarily slow.
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         continue-on-error: true
         with:
           artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
       - name: Wait before first deployment retry
         if: steps.deployment.outcome == 'failure'
         run: sleep 30
+      - name: Check main again after 30 seconds
+        if: steps.deployment.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREPARED: ${{ needs.prepare_pages.outputs.source }}
+        run: |
+          latest="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+          if [ "$latest" != "$PREPARED" ]; then
+            echo "Discarded superseded release $PREPARED. Main has advanced to $latest."
+            exit 1
+          fi
       - id: deployment_retry
         if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         continue-on-error: true
         with:
           artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
       - name: Wait before final deployment retry
         if: steps.deployment_retry.outcome == 'failure'
         run: sleep 90
+      - name: Check main again after 90 seconds
+        if: steps.deployment_retry.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREPARED: ${{ needs.prepare_pages.outputs.source }}
+        run: |
+          latest="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+          if [ "$latest" != "$PREPARED" ]; then
+            echo "Discarded superseded release $PREPARED. Main has advanced to $latest."
+            exit 1
+          fi
       - id: deployment_retry2
         if: steps.deployment_retry.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         with:
           artifact_name: ${{ needs.prepare_pages.outputs.artifact_name }}
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 22
+      - name: Check public shell and digest
+        env:
+          PAGE_URL: ${{ steps.deployment_retry2.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
+        run: node scripts/verify-shell.mjs "$PAGE_URL"
       - name: Verify the published Sydney edition
         env:
           PAGE_URL: ${{ steps.deployment_retry2.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
@@ -127,6 +199,9 @@ jobs:
   # Successful sends and terminal subscription/configuration failures use
   # separate daily markers. A temporary failure remains eligible for recovery.
   push:
+    timeout-minutes: 135
+    permissions:
+      contents: write
     needs: [refresh, deploy]
     if: >-
       ${{ !cancelled() && needs.refresh.result == 'success'
@@ -138,7 +213,7 @@ jobs:
       group: morning-push
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
       - name: Skip if today's push was already sent
@@ -159,11 +234,11 @@ jobs:
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "outside morning notification window — skipping"
           fi
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         if: steps.guard.outputs.skip != 'true'
         with:
           node-version: 22
-      - run: npm ci
+      - run: npm ci --ignore-scripts --omit=dev
         if: steps.guard.outputs.skip != 'true'
       - name: Wait until 6:00am Melbourne
         if: steps.guard.outputs.skip != 'true'
@@ -186,6 +261,13 @@ jobs:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
           EXPECTED_EDITION: ${{ needs.refresh.outputs.prepared_at }}
+      - name: Record notification outcome
+        if: always()
+        env:
+          RESULT: ${{ steps.send.outputs.result }}
+          SKIPPED: ${{ steps.guard.outputs.skip }}
+        run: |
+          echo "Notification status $RESULT · skipped $SKIPPED · checked $(TZ=Australia/Melbourne date '+%F %T %Z')" >> "$GITHUB_STEP_SUMMARY"
       - name: Record the confirmed send
         if: ${{ !cancelled() && steps.send.outputs.result == 'sent' }}
         env:
