@@ -63,6 +63,24 @@ function blockedGood(title, desc) {
     adverseOutcome.test(headline) || adverseOutcome.test(lead) ||
     nonUpliftingGood.test(headline) || celebrityOrCast.test(headline);
 }
+// Look for a delivered result in the same clause as its subject. The
+// headline can name the project while its lead confirms completion.
+function communityOutcome(headline, lead) {
+  const report = headline + " | " + lead;
+  if (/\b(?:hopes? to|aims? to|plans? to|seeks? to|could|may|might|expected to|on track to|set to|prepares? to|will|goal of|target of)\b/i.test(headline)) return false;
+  const wildlife = /\b(?:bred|breeding|hatched|born|nesting|nested|returned)\b[^|.!?]{0,75}\bfirst time in (?:more than |over )?(?:a century|decades|[1-9]\d+ years)\b/i;
+  if (wildlife.test(report) && /\b(?:wildlife|wildcats?|kittens?|birds?|chicks?|endangered|native species|reintroduced|conservation|in the wild)\b/i.test(report)) return true;
+  if (/\bdeforestation\b[^|.!?]{0,85}\b(?:record low|lowest (?:level|rate)s? on record)\b/i.test(report)) return true;
+  if (/\b(?:landowners?|farmers?)\b[^|.!?]{0,65}\b(?:committed|donated|protected)\b[^|.!?]{0,70}\b(?:conservation|protected areas?|wildlife habitats?)\b/i.test(lead)) return true;
+  if (/\b(?:raised|raises|collected)\s+(?:(?:more than|over|nearly)\s+)?(?:[A-Z]{0,3}[$£€])[\d,.]+(?:\s*(?:million|thousand|[km]))?[^|.!?]{0,50}\b(?:for (?:a |the )?(?:charity|hospice|hospital|food bank|scholarships?)|for families in need)\b/i.test(headline)) return true;
+  if (/\b(?:students?|pupils?|school|teen|volunteers?|community)\b/i.test(headline)) {
+    if (/\b(?:restored|revived|reopened|rebuilt|brought|bring)\b[^|.!?]{0,50}\b(?:library|playground|organ|theatre|community centre|historic building)\b/i.test(lead) &&
+        /\b(?:back to life|back into use|reopened|restored|rebuilt)\b/i.test(lead)) return true;
+    if (/\b(?:project|experiment|prototype)\b[^|!?]{0,55}\b(?:completes?|completed|successfully finished)\b[^|.!?]{0,45}\b(?:voyage|journey|trip|mission|crossing)\b/i.test(headline)) return true;
+  }
+  return false;
+}
+
 function positiveOutcome(title, desc) {
   const headline = String(title || ""), lead = goodLead(desc);
   if (blockedGood(headline, lead)) return false;
@@ -75,7 +93,7 @@ function positiveOutcome(title, desc) {
   // Prefer an explicit positive development. The lead can establish one if
   // the title describes the constructive subject rather than a problem.
   if (/\b(?:debt (?:erased|forgiven|cancelled)|debt relief delivered|mandates? swift bricks|forgiven\b.{0,60}\bmedical debt)\b/i.test(headline))return true;
-  if (positiveAction.test(headline)) return true;
+  if (positiveAction.test(headline) || communityOutcome(headline, lead)) return true;
   if (/\b(?:crisis|risk|threat|cuts?|decline|loses?|banned|ban|outbreak|stolen|leaked|fails?|fears?)\b/i.test(headline) || ordinarySports.test(headline)) return false;
   return !negativeGood.test(lead) && positiveAction.test(lead) &&
     /\b(?:researchers?|scientists?|engineers?|volunteers?|community|students?|families|conservation|wildlife|hospital|treatment|restoration|clean energy|renewable|discovery|milestone|achievement)\b/i.test(headline);
@@ -158,6 +176,10 @@ function scoreStory(story, category, now) {
     entertainment: (e.mediaNews || notableObituary) && (!minorIncident || notableObituary)
   }[category];
   if (!relevance) return null;
+  // Keep reader call-outs out of the news budget. A recent opinion column
+  // can still accompany a matching report or appear in its specialist desk.
+  if (/\b(?:share your (?:memories|experiences|stories|photos)|tell us (?:your|how|what|about)|we want to hear from you)\b/i.test(title)) return null;
+  if (category === "top" && story.kind === "Commentary") return null;
   const recent = age <= 8 ? 2.5 : age <= 16 ? 2 : age <= 24 ? 1.4 : age <= 36 ? 0.8 : 0.3;
   let score = recent + 3;
   if (category === "top") {
@@ -165,7 +187,7 @@ function scoreStory(story, category, now) {
       (e.internationalImpact ? 3.1 : 0) + (e.macro ? 2 : 0) +
       (e.majorScience ? 1.5 : 0) + (e.landmarkSport ? 1.2 : 0) +
       (e.landmark ? 1.4 : 0) + (e.personal ? 1.4 : 0) + (local ? 1.8 : 0);
-    if (story.kind==="Commentary" || story.kind==="Analysis") score-=2;
+    if (story.kind==="Analysis") score-=2;
     if (MBStory.directive(title+" "+lead)) score-=8;
     if (local && /\b(?:back online|resumes?|restored|takes? effect|comes? into force|launches?|discovery|trial results)\b/i.test(title))score+=3;
     if (local && /\b(?:cost|sales|customers)\b/i.test(title) && /\b(?:million|billion)\b/i.test(title+" "+lead))score+=2.5;
@@ -211,6 +233,7 @@ function scoreStory(story, category, now) {
     if (/\b(?:rac(?:ial|ist) profiling|nightmare|personal feud|prison release|lawsuit|legal battle)\b/i.test(title) && !e.importantMedia) score -= 3;
     if (notableObituary) score += 0.8;
   }
+  if (story.kind === "Commentary") score -= 1.5;
   if (sensational.test(title)) score -= 1.1;
   // Fallback is meaningful content, not older filler; soft budgets may be
   // short on quiet days. All categories retain eligible single-source news.
@@ -231,7 +254,15 @@ function scoreStory(story, category, now) {
   if (category === "business" && /\basx\b/i.test(title) &&
       /\b(?:opens?|closes?|ris(?:e|es|ing)|falls?|higher|lower|edges?|jumps?|snaps?|slips?|delivers?|gathers?|rally|stocks|shares)\b/i.test(title)) repeatKey = "asx-market-session";
   const names = notableObituary ? Array.from(title.matchAll(/\b[A-Z][a-z]+\s+[A-Z][a-z]+\b/g), m => m[0].toLowerCase()) : [];
-  return { story, quality: score, score: score + Math.min(2, breadth - 1) * 0.55, breadth, publisher:publisherKey((sources.find(s=>s.title===title)||sources[0])?.outlet), theme, repeatKey, names, critical: significant && (scale || /\b(?:major|national|emergency|international ceasefire)\b/i.test(title)) && score >= 8 && age <= 36, age };
+  // Apply freshness after the quality gate. A well-reported exclusive
+  // stays eligible even when it led yesterday. Do not demote active hazards.
+  const activeHazard = e.safety && /\b(?:cyclone|bushfire|evacuation|flood|heatwave|blackout|outbreak|emergency warning|public safety)\b/i.test(title);
+  const leadAge = Math.max(0, (now - (story.leadTs || story.ts)) / HOUR);
+  let freshness = 0;
+  if (category !== "good" && story.continuity === "repeat" && !activeHazard)
+    freshness = -Math.min(3.5, leadAge / 5);
+  if (category !== "good" && story.continuity === "developing") freshness = 1.5;
+  return { story, quality: score, score: score + freshness + Math.min(2, breadth - 1) * 0.55, breadth, publisher:publisherKey((sources.find(s=>s.title===title)||sources[0])?.outlet), theme, repeatKey, names, critical: significant && (scale || /\b(?:major|national|emergency|international ceasefire)\b/i.test(title)) && score >= 8 && age <= 36, age };
 }
 
 export function curateCategory(stories, category, now = Date.now(), { exclude = () => false, initial = [], equivalent = () => false } = {}) {
@@ -384,16 +415,16 @@ export function curateEdition(clusters, categories, now = Date.now()) {
   // A tab that lost a duplicate gets the next relevant, unclaimed story
   // if one exists. Keep its already-selected stories and original budget.
   for (const key of specialist) allocate(key, candidates(key), tabs.get(key));
-  // Keep a small, dated catch-up list separate from fresh achievements.
+  // Show a dated catch-up list only on days with no new achievements.
   const good=tabs.get("good");
-  if(good && good.length<3){
+  if(good && !good.length){
     const prior=candidates("good").filter(s=>s.seenEarlier).map(s=>({...s,seenEarlier:false,catchUp:true}));
     const extra=curateCategory(prior,"good",now,{equivalent,exclude:s=>claimed.some(other=>equivalent(s,other))});
-    good.push(...extra.slice(0,3-good.length));
+    good.push(...extra.slice(0,3));
   }
   let nextId = 0;
   return categories.map(c => ({
-    ...c, stories: tabs.get(c.key).map(({categoryKeys, nativeCategories, eventArticles, ...story}) =>
+    ...c, stories: tabs.get(c.key).map(({categoryKeys, nativeCategories, eventArticles, continuity, ...story}) =>
       ({ ...story, id: nextId++ }))
   }));
 }

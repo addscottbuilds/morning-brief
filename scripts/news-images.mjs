@@ -94,9 +94,13 @@ export async function attachPhotos(stories, photos, request = fetch) {
   const missing = stories.filter(s => s.sources.some(x => x.outlet === "Good News Network" && x.link === s.leadUrl)
     && /^https:\/\/www\.goodnewsnetwork\.org\/[a-z0-9-]+\/$/i.test(s.leadUrl)
     && !s.sources.some(x => photos.has(x.link)));
-  await Promise.allSettled(missing.slice(0, 3).map(async s => {
-    photos.set(s.leadUrl, await goodNewsPhoto(s.leadUrl, request));
-  }));
+  // A full positive desk can contain more than three original reports.
+  // Keep just three requests in flight and stop after two batches.
+  for (let start = 0; start < Math.min(missing.length, 6); start += 3) {
+    await Promise.allSettled(missing.slice(start, start + 3).map(async s => {
+      photos.set(s.leadUrl, await goodNewsPhoto(s.leadUrl, request));
+    }));
+  }
 
   const seen = new Set();
   for (const story of stories) {

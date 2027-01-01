@@ -7,7 +7,7 @@ import "../js/edition-health.js";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { newsParser, feedPhotos, attachPhotos } from "./news-images.mjs";
-import {history,resolveSection,pooled,stopReason} from "./source-state.mjs";
+import {history,rankingBaseline,resolveSection,pooled,stopReason} from "./source-state.mjs";
 const started=Date.now();
 let prev={};
 try { prev=JSON.parse(readFileSync(new URL("../data/data.json",import.meta.url),"utf8")); }catch{}
@@ -274,7 +274,8 @@ async function buildNews() {
     p.clustered=unique;
     p.duplicates=Math.max(0,p.eligible-unique);
   }
-  const record=history(clusters,prev,now);
+  const baseline=rankingBaseline(prev,now);
+  const record=history(clusters,prev,now,baseline);
   const categories=curateEdition(clusters,CATEGORIES,now);
   const positiveHistory=record(categories);
   for(const p of providers)p.selected=categories.flatMap(c=>c.stories).filter(s=>s.sources.some(x=>x.outlet===p.name)).length;
@@ -303,7 +304,7 @@ async function buildNews() {
     if(!s.generated) s.summary="";
   }
   providers.sort((a,b)=>a.name.localeCompare(b.name));
-  return { mode, categories, positiveHistory, providers, sourcesOk:ok.sort(), sourcesFailed:failed.sort() };
+  return { mode, categories, positiveHistory, rankingBaseline:baseline, providers, sourcesOk:ok.sort(), sourcesFailed:failed.sort() };
 }
 
 // --------------------------------------------------------------- releases --
