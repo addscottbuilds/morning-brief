@@ -45,6 +45,7 @@
   function kind(s){
     const text=s.title||"";
     if(s.lean==="institutional")return "Research institution";
+    if (/^https:\/\/[^/]+\/(?:[^/?#]+\/)*(?:opinion|commentisfree|editorials?|commentary)(?:\/|$)/i.test(s.link || "")) return "Commentary";
     if(/\b(?:opinion|commentary|editorial|my view)\b|^why (?:I|we)\b|\bis getting .+ wrong\b/i.test(text))return "Commentary";
     if(/\b(?:analysis|explained|explainer)\b|^(?:can |why |how |what )/i.test(text))return "Analysis";
     if(/\b(?:could|potential|may enable|theoretical)\b/i.test(text)&&/\b(?:fusion|battery|batteries|prototype|researchers?|scientists?)\b/i.test(text))return "Proposed application";
@@ -59,9 +60,11 @@
   function primary(s){
     return s?.sources?.find(x=>x.link===s.leadUrl || x.title===s.headline)||s?.sources?.[0];
   }
-  function facts(s){
-    const h=s.headline||"";
-    return (h.match(/\b(?:approved|cancelled|confirmed|reopened|restored|recalled|suspended|resigned|elected|overturned|lifted|passed|rejected|released|signed)\b|\d+(?:\.\d+)?(?:%| million| billion| km| MW)?/gi)||[]).join(" ").toLowerCase();
+  function facts(s) {
+    // Ignore reordered phrases, thousands separators and calendar years.
+    const h = String(s.headline || "").toLowerCase().replace(/(\d),(?=\d{3}\b)/g, "$1");
+    const tokens = h.match(/\b(?:approved|cancelled|confirmed|reopened|restored|recalled|suspended|resigned|elected|overturned|lifted|passed|rejected|released|signed)\b|\d+(?:\.\d+)?(?:%| million| billion| km| mw)?/g) || [];
+    return [...new Set(tokens.filter(x => !/^20\d\d$/.test(x)))].sort().join(" ");
   }
   function visibleDeal(d,now=Date.now()){
     return !!d?.title && !!safeURL(d.link) && (!d.expiresAt || Date.parse(d.expiresAt)>now);
