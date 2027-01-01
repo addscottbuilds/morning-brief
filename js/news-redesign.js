@@ -15,9 +15,6 @@
     ["anime", "Anime"],
   ];
   const outletLabels = new Map([
-    ["left", "Left-leaning outlet"],
-    ["centre", "Centre outlet"],
-    ["right", "Right-leaning outlet"],
     ["specialist", "Specialist outlet"],
     ["institutional", "Research institution"],
   ]);
@@ -29,16 +26,7 @@
     return node;
   }
 
-  function safeURL(value) {
-    if (typeof value !== "string" || !value.trim()) return "";
-    try {
-      const url = new URL(value);
-      return url.protocol === "https:" || url.protocol === "http:" ? url.href : "";
-    } catch {
-      return "";
-    }
-  }
-
+  const safeURL=MBStory.safeURL;
   function renderImage(container, value) {
     if (!container) return;
     const url = safeURL(value);
@@ -86,7 +74,7 @@
 
   function summaryAttribution(story, mode) {
     // Unenriched stories keep a null comparison flag even in a partly generated edition.
-    return mode === "llm" && typeof story.divergent === "boolean" ? "Generated summary" : "Publisher excerpt";
+    return story.generated ? "Generated summary" : "Publisher excerpt";
   }
 
   function summaryBlock(story, mode) {
@@ -117,6 +105,8 @@
       side.dataset.lean = source.lean;
       metadata.append(side);
     }
+    if(source.kind && source.kind!==lean)metadata.append(make("span","",source.kind));
+    const time=publishedTime(source.ts);if(time)metadata.append(time);
     row.append(metadata);
     if (source.title) row.append(make("span", "news-source-title", source.title));
     item.append(row);
@@ -124,19 +114,13 @@
   }
 
   function coverageBlock(story, sources, mode, key, includeSummary) {
-    const differences = story.divergent ? [
-      ["Left-leaning outlets", story.left_view],
-      ["Right-leaning outlets", story.right_view],
-      ["Shared points", story.common_ground],
-    ].filter(([, value]) => value) : [];
-    if (!includeSummary && !sources.length && !differences.length) return null;
+    if (!includeSummary && !sources.length) return null;
 
     const details = make("details", "news-coverage");
     details.dataset.newsDetail = key;
     let label = "Read the summary";
     if (sources.length > 1) label = "Compare " + sources.length + " sources";
     else if (sources.length) label = includeSummary ? "Read summary and source" : "View source";
-    else if (differences.length) label = "See differences in coverage";
     const trigger = make("summary", "", label);
     trigger.dataset.newsFocus = key;
     details.append(trigger);
@@ -144,18 +128,9 @@
     const body = make("div", "news-coverage-body");
     if (includeSummary) body.append(summaryBlock(story, mode));
 
-    if (differences.length) {
-      const panel = make("div", "news-comparison");
-      panel.append(make("p", "news-comparison-label", "How coverage differs"));
-      if (mode === "llm") {
-        panel.append(make("p", "news-attribution", "Generated comparison based on selected reporting."));
-      }
-      const views = make("dl", "news-views");
-      for (const [name, content] of differences) {
-        views.append(make("dt", "", name), make("dd", "", content));
-      }
-      panel.append(views);
-      body.append(panel);
+    if (sources.length>1) {
+      const same=sources.every(x=>x.title===sources[0].title);
+      body.append(make("p","news-coverage-note",same?"These outlets use the same headline.":"Compare the original headlines and reporting dates below."));
     }
 
     if (sources.length) {
@@ -163,9 +138,6 @@
       list.setAttribute("aria-label", "Coverage and original links");
       sources.forEach(source => list.append(sourceItem(source, key)));
       body.append(list);
-      if (sources.some(source => outletLabels.has(source.lean))) {
-        body.append(make("p", "news-coverage-note", "Political groupings are approximate and do not rate individual articles. Specialist and research sources are source types, not political ratings."));
-      }
     }
 
     details.append(body);
@@ -178,13 +150,16 @@
     const lead = index === 0;
     if (lead) card.classList.add("is-lead");
     const sources = Array.isArray(story.sources) ? story.sources.filter(source => source && typeof source === "object") : [];
-    // Feed ids describe rank in this edition, so compare the headline and reporting for refresh state.
-    const original = sources.map(source => safeURL(source.link)).find(Boolean);
-    const key = JSON.stringify([topic, story.headline, original || story.ts || index]);
+    const key = topic+":"+MBStory.key(story);
+    card.dataset.readKey=MBStory.key(story);
 
     const metadata = make("div", "news-story-meta");
-    if (newIds?.has(story.id)) metadata.append(make("span", "news-story-new", "New"));
-    const time = publishedTime(story.ts);
+    if(story.catchUp)metadata.append(make("span","news-story-time","Earlier this week"));
+    else if (newIds?.has(story.id)) metadata.append(make("span", "news-story-new", "New"));
+    const main=MBStory.primary(story);
+    const label=[main?.outlet,story.kind||main?.kind].filter(Boolean).join(" · ");
+    if(label)metadata.append(make("span","story-origin",label));
+    const time = publishedTime(story.leadTs||story.ts);
     if (time) metadata.append(time);
     if (metadata.hasChildNodes()) card.append(metadata);
 
@@ -221,6 +196,12 @@
     renderImage(body, story.img);
     body.append(copy);
     card.append(body);
+    if (story.directive || MBStory.directive(story.headline)){
+      const note=make("p","news-coverage-note","Dated report · Check current local advice. ");
+      const link=make("a","","VicEmergency ↗");
+      link.href="https://emergency.vic.gov.au/respond/";link.target="_blank";link.rel="noopener noreferrer";
+      note.append(link);card.append(note);
+    }
     if (coverage) card.append(coverage);
     return card;
   }
@@ -254,16 +235,24 @@
     panel.setAttribute("aria-labelledby", title.id);
     panel.append(title,make("p","news-release-intro","Premiered in the past 30 days · newest first"));
 
+    panel.append(make("p","news-release-source","Catalogue premieres · Australian availability unconfirmed"));
+    const jumps=make("nav","brief-jumps");jumps.setAttribute("aria-label","Skip to a release group");
+    panel.append(jumps);
     const board = make("div", "news-release-groups");
     for (const [key, label, items] of groups) {
       const group = make("div", "news-release-group");
       group.dataset.releaseKind=key;
-      group.append(make("h3", "", label));
+      const heading=make("h3","",label);heading.tabIndex=-1;
+      group.append(heading);
+      const jump=make("button","",label+" · "+items.length);jump.type="button";
+      jump.onclick=()=>{heading.focus({preventScroll:true});heading.scrollIntoView({block:"start"});};
+      jumps.append(jump);
+      if(releases.sourcesFailed?.includes(key)&&items.length)group.append(make("p","news-release-empty","Last available catalogue · Source unavailable"));
       if(!items.length)group.append(make("p","news-release-empty",releases.sourcesFailed?.includes(key)?"Release provider unavailable.":"No verified recent premieres."));
       items.forEach((item, index) => {
         if (!item?.title) return;
         const details = make("details", "news-release-item");
-        const detailKey = "release:" + key + ":" + item.title + ":" + index;
+        const detailKey = "release:" + key + ":" + (item.imdbId||item.anilistId||item.title);
         details.dataset.newsDetail = detailKey;
         details.open = openDetails.has(detailKey);
         const trigger = make("summary");
@@ -284,13 +273,19 @@
         if (Array.isArray(item.genres) && item.genres.length) {
           description.append(make("p", "news-release-genres", item.genres.join(", ")));
         }
-        description.append(make("p", "", item.overview || "No synopsis available."));
+        if(item.overview)description.append(make("p","",item.overview));
+        const href=/^tt\d+$/.test(item.imdbId)?"https://www.imdb.com/title/"+item.imdbId+"/":
+          Number.isInteger(item.anilistId)?"https://anilist.co/anime/"+item.anilistId:null;
+        if(href){
+          const link=make("a","",item.imdbId?"View on IMDb ↗":"View on AniList ↗");
+          link.href=href;link.target="_blank";link.rel="noopener noreferrer";description.append(link);
+        }
         if(ratings.length){
           const evidence=make("ul","news-release-rating-sources");
           for(const r of ratings){
             const row=make("li");const url=safeURL(r.url);
             const label=r.source+" · "+(r.metric||r.type);
-            if(url){const link=make("a","",label);link.href=url;link.target="_blank";link.rel="noopener noreferrer";row.append(link);}
+            if(url && !["Metacritic","Rotten Tomatoes"].includes(r.source)){const link=make("a","",label);link.href=url;link.target="_blank";link.rel="noopener noreferrer";row.append(link);}
             else row.append(make("span","",label));
             if(Number.isInteger(r.count)&&r.count>0)row.append(make("span",""," · "+r.count.toLocaleString("en-AU")+" ratings"));
             if(r.via)row.append(make("span",""," · via "+r.via));
@@ -303,7 +298,7 @@
       });
       board.append(group);
     }
-    panel.append(board, make("p", "news-release-source", "Dates are catalogue premieres, not Australian streaming availability. Audience and anime-community ratings are user scores; critic scores are not blended with them. Rotten Tomatoes is the percentage of positive critics, not an average score."));
+    panel.append(board, make("p", "news-release-source", "Audience and anime community ratings are user scores. Rotten Tomatoes shows the share of positive reviews. Metacritic uses a weighted critic score."));
     const credit=make("p","news-release-source");
     if(groups.some(([key,,items])=>items.some(item=>releaseRatings(item,key).some(r=>r.source==="TVmaze")))){
       const tv=make("a","","TVmaze");tv.href="https://www.tvmaze.com/api";tv.target="_blank";tv.rel="noopener noreferrer";
@@ -330,6 +325,7 @@
     return Object.fromEntries([...list.querySelectorAll("[data-release-kind]")].map(el=>[el.dataset.releaseKind,el.querySelectorAll(".news-release-item").length]));
   }
 
+  const topicState=new Map();
   function render({ list, status, category, mode, newIds, releases }) {
     const topic = category?.key || "";
     const stories = Array.isArray(category?.stories)
@@ -338,9 +334,9 @@
 
     // Preserve disclosures and focus when a background check refreshes the same topic.
     const unchangedTopic = list.dataset.newsTopic === topic;
-    const openDetails = unchangedTopic
-      ? new Set(Array.from(list.querySelectorAll("details[open][data-news-detail]"), detail => detail.dataset.newsDetail))
-      : new Set();
+    if(list.dataset.newsTopic)topicState.set(list.dataset.newsTopic,new Set(Array.from(
+      list.querySelectorAll("details[open][data-news-detail]"),x=>x.dataset.newsDetail)));
+    const openDetails=topicState.get(topic)||new Set();
     const focused = unchangedTopic && list.contains(document.activeElement)
       ? document.activeElement.dataset.newsFocus
       : "";

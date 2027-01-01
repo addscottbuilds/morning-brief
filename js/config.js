@@ -5,24 +5,8 @@ window.MB_CONFIG = {
   // Fallback location when GPS is unavailable or denied
   fallback: { lat: -37.8136, lon: 144.9631, name: "Melbourne" },
 
-  // Time-sensitive items. progressKey items show a tap-to-update progress bar
-  // (amount stored on-device); plain items show a countdown only.
-  deadlines: [
-    {
-      id: "invest-plan",
-      title: "Investment plan — next tranche unexecuted",
-      deadline: null,
-      badge: "waiting on you",
-      sub: "Smallest next step: place the first order.",
-    },
-    {
-      id: "card-fee",
-      title: "Card annual-fee decision",
-      deadline: "2027-06-01",
-      sub: "Reconsider keeping the card before the year-2 fee lands.",
-      hideUntilDays: 120,
-    },
-  ],
+  // Personal reminders belong only on this device.
+  deadlines: [],
 
   // Wordle epoch: puzzle #1 was this date; index advances daily
   gameEpoch: "2026-07-09",

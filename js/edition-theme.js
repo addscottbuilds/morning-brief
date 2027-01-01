@@ -5,7 +5,7 @@
   const storageKey = "mb_appearance_v1";
   let preference = "system";
   try {
-    const saved = localStorage.getItem(storageKey);
+    const saved = MBStore.getItem(storageKey);
     if (["system", "day", "night"].includes(saved)) preference = saved;
   } catch {}
 
@@ -21,7 +21,7 @@
       input.checked = input.value === preference;
       input.addEventListener("change", () => {
         preference = input.value;
-        try { localStorage.setItem(storageKey, preference); } catch {}
+        try { MBStore.setItem(storageKey, preference); } catch {}
         apply();
       });
     }

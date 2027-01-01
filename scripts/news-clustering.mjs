@@ -102,7 +102,7 @@ function eventSignature(title, desc) {
     return {kind:"vehicle-law",id:"us-cn-ban"};
   if (/\b(?:hack\w*|theft|stolen|breach|attack\w*)\b/i.test(title)) {
     const actor = title.match(/\b(?:Google|Anthropic|Microsoft|OpenAI|Woolworths|Coles|CommSec|Electrolux)\b/i)?.[0]?.toLowerCase();
-    if(actor)return {kind:"security-event",actor,outcome:/\b(?:prevented|blocked|thwarted)\b/i.test(title)?"prevented":
+    if(actor)return {kind:"security-event",actor,outcome:/\b(?:prevented|blocked|thwarted|foils?|foiled|fended off)\b/i.test(title)?"prevented":
       /\b(?:back online|restoration|restored)\b/i.test(title)?"recovery":/\b(?:cost|sales|loss)\b/i.test(title)?"impact":
       /\b(?:stolen|leaked|theft)\b/i.test(title)?"theft":""};
   }
@@ -201,6 +201,9 @@ function match(a, b) {
   if (a.event && b.event) {
     if(a.event.kind==="security-event" && b.event.kind==="security-event" &&
       (a.event.actor!==b.event.actor || (a.event.outcome&&b.event.outcome&&a.event.outcome!==b.event.outcome)))return false;
+    if(a.event.kind==="security-event" && b.event.kind==="security-event" &&
+      a.event.actor===b.event.actor && a.event.outcome==="prevented" && b.event.outcome==="prevented" &&
+      a.heading.has("google") && b.heading.has("google"))return true;
     if(a.event.rate && b.event.rate && a.event.rate!==b.event.rate)return false;
     if (a.event.kind === "fusion-duration" && b.event.kind === "fusion-duration" && a.event.id !== b.event.id) return false;
     if ((a.event.blockLineup && b.event.kind === "cricket-lineup") ||

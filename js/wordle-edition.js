@@ -67,12 +67,13 @@
 
   function stateLoad() { try { return JSON.parse(MBStore.getItem("mb_wordle")) || null; } catch { return null; } }
   function stateSave() {
-    MBStore.setItem("mb_wordle", JSON.stringify({ day: todayKey, guesses }));
+    MBStore.setItem("mb_wordle", JSON.stringify({ day: todayKey, guesses, current }));
   }
   function restore() {
     const s = stateLoad();
     if (s && s.day === todayKey) {
-      guesses = s.guesses || [];
+      guesses = Array.isArray(s.guesses)?s.guesses.filter(x=>typeof x==="string" && allowedSet.has(x)).slice(0,ROWS):[];
+      current = typeof s.current==="string" && /^[a-z]{0,5}$/.test(s.current) ? s.current : "";
       if (guesses.includes(answer)) finish(true, false);
       else if (guesses.length >= ROWS) finish(false, false);
     }
@@ -169,6 +170,7 @@
     } else if (/^[a-z]$/.test(k) && current.length < COLS) {
       current += k;
     }
+    if(k!=="enter")stateSave();
     render();
   }
 

@@ -60,13 +60,15 @@
 
   // ------- persistence -------
   function stateSave() {
-    MBStore.setItem("mb_conn", JSON.stringify({ day: todayKey, found, guesses, mistakes, over, won, tried: [...tried] }));
+    MBStore.setItem("mb_conn", JSON.stringify({ day: todayKey, selected:[...selected], found, guesses, mistakes, over, won, tried: [...tried] }));
   }
   function restore() {
     try {
       const s = JSON.parse(MBStore.getItem("mb_conn"));
       if (s && s.day === todayKey) {
-        found = s.found || []; guesses = s.guesses || [];
+        found = Array.isArray(s.found)?s.found.filter(x=>LEVELS.includes(x)):[];
+        guesses = Array.isArray(s.guesses)?s.guesses:[];
+        if(Array.isArray(s.selected))selected=new Set(s.selected.filter(x=>wordLevel.has(x)&&!found.includes(wordLevel.get(x))).slice(0,4));
         mistakes = s.mistakes || 0; over = !!s.over; won = !!s.won;
         // guesses only hold colour levels, so the word combinations are saved
         // separately; they're what submit() checks against
@@ -109,7 +111,7 @@
 
   function bind() {
     $("c-shuffle").addEventListener("click", () => { shuffle(order); render(); });
-    $("c-deselect").addEventListener("click", () => { selected.clear(); render(); });
+    $("c-deselect").addEventListener("click", () => { selected.clear(); stateSave(); render(); });
     $("c-submit").addEventListener("click", submit);
   }
 
@@ -188,6 +190,7 @@
         if (over) return;
         if (selected.has(w)) selected.delete(w);
         else if (selected.size < 4) selected.add(w);
+        stateSave();
         tile.classList.toggle("sel", selected.has(w));
         $("c-submit").disabled = selected.size !== 4;
       });

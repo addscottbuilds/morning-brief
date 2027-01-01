@@ -417,7 +417,7 @@ function mount() {
 
   function update() {
     const progressByGame = games.map(dailyProgress);
-    const preferred = current || localStorage.getItem("mb_game_tab");
+    const preferred = current || MBStore.getItem("mb_game_tab");
     const featured = cards.find((card, i) => progressByGame[i].state === "progress" && card.dataset.editionGame === preferred)
       || cards.find((card, i) => progressByGame[i].state === "progress");
     let complete = 0;
