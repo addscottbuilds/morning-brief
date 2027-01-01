@@ -43,6 +43,27 @@ export function omdbRatings(data,id,kind) {
 }
 export async function enrichReleaseRatings(releases,{request,omdbKey=""}) {
   const jobs=[];
+  const outcomes=releases.ratingChecks={};
+  const count=(provider,state)=>{
+    const row=outcomes[provider]??={};
+    row[state]=(row[state]||0)+1;
+  };
+  async function lookup(provider,url,options,convert){
+    try{
+      const data=await request(url,options);
+      if(data?.Response==="False"){
+        const msg=String(data.Error||"");
+        count(provider,/limit|quota/i.test(msg)?"throttled":/api key|unauthor/i.test(msg)?"unauthorised":/not found/i.test(msg)?"noMatch":"invalid");
+        return [];
+      }
+      const rows=convert(data);
+      count(provider,rows===null?"invalid":rows.filter(Boolean).length?"rated":"unrated");
+      return rows||[];
+    }catch(e){
+      count(provider,/429/.test(e.message)?"throttled":/401|403/.test(e.message)?"unauthorised":/404/.test(e.message)?"noMatch":"failed");
+      return [];
+    }
+  }
   releases.ratingProviders={tvmaze:"enabled",omdb:omdbKey?"enabled":"not configured"};
   for(const kind of ["movies","shows"]){
     for(const item of releases[kind]||[]){
@@ -50,8 +71,10 @@ export async function enrichReleaseRatings(releases,{request,omdbKey=""}) {
       const id=item.imdbId;
       jobs.push((async()=>{
         const adapters=[];
-        if(kind==="shows")adapters.push(request("https://api.tvmaze.com/lookup/shows?imdb="+id,{headers:{"User-Agent":"MorningBrief/1.0"}}).then(data=>[tvmazeRating(data,id)]));
-        if(omdbKey)adapters.push(request("https://www.omdbapi.com/?i="+id+"&apikey="+encodeURIComponent(omdbKey),{}).then(data=>omdbRatings(data,id,kind)));
+        if(kind==="shows") adapters.push(lookup("TVmaze","https://api.tvmaze.com/lookup/shows?imdb="+id,
+          {headers:{"User-Agent":"MorningBrief/1.0"}},data=>data?.externals?.imdb===id?[tvmazeRating(data,id)]:null));
+        if(omdbKey) adapters.push(lookup("OMDb","https://www.omdbapi.com/?i="+id+"&apikey="+encodeURIComponent(omdbKey),{},
+          data=>data?.imdbID===id && data.Type===(kind==="movies"?"movie":"series") ? omdbRatings(data,id,kind):null));
         const replies=await Promise.allSettled(adapters);
         const sources=new Map((item.ratings||[]).map(row=>[row.source,row]));
         for(const reply of replies)if(reply.status==="fulfilled")for(const row of reply.value||[])if(row)sources.set(row.source,row);

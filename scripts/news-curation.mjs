@@ -74,6 +74,7 @@ function positiveOutcome(title, desc) {
   if ((sport.test(headline.replace(/olympic[- ]sized/gi, "")) || /\b(?:with (?:the )?bat|second test|first test|third test|fourth test|fifth test|test innings|wickets?)\b/i.test(headline)) && !/\b(?:world record|olympic record|paralympic record|(?:becomes?|crowned) (?:the |a )?(?:world|olympic|paralympic) champion|donat(?:e[sd]?|ion[s]?))\b/i.test(headline)) return false;
   // Prefer an explicit positive development. The lead can establish one if
   // the title describes the constructive subject rather than a problem.
+  if (/\b(?:debt (?:erased|forgiven|cancelled)|debt relief delivered|mandates? swift bricks|forgiven\b.{0,60}\bmedical debt)\b/i.test(headline))return true;
   if (positiveAction.test(headline)) return true;
   if (/\b(?:crisis|risk|threat|cuts?|decline|loses?|banned|ban|outbreak|stolen|leaked|fails?|fears?)\b/i.test(headline) || ordinarySports.test(headline)) return false;
   return !negativeGood.test(lead) && positiveAction.test(lead) &&
@@ -107,6 +108,7 @@ export function routeArticle(item, nativeCategory) {
 }
 
 function scoreStory(story, category, now) {
+  if(category==="good" && story.seenEarlier) return null;
   const age = Math.max(0,(now - Number(story.ts))/HOUR);
   if (!Number.isFinite(age) || age > (category === "good" ? GOOD_NEWS_LOOKBACK_HOURS : NEWS_LOOKBACK_HOURS)) return null;
   const sources = Array.isArray(story.sources) ? story.sources : [];
@@ -115,6 +117,11 @@ function scoreStory(story, category, now) {
   // Lead summaries provide context; they do not change the source grouping.
   const headlines = [title, ...sources.map(s => String(s.title || ""))].join(" | ");
   const lead = leadText(story.summary);
+  // Three unrelated headlines in one bulletin are not specialist reporting.
+  if(category!=="top" && title.split(/;\s+/).length>=3)return null;
+  if (/\b(?:lottery jackpot|winning (?:lottery|powerball) numbers|betting picks?|NFL .{0,25}picks|sports betting tips)\b/i.test(title))return null;
+  if (/\b(?:open and closed|store hours|holiday opening hours)\b/i.test(title) &&
+      !australia.test(title+" "+lead))return null;
   const primary = editorialEvidence(title, lead);
   const otherReports = sources.map(s => editorialEvidence(s.title, leadText(s.desc)));
   const e = {...primary};
@@ -158,6 +165,10 @@ function scoreStory(story, category, now) {
       (e.internationalImpact ? 3.1 : 0) + (e.macro ? 2 : 0) +
       (e.majorScience ? 1.5 : 0) + (e.landmarkSport ? 1.2 : 0) +
       (e.landmark ? 1.4 : 0) + (e.personal ? 1.4 : 0) + (local ? 1.8 : 0);
+    if (story.kind==="Commentary" || story.kind==="Analysis") score-=2;
+    if (MBStory.directive(title+" "+lead)) score-=8;
+    if (local && /\b(?:back online|resumes?|restored|takes? effect|comes? into force|launches?|discovery|trial results)\b/i.test(title))score+=3;
+    if (local && /\b(?:cost|sales|customers)\b/i.test(title) && /\b(?:million|billion)\b/i.test(title+" "+lead))score+=2.5;
     if (primary.rhetoricOnly) score -= 2.5;
     if (/\b(?:major international ceasefire|peace agreement|national emergency)\b/i.test(title)) score += 1.3;
     if (e.safety && local && /\b(?:warning|danger|evacuat\w*|blackouts?|outages?|catastrophic|urgent)\b/i.test(title)) score += 1.8;
@@ -214,12 +225,13 @@ function scoreStory(story, category, now) {
   // Selection can skip repeat angles without claiming they are the same
   // event or merging their sources. Use narrow, concrete fingerprints.
   let repeatKey = "";
+  if (/\b(?:new year|202\d|january 1)\b/i.test(title) && /\b(?:what.s changing|major changes|new rules)\b/i.test(title) && australia.test(title))repeatKey="annual-australian-changes";
   if (theme === "cyber" && /\b(?:government|agency|agencies|department)\b/i.test(headlines) &&
       /\b(?:offline|shut down)\b/i.test(headlines)) repeatKey = "government-offline-cyber";
   if (category === "business" && /\basx\b/i.test(title) &&
       /\b(?:opens?|closes?|ris(?:e|es|ing)|falls?|higher|lower|edges?|jumps?|snaps?|slips?|delivers?|gathers?|rally|stocks|shares)\b/i.test(title)) repeatKey = "asx-market-session";
   const names = notableObituary ? Array.from(title.matchAll(/\b[A-Z][a-z]+\s+[A-Z][a-z]+\b/g), m => m[0].toLowerCase()) : [];
-  return { story, quality: score, score: score + Math.min(2, breadth - 1) * 0.9, breadth, publisher:publisherKey((sources.find(s=>s.title===title)||sources[0])?.outlet), theme, repeatKey, names, critical: significant && (scale || /\b(?:major|national|emergency|international ceasefire)\b/i.test(title)) && score >= 8 && age <= 36, age };
+  return { story, quality: score, score: score + Math.min(2, breadth - 1) * 0.55, breadth, publisher:publisherKey((sources.find(s=>s.title===title)||sources[0])?.outlet), theme, repeatKey, names, critical: significant && (scale || /\b(?:major|national|emergency|international ceasefire)\b/i.test(title)) && score >= 8 && age <= 36, age };
 }
 
 export function curateCategory(stories, category, now = Date.now(), { exclude = () => false, initial = [], equivalent = () => false } = {}) {
@@ -239,7 +251,7 @@ export function curateCategory(stories, category, now = Date.now(), { exclude = 
     if(row.theme)themeCounts.set(row.theme,(themeCounts.get(row.theme)||0)+1);
     if(row.publisher)publisherCounts.set(row.publisher,(publisherCounts.get(row.publisher)||0)+1);
   };
-  const adjusted=row=>row.score-(themeCounts.get(row.theme)||0)*diversity-((category==="tech"||category==="ai")?(publisherCounts.get(row.publisher)||0)*1.5:0);
+  const adjusted=row=>row.score-(themeCounts.get(row.theme)||0)*diversity-((publisherCounts.get(row.publisher)||0)*(category==="tech"||category==="ai"?1.5:0.65));
   for (const row of selected) record(row);
   const alreadyCovered = row => selected.some(previous =>
     row.story === previous.story || equivalent(row.story, previous.story) ||
@@ -286,7 +298,7 @@ function editionEventKeys(story) {
       }
     }
     if (/\b(?:hack\w*|cyber[- ]?attack|data breach|security (?:breach|incident)|code theft|code stolen|offline|down for)\b/i.test(h)) {
-      if (/\bgoogle\b/i.test(text) && /\b(?:gemini|ai (?:models?|code)|code (?:theft|stolen)|losing key technology)\b/i.test(text) && !/^(?:ASX|Wall St|Stocks|Shares)\b/i.test(h))
+      if (!/\banthropic\b/i.test(h) && /\bgoogle\b/i.test(text) && /\b(?:gemini|ai (?:models?|code)|code (?:theft|stolen)|losing key technology)\b/i.test(text) && !/^(?:ASX|Wall St|Stocks|Shares)\b/i.test(h))
         keys.add("breach:google-ai-code");
       if (/\bspringer nature\b/i.test(text)) keys.add("breach:springer-nature");
       if (/\b(?:government|agenc(?:y|ies))\b/i.test(text) && /\b(?:offline|shut down)\b/i.test(h) && australia.test(text))
@@ -304,9 +316,9 @@ function editionEventKeys(story) {
     // Two national roundups of the same New Year rule changes cover the
     // same calendar event, but a specific state law or single policy is not
     // equivalent. Suppress duplicate cards, never merge source attribution.
-    if (/\b(?:new year|january 1|1 january)\b/i.test(h) &&
+    if (/\b(?:new year|january 1|1 january|202\d)\b/i.test(h) &&
         /\b(?:rules|laws|changes|shake[- ]?up)\b/i.test(h) &&
-        /\b(?:big changes|new rules|every new law|what changes|what is changing|what’s changing|all the changes|changes coming)\b/i.test(h) &&
+        /\b(?:major changes|big changes|new rules|every new law|what changes|what is changing|what’s changing|all the changes|changes coming)\b/i.test(h) &&
         /\b(?:australians?|aussies?|nationwide|across australia)\b/i.test(text) &&
         !/\b(?:queensland|victoria|nsw|new south wales|south australia|western australia|tasmania|act|northern territory)\b/i.test(h))
       keys.add("policy:au-national-new-year-roundup");
@@ -372,6 +384,13 @@ export function curateEdition(clusters, categories, now = Date.now()) {
   // A tab that lost a duplicate gets the next relevant, unclaimed story
   // if one exists. Keep its already-selected stories and original budget.
   for (const key of specialist) allocate(key, candidates(key), tabs.get(key));
+  // Keep a small, dated catch-up list separate from fresh achievements.
+  const good=tabs.get("good");
+  if(good && good.length<3){
+    const prior=candidates("good").filter(s=>s.seenEarlier).map(s=>({...s,seenEarlier:false,catchUp:true}));
+    const extra=curateCategory(prior,"good",now,{equivalent,exclude:s=>claimed.some(other=>equivalent(s,other))});
+    good.push(...extra.slice(0,3-good.length));
+  }
   let nextId = 0;
   return categories.map(c => ({
     ...c, stories: tabs.get(c.key).map(({categoryKeys, nativeCategories, eventArticles, ...story}) =>

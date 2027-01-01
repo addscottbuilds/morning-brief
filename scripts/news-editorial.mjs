@@ -25,7 +25,7 @@ const scienceDomains = [
   ["materials", /\b(?:materials science|metamaterial\w*|nanomaterial\w*|nanofiber\w*|nanofibre\w*|graphene|hydrogel|ceramic\w*|polymer\w*|alloy\w*|superconduct\w*|flexible electronic\w*|rare earth magnets?|3d print\w*|additive manufactur\w*|composite materials?|semiconductor materials?|electrode\w*|carbon fibers?|carbon fibres?)\b/i],
   ["physics", /\b(?:quantum (?:comput\w*|sensor\w*|physics|device\w*|state\w*|entanglement|error correction|technolog\w*)|qubits?|particle physics|dark matter|gravitational wave\w*|neutrino\w*|exotic particles?|quarks?|photon\w*|laser\w*|magnetic whirlwinds?)\b/i],
   ["medical-tech", /\b(?:medical (?:devices?|implant\w*|imaging)|medical robot\w*|ct scanner\w*|photon[- ]counting|prosthe\w*|biotechnolog\w*|biosensor\w*|implant\w*|drug delivery|gene edit\w*)\b/i],
-  ["engineering", /\b(?:semiconductor\w*|microfluidic\w*|microchip\w*|analog chips?|photonic\w*|transistor\w*|led\b|electromechanic\w*|electric motor\w*|power electronics|thermal management|cryogenic propellant\w*|heat shield\w*|manufacturing process\w*|aerodynamics|airflow|fluid dynamics|navier[- ]stokes|turbulen\w*|flight turbulence|weather forecast\w*)\b/i],
+  ["engineering", /\b(?:semiconductor\w*|microfluidic\w*|microchip\w*|analog chips?|photonic\w*|transistor\w*|led(?=\s+(?:light|lamp|display|screen|chip|diode|emitter|driver|array|technology|bulb|panel))|electromechanic\w*|electric motor\w*|power electronics|thermal management|cryogenic propellant\w*|heat shield\w*|manufacturing process\w*|aerodynamics|airflow|fluid dynamics|navier[- ]stokes|turbulen\w*|flight turbulence|weather forecast\w*)\b/i],
 ];
 const researchContext=/\b(?:research\w*|scientist\w*|engineer\w*|experiment\w*|technolog\w*|device\w*|prototype\w*|material\w*|test\w*|study|studies|system\w*|design\w*|discover\w*|method|technique|breakthrough|innovation)\b/i;
 const observedProgress=/\b(?:achiev\w*|demonstrat\w*|test\w*|experiment\w*|measur\w*|built|builds?|fabricat\w*|develop\w*|design\w*|invent\w*|discover\w*|detect\w*|observ\w*|confirm\w*|report\w*|shows?|reveal\w*|boost\w*|increas\w*|improv\w*|reduc\w*|cut\w*|stretch\w*|sustain\w*|operat\w*|withstand\w*|delivers?|deliveries|deploy\w*|restor\w*|repair\w*|successfully|install\w*|launch\w*|sets? (?:a |the )?(?:new |world )?record|record[- ]breaking|prototype\w*|milestone|breakthrough)\b/i;
@@ -125,7 +125,8 @@ export function editorialEvidence(title, excerpt = "") {
   const coreAI=/\b(?:ai (?:models?|agents?|chatbots?|chips?|accelerators?|training|inference|systems?|research|assistants?|code|infrastructure|safety|companies)|(?:large |on-device )?language models?|llms?|generative ai|chatbots?)\b/i;
   const aiContext=aiTerms.test(lead)&&/\b(?:models?|algorithms?|chatbots?|assistants?|training|inference|chips?|software|agents?|founder myth|technology|computing|platform)\b/i.test(h);
   const scienceFirst=!!science.scienceTopic&&(science.scienceAdvance||/\b(?:fusion|robot\w*|airflow|turbulen\w*|batter\w*|material\w*|satellit\w*|spacecraft|grid|sensor\w*|aerodynamic\w*)\b/i.test(h))&&!coreAI.test(h);
-  const isAI=isTech&&!scienceFirst&&(aiTerms.test(h)||aiContext);
+  const mathsAI=/\b(?:AI|models?|machine learning)\b.*\b(?:maths?|mathematical|theorems?|proofs?)\b/i.test(h);
+  const isAI=isTech&&(!scienceFirst||mathsAI)&&(aiTerms.test(h)||aiContext);
   const film=match(media,h) || (match(media,lead)&&match(/\b(?:cast|premiere|debut|show|series|franchise|film|movie|trailer|season|adaptation|streaming|director)\b/i,h));
   const mediaNews=film && (match(mediaEvent,h)||match(mediaEvent,lead));
   const importantMedia=mediaNews&&match(mediaMajor,h);

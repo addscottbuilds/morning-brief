@@ -1,3 +1,4 @@
+import "../js/story-tools.js";
 import { retailOfferHeadline, rankedFeature } from "./news-editorial.mjs";
 const STOP = new Set(["about", "after", "again", "against", "amid", "another", "australia", "australian", "because", "been", "before", "being", "between", "calls", "could", "does", "down", "during", "every", "first", "from", "have", "here", "his", "into", "just", "life", "like", "live", "made", "make", "more", "most", "much", "need", "news", "over", "part", "says", "should", "some", "such", "take", "than", "that", "their", "them", "then", "there", "these", "they", "this", "those", "through", "under", "until", "warns", "week", "were", "what", "when", "where", "which", "while", "will", "with", "without", "would", "year", "years", "your",
   // tabloid glue words — common enough to bridge unrelated stories
@@ -90,6 +91,21 @@ export function isEditorialItem(item) {
 
 function eventSignature(title, desc) {
   const context = title + " " + desc;
+  const auto=/\b(?:auto(?:s|motive)?|vehicles?|cars?|automobiles?)\b/i.test(title);
+  const us=/\b(?:US|United States|Trump|Washington)\b/i.test(title);
+  if (auto && us && /\b(?:Canadian|Canada)\b/i.test(title) && /\btariffs?\b/i.test(title) &&
+      /\b(?:hikes?|raises?|increases?|lifts? to|raised|increased)\b/i.test(title) &&
+      !/\b(?:plans?|proposes?|considering|threatens?)\b/i.test(title))
+    return {kind:"auto-tariff",id:"us-ca-increase",rate:title.match(/(\d+(?:\.\d+)?)%/)?.[1]};
+  if (auto && us && /\bChinese\b/i.test(title) && /\bban(?:s|ned|ning)?\b/i.test(title) &&
+      !/\b(?:proposes?|considers?|lifts?|repeals?|delays?|challenges?|may|might|could|seeks?)\b/i.test(title))
+    return {kind:"vehicle-law",id:"us-cn-ban"};
+  if (/\b(?:hack\w*|theft|stolen|breach|attack\w*)\b/i.test(title)) {
+    const actor = title.match(/\b(?:Google|Anthropic|Microsoft|OpenAI|Woolworths|Coles|CommSec|Electrolux)\b/i)?.[0]?.toLowerCase();
+    if(actor)return {kind:"security-event",actor,outcome:/\b(?:prevented|blocked|thwarted)\b/i.test(title)?"prevented":
+      /\b(?:back online|restoration|restored)\b/i.test(title)?"recovery":/\b(?:cost|sales|loss)\b/i.test(title)?"impact":
+      /\b(?:stolen|leaked|theft)\b/i.test(title)?"theft":""};
+  }
   // A lineup announcement and a different player's withdrawal are not one
   // event just because both refer to the same match and returning players.
   // Only use these narrowly evidenced event forms; no generic topic merging.
@@ -183,6 +199,9 @@ function match(a, b) {
   if (a.exact === b.exact && a.heading.size >= 3) return true;
   if (a.kind !== b.kind) return false;
   if (a.event && b.event) {
+    if(a.event.kind==="security-event" && b.event.kind==="security-event" &&
+      (a.event.actor!==b.event.actor || (a.event.outcome&&b.event.outcome&&a.event.outcome!==b.event.outcome)))return false;
+    if(a.event.rate && b.event.rate && a.event.rate!==b.event.rate)return false;
     if (a.event.kind === "fusion-duration" && b.event.kind === "fusion-duration" && a.event.id !== b.event.id) return false;
     if ((a.event.blockLineup && b.event.kind === "cricket-lineup") ||
         (b.event.blockLineup && a.event.kind === "cricket-lineup")) return false;
@@ -258,8 +277,12 @@ export function clusterCategory(items, { includeRouting = false } = {}) {
     }
     const srcs = [...byOutlet.values()];
     const leans = new Set(srcs.map(s => s.lean));
-    const centre = srcs.find(s => s.lean === "centre");
-    const lead = centre || srcs.reduce((a, b) => (a.title.length <= b.title.length ? a : b));
+    const leadScore = s => (s.lean==="centre"?2:0) +
+      (/^(?:ABC|SBS|The Age|AFR)/.test(s.outlet)?1:0) +
+      (/\b(?:AUD|A\$|Australian|Australia)\b/i.test(s.title)?1:0) -
+      (["Commentary","Analysis"].includes(MBStory.kind(s))?2:0) -
+      (/\b(?:bombshell|shocking|stuns?|blasts?)\b/i.test(s.title)?2:0);
+    const lead = [...srcs].sort((a,b)=>leadScore(b)-leadScore(a)||b.ts-a.ts)[0];
     // Routing belongs to the whole event, including duplicate publisher
     // entries that may have arrived from different sections. The display
     // still shows one article per independent outlet.
@@ -270,11 +293,11 @@ export function clusterCategory(items, { includeRouting = false } = {}) {
     } : {};
     return {
       ...routing,
-      id: -1, headline: lead.title, summary: lead.desc, ts: c.latest,
+      id: -1, headline: lead.title, summary: lead.desc, ts: c.latest, leadTs:lead.ts, leadUrl:lead.link, kind:MBStory.kind(lead),
       img: lead.img || (srcs.find(s => s.img) || {}).img || null,
       divergent: null, left_view: null, right_view: null, common_ground: null,
       hasBothSides: leans.has("left") && leans.has("right"),
-      sources: srcs.map(s => ({ outlet: s.outlet, lean: s.lean, title: s.title, desc: s.desc, link: s.link })),
+      sources: srcs.map(s => ({ outlet: s.outlet, lean: s.lean, title: s.title, desc: s.desc, link: s.link, ts:s.ts, kind:MBStory.kind(s) })),
     };
   });
 }
