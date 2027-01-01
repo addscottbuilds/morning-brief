@@ -12,12 +12,12 @@
   let active = 0, dir = "across"; // or "down"
   let startedAt = null, revealed = false, recorded = false, todayMs = null;
   const wrongMarks = new Set(); // set by Check, cleared as cells are edited
-  const todayKey = new Date().toDateString();
+  const todayKey = window.MB_DAY_KEY;
   const cells = [];
 
   // ------- streaks & stats -------
   function statsLoad() {
-    try { return JSON.parse(localStorage.getItem("mb_xword_stats")) || {}; } catch { return {}; }
+    try { return JSON.parse(MBStore.getItem("mb_xword_stats")) || {}; } catch { return {}; }
   }
   function recordSolve(legit, ms) {
     const s = Object.assign({ solved: 0, streak: 0, maxStreak: 0, lastSolveDay: -9, bestMs: null }, statsLoad());
@@ -30,7 +30,7 @@
     } else {
       s.streak = 0; // revealed answers don't keep a streak alive
     }
-    localStorage.setItem("mb_xword_stats", JSON.stringify(s));
+    MBStore.setItem("mb_xword_stats", JSON.stringify(s));
   }
   function fmtMs(ms) {
     const t = Math.round(ms / 1000);
@@ -49,11 +49,11 @@
 
   // ------- persistence -------
   function stateSave() {
-    localStorage.setItem("mb_xword", JSON.stringify({ day: todayKey, sig: solution, letters, startedAt, revealed, recorded, todayMs }));
+    MBStore.setItem("mb_xword", JSON.stringify({ day: todayKey, sig: solution, letters, startedAt, revealed, recorded, todayMs }));
   }
   function restore() {
     try {
-      const s = JSON.parse(localStorage.getItem("mb_xword"));
+      const s = JSON.parse(MBStore.getItem("mb_xword"));
       // letters only belong to the grid they were typed into (older saves
       // have no sig and are accepted as before)
       if (s && s.day === todayKey && Array.isArray(s.letters) && (!s.sig || s.sig === solution)) {
@@ -67,17 +67,9 @@
   }
 
   // ------- setup -------
-  fetch("data/crosswords.json").then(r => r.json()).then(bank => {
+  MBBanks.load("data/crosswords.json", clueBar).then(bank => {
     const { puzzles } = bank;
-    // From `orderStart`, day N plays order[N - orderStart]: never-served
-    // puzzles with no repeated word sets (many early auto grids were
-    // transposes of others). Appending to `order` never changes an earlier
-    // day. Before that, the original gates stand, frozen at the 103-puzzle
-    // bank they were written for.
-    const k = DAY - (bank.orderStart ?? Infinity);
-    puzzle = k >= 0 && bank.order && bank.order.length
-      ? puzzles[bank.order[k % bank.order.length]]
-      : puzzles[DAY < 23 ? DAY % 10 : DAY < 52 ? DAY % 20 : DAY % 103];
+    puzzle = puzzles[MBBanks.crossword(bank,DAY)];
     solution = puzzle.rows.join("");
     restore();
     build();

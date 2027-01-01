@@ -8,8 +8,17 @@ jobs:
   reliability-tests:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 22
+      - run: npm ci --ignore-scripts
       - run: node --test tests/*.test.mjs .github/morning-brief-timer/worker.test.mjs
+
+      - run: node scripts/validate-puzzles.mjs
+      - run: node scripts/shell.mjs --pages
+      - name: Mobile layout, interrupted play and offline reading
+        timeout-minutes: 5
+        run: CHROME_PATH="$(command -v google-chrome)" node tests/reader-browser.mjs

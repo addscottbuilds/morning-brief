@@ -10,7 +10,7 @@
   const LEVELS = ["y", "g", "b", "p"];
   const EMOJI = { y: "🟨", g: "🟩", b: "🟦", p: "🟪" };
   const MAX_MISTAKES = 4;
-  const todayKey = new Date().toDateString();
+  const todayKey = window.MB_DAY_KEY;
 
   let puzzle = null;          // {groups:[{theme, words[]}]}
   let wordLevel = new Map();  // WORD -> level letter
@@ -23,7 +23,7 @@
 
   // ------- stats -------
   function statsLoad() {
-    try { return JSON.parse(localStorage.getItem("mb_conn_stats")) || {}; } catch { return {}; }
+    try { return JSON.parse(MBStore.getItem("mb_conn_stats")) || {}; } catch { return {}; }
   }
   function recordResult(w) {
     const s = Object.assign({ played: 0, wins: 0, streak: 0, maxStreak: 0, perfect: 0, lastDay: -9, lastWinDay: -9 }, statsLoad());
@@ -38,7 +38,7 @@
     } else {
       s.streak = 0;
     }
-    localStorage.setItem("mb_conn_stats", JSON.stringify(s));
+    MBStore.setItem("mb_conn_stats", JSON.stringify(s));
   }
   function renderStats() {
     const s = Object.assign({ played: 0, wins: 0, streak: 0, maxStreak: 0, perfect: 0 }, statsLoad());
@@ -60,13 +60,15 @@
 
   // ------- persistence -------
   function stateSave() {
-    localStorage.setItem("mb_conn", JSON.stringify({ day: todayKey, found, guesses, mistakes, over, won, tried: [...tried] }));
+    MBStore.setItem("mb_conn", JSON.stringify({ day: todayKey, selected:[...selected], found, guesses, mistakes, over, won, tried: [...tried] }));
   }
   function restore() {
     try {
-      const s = JSON.parse(localStorage.getItem("mb_conn"));
+      const s = JSON.parse(MBStore.getItem("mb_conn"));
       if (s && s.day === todayKey) {
-        found = s.found || []; guesses = s.guesses || [];
+        found = Array.isArray(s.found)?s.found.filter(x=>LEVELS.includes(x)):[];
+        guesses = Array.isArray(s.guesses)?s.guesses:[];
+        if(Array.isArray(s.selected))selected=new Set(s.selected.filter(x=>wordLevel.has(x)&&!found.includes(wordLevel.get(x))).slice(0,4));
         mistakes = s.mistakes || 0; over = !!s.over; won = !!s.won;
         // guesses only hold colour levels, so the word combinations are saved
         // separately; they're what submit() checks against
@@ -91,11 +93,11 @@
     }
   }
 
-  fetch("data/connections.json").then(r => r.json()).then(({ puzzles }) => {
+  MBBanks.load("data/connections.json", msgEl).then(({ puzzles }) => {
     // bank growth gates (14→28 on day 23, 28→~278 on day 52): earlier days
     // keep their original mapping so a mid-day bank update never swaps a
     // puzzle in progress
-    puzzle = puzzles[DAY < 23 ? DAY % 14 : DAY < 52 ? DAY % 28 : DAY % puzzles.length];
+    puzzle = puzzles[DAY < 23 ? DAY % 14 : DAY < 52 ? DAY % 28 : DAY < 278 ? DAY : DAY % puzzles.length];
     puzzle.groups.forEach((g, i) => g.words.forEach(w => wordLevel.set(w, LEVELS[i])));
     restore();
     const foundSet = new Set(found);
@@ -109,7 +111,7 @@
 
   function bind() {
     $("c-shuffle").addEventListener("click", () => { shuffle(order); render(); });
-    $("c-deselect").addEventListener("click", () => { selected.clear(); render(); });
+    $("c-deselect").addEventListener("click", () => { selected.clear(); stateSave(); render(); });
     $("c-submit").addEventListener("click", submit);
   }
 
@@ -188,6 +190,7 @@
         if (over) return;
         if (selected.has(w)) selected.delete(w);
         else if (selected.size < 4) selected.add(w);
+        stateSave();
         tile.classList.toggle("sel", selected.has(w));
         $("c-submit").disabled = selected.size !== 4;
       });

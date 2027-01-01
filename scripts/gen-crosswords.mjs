@@ -161,6 +161,9 @@ for (const g of results) {
 
 const firstNew = bank.puzzles.length;
 bank.puzzles.push(...puzzles);
-if (Array.isArray(bank.order)) bank.order.push(...puzzles.map((_, k) => firstNew + k));
+if (!bank.nextOrder?.length) throw Error("Missing play order");
+const today = new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Melbourne",dateStyle:"short"}).format(new Date());
+if((Date.parse(today)-Date.parse("2026-07-09"))/86400000>=bank.nextStart+bank.nextOrder.length)throw Error("Start a new schedule to preserve served games");
+bank.nextOrder.push(...puzzles.map((_, k) => firstNew + k));
 writeFileSync(join(root, "data/crosswords.json"), JSON.stringify(bank, null, 1));
 console.log(`appended ${puzzles.length} puzzles — bank now ${bank.puzzles.length}`);

@@ -12,13 +12,18 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" sizes="180x180" href="icons/sunrise-180.png">
   <link rel="icon" sizes="192x192" href="icons/sunrise-192.png">
+  <script src="js/storage.js"></script>
+  <script src="js/edition-health.js"></script>
   <script src="js/edition-theme.js"></script>
   <link rel="stylesheet" href="css/edition-base.css">
-  <link rel="stylesheet" href="css/edition.css?v=49">
-  <link rel="stylesheet" href="css/news-redesign.css?v=52">
+  <link rel="stylesheet" href="css/edition.css?v=50">
+  <link rel="stylesheet" href="css/news-redesign.css?v=53">
   <link rel="stylesheet" href="css/games-redesign.css">
 </head>
 <body>
+<button class="edition-link" id="next-puzzle" hidden>New puzzles available · Start today</button>
+<button class="edition-link" id="brief-ready" hidden>Brief ready · Open Today →</button>
+<p id="save-warning" hidden role="status">Storage unavailable. Changes will only last until you close this page. <button type="button" class="edition-link">Dismiss</button></p>
 <a class="skip-link" href="#page-main">Skip to content</a>
 <p class="visually-hidden" id="connection-announcement" role="status"></p>
 <nav class="app-nav" aria-label="Main navigation">
@@ -144,12 +149,6 @@
         </div>
       </section>
 
-      <section id="cg-section" hidden>
-        <div class="edition-section-head"><h2>Commonwealth Games</h2><span class="section-stamp" id="cg-sub"></span></div>
-        <div id="cg-medals" hidden></div>
-        <div id="cg-upcoming"></div>
-      </section>
-
       <div class="today-editorial">
         <section class="next-up" id="next-up" aria-labelledby="next-up-title" hidden>
           <h2 id="next-up-title">Next up</h2>
@@ -173,6 +172,7 @@
               </div>
             </div>
           </div>
+          <details id="since-last" class="brief-drawer" hidden><summary>Since your last brief</summary><div id="change-list"></div></details>
           <div class="today-news-meta">
             <span id="today-story-sources" hidden></span>
             <a href="#news" id="today-news-edition" class="edition-link">Checking the edition…</a>
@@ -207,6 +207,19 @@
 
       <section id="deadlines-section">
         <h2>Coming up</h2>
+        <p class="dashboard-caption">Your reminders stay on this device.</p>
+        <details id="import-reminders" class="brief-drawer" hidden><summary>Import previous reminders</summary>
+          <p id="old-reminders"></p><button type="button" id="accept-import">Keep on this device</button> <button type="button">Discard old copy</button></details>
+        <button class="edition-link" id="new-reminder">+ Add reminder</button>
+        <form id="reminder-form" class="brief-fields" hidden>
+          <label>Reminder<input id="reminder-title" maxlength="140" required autocomplete="off"></label>
+          <label>Due date (optional)<input type="date" id="reminder-date"></label>
+          <details><summary>Track an amount (optional)</summary>
+          <label>Target in AUD<input inputmode="decimal" id="reminder-goal"></label>
+          <label>Progress in AUD<input inputmode="decimal" id="reminder-value"></label></details>
+          <button type="submit">Save</button> <button type="button" id="cancel-reminder">Cancel</button>
+        </form>
+        <span id="reminder-status" role="status"></span> <button hidden id="reminder-undo">Undo</button>
         <div id="deadline-list"></div>
       </section>
 
@@ -306,7 +319,6 @@
     <button type="button" class="menu-choice" data-more-section="sport-section">Sport</button>
     <button type="button" class="menu-choice" data-more-section="releases-section">Recently Released</button>
     <button type="button" class="menu-choice" data-more-section="wotd-section">Word of the Day</button>
-    <button type="button" class="menu-choice" data-more-section="cg-section" hidden>Commonwealth Games</button>
     <button type="button" class="menu-choice" id="more-deals">Deals</button>
     <h3>Manage</h3>
     <button type="button" class="menu-choice" id="more-data-status">Data status</button>
@@ -321,17 +333,21 @@
 <dialog class="sheet edition-sheet" id="sheet-section" aria-labelledby="more-section-title">
   <div class="wrap sheet-wrap">
     <div class="sheet-head"><button type="button" id="back-to-more" class="edition-link" aria-label="Back to More">← More</button><button type="button" class="sheet-close" aria-label="Close details">×</button></div>
-    <h2 id="more-section-title" class="visually-hidden"></h2>
+    <span id="more-section-title" class="visually-hidden"></span>
     <div id="section-content"></div>
     <p id="more-section-empty">Nothing is available for this edition.</p>
   </div>
 </dialog>
 <dialog class="sheet edition-sheet" id="sheet-data-status" aria-labelledby="data-status-title">
   <div class="wrap sheet-wrap">
-    <div class="sheet-head"><h2 id="data-status-title">Data status</h2><button type="button" class="sheet-close" aria-label="Close data status">×</button></div>
+    <div class="sheet-head"><button type="button" class="return-more edition-link" data-ref="more-data-status">← More</button><h2 id="data-status-title">Data status</h2><button type="button" class="sheet-close" aria-label="Close data status">×</button></div>
     <p>These times tell you when the source was checked or its information was prepared.</p>
     <div class="health-status" id="digest-health" role="status" hidden><span></span><button type="button" data-retry="digest">Try again</button></div>
+    <button class="edition-link" id="check-all">Check for updates</button>
     <dl class="source-ledger">
+      <div><dt>Reporting</dt><dd id="source-feeds">Waiting for the brief…</dd></div>
+      <div><dt>Releases and ratings</dt><dd id="source-ratings">Waiting for the brief…</dd></div>
+      <div><dt>Movers</dt><dd id="source-movers">Waiting for the brief…</dd></div>
       <div><dt>News digest</dt><dd id="source-digest" data-state="loading">Checking for the latest digest…</dd></div>
       <div><dt>Weather · Open-Meteo</dt><dd id="source-weather" data-state="loading">Checking the forecast…</dd></div>
       <div><dt>Market snapshot · Yahoo Finance</dt><dd id="source-markets" data-state="loading">Checking the latest snapshot…</dd></div>
@@ -343,7 +359,7 @@
 <!-- pull-down sheet: OzBargain front-page deals -->
 <dialog class="sheet" id="sheet-deals" aria-labelledby="deals-title">
   <div class="wrap sheet-wrap">
-    <div class="sheet-head">
+    <div class="sheet-head"><button type="button" class="return-more edition-link" data-ref="more-deals">← More</button>
       <div>
         <div class="eyebrow">OzBargain</div>
         <h1 class="sheet-title" id="deals-title">Deals</h1>
@@ -357,7 +373,7 @@
 <!-- pull-up sheet: settings -->
 <dialog class="sheet" id="sheet-settings" aria-labelledby="settings-title">
   <div class="wrap sheet-wrap">
-    <div class="sheet-head">
+    <div class="sheet-head"><button type="button" class="return-more edition-link" data-ref="more-settings">← More</button>
       <div>
         <div class="eyebrow">Morning Brief</div>
         <h1 class="sheet-title" id="settings-title">Settings</h1>
@@ -376,25 +392,39 @@
     <div class="set-group"><h2 class="set-h">Today</h2><label class="today-summaries"><input type="checkbox" id="show-today-summaries"> Show Markets, Sport and Recently Released at the bottom of Today</label><ol id="section-order"></ol><button class="page-link" id="reset-order">Reset section order</button><p id="order-feedback" role="status"></p></div><div class="set-group">
       <div class="set-h">Notifications</div>
       <button class="page-link" id="push-btn">🔔 Set up the morning notification</button>
-      <div class="sub-note" id="push-note" hidden></div>
+      <p class="sub-note" role="status" id="push-note"></p>
+      <div id="push-controls" hidden><button class="edition-link" id="copy-subscription">Copy private subscription</button>
+      <button class="edition-link" id="stop-push">Unsubscribe device</button>
+      <p class="sub-note">Only copy for private setup in GitHub Actions. Keep this value out of chat and shared notes.</p></div>
     </div>
     <div class="set-group">
       <div class="set-h">Location</div>
       <button class="page-link" id="set-loc">📍 Update weather location now</button>
-      <div class="sub-note">Your saved location is used silently; it refreshes automatically if it's over a week old.</div>
+      <p class="sub-note">Melbourne by default. Device location requests a fix once and sends coordinates to BigDataCloud for the place name. Forecasts use rounded coordinates.</p>
+      <form id="place-search" class="brief-fields"><label>Australian suburb or town<input id="place-query" type="search" maxlength="70" required></label>
+        <button>Find a place</button> <button type="button" id="clear-place">Reset to Melbourne</button>
+        <div id="place-results" role="status"></div>
+      </form>
+      <p class="sub-note">Weather and derived advice via <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · Places via GeoNames</p>
     </div>
     <div class="set-group">
+      <button class="edition-link" id="clear-reading">Clear reading history</button>
       <div class="set-h">About</div>
       <div class="sub-note">The brief is prepared by the daily refresh. Weather and scores are checked when you open it. See Data status for the times and source details.</div>
     </div>
   </div>
 </dialog>
 
+<script src="js/banks.js"></script>
 <script src="js/config.js"></script>
-<script src="js/news-redesign.js?v=50"></script>
+<script src="js/story-tools.js"></script>
+<script src="js/reading.js"></script>
+<script src="js/planner.js"></script>
+<script src="js/preferences.js"></script>
+<script src="js/news-redesign.js?v=51"></script>
 <script src="js/bbl.js?v=2"></script>
 <script src="js/sport-dashboard.js?v=2"></script>
-<script src="js/edition-app.js?v=51"></script>
+<script src="js/edition-app.js?v=52"></script>
 <script src="js/wordle-edition.js"></script>
 <script src="js/crossword-edition.js"></script>
 <script src="js/connections.js"></script>

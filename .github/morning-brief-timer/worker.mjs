@@ -1,3 +1,4 @@
+import "../../js/edition-health.js";
 const workflow = "https://api.github.com/repos/addscottbuilds/morning-brief/actions/workflows/refresh.yml";
 const digest = "https://addscottbuilds.github.io/morning-brief/data/data.json";
 const markerRoot = "https://raw.githubusercontent.com/addscottbuilds/morning-brief/main/.github/";
@@ -19,12 +20,9 @@ async function readLiveEdition() {
     cache: "no-store", signal: AbortSignal.timeout(10000),
   });
   if (!response.ok) throw new Error(`Digest HTTP ${response.status}`);
-  const { generatedAt, news, markets } = await response.json();
-  const preparedAt = Date.parse(generatedAt);
-  if (!Number.isFinite(preparedAt)) throw new Error("Digest preparation time is missing");
-  const readable = stories => Array.isArray(stories) && stories.some(s => typeof s?.headline === "string" && s.headline.trim());
-  const hasNews = Array.isArray(news?.categories) ? news.categories.some(c => readable(c?.stories)) : readable(news?.stories);
-  return { generatedAt, preparedAt, valid: hasNews && Array.isArray(markets?.items) && preparedAt <= Date.now() };
+  const data=await response.json();
+  const {preparedAt,state}=globalThis.MorningBriefEdition.inspect(data);
+  return {generatedAt:data?.generatedAt,preparedAt,valid:state!=="invalid"};
 }
 
 // Public date-only markers contain no subscription credentials. If the marker

@@ -1,18 +1,28 @@
 // Install a coherent app shell for offline use. The digest checks the network
 // and keeps a readable saved copy if that check fails.
-const CACHE = "morning-brief-v57";
+importScripts("./js/edition-health.js", "./js/banks.js");
+const CACHE = "morning-brief-v18858133623146";
 const SHELL = [
   "./edition-v34.html",
-  "./css/edition-base.css",
-  "./css/edition.css?v=49",
-  "./css/news-redesign.css?v=52",
-  "./css/games-redesign.css",
-  "./js/config.js",
+  "./icons/sunrise-180.png",
+  "./icons/sunrise-192.png",
+  "./js/storage.js",
+  "./js/edition-health.js",
   "./js/edition-theme.js",
-  "./js/news-redesign.js?v=50",
+  "./css/edition-base.css",
+  "./css/edition.css?v=50",
+  "./css/news-redesign.css?v=53",
+  "./css/games-redesign.css",
+  "./js/banks.js",
+  "./js/config.js",
+  "./js/story-tools.js",
+  "./js/reading.js",
+  "./js/planner.js",
+  "./js/preferences.js",
+  "./js/news-redesign.js?v=51",
   "./js/bbl.js?v=2",
   "./js/sport-dashboard.js?v=2",
-  "./js/edition-app.js?v=51",
+  "./js/edition-app.js?v=52",
   "./js/wordle-edition.js",
   "./js/crossword-edition.js",
   "./js/connections.js",
@@ -21,9 +31,7 @@ const SHELL = [
   "./data/crosswords.json",
   "./data/connections.json",
   "./manifest.webmanifest",
-  "./icons/sunrise-180.png",
-  "./icons/sunrise-192.png",
-  "./icons/sunrise-512.png",
+  "./icons/sunrise-512.png"
 ];
 
 const SCOPE_URL = new URL(self.registration.scope);
@@ -38,6 +46,10 @@ const shellPaths = new Set(SHELL.filter(path => !path.startsWith("./data/"))
 async function installShell() {
   const cache = await caches.open(CACHE);
   await cache.addAll(SHELL.map(path => new Request(path, { cache: "reload" })));
+  for (const path of puzzlePaths) {
+    const response = await cache.match(new URL(path,SCOPE_URL));
+    if (!response?.ok || !MBBanks.valid(path, await response.json())) throw new Error("Incomplete puzzle bank");
+  }
   const hasOlderShell = (await caches.keys()).some(key => /^morning-brief-v\d+$/.test(key) && key !== CACHE);
   if (!hasOlderShell) {
     // An uncontested first installation can save the digest before its first controlled reload.
@@ -59,36 +71,31 @@ self.addEventListener("install", event => {
   event.waitUntil(installShell());
 });
 
-function isDigest(data) {
-  return Number.isFinite(Date.parse(data?.generatedAt))
-    && Array.isArray(data.markets?.items)
-    && (Array.isArray(data.news?.categories) || Array.isArray(data.news?.stories));
+const isDigest = data => MorningBriefEdition.inspect(data).state !== "invalid";
+async function readSaved(cache) {
+  try {
+    const response = await cache.match(DIGEST_URL);
+    if (response?.ok) return MorningBriefEdition.newer(null, await response.json());
+  } catch {}
+  return null;
 }
-
 async function activateCache() {
-  const previous = (await caches.keys()).filter(key => /^morning-brief-v\d+$/.test(key) && key !== CACHE).reverse();
-  const digestUrl = DIGEST_URL.href;
+  const previous = (await caches.keys()).filter(key => /^morning-brief-v\d+$/.test(key) && key !== CACHE);
   const current = await caches.open(CACHE);
-  let retainedCache;
-  if (!await current.match(digestUrl)) {
-    for (const key of previous) {
-      let saved;
-      try {
-        saved = await (await caches.open(key)).match(digestUrl);
-        if (!saved?.ok || !isDigest(await saved.clone().json())) continue;
-      } catch {
-        continue;
-      }
-      try {
-        await current.put(digestUrl, saved);
-      } catch {
-        // A storage failure must not delete the last usable digest.
-        retainedCache = key;
-      }
-      break;
+  let best = await readSaved(current);
+  let migrated = true;
+  for (const key of previous) {
+    const old = await caches.open(key);
+    best = MorningBriefEdition.newer(best, await readSaved(old));
+    // A v57 device may offer to import reminders from its own cached copy once.
+    // Never request the retired file from the network or evaluate it.
+    if (key === "morning-brief-v57") {
+      const local = await old.match(new URL("js/config.js", SCOPE_URL), {ignoreSearch:true});
+      if (local) await (await caches.open("mb-local-migration")).put(new URL("legacy-reminders",SCOPE_URL), local).catch(()=>{ migrated=false; });
     }
   }
-  await Promise.all(previous.filter(key => key !== retainedCache).map(key => caches.delete(key)));
+  if (best) await current.put(DIGEST_URL,Response.json(best)).catch(()=>{migrated=false;});
+  if (migrated) await Promise.all(previous.map(key=>caches.delete(key)));
   await self.clients.claim();
 }
 
@@ -107,39 +114,57 @@ self.addEventListener("message", event => {
 self.addEventListener("push", e => {
   let d = {};
   try { d = e.data ? e.data.json() : {}; } catch { /* plain-text payload */ d = { body: e.data && e.data.text() }; }
-  e.waitUntil(self.registration.showNotification(d.title || "Morning Brief", {
-    body: d.body || "Your daily brief is ready.",
-    icon: "icons/sunrise-192.png",
-    badge: "icons/sunrise-192.png",
-    tag: "morning-brief-daily",
+  e.waitUntil(self.registration.showNotification("Morning Brief", {
+    body: "Your daily brief is ready.", icon:"icons/sunrise-192.png", badge:"icons/sunrise-192.png",
+    tag:"morning-brief-daily", data:{edition:d?.edition}
   }));
 });
-
 self.addEventListener("notificationclick", e => {
   e.notification.close();
-  e.waitUntil(
-    clients.matchAll({ type: "window", includeUncontrolled: true }).then(list => {
-      for (const c of list) if ("focus" in c) return c.focus();
-      return clients.openWindow("./");
-    })
-  );
+  e.waitUntil((async()=>{
+    const windows = await clients.matchAll({type:"window",includeUncontrolled:true});
+    const target = windows.find(c=>{
+      const u = new URL(c.url);
+      return u.origin===SCOPE_URL.origin && [SCOPE_URL.pathname,INDEX_PATH,EDITION_URL.pathname].includes(u.pathname);
+    });
+    if (!target) {
+      const destination=new URL("./#today",SCOPE_URL);
+      const edition=e.notification.data?.edition;
+      if(Number.isFinite(Date.parse(edition)))destination.searchParams.set("edition",edition);
+      return clients.openWindow(destination.href);
+    }
+    await target.focus();
+    target.postMessage({type:"brief-ready",edition:e.notification.data?.edition});
+  })());
 });
 
+// Serialise only the read/compare/write step. A slow fetch never holds the lock.
+let writeQueue = Promise.resolve();
+let winner;
 async function latestDigest(request) {
+  let candidate;
   try {
-    const response = await fetch(request);
-    if (!response.ok || !isDigest(await response.clone().json())) throw new Error("Invalid digest");
-    const copy = response.clone();
-    await caches.open(CACHE).then(cache => cache.put(DIGEST_URL, copy)).catch(() => {});
-    return response;
-  } catch {
-    const current = await caches.open(CACHE);
-    const saved = (await current.match(DIGEST_URL)) || await caches.match(DIGEST_URL);
-    if (!saved) return Response.error();
-    const headers = new Headers(saved.headers);
-    headers.set("X-Morning-Cache", "saved");
-    return new Response(saved.body, { status: saved.status, headers });
-  }
+    const response = await fetch(request,{signal:AbortSignal.timeout(5500)});
+    if (response.ok) candidate = await response.json();
+  } catch {}
+  const result = writeQueue.then(async()=>{
+    const cache = await caches.open(CACHE).catch(()=>null);
+    let disk = await readSaved(cache);
+    if (!disk) {
+      const old = await caches.keys().catch(()=>[]);
+      for (const key of old.filter(k=>/^morning-brief-v\d+$/.test(k) && k!==CACHE)) {
+        disk = MorningBriefEdition.newer(disk,await readSaved(await caches.open(key)));
+      }
+    }
+    const best = MorningBriefEdition.newer(MorningBriefEdition.newer(winner,disk),candidate);
+    if (!best) return Response.error();
+    winner = best;
+    if (cache && disk?.generatedAt!==best.generatedAt) await cache.put(DIGEST_URL,Response.json(best)).catch(()=>{});
+    const stale = best.generatedAt!==candidate?.generatedAt || !isDigest(candidate);
+    return Response.json(best,{headers:stale?{"X-Morning-Cache":"saved"}:{}});
+  });
+  writeQueue = result.catch(()=>{});
+  return result;
 }
 
 self.addEventListener("fetch", event => {
@@ -158,8 +183,8 @@ self.addEventListener("fetch", event => {
     ));
   } else if (puzzlePaths.has(url.pathname)) {
     // Puzzle banks can grow without a shell update. Refresh them in the background.
-    const fresh = fetch(request).then(async response => {
-      if (!response.ok) throw new Error("Puzzle bank unavailable");
+    const fresh = fetch(request,{signal:AbortSignal.timeout(6000)}).then(async response => {
+      if (!response.ok || !MBBanks.valid(url.pathname,await response.clone().json())) throw new Error("Puzzle bank unavailable");
       const copy = response.clone();
       await caches.open(CACHE).then(cache => cache.put(request, copy)).catch(() => {});
       return response;

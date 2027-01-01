@@ -142,6 +142,13 @@
   $("more-deals").addEventListener("click",()=>openSheet("sheet-deals"));
   $("more-settings").addEventListener("click",()=>openSheet("sheet-settings"));
   $("more-data-status").addEventListener("click", () => openSheet("sheet-data-status"));
+  for (const button of document.querySelectorAll(".return-more")) button.onclick=()=>{
+    openSheet("sheet-more"); $(button.dataset.ref)?.focus();
+  };
+  const bar=$("sheet-section").querySelector(".sheet-head");
+  if(window.ResizeObserver)new ResizeObserver(()=>{
+    if(bar.offsetHeight)$("sheet-section").style.setProperty("--bar-height",bar.offsetHeight+"px");
+  }).observe(bar);
   let activeSection = "";
   $("back-to-more").addEventListener("click", () => {
     if (secondaryRoute()) history.replaceState(null, "", routes[curPage]);
@@ -150,7 +157,7 @@
   });
   const secondarySections = {
     "markets-section": "Markets", "sport-section": "Sport", "deadlines-section": "Coming up",
-    "focus-section": "Your focus", "wotd-section": "Word of the Day", "cg-section": "Commonwealth Games", "releases-section": "Recently Released",
+    "focus-section": "Your focus", "wotd-section": "Word of the Day", "releases-section": "Recently Released",
   };
   function secondaryRoute() {
     const id = location.hash === "#markets" ? "markets-section" : location.hash.slice(1);
@@ -171,13 +178,14 @@
     button.addEventListener("click", () => openSection(button.dataset.moreSection, button)));
   $("section-bank").append(...Object.keys(secondarySections).map($));
 
-  const defaultOrder=["weather-section","news-overview-section","focus-section","markets-section","sport-section","wotd-section","deadlines-section","cg-section","releases-section"];
+  const defaultOrder=["weather-section","news-overview-section","focus-section","markets-section","sport-section","wotd-section","deadlines-section","releases-section"];
   const todayShortcuts={"markets-section":"today-markets","sport-section":"today-sport","releases-section":"today-releases"};
   const summaryControl=$("show-today-summaries");
   let sectionOrder;
-  try { sectionOrder=JSON.parse(localStorage.getItem("mb_section_order_v1")); } catch {}
+  try { sectionOrder=JSON.parse(MBStore.getItem("mb_section_order_v1")); } catch {}
+  if(Array.isArray(sectionOrder))sectionOrder=sectionOrder.filter(k=>k!=="cg-section");
   summaryControl.checked = true;
-  try { summaryControl.checked = localStorage.getItem("mb_today_summaries_v1") !== "false"; } catch {}
+  try { summaryControl.checked = MBStore.getItem("mb_today_summaries_v1") !== "false"; } catch {}
   if(Array.isArray(sectionOrder)&&sectionOrder.length===defaultOrder.length-1&&!sectionOrder.includes("releases-section")&&new Set(sectionOrder).size===sectionOrder.length&&sectionOrder.every(id=>defaultOrder.includes(id)))sectionOrder.push("releases-section");
   if(!Array.isArray(sectionOrder)||sectionOrder.length!==defaultOrder.length||new Set(sectionOrder).size!==defaultOrder.length||sectionOrder.some(id=>!defaultOrder.includes(id)))sectionOrder=[...defaultOrder];
   function todayOrder() {
@@ -191,7 +199,7 @@
     $("reset-order").hidden=!ordered.length;
     $("section-order").innerHTML=ordered.map((id,i)=>'<li><span>'+secondarySections[id]+'</span><button data-move="-1" data-section="'+id+'" aria-label="Move '+secondarySections[id]+' up" '+(i===0?'disabled':'')+'>Up</button><button data-move="1" data-section="'+id+'" aria-label="Move '+secondarySections[id]+' down" '+(i===ordered.length-1?'disabled':'')+'>Down</button></li>').join("");
   }
-  function saveOrder(){try{localStorage.setItem("mb_section_order_v1",JSON.stringify(sectionOrder));$("order-feedback").textContent="Section order saved on this device.";}catch{$("order-feedback").textContent="Order changed in this tab only; device storage could not save it.";}applyOrder();}
+  function saveOrder(){try{MBStore.setItem("mb_section_order_v1",JSON.stringify(sectionOrder));$("order-feedback").textContent="Section order saved on this device.";}catch{$("order-feedback").textContent="Order changed in this tab only; device storage could not save it.";}applyOrder();}
   $("section-order").addEventListener("click",e=>{
     const b=e.target.closest("[data-move]");if(!b)return;
     const ordered=todayOrder();
@@ -204,7 +212,7 @@
     (rowButtons.find(button => button.dataset.move === b.dataset.move) || rowButtons[0])?.focus();
   });
   summaryControl.addEventListener("change",()=>{
-    try {localStorage.setItem("mb_today_summaries_v1",String(summaryControl.checked));$("order-feedback").textContent="Today summaries saved on this device.";}
+    try {MBStore.setItem("mb_today_summaries_v1",String(summaryControl.checked));$("order-feedback").textContent="Today summaries saved on this device.";}
     catch {$("order-feedback").textContent="Summary preference changed in this tab.";}
     applyOrder();
   });
@@ -221,10 +229,9 @@
         : source.dataset.state === "previous" ? "Previous edition" : "";
       $("today-"+name).querySelector("span").textContent = [summary, qualifier].filter(Boolean).join("\n");
     }
-    document.querySelector('[data-more-section="cg-section"]').hidden=$("cg-section").hidden;
   }
   const summaryObserver=new MutationObserver(syncTodaySummaries);
-  for (const id of ["market-glance","sport-glance","source-markets","source-sport","cg-section"]) {
+  for (const id of ["market-glance","sport-glance","source-markets","source-sport"]) {
     summaryObserver.observe($(id),{childList:true,attributes:true,attributeFilter:["hidden","data-state"]});
   }
   syncTodaySummaries();
@@ -281,30 +288,30 @@
   const now = new Date();
   let displayedEditionDay = editionDate.format(now);
   const localDate = new Intl.DateTimeFormat("en-AU", {
-    weekday: "long", day: "numeric", month: "long", year: "numeric",
+    timeZone: "Australia/Melbourne", weekday: "long", day: "numeric", month: "long", year: "numeric",
   });
   $("date-line").textContent = localDate.format(now);
 
-  // shared day number for games + rotations
-  window.MB_DAYNUM = Math.max(0, Math.round(
-    (startOfDay(now) - startOfDay(new Date(CFG.gameEpoch + "T00:00:00"))) / 86400000
-  ));
+  const calendar=new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Melbourne",year:"numeric",month:"2-digit",day:"2-digit"});
+  const loadedDay=calendar.format(now);
+  window.MB_DAYNUM=Math.max(0,Math.round((Date.parse(loadedDay)-Date.parse(CFG.gameEpoch))/86400000));
+  // Retain legacy saved-game keys, independent of the device timezone.
+  window.MB_DAY_KEY=new Date(loadedDay+"T12:00:00").toDateString();
   function startOfDay(d) { const c = new Date(d); c.setHours(0, 0, 0, 0); return +c; }
 
-  // iOS keeps a home-screen app alive in the background for days, so a page
-  // opened last night would come back with yesterday's date, data and puzzle
-  // (a tapped notification only refocuses it). Reload on return if the day
-  // has changed or it's been away over an hour; game progress lives in
-  // localStorage, so nothing is lost.
-  const loadedDay = now.toDateString();
-  let hiddenAt = null;
-  const staleOnReturn = () => new Date().toDateString() !== loadedDay ||
-    (hiddenAt != null && Date.now() - hiddenAt > 3600000);
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) { hiddenAt = Date.now(); return; }
-    if (staleOnReturn()) location.reload();
-  });
-  window.addEventListener("pageshow", e => { if (e.persisted && staleOnReturn()) location.reload(); });
+  // Never reload under a player or an open editor after iOS suspends the app.
+  let lastAwake=Date.now();
+  function resume(){
+    if(document.hidden){lastAwake=Date.now();return;}
+    const changed=calendar.format(Date.now())!==loadedDay;
+    if(changed)$("next-puzzle").hidden=false;
+    if(navigator.onLine && Date.now()-lastAwake>300000){
+      loadData(); loadSports(); if(!locationChange)loadWeather();
+    }
+    lastAwake=Date.now();
+  }
+  document.addEventListener("visibilitychange",resume);
+  window.addEventListener("pageshow",e=>{if(e.persisted)resume();});
 
   // --------------------------------------------------------------- weather --
   const WMO = {
@@ -318,9 +325,6 @@
     95: ["Thunderstorm", "⛈"], 96: ["Storm with hail", "⛈"], 97: ["Heavy thunderstorm", "⛈"], 99: ["Storm with hail", "⛈"],
   };
 
-  // Use a recent saved location without prompting again. Keep its origin
-  // distinguishable from the configured default when permission is unavailable.
-  const LOC_MAX_AGE = 7 * 24 * 3600 * 1000;
   const WEATHER_SNAPSHOT = "mb_weather_snapshot_v1";
   const weatherCheckedTime = new Intl.DateTimeFormat("en-AU", {
     weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit",
@@ -343,10 +347,15 @@
 
   function restoreWeather() {
     let saved;
-    try { saved = safeParse(localStorage.getItem(WEATHER_SNAPSHOT)); } catch { return; }
+    try { saved = safeParse(MBStore.getItem(WEATHER_SNAPSHOT)); } catch { return; }
     if (!usableWeather(saved?.weather) || !Number.isFinite(Date.parse(saved.checkedAt)) ||
         !Number.isFinite(saved.location?.lat) || !Number.isFinite(saved.location?.lon) ||
         (saved.location.name != null && typeof saved.location.name !== "string")) return;
+    if(saved.location.source==="device"){
+      saved.location.lat=Number(saved.location.lat.toFixed(2));
+      saved.location.lon=Number(saved.location.lon.toFixed(2));
+      MBStore.setItem(WEATHER_SNAPSHOT,JSON.stringify(saved));
+    }
     weatherReport = saved;
     setWeatherLocation(saved.location);
     renderWeather(saved, "saved");
@@ -354,13 +363,12 @@
 
   function getLocation(force) {
     let cached;
-    try { cached = safeParse(localStorage.getItem("mb_loc")); } catch {}
+    try { cached = safeParse(MBStore.getItem("mb_loc")); } catch {}
     const valid = Number.isFinite(cached?.lat) && Number.isFinite(cached?.lon);
     const fallback = valid
       ? { ...cached, source: cached.source === "default" ? "default" : "saved" }
       : { ...CFG.fallback, source: "default", at: Date.now() };
-    const fresh = valid && cached.at && Date.now() - cached.at < LOC_MAX_AGE;
-    if ((!force && fresh) || !navigator.geolocation) return Promise.resolve(fallback);
+    if (!force || !navigator.geolocation) return Promise.resolve(fallback);
 
     return new Promise(resolve => {
       try {
@@ -392,7 +400,7 @@
   }
 
   function saveWeatherLocation(loc) {
-    try { localStorage.setItem("mb_loc", JSON.stringify(loc)); } catch {}
+    try { MBStore.setItem("mb_loc", JSON.stringify(loc)); } catch {}
   }
 
   function setWeatherLocation(loc) {
@@ -403,6 +411,8 @@
 
   function weatherStatus(state, message, quiet = false) {
     const loading = state === "loading";
+    hourlyDetails.hidden=!weatherReport;
+    $("wx-advice").hidden=!weatherReport && state==="unavailable" && navigator.onLine;
     const noSavedForecast = !navigator.onLine && state === "unavailable" && !weatherReport;
     const banner = quiet || loading || !navigator.onLine ? "" : message;
     health("weather-health", banner);
@@ -437,12 +447,11 @@
     const loc = !force && weatherRetryLocation ? weatherRetryLocation : await getLocation(force);
     if (weatherRequest !== request) return;
 
-    // Keep a device fix across reloads even if its forecast fails.
-    if (loc.source === "device") saveWeatherLocation(loc);
-    const lookup = loc.name || placeName(loc, signal);
+    loc.lat=Number(loc.lat.toFixed(2)); loc.lon=Number(loc.lon.toFixed(2));
+    const lookup = loc.name || (force && loc.source==="device" ? placeName(loc, signal) : "Saved location");
     if (!weatherReport) setWeatherLocation(loc);
     weatherStatus("loading", "Checking the forecast for " + (loc.name || "your location") + "…");
-    const timeout = setTimeout(() => request.abort(), 12000);
+    const timeout = setTimeout(() => request.abort(), 7000);
     let weather = null;
     try {
       const url = `https://api.open-meteo.com/v1/forecast?latitude=${loc.lat}&longitude=${loc.lon}` +
@@ -484,11 +493,19 @@
     weatherRetryLocation = null;
     const checkedAt = new Date().toISOString();
     weatherReport = { location: loc, checkedAt, weather };
-    try { localStorage.setItem(WEATHER_SNAPSHOT, JSON.stringify(weatherReport)); } catch {}
+    try { MBStore.setItem(WEATHER_SNAPSHOT, JSON.stringify(weatherReport)); } catch {}
     setWeatherLocation(loc);
     renderWeather(weatherReport, navigator.onLine ? "ready" : "saved");
   }
 
+  MBPreferences.places(place=>{
+    weatherRequest?.abort();
+    weatherReport=weatherRetryLocation=null;
+    MBStore.removeItem(WEATHER_SNAPSHOT);
+    MBStore.removeItem("mb_loc");
+    if(place)saveWeatherLocation(place);
+    loadWeather();
+  });
   async function updateWeatherLocation() {
     const change = loadWeather(true);
     locationChange = change;
@@ -505,7 +522,7 @@
     const checked = place + (location.name || "Your location") + ". Checked " + checkTime(checkedAt) +
       (modelTime ? ". Model estimate at " + modelTime + "." : ".");
     $("weather-stamp").textContent = "Open-Meteo. " + checked;
-    $("hourly-table").innerHTML = '<table><caption>Hourly forecast</caption><thead><tr><th>Time</th><th>Temperature</th><th>Rain chance</th></tr></thead><tbody>' + w.hourly.temperature_2m.slice(0,24).map((t,i) => `<tr><td>${esc((w.hourly.time?.[i] || "").split("T")[1] || i + ":00")}</td><td>${Number.isFinite(t) ? round1(t) + "°C" : "Unavailable"}</td><td>${Number.isFinite(w.hourly.precipitation_probability?.[i]) ? w.hourly.precipitation_probability[i] + "%" : "Unavailable"}</td></tr>`).join("") + '</tbody></table>';
+    $("hourly-table").innerHTML = '<table><caption>Hourly forecast</caption><thead><tr><th>Time</th><th>Temperature</th><th>Rain chance</th></tr></thead><tbody>' + w.hourly.temperature_2m.slice(0,forecastHours(w.hourly)).map((t,i) => `<tr><td>${esc((w.hourly.time?.[i] || "").split("T")[1] || i + ":00")}</td><td>${Number.isFinite(t) ? round1(t) + "°C" : "Unavailable"}</td><td>${Number.isFinite(w.hourly.precipitation_probability?.[i]) ? w.hourly.precipitation_probability[i] + "%" : "Unavailable"}</td></tr>`).join("") + '</tbody></table>';
     hourlyDetails.querySelector(".hourly-values").hidden = false;
     const cur = w.current, day = w.daily;
     const [desc] = WMO[cur.weather_code] || ["Current conditions"];
@@ -577,7 +594,7 @@
     const estimateTime = Date.parse(currentTime + "Z");
     const reference = fresh ? localNow : saved ? estimateTime : NaN;
     const hours = clock ? (reference - clock.start) / WEATHER_HOUR : NaN;
-    const day = 24 * WEATHER_HOUR;
+    const day = forecastHours(hourly) * WEATHER_HOUR;
     const inRange = reference >= date && reference < date + day && hours >= 0 && hours < clock.duration / WEATHER_HOUR;
     // Each rain value covers the hour ending at its timestamp. Ignore hours
     // that have already ended, even when they set the whole day's peak.
@@ -707,6 +724,7 @@
         if (hourlyDetails.open) updateWeatherMarker();
       }
     }
+    if (calendar.format(Date.now())!==loadedDay)$("next-puzzle").hidden=false;
     if (lastData && editionDate.format(Date.now()) !== displayedEditionDay) {
       renderDigestStatus(lastData, digestWasSaved);
     }
@@ -714,9 +732,16 @@
   setInterval(updateClockLabels, 60_000);
   document.addEventListener("visibilitychange", updateClockLabels);
 
+  function forecastHours(hourly) {
+    const date=hourly.time?.[0]?.slice(0,10);
+    if(!date)return 24;
+    const next=hourly.time.findIndex(t=>t && t.slice(0,10)!==date);
+    return next>=0?Math.min(25,next):Math.min(25,hourly.time.length);
+  }
   function forecastSeries(hourly) {
-    const temps = hourly.temperature_2m.slice(0, 24);
-    const rain = Array.isArray(hourly.precipitation_probability) ? hourly.precipitation_probability.slice(0, 24) : [];
+    const hours=forecastHours(hourly);
+    const temps = hourly.temperature_2m.slice(0, hours);
+    const rain = Array.isArray(hourly.precipitation_probability) ? hourly.precipitation_probability.slice(0, hours) : [];
     return { temps, rain, hasTemperature: temps.length >= 2 && temps.every(Number.isFinite),
       hasRain: rain.length > 0 && rain.every(chance => Number.isFinite(chance) && chance >= 0 && chance <= 100) };
   }
@@ -770,7 +795,7 @@
     rainGraph.dataset.description = "Hourly rain chance";
     if (hasRain) {
       const peak = Math.max(...rain);
-      const peakLabel = "Peak " + peak + "%" +
+      const peakLabel = "Day peak " + peak + "%" +
         (hasTimes ? " at " + forecastTime.format(times[rain.indexOf(peak)]) : "");
       $("rain-lbl").textContent = "Hourly rain chance · " + peakLabel;
       rainGraph.dataset.description += ". " + peakLabel;
@@ -789,26 +814,40 @@
   }
 
   // ------------------------------------------------------- markets & news --
+  async function showSavedEdition() {
+    if (lastData || !window.caches) return;
+    const versions=(await caches.keys()).filter(k=>/^morning-brief-v\d+$/.test(k));
+    const candidates=await Promise.all(versions.map(async key=>{
+      try{return await (await (await caches.open(key)).match("data/data.json"))?.json();}catch{return null;}
+    }));
+    const best=candidates.reduce((a,b)=>MorningBriefEdition.newer(a,b),null);
+    if(best && !lastData)await fetchDigest(Response.json(best));
+  }
   let digestCheck;
   function loadData() {
     digestCheck ??= fetchDigest().finally(() => { digestCheck = null; });
     return digestCheck;
   }
 
-  async function fetchDigest() {
+  async function fetchDigest(savedCopy) {
     let d, savedResponse = false, retainedInMemory = false;
     try {
-      const response = await fetch("data/data.json", { cache: "no-cache" });
+      const response = savedCopy || await fetch("data/data.json", { cache: "no-cache", signal: AbortSignal.timeout(7500) });
       if (!response.ok) throw new Error("Digest request failed");
-      savedResponse = response.headers.get("X-Morning-Cache") === "saved";
+      savedResponse = !!savedCopy || response.headers.get("X-Morning-Cache") === "saved";
       d = await response.json();
-      if (!Number.isFinite(Date.parse(d?.generatedAt)) || !Array.isArray(d.markets?.items)
-        || (!Array.isArray(d.news?.categories) && !Array.isArray(d.news?.stories))) {
-        throw new Error("Invalid digest");
+      if (MorningBriefEdition.inspect(d).state==="invalid") throw new Error("Invalid digest");
+      if (lastData && MorningBriefEdition.newer(lastData,d) === lastData) {
+        if (!savedCopy && lastData.generatedAt===d.generatedAt) {
+          digestWasSaved = savedResponse;
+          renderDigestStatus(lastData,savedResponse);
+        }
+        return;
       }
       lastData = d;
     }
     catch {
+      if (savedCopy) return;
       if (!lastData) {
         const message = "The digest is unavailable. Check your connection and try again.";
         for (const id of ["digest-health", "news-health"]) health(id, message);
@@ -821,7 +860,7 @@
         $("mkt-body").innerHTML = '<p class="muted-cell">Market data unavailable.</p>';
         if ($("market-pulse")) $("market-pulse").hidden = true;
         $("deals-list").textContent = "Deals are unavailable until the digest loads.";
-        renderReleases(null);
+        renderTodayStory(null);renderWotd(null);renderReleases(null);
         window.MorningBriefNews?.showUnavailable({ list: $("news-list"), status: $("news-results-status") });
         return;
       }
@@ -840,7 +879,6 @@
       ["news", () => renderNews(d.news)],
       ["releases", () => renderReleases(d.releases)],
       ["wotd", () => renderWotd(d.wotd)],
-      ["commGames", () => renderCommGames(d.commGames)],
       ["deals", () => renderDeals(d.deals)],
     ];
     for (const [name, render] of sections) {
@@ -878,9 +916,26 @@
     } else {
       sourceStatus("markets", "unavailable", "No prices were published in this edition.");
     }
+    const ok=Array.isArray(d.news.sourcesOk)?d.news.sourcesOk:[],failed=Array.isArray(d.news.sourcesFailed)?d.news.sourcesFailed:[];
+    $("source-feeds").textContent=ok.length+" of "+(ok.length+failed.length)+" feeds checked"+
+      (failed.length?". Unavailable · "+failed.join(", "):"");
+    const cov=d.markets.coverage;
+    $("source-movers").textContent=cov?cov.checked+" of "+cov.total+" symbols checked · "+cov.threshold+"% threshold":"Coverage unknown";
+    const groups=["movies","shows","anime"],r=d.releases;
+    const picks=groups.flatMap(key=>Array.isArray(r?.[key])?r[key].filter(Boolean):[]);
+    const rows=picks.flatMap(x=>x.ratings||[]);
+    const states=Object.entries(r?.ratingChecks||{}).map(([k,v])=>k+" · "+Object.entries(v||{}).map(([s,n])=>n+" "+s).join(", ")).join(". ");
+    $("source-ratings").textContent=groups.map((k,i)=>["Movie","TV","Anime"][i]+" · "+(d.sections?.["releases."+k]?.state||"unknown")).join(" / ")+
+      ". "+picks.filter(x=>x.ratings?.length).length+" of "+picks.length+" titles rated, "+rows.filter(x=>x.type==="Critics").length+" critic scores. "+
+      states+(r?.ratingProviders?.omdb==="not configured"?". OMDb not connected.":"");
     const retainedDeals = d.carried?.deals;
+    if (["empty","unavailable"].includes(d.sections?.deals?.state)){
+      const empty=d.sections.deals.state==="empty";
+      sourceStatus("deals",empty?"empty":"unavailable",empty?"No offers passed the latest check.":"Offers could not be checked.");
+      return;
+    }
     if (retainedDeals && Number.isFinite(Date.parse(retainedDeals))) {
-      sourceStatus("deals", "saved", "Showing the last available offers. Reuse began " + checkTime(retainedDeals) + ".");
+      sourceStatus("deals", "saved", "Showing the last available offers. Last successful check " + checkTime(retainedDeals) + ".");
     } else {
       const dealLabel = savedResponse ? "Included with the saved edition from " : "Included with the edition from ";
       sourceStatus("deals", digestState, dealLabel + prepared + ".");
@@ -890,58 +945,22 @@
 
   function renderDeals(deals) {
     const list = $("deals-list");
-    const offers = Array.isArray(deals) ? deals.filter(deal => deal?.title && safeWebURL(deal.link)) : [];
+    const offers = Array.isArray(deals) ? deals.filter(deal => MBStory.visibleDeal(deal)) : [];
     if (!offers.length) {
       list.textContent = "No offers in this edition. Check again after the next refresh.";
-      sourceStatus("deals", "unavailable", "No offers were included with this edition.");
+      if(lastData?.sections?.deals?.state!=="unavailable")sourceStatus("deals", "empty", "No current offers in this edition.");
       return;
     }
     list.innerHTML = offers.map(dl => {
       const ageH = dl.ts ? (Date.now() - dl.ts) / 3600000 : null;
       const age = ageH == null ? null :
         ageH < 1 ? "just posted" : ageH < 48 ? `${Math.round(ageH)}h ago` : `${Math.round(ageH / 24)}d ago`;
-      const meta = [dl.category, age, dl.neg ? `${dl.neg}↓` : null].filter(Boolean).join(" · ");
-      const votes = Number.isFinite(dl.votes) ? `<span class="deal-votes">+${dl.votes}</span>` : "";
+      const expiry = dl.expiresAt?"Ends "+new Date(dl.expiresAt).toLocaleString("en-AU",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}):"Expiry unknown";
+      const meta = [dl.category, age, expiry, /cashback/i.test(dl.title)?"Cashback · check cap":null,dl.neg ? `${dl.neg}↓` : null].filter(Boolean).join(" · ");
+      const votes = Number.isFinite(dl.votes) ? `<span class="deal-votes">${dl.votes-(dl.neg||0)} net</span>` : "";
       return `<a class="deal" href="${esc(safeWebURL(dl.link))}" target="_blank" rel="noopener noreferrer">` + votes +
         `<span class="deal-main"><span class="deal-t">${esc(dl.title)}</span>` +
         (meta ? `<span class="deal-meta">${esc(meta)}</span>` : "") + `</span></a>`;
-    }).join("");
-  }
-
-  function renderCommGames(cg) {
-    if (!cg) return; // games over (or feature absent) — section stays hidden
-    if (Date.now() > Date.parse(cg.end) + 4 * 86400000) return;
-    $("cg-section").hidden = false;
-
-    if (cg.medals && cg.medals.length) {
-      const aus = cg.medals.find(m => m.code === "AUS");
-      $("cg-sub").textContent = aus ? `· AUS ${ordinal(aus.rank)}` : "· medal tally";
-      $("cg-medals").hidden = false;
-      $("cg-medals").innerHTML = `<table class="cg-table">
-        <thead><tr><th></th><th>Nation</th><th class="r m-g">G</th><th class="r m-s">S</th><th class="r m-b">B</th><th class="r">Tot</th></tr></thead>
-        <tbody>` + cg.medals.map(m =>
-          `<tr${m.code === "AUS" ? ' class="aus"' : ""}><td class="r">${m.rank}</td><td>${esc(m.country)}</td>` +
-          `<td class="r m-g">${m.g}</td><td class="r m-s">${m.s}</td><td class="r m-b">${m.b}</td><td class="r"><b>${m.total}</b></td></tr>`
-        ).join("") + `</tbody></table>`;
-    } else {
-      const days = Math.ceil((Date.parse(cg.start + "T00:00:00") - Date.now()) / 86400000);
-      const startTxt = new Date(cg.start + "T00:00:00").toLocaleDateString("en-AU", { weekday: "short", day: "numeric", month: "long" });
-      $("cg-sub").textContent = days > 0 ? `· ${cg.host} · starts ${startTxt} — in ${days} day${days === 1 ? "" : "s"}` : `· ${cg.host} · under way`;
-    }
-
-    // upcoming: Glasgow's next two competition days (their evening sessions
-    // land in Melbourne's morning, so "today" here is tonight/overnight)
-    $("cg-upcoming").innerHTML = (cg.upcoming || []).map((d, i) => {
-      const dt = new Date(d.date + "T12:00:00");
-      const label = (i === 0 ? "Today in Glasgow — " : "Tomorrow — ") +
-        dt.toLocaleDateString("en-AU", { weekday: "short", day: "numeric", month: "long" });
-      const finals = d.finals.length
-        ? `<div class="cg-finals">🥇 ${d.finals.map(f => `${esc(f.sport)}${f.golds > 1 ? ` ×${f.golds}` : ""}`).join(" · ")}</div>`
-        : "";
-      const comp = d.competing.length
-        ? `<div class="cg-comp">Also on: ${d.competing.map(esc).join(", ")}</div>`
-        : "";
-      return `<div class="cg-day"><div class="cg-day-h">${esc(label)}</div>${finals}${comp}</div>`;
     }).join("");
   }
 
@@ -1035,7 +1054,11 @@
     const currency = quotes.find(item => item.fmt === "fx" && item !== lead);
     const change = value => Number.isFinite(value) ? (value < -.005 ? "−" : value > .005 ? "+" : "") + Math.abs(value).toFixed(2) + "%" : "—";
     const changeClass = value => !Number.isFinite(value) || Math.abs(value) < .005 ? "" : value > 0 ? "chg-up" : "chg-down";
-    const quoteTime = q => q.asOf && Number.isFinite(Date.parse(q.asOf)) ? new Date(q.asOf).toLocaleString("en-AU",{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}) : "";
+    const quoteTime = q => {
+      const stamp=Date.parse(q.tradingDate);
+      return Number.isFinite(stamp)?[new Date(stamp).toLocaleDateString("en-AU",{dateStyle:"medium",timeZone:"UTC"}),q.currency,
+        q.fmt==="aud"?(q.session==="regular"?"Trading":"Outside session"):""].filter(Boolean).join(" · "):"";
+    };
     glance.textContent = [lead, currency].filter(Boolean).map(q => q.label + " " + fmtPrice(q) + (Number.isFinite(q.chgPct) ? " · " + change(q.chgPct) : "")).join("\n");
     glance.hidden = false;
     if (pulse) {
@@ -1069,20 +1092,20 @@
       return `<div class="market-range"><div class="range-heading"><span>52-week range</span><span>${format(q.low52)} – ${format(q.high52)}</span></div><div class="range-track" role="img" aria-label="Current price ${format(q.price)}, 52 week range ${format(q.low52)} to ${format(q.high52)}"><span style="left:${pos.toFixed(2)}%"></span></div></div>`;
     };
     const etfs=quotes.filter(q=>q.fmt==="aud");
-    $("mkt-body").innerHTML = etfs.length?etfs.map(q=>`<article class="market-watch-card"><div class="market-watch-top"><div><strong>${esc(q.label)}</strong><small>${esc(q.name)}</small></div><div class="market-price"><strong>${fmtPrice(q)}</strong><span class="${changeClass(q.chgPct)}">${change(q.chgPct)} session</span></div></div><div class="market-trends">${spark(q)}<dl class="market-returns">${[["1W",q.weekPct],["1M",q.monthPct],["YTD",q.ytdPct]].map(([label,v])=>`<div><dt>${label}</dt><dd class="${changeClass(v)}">${change(v)}</dd></div>`).join("")}</dl></div>${range(q)}${quoteTime(q)?`<small class="market-quote-time">Quote: ${esc(quoteTime(q))}</small>`:""}</article>`).join(""):'<p class="muted-cell">No ETF prices in this snapshot.</p>';
+    $("mkt-body").innerHTML = etfs.length?etfs.map(q=>`<article class="market-watch-card"><div class="market-watch-top"><div><strong>${esc(q.label)}</strong><small>${esc(q.name)}</small></div><div class="market-price"><strong>${fmtPrice(q)}</strong><span class="${changeClass(q.chgPct)}">${change(q.chgPct)} session</span></div></div><div class="market-trends">${spark(q)}<dl class="market-returns">${[["1W",q.weekPct],["1M",q.monthPct],[String(q.tradingDate||"").slice(0,4)===new Intl.DateTimeFormat("en",{year:"numeric",timeZone:"Australia/Sydney"}).format(new Date())?"YTD":(/^\d{4}-/.test(q.tradingDate)?q.tradingDate.slice(0,4):"Year"),q.ytdPct]].map(([label,v])=>`<div><dt>${label}</dt><dd class="${changeClass(v)}">${change(v)}</dd></div>`).join("")}</dl></div>${range(q)}${quoteTime(q)?`<small class="market-quote-time">Quote: ${esc(quoteTime(q))}</small>`:""}</article>`).join(""):'<p class="muted-cell">No ETF prices in this snapshot.</p>';
     if (m.note) {
       $("mkt-note").hidden = false;
       $("mkt-note").innerHTML = `<b>Price context:</b> ${esc(m.note.replace(/ — the deepest discount on the watchlist\.?/, "."))}`;
     }
     const movers = Array.isArray(m.movers) ? m.movers.filter(item => Number.isFinite(item?.price) && Number.isFinite(item?.chgPct)) : [];
     $("mkt-movers").hidden = false;
-    $("mkt-movers").innerHTML = '<h3 class="dashboard-heading">Big movers</h3>' + (movers.length?movers.map(x => {
+    $("mkt-movers").innerHTML = '<h3 class="dashboard-heading">Big movers</h3><p class="dashboard-caption">'+esc($("source-movers").textContent)+'</p>' + (movers.length?movers.map(x => {
       const price = x.currency === "USD" ? `US$${x.price.toFixed(2)}` : `$${x.price.toFixed(2)}`;
       return `<div class="mover"><span class="mv-name">${esc(x.name)} <span class="mv-mkt">${esc(x.market)}</span></span><span class="mv-price">${price}</span><span class="${changeClass(x.chgPct)} mv-chg">${change(x.chgPct)}</span></div>`;
-    }).join(""):'<p class="muted-cell">No large movers published in this snapshot.</p>');
+    }).join(""):'<p class="muted-cell">No qualifying moves among checked symbols.</p>');
   }
 
-  let newsData = null;
+  let newsData = null, priorTopic=null;
   let newsFresh = new Set(); // story ids first seen on this open
   function renderReleases(releases) {
     const board=$("release-board"),shortcut=$("today-releases");
@@ -1103,7 +1126,10 @@
     // tab. Release catalogues are independent of that tab and render below.
     if(Array.isArray(n?.categories))n={...n,categories:n.categories.filter(c=>["top","politics","ai","tech","business","good"].includes(c?.key))};
     const top = Array.isArray(n?.categories) ? n.categories.find(category => category?.key === "top") : null;
-    const lead = Array.isArray(top?.stories) ? top.stories.find(story => typeof story?.headline === "string" && story.headline.trim()) : null;
+    const directive=s=>s.directive||MBStory.directive(s.headline+" "+(s.summary||""));
+    if(top)top.stories=(Array.isArray(top.stories)?top.stories:[]).filter(s=>s?.headline)
+      .sort((a,b)=>Number(directive(a))-Number(directive(b)));
+    const lead=top?.stories.find(s=>!directive(s));
     renderTodayStory(lead, n?.mode);
     const tabs = $("news-tabs");
     if (!Array.isArray(n?.categories) || !n.categories.length) {
@@ -1117,21 +1143,17 @@
     }
     newsData = n;
     tabs.hidden = false;
-    $("news-mode").textContent = n.mode === "llm" ? "Generated summaries" : "Publisher snippets";
+    $("news-mode").textContent = n.mode === "llm" ? "Generated summaries" : "Original reporting and source links";
 
-    // stories not present last time the app was opened get a NEW pill; the
-    // seen list persists on-device (capped so it never grows unbounded)
-    // a story counts as seen if ANY of its outlets' links was seen, so a new
-    // outlet joining a known story doesn't make it look new again
-    const fps = s => { const l = (s.sources || []).map(x => x.link).filter(Boolean); return l.length ? l : [s.headline]; };
-    const all = n.categories.flatMap(c => c.stories);
-    const seen = new Set(safeParse(localStorage.getItem("mb_news_seen")) || []);
-    newsFresh = new Set(seen.size ? all.filter(s => !fps(s).some(f => seen.has(f))).map(s => s.id) : []);
-    localStorage.setItem("mb_news_seen", JSON.stringify([...new Set([...seen, ...all.flatMap(fps)])].slice(-1500)));
+    newsFresh=MBReading.prepare(n.categories,(topic,id)=>{
+      priorTopic=$("news-list").dataset.newsTopic;
+      selectNewsTopic(topic);goTo(0);backToTodayStory.hidden=false;
+      MorningBriefNews.openStory(id);
+    });
 
     const focusedTopic = tabs.contains(document.activeElement) ? document.activeElement.dataset.category : "";
     const keys = n.categories.map(c => c.key);
-    const saved = localStorage.getItem("mb_news_tab");
+    const saved = MBStore.getItem("mb_news_tab");
     const activeKey = !backToTodayStory.hidden && lead ? "top" : keys.includes(saved) ? saved : keys[0];
     tabs.innerHTML = "";
     for (const c of n.categories) {
@@ -1142,7 +1164,7 @@
       b.textContent = c.label;
       b.classList.toggle("active", c.key === activeKey);
       b.addEventListener("click", () => {
-        localStorage.setItem("mb_news_tab", c.key);
+        MBStore.setItem("mb_news_tab", c.key);
         backToTodayStory.hidden = true;
         selectNewsTopic(c.key);
       });
@@ -1167,7 +1189,9 @@
     kind.hidden = !kind.textContent;
     const count = Array.isArray(story?.sources) ? story.sources.filter(source => source && typeof source === "object").length : 0;
     sources.hidden = !count;
-    sources.textContent = count + (count === 1 ? " source" : " sources");
+    const primary=MBStory.primary(story);
+    const date=story?.leadTs||story?.ts;
+    sources.textContent = [primary?.outlet,story?.kind||primary?.kind,date?new Date(date).toLocaleString("en-AU",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}):""].filter(Boolean).join(" · ");
     if (!story) backToTodayStory.hidden = true;
   }
 
@@ -1187,6 +1211,7 @@
   });
   $("today-story-link").addEventListener("click", event => {
     const pointer = event.detail > 0;
+    priorTopic=$("news-list").dataset.newsTopic;
     selectNewsTopic("top");
     goTo(0, { pointer });
     backToTodayStory.hidden = false;
@@ -1198,6 +1223,8 @@
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     goTo(1, { keepPlace: true, pointer: event.detail > 0 });
+    if(priorTopic && newsData?.categories.some(c=>c.key===priorTopic))selectNewsTopic(priorTopic);
+    priorTopic=null;backToTodayStory.hidden=true;
     const story = $("today-story-link");
     if (story.offsetWidth) story.focus();
   });
@@ -1210,6 +1237,7 @@
       mode: newsData.mode,
       newIds: newsFresh,
     });
+    MBReading.watch();
   }
 
   // ---------------------------------------------------------------- sport --
@@ -1228,7 +1256,7 @@
     if (!lg.standings) return null;
     if (standingsCache.has(lg.key)) return standingsCache.get(lg.key);
     try {
-      const d = await (await fetch(`https://site.api.espn.com/apis/v2/sports/${lg.path}/standings`)).json();
+      const d = await (await fetch(`https://site.api.espn.com/apis/v2/sports/${lg.path}/standings`,{signal:AbortSignal.timeout(7000)})).json();
       const entries = (d.children && d.children[0] && d.children[0].standings && d.children[0].standings.entries) ||
         (d.standings && d.standings.entries) || [];
       const map = new Map();
@@ -1443,7 +1471,7 @@
 
   let sportBoards = [], sportSelection = "overview";
   let sportFavorites={afl:{id:"SYD",name:"Sydney Swans"}};
-  try{const saved=safeParse(localStorage.getItem("mb_sport_favorites_v1"));if(saved&&typeof saved==="object"&&!Array.isArray(saved))sportFavorites=saved;}catch{}
+  try{const saved=safeParse(MBStore.getItem("mb_sport_favorites_v1"));if(saved&&typeof saved==="object"&&!Array.isArray(saved))sportFavorites=saved;}catch{}
   function renderSportFavorites(){
     const list=$("sport-favorites");if(!list)return;
     const favorites=sportBoards.flatMap(b=>{
@@ -1458,7 +1486,14 @@
   }
   function favoritePicker(board){
     if(board.lg.type==="race")return;
-    const teams=MorningBriefSportDashboard.teamsForBoard(board),current=sportFavorites[board.lg.key];
+    const teams=MorningBriefSportDashboard.teamsForBoard(board);
+    const roster=[{"id": "1", "name": "Fremantle"}, {"id": "2", "name": "Melbourne"}, {"id": "3", "name": "West Coast Eagles"}, {"id": "4", "name": "Sydney Swans"}, {"id": "5", "name": "North Melbourne"}, {"id": "6", "name": "Western Bulldogs"}, {"id": "7", "name": "Port Adelaide"}, {"id": "8", "name": "GWS GIANTS"}, {"id": "9", "name": "Carlton"}, {"id": "10", "name": "Gold Coast SUNS"}, {"id": "11", "name": "Brisbane Lions"}, {"id": "12", "name": "Richmond"}, {"id": "13", "name": "Hawthorn"}, {"id": "14", "name": "Geelong Cats"}, {"id": "15", "name": "Adelaide Crows"}, {"id": "16", "name": "Essendon"}, {"id": "17", "name": "Collingwood"}, {"id": "18", "name": "St Kilda"}];
+    if(board.lg.key==="afl"){
+      for(const team of roster) if(!teams.some(x=>x.id===team.id))teams.push(team);
+      teams.sort((a,b)=>a.name.localeCompare(b.name));
+      if(sportFavorites.afl?.id==="SYD")sportFavorites.afl={id:"4",name:"Sydney Swans"};
+    }
+    const current=sportFavorites[board.lg.key];
     const wrap=document.createElement("label");wrap.className="sport-favorite-picker";
     const title=document.createElement("span");title.textContent="Follow team";
     const control=document.createElement("select");control.append(new Option("No favourite team",""));
@@ -1468,7 +1503,7 @@
     control.addEventListener("change",()=>{
       if(!control.value)delete sportFavorites[board.lg.key];
       else{const team=teams.find(t=>t.id===control.value);if(team)sportFavorites[board.lg.key]=team;}
-      try{localStorage.setItem("mb_sport_favorites_v1",JSON.stringify(sportFavorites));}catch{}
+      try{MBStore.setItem("mb_sport_favorites_v1",JSON.stringify(sportFavorites));}catch{}
       renderSportFavorites();
     });
     wrap.append(title,control);$("sport-list").querySelector("h3")?.after(wrap);
@@ -1525,6 +1560,8 @@
       const b=sportBoards.find(b=>b.lg.key===sportSelection);
       $("sport-list").innerHTML=`<h3 class="dashboard-heading">${esc(b.lg.label)}</h3>${b.html||`<p class="muted-cell">${b.incomplete?"Scores unavailable from the source.":"No results or fixtures in the checked window."}</p>`}`;
       if(b.incomplete&&b.html)$("sport-list").insertAdjacentHTML("beforeend",'<p class="muted-cell">Some results may be unavailable.</p>');
+      if(b.saved)$("sport-list").insertAdjacentHTML("afterbegin",'<p class="dashboard-caption">Saved · '+esc(checkTime(b.checked))+'</p>');
+      if(b.lg.key==="cricket")$("sport-list").insertAdjacentHTML("beforeend",'<a href="https://www.cricket.com.au/matches" target="_blank" rel="noopener noreferrer">Selected matches · Full Australian schedule ↗</a>');
       favoritePicker(b);
       bindSportDetails();
     }else {$("sport-list").replaceChildren();renderSportFavorites();}
@@ -1532,7 +1569,7 @@
   }
   function renderSportsDashboard(boards){
     sportBoards=boards;
-    const {cards,agenda}=MorningBriefSportDashboard.summarize(boards);
+    const {cards,agenda}=MorningBriefSportDashboard.summarize(boards.map(b=>b.saved?{...b,events:[]}:b));
     const previous=document.activeElement?.dataset?.sportKey;
     $("sport-nav").innerHTML=[{key:"overview",label:"Overview"},...cards].map(({key,label})=>`<button type="button" data-sport-key="${esc(key)}" aria-pressed="false">${esc(key==="overview"?label:sportLabel(key))}</button>`).join("");
     $("sport-nav").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>showSport(b.dataset.sportKey,true)));
@@ -1544,9 +1581,10 @@
     };
     const activeCard=c=>!!(c.latest||c.live.length||c.next);
     const overviewCard=c=>{
-      const live=c.live[0], current=live||c.latest;
+      const saved=boards.find(b=>b.lg.key===c.key)?.saved;
+      const live=saved?null:c.live[0], current=live||c.latest;
       const title=`<span class="sport-card-title"><strong>${esc(sportLabel(c.key))}</strong><span class="sport-card-meta">${live?`<span class="sport-live-badge">Live${c.live.length>1?" · "+c.live.length:""}</span>`:""}<span aria-hidden="true">›</span></span></span>`;
-      if(!activeCard(c))return `<button type="button" class="sport-card sport-card-idle" data-sport-key="${esc(c.key)}" title="View ${esc(c.label)} scores and fixtures">${title}<span class="sport-card-empty">${c.incomplete?"Source unavailable":"No games in view"}</span></button>`;
+      if(!activeCard(c)||saved)return `<button type="button" class="sport-card sport-card-idle" data-sport-key="${esc(c.key)}" title="View ${esc(c.label)} scores and fixtures">${title}<span class="sport-card-empty">${saved?"Saved · open for details":c.incomplete?"Source unavailable":"No games in view"}</span></button>`;
       return `<button type="button" class="sport-card sport-card-active" data-sport-key="${esc(c.key)}" title="View ${esc(c.label)} scores and fixtures">${title}<span class="sport-card-body${current&&c.next?"":" sport-card-single"}">${result(current,live?"Live score":"Latest result")}${result(c.next,"Next fixture")}</span>${c.incomplete?'<small class="sport-partial">Partial results</small>':""}</button>`;
     };
     const active=cards.filter(activeCard),idle=cards.filter(c=>!activeCard(c));
@@ -1558,7 +1596,10 @@
     showSport(sportSelection);
     if(previous&&document.activeElement===document.body)$("sport-nav").querySelector('[aria-pressed="true"]')?.focus();
   }
+  const leagueCache=new Map();
+  let sportRequest=0;
   async function loadSports() {
+    const seq=++sportRequest;
     let anyLive = false;
     const checkedEvents = new Map();
     const makeBoard=(lg,events=[],html="",incomplete=false)=>({lg,events,html,incomplete});
@@ -1626,25 +1667,42 @@
     }));
     const bblBoard=await bbl;
     const boards=[...blocks,bblBoard].sort((a,b)=>["afl","bbl","cricket","epl","f1"].indexOf(a.lg.key)-["afl","bbl","cricket","epl","f1"].indexOf(b.lg.key));
+    if(seq!==sportRequest)return;
+    for (const board of boards) {
+      const key=board.lg.key;
+      if (!board.incomplete) {
+        board.checked=new Date().toISOString();
+        leagueCache.set(key,{board:{...board},details:[...checkedEvents].filter(([,v])=>v.lg.key===key)});
+      } else if(leagueCache.has(key)) {
+        const old=leagueCache.get(key);
+        Object.assign(board,old.board,{incomplete:true,saved:true});
+        for(const [id,event] of old.details)checkedEvents.set(id,event);
+      }
+    }
     const failed=boards.filter(b=>b.incomplete).length;
     $("sport-section").hidden=false;
     if(failed){
       const message=failed===1?"One league check was incomplete.":failed+" league checks were incomplete.";
-      health("sport-health",message+" "+(sportsCheckedAt?"Keeping results checked "+checkTime(sportsCheckedAt)+".":"Some scores may be unavailable. Try again."));
-      sourceStatus("sport",sportsCheckedAt?"saved":"unavailable",message+(sportsCheckedAt?" Showing results checked "+checkTime(sportsCheckedAt)+".":" Available leagues are shown."));
-      if(sportsCheckedAt){$("sport-live").textContent="";return;}
+      const saved=boards.some(b=>b.saved);
+      const none=failed===boards.length&&!boards.some(b=>b.events?.length);
+      health("sport-health",none?"Scores unavailable.":message+(saved?" Saved results are dated.":" Available leagues are shown."));
+      sourceStatus("sport",none?"unavailable":saved?"saved":"partial",message);
+      $("sport-glance").hidden=none;
     }else{
+      $("sport-glance").hidden=false;
       sportsCheckedAt=new Date().toISOString();
       health("sport-health","");
       sourceStatus("sport","ready","Checked "+checkTime(sportsCheckedAt)+".");
     }
-    $("sport-stamp").textContent=sportsCheckedAt?"ESPN · Checked "+checkTime(sportsCheckedAt):"ESPN · Incomplete source check";
+    const clocks=boards.map(b=>sportLabel(b.lg.key)+" "+(b.saved?"saved ":"")+(b.checked?checkTime(b.checked):b.events?.length?"partial":"unavailable")).join(" · ");
+    $("source-sport").textContent=clocks;
+    $("sport-stamp").textContent=failed?"ESPN · Partial results":"ESPN · Checked "+checkTime(sportsCheckedAt);
     $("sport-live").textContent=anyLive?"Live":"";
     sportEvents.clear();
     for(const [id,event] of checkedEvents)sportEvents.set(id,event);
     $("sport-detail").hidden=false;
     const {cards}=MorningBriefSportDashboard.summarize(boards,now);
-    const summaries=cards.filter(c=>c.live.length||c.latest||c.next).slice(0,3).map(c=>{
+    const summaries=cards.filter(c=>!boards.find(b=>b.lg.key===c.key)?.saved && (c.live.length||c.latest||c.next)).slice(0,3).map(c=>{
       const e=c.live[0]||c.latest||c.next;
       return sportLabel(c.key)+" · "+(e.result||e.title)+(e.state==="pre"?" (next)":e.state==="in"?" (live)":" (final)");
     });
@@ -1658,7 +1716,7 @@
 
   // ------------------------------------------------------------ deadlines --
   function daysUntil(iso) {
-    return Math.round((startOfDay(new Date(iso + "T00:00:00")) - startOfDay(new Date())) / 86400000); // round: DST days are 23/25h
+    return Math.round((Date.parse(iso)-Date.parse(calendar.format(Date.now())))/86400000); // round: DST days are 23/25h
   }
 
   function nextUpTarget() {
@@ -1666,78 +1724,43 @@
   }
 
   function updateNextUp(items = focusLoad()) {
-    const due = CFG.deadlines.find(entry => entry.title && entry.deadline && daysUntil(entry.deadline) === 0);
+    const dueNow = CFG.deadlines.filter(entry => !entry.done && entry.deadline && daysUntil(entry.deadline) === 0);
+    const due=dueNow[0];
     const day = localDate.format(Date.now());
     const chosen = items.find(item => !item.done && item.today === day);
     const deadline = $("today-deadline");
     const focus = $("today-focus");
     const previous = document.activeElement;
-    if (due) deadline.querySelector("strong").textContent = due.title;
+    if (due) deadline.querySelector("strong").textContent = dueNow.length>1 ? dueNow.length+" due · "+due.title : due.title;
     deadline.hidden = !due;
     if (chosen) focus.querySelector("strong").textContent = chosen.text;
-    focus.hidden = Boolean(due) || !chosen;
+    focus.hidden = !chosen;
     $("next-up").hidden = deadline.hidden && focus.hidden;
     if ((previous === deadline || previous === focus) && previous.hidden) nextUpTarget().focus();
   }
 
-  function renderDeadlines() {
+  const renderDeadlines = MBPlanner.setup({ daysUntil, onChange(items) {
+    CFG.deadlines = items;
     updateNextUp();
-    const wrap = $("deadline-list");
-    const focusedKey = wrap.contains(document.activeElement) ? document.activeElement.dataset.key : "";
-    wrap.innerHTML = "";
-    for (const d of CFG.deadlines) {
-      const days = d.deadline ? daysUntil(d.deadline) : null;
-      if (days != null && days < -30) continue; // long past — drop
-      if (d.hideUntilDays && days != null && days > d.hideUntilDays) continue;
-
-      const item = document.createElement("div");
-      item.className = "item";
-      const badge = d.badge || (days != null ? (days >= 0 ? `${days} days left` : "overdue") : "");
-      let inner = `<div class="head"><div class="title">${esc(d.title)}</div><div class="days">${esc(badge)}</div></div>`;
-
-      if (d.progressKey && d.target) {
-        const spent = parseFloat(localStorage.getItem(d.progressKey) || "0") || 0;
-        const pct = Math.min(100, Math.round((spent / d.target) * 100));
-        inner += `<div class="bar"><div style="width:${pct}%"></div></div>`;
-        inner += `<div class="sub">${esc(d.sub || "")}</div>`;
-        inner += `<div class="spent-edit">Progress: <button data-key="${d.progressKey}" data-target="${d.target}">$${spent.toLocaleString()} of $${d.target.toLocaleString()} (${pct}%) — tap to update</button></div>`;
-      } else if (d.sub) {
-        inner += `<div class="sub">${esc(d.sub)}</div>`;
-      }
-      item.innerHTML = inner;
-      wrap.appendChild(item);
-
-    }
-    const progressButtons = [...wrap.querySelectorAll(".spent-edit button")];
-    if (focusedKey) {
-      const replacement = progressButtons.find(button => button.dataset.key === focusedKey);
-      if (replacement) replacement.focus();
-      else focusPage($("deadlines-section").querySelector("h2"));
-    }
-    progressButtons.forEach(btn => {
-      btn.addEventListener("click", () => {
-        const cur = localStorage.getItem(btn.dataset.key) || "0";
-        const v = prompt("Total so far ($):", cur);
-        if (v === null) return;
-        const n = parseFloat(v.replace(/[^0-9.]/g, ""));
-        if (!isNaN(n) && n >= 0) { localStorage.setItem(btn.dataset.key, String(n)); renderDeadlines(); }
-      });
-    });
-  }
-
-  // ---------------------------------------------------------------- focus --
-  let removedFocus = null;
+  }});
+  let removedFocus=null;
   function focusLoad() {
     try {
-      const items = safeParse(localStorage.getItem("mb_focus"));
-      return Array.isArray(items) ? items : [];
+      const items = safeParse(MBStore.getItem("mb_focus"));
+      if (!Array.isArray(items)) return [];
+      const safe=items.filter(x=>typeof x?.text==="string");
+      if(safe.some(x=>!x.id)){
+        for(const item of safe)if(!item.id)item.id=crypto.randomUUID();
+        MBStore.setItem("mb_focus",JSON.stringify(safe));
+      }
+      return safe;
     } catch {
       return [];
     }
   }
   function focusSave(items) {
     try {
-      localStorage.setItem("mb_focus", JSON.stringify(items));
+      MBStore.setItem("mb_focus", JSON.stringify(items));
       return true;
     } catch {
       setFocusFeedback("Couldn’t save. Check your browser storage and try again.");
@@ -1760,16 +1783,16 @@
     const day = localDate.format(Date.now());
     const chosen = items.findIndex(item => !item.done && item.today === day);
     const select = $("focus-today-select");
-    const options = items.flatMap((item, index) => item.done ? [] : [new Option(item.text, String(index))]);
+    const options = items.flatMap((item, index) => item.done ? [] : [new Option(item.text, item.id)]);
     select.replaceChildren(new Option("No focus selected", ""), ...options);
-    select.value = chosen < 0 ? "" : String(chosen);
+    select.value = chosen < 0 ? "" : items[chosen].id;
     $("focus-today-choice").hidden = !options.length;
     updateNextUp(items);
   }
   $("focus-today-select").addEventListener("change", event => {
     const select = event.currentTarget;
     const items = focusLoad();
-    const chosen = select.value === "" ? -1 : Number(select.value);
+    const chosen = items.findIndex(x=>x.id===select.value);
     const current = items[chosen];
     if (chosen >= 0 && (!current || current.done || current.text !== select.selectedOptions[0].textContent)) {
       renderFocus();
@@ -1802,6 +1825,8 @@
       text.textContent = item.text;
       label.append(checkbox, text);
       checkbox.addEventListener("change", () => {
+        const fresh=focusLoad();
+        if(JSON.stringify(items)!==JSON.stringify(fresh))return renderFocus();
         const wasDone = Boolean(item.done);
         const wasToday = item.today;
         item.done = checkbox.checked;
@@ -1822,16 +1847,32 @@
       remove.setAttribute("aria-label", "Remove " + item.text);
       remove.addEventListener("click", () => {
         const latest = focusLoad();
-        const [deleted] = latest.splice(index, 1);
+        const pos=latest.findIndex(x=>x.id===item.id);
+        if(pos<0)return renderFocus();
+        const [deleted] = latest.splice(pos, 1);
         if (!deleted || !focusSave(latest)) return;
-        removedFocus = { item: deleted, index };
+        removedFocus = { item: deleted, index:pos };
         $("focus-undo").hidden = false;
         renderFocus();
         setFocusFeedback("Focus item removed.");
         $("focus-undo").focus();
         $("focus-undo").scrollIntoView({ block: "nearest", behavior: "instant" });
       });
-      row.append(label, remove);
+      const edit=document.createElement("button");edit.type="button";edit.textContent="Edit";
+      edit.className="edition-link";edit.setAttribute("aria-label","Edit "+item.text);
+      edit.onclick=()=>{
+        const input=document.createElement("input");input.value=item.text;input.maxLength=140;
+        input.setAttribute("aria-label","Edit focus");input.className="focus-editor";
+        label.replaceWith(input);input.focus();edit.textContent="Save";
+        edit.onclick=()=>{
+          const current=focusLoad(),match=current.find(x=>x.id===item.id);
+          if(!match||match.text!==item.text)return renderFocus();
+          if(!input.value.trim())return input.focus();
+          match.text=input.value.trim();focusSave(current);renderFocus();$("focus-input").focus();
+        };
+        input.onkeydown=e=>{if(e.key==="Enter")edit.click();if(e.key==="Escape"){e.preventDefault();renderFocus();}};
+      };
+      row.append(label, edit, remove);
       list.append(row);
     });
   }
@@ -1844,7 +1885,7 @@
       return;
     }
     const items = focusLoad();
-    items.push({ text, done: false });
+    items.push({ id:crypto.randomUUID(),text, done: false });
     if (!focusSave(items)) return;
     input.value = "";
     renderFocus();
@@ -1866,14 +1907,7 @@
   });
 
   // ---------------------------------------------------------------- utils --
-  function safeWebURL(value) {
-    try {
-      const url = new URL(value);
-      return ["https:", "http:"].includes(url.protocol) && !url.username && !url.password ? url.href : "";
-    } catch {
-      return "";
-    }
-  }
+  function safeWebURL(value){return MBStory.safeURL(value);}
   function esc(s) {
     return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
@@ -1905,22 +1939,10 @@
           applicationServerKey: b64ToUint8(CFG.vapidPublicKey),
         });
       }
-      const json = JSON.stringify(sub.toJSON());
-      let copied = false;
-      try { await navigator.clipboard.writeText(json); copied = true; } catch { /* clipboard blocked */ }
-      localStorage.setItem("mb_push_enabled", "1");
-      $("push-btn").textContent = "🔔 Notification key copied — tap to copy again";
-      note.textContent = (copied ? "Subscription copied to your clipboard. " : "Copy this and ") +
-        "Paste it to Claude (or into the repo secret PUSH_SUBSCRIPTION) to finish setup." +
-        (copied ? "" : " " + json);
-    } catch (e) {
-      note.textContent = "Couldn't subscribe: " + e.message;
-    }
+      MBPreferences.showSubscription(sub);
+    } catch { note.textContent="Couldn’t subscribe. Check notification permissions and try again."; }
   }
-  $("push-btn").addEventListener("click", enablePush);
-  if (localStorage.getItem("mb_push_enabled")) {
-    $("push-btn").textContent = "🔔 Morning notification set up — tap to re-copy the key";
-  }
+  $("push-btn").addEventListener("click",enablePush);
 
   // ------------------------------------------------------------ game tabs --
   const GAME_PANES = { wordle: "wordle-game", xword: "xword-game", conn: "conn-game" };
@@ -1929,18 +1951,19 @@
     if (!GAME_PANES[g]) g = "wordle";
     for (const [k, id] of Object.entries(GAME_PANES)) $(id).hidden = k !== g;
     gameTabs.forEach(b => { b.classList.toggle("active", b.dataset.g === g); b.setAttribute("aria-pressed", String(b.dataset.g === g)); });
-    localStorage.setItem("mb_game_tab", g);
+    MBStore.setItem("mb_game_tab", g);
   }
   gameTabs.forEach(button => button.addEventListener("click", () => {
     const game = button.dataset.g;
     showGame(game);
     if (game === "wordle" || game === "xword") $(GAME_PANES[game]).focus({ preventScroll: true });
   }));
-  showGame(localStorage.getItem("mb_game_tab") || "wordle");
+  showGame(MBStore.getItem("mb_game_tab") || "wordle");
 
   // ----------------------------------------------------------------- init --
   $("games-date-line").textContent =
     `Puzzle #${(window.MB_DAYNUM || 0) + 1} · new puzzles daily`;
+  $("next-puzzle").onclick=()=>location.reload();
   $("wx-loc").addEventListener("click", updateWeatherLocation);
   $("set-loc").addEventListener("click", () => {
     leaveSheet(1);
@@ -1950,6 +1973,31 @@
   renderFocus();
   window.addEventListener("storage", event => {
     if (event.key === "mb_focus") renderFocus();
+  });
+  let announcement=0;
+  async function showAnnouncedIssue(stamp,open){
+    const seq=++announcement;
+    const expected=Date.parse(stamp);
+    await loadData();
+    if(seq!==announcement)return;
+    if(Number.isFinite(expected) && !(Date.parse(lastData?.generatedAt)>=expected) && navigator.onLine){
+      await new Promise(resolve=>setTimeout(resolve,1200));
+      if(seq!==announcement)return;
+      await loadData();
+    }
+    if(seq!==announcement)return;
+    const ready=lastData && (!Number.isFinite(expected)||Date.parse(lastData.generatedAt)>=expected);
+    const button=$("brief-ready");
+    button.textContent=ready?"Brief ready · Open Today →":"New edition pending · Try again";
+    button.onclick=()=>{
+      if(!ready)return showAnnouncedIssue(stamp,true);
+      button.hidden=true;goTo(1);
+    };
+    button.hidden=!!ready && (!open || (curPage!==2 && !openSheetId));
+    if(open && button.hidden)goTo(1);
+  }
+  navigator.serviceWorker?.addEventListener("message", e=>{
+    if(e.data?.type==="brief-ready")showAnnouncedIssue(e.data.edition,true);
   });
   const offlineTags = document.querySelectorAll(".offline-tag");
   function showConnection(announceOnline = false) {
@@ -1967,13 +2015,31 @@
   window.addEventListener("offline", () => showConnection());
   window.addEventListener("online", async () => {
     showConnection(true);
+    loadSports();
     if (!locationChange) loadWeather();
     await digestCheck;
     if (navigator.onLine) loadData();
   });
+  $("check-all").onclick=async e=>{
+    const btn=e.currentTarget;btn.disabled=true;btn.textContent="Checking…";
+    await Promise.allSettled([loadData(),loadSports(),loadWeather()]);
+    btn.disabled=false;btn.textContent="Check again";
+  };
+  setInterval(()=>{
+    if(document.hidden)return;
+    if(lastData?.deals?.some(d=>d.expiresAt&&Date.parse(d.expiresAt)<=Date.now())&&!$("deals-list").contains(document.activeElement))renderDeals(lastData.deals);
+    if(navigator.onLine&&$("sheet-section").open&&activeSection==="sport-section"&&$("sport-live").textContent&&!$("sport-list").contains(document.activeElement))loadSports();
+  },60000);
+  const launch=new URL(location.href);
+  const issue=launch.searchParams.get("edition");
+  if(issue){
+    launch.searchParams.delete("edition");
+    history.replaceState(null,"",launch.href);
+  }
+  showSavedEdition().catch(()=>{});
   restoreWeather();
   showConnection();
   if (navigator.onLine) loadWeather();
-  loadData();
+  if(issue)showAnnouncedIssue(issue,false);else loadData();
   loadSports();
 })();

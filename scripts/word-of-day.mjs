@@ -25,7 +25,8 @@ export function wordLesson(now = new Date()) {
   const date = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Melbourne", year:"numeric",month:"2-digit",day:"2-digit" }).format(now);
   const day = Math.round((Date.parse(date) - EPOCH) / DAY);
   if (!Number.isFinite(day)) throw new Error("Invalid Melbourne date");
-  const word = bank[((day * 37) % bank.length + bank.length) % bank.length];
+  const i = ((day % bank.length) + bank.length) % bank.length;
+  const word = bank[i < 190 ? (i * 37) % 190 : i];
   const entry = lessons[word];
   if (!entry?.def || !entry?.example) throw new Error("Missing word lesson: " + word);
   return { word, date, ...entry, phonetic: entry.phonetic || "", audio: null };
