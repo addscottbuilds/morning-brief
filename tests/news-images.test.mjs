@@ -52,6 +52,19 @@ test("discard non-images, trackers, unexpected hosts, credentials and oversized 
   assert.equal(MBStory.photoSize(fox,false),fox.replace("1200/675","343/192"));
 });
 
+test("legitimate photo subjects survive without allowing tracking pixels", () => {
+  const cdn = "https://cms.interestingengineering.com/wp-content/uploads/2027/01/";
+  for (const name of ["employee-tracking-badge.jpg?w=650", "google-pixel-11.webp"]) {
+    const url = cdn + name;
+    const media = [{$:{url,medium:"image"}}];
+    assert.equal(feedPhotos({media},"Interesting Engineering Robotics")[0].url,url);
+    assert.equal(MBStory.safeImage(url),url);
+    assert.deepEqual(feedPhotos({media:[{$:{url,width:"1",height:"1"}}]}),[]);
+  }
+  for (const bad of ["tracking/picture.jpg", "pixel.png", "beacon.jpg", "campaign-tracking-pixel.jpg", "news-pixel.png", "tracking-1.png"])
+    assert.equal(MBStory.safeImage(cdn + bad),"");
+});
+
 test("use the leading Atom figure only, respecting the Verge syndication flag", () => {
   const figure='<figure><img src="https://platform.theverge.com/photo.png?a=1&#038;b=2" data-has-syndication-rights="1" /></figure>';
   assert.equal(feedPhotos({content:figure},"The Verge")[0].url,"https://platform.theverge.com/photo.png?a=1&b=2&w=720");
