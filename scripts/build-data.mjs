@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import "../js/edition-health.js";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import Parser from "rss-parser";
+import { newsParser, feedPhotos, attachPhotos } from "./news-images.mjs";
 import {history,resolveSection,pooled,stopReason} from "./source-state.mjs";
 const started=Date.now();
 let prev={};
@@ -185,10 +185,10 @@ async function fetchFeed(url) {
   return sanitizeXml(body);
 }
 
-// No third-party artwork in the public digest without a display grant.
 const compareFeeds=process.argv.includes("--compare-feeds");
 async function buildNews() {
-  const parser = new Parser();
+  const parser = newsParser();
+  const photos = new Map();
   const items = [];
   const ok = [], failed = [];
   const now = Date.now();
@@ -224,6 +224,8 @@ async function buildNews() {
         };
         if (item.link && isEditorialItem(item)) {
           status.eligible++;
+          const candidates = feedPhotos(it, f.outlet);
+          if (candidates.length) photos.set(item.link, candidates);
           items.push({ ...item, nativeCategory: f.cat, categories: routeArticle(item, f.cat) });
         }
       }
@@ -279,6 +281,7 @@ async function buildNews() {
 
   let mode = "basic";
   const allStories = categories.flatMap(c => c.stories);
+  await attachPhotos(allStories, photos);
   if (process.env.COMPARISON_MODEL && process.env.ANTHROPIC_API_KEY && allStories.length) {
     try {
       // Explicit allowlist of sources cleared for third-party processing.

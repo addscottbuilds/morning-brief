@@ -7,6 +7,34 @@
       return u.protocol==="https:"&&!u.username&&!u.password?u.href:"";
     }catch{return "";}
   }
+  // Only request artwork from the image hosts used by our news feeds.
+  const photoHosts = new Set([
+    "i.guim.co.uk", "assets.crikey.com.au", "static.ffx.io", "live-production.wcms.abc-cdn.net.au",
+    "assets.sbs.com.au", "ichef.bbci.co.uk", "images.7news.com.au", "i.dailymail.com", "i.dailymail.co.uk",
+    "a57.foxnews.com", "static.foxbusiness.com", "images.theconversation.com", "cdn.arstechnica.net",
+    "platform.theverge.com", "cms.interestingengineering.com", "spectrum.ieee.org", "scx1.b-cdn.net",
+    "news.mit.edu", "d2pn8kiwq2w21t.cloudfront.net", "cdn.prod.website-files.com",
+    "www.goodnewsnetwork.org", "reasonstobecheerful.world",
+  ]);
+  function safeImage(value) {
+    const url = safeURL(value);
+    if (!url || url.length > 2048) return "";
+    const { hostname, pathname, port } = new URL(url);
+    if (port || !photoHosts.has(hostname) ||
+        /\.(?:gif|svg|mp[34]|webm|m3u8|html?)$/i.test(pathname) ||
+        /(?:^|[\/_-])(?:logo|avatar|pixel|tracking|placeholder|spacer|1x1)(?:[.\/_-]|$)/i.test(pathname)) return "";
+    return url;
+  }
+  // Use the publishers' own responsive sizes for otherwise large assets.
+  // Leave unfamiliar URL shapes and signed query strings intact.
+  function photoSize(original, wide) {
+    const url = safeImage(original);
+    if (/^https:\/\/images\.7news\.com\.au\/publication\/[\w/-]+\.(?:jpe?g|png)$/i.test(url))
+      return url + "?imwidth=" + (wide ? 640 : 320) + "&impolicy=sevennews_v2";
+    if (!wide && /^https:\/\/a57\.foxnews\.com\/static\.foxnews\.com\/foxnews\.com\/content\/uploads\/\d{4}\/\d\d\/\d+\/\d+\/[^/?]+\?ve=1&tl=1$/.test(url))
+      return url.replace(/\/\d+\/\d+\/(?=[^/]+$)/, "/343/192/");
+    return url;
+  }
   function directive(text){
     return /\b(?:too late to leave|take shelter|leave (?:now|immediately)|evacuat(?:e|ion order|ion warning)|seek shelter|shelter in place|emergency warning|stay indoors|move to higher ground|boil water (?:alert|notice)|do not (?:travel|drink|leave)|all clear issued)\b/i.test(text);
   }
@@ -34,5 +62,5 @@
   function visibleDeal(d,now=Date.now()){
     return !!d?.title && !!safeURL(d.link) && (!d.expiresAt || Date.parse(d.expiresAt)>now);
   }
-  globalThis.MBStory={kind,key,primary,directive,safeURL,facts,visibleDeal};
+  globalThis.MBStory={kind,key,primary,directive,safeURL,safeImage,photoSize,facts,visibleDeal};
 })();
