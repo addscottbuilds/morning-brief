@@ -14,7 +14,7 @@ test("Recent releases are reachable from Today and More, independently of News",
 });
 test("all new script and stylesheet version paths are covered by offline shell",()=>{
  const html=read("edition-v34.html"),sw=read("sw.js");
- for(const path of ["css/edition.css","css/news-redesign.css","js/edition-app.js","js/news-redesign.js"]){
+ for(const path of ["css/edition.css","css/news-redesign.css","js/story-tools.js","js/edition-app.js","js/news-redesign.js"]){
   const version=html.match(new RegExp(path.replace(".","\\.")+"\\?v=\\d+"))?.[0];
   assert.ok(version&&sw.includes(version),path);
  }
