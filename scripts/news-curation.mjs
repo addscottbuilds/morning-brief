@@ -1,4 +1,5 @@
 import { publisherKey, sameStory, canonicalLink } from "./news-clustering.mjs";
+import { breachReport, cyberTopic, roundupKeys } from "./news-incidents.mjs";
 import { editorialEvidence } from "./news-editorial.mjs";
 // Curate the *daily brief*, not the feeds. Score independent story clusters
 // after the precise matcher has run, and leave their actual source links alone.
@@ -240,9 +241,9 @@ function scoreStory(story, category, now) {
   if (age > 36 && category !== "good" && !(significant || e.isTech && e.directTech || e.isBusiness || e.isPolitical || e.importantMedia || notableObituary)) return null;
   const theme = category === "entertainment" ? (primary.anime ? "anime" : notableObituary ? "obituary" : /\b(?:box office|ratings|merger|acquisition|industry)\b/i.test(title) ? "industry" : /\b(?:netflix|tv|television|series|season|streaming)\b/i.test(title) ? "television" : "film") :
     category === "ai" ? (/\b(?:cyber|security|privacy|hack\w*|data breach|tracking)\b/i.test(headlines) ? "ai-security" : /\b(?:policy|regulation|law|copyright|congress|court)\b/i.test(headlines) ? "ai-policy" : /\b(?:chips?|accelerator|gpu|semiconductor|data cent(?:er|re)|infrastructure)\b/i.test(headlines) ? "ai-hardware" : /\b(?:model|agents?|chatbot|training|inference|benchmark|research)\b/i.test(headlines) ? "ai-research" : "ai-industry") :
-    category === "tech" ? (/\b(?:cyber[- ]?attack|data breach|security breach|hack\w*)\b/i.test(headlines) ? "cyber" : (primary.scienceAdvance && primary.scienceTopic ? primary.scienceTopic : (otherReports.find(report=>report.scienceAdvance && report.scienceTopic)?.scienceTopic || (/\b(?:nasa|spacecraft|spacewalk|satellite|exoplanet|spacex|iss|space station)\b/i.test(headlines) ? "space" : /\b(?:ai|artificial intelligence|openai|chatgpt|anthropic|nvidia|gemini)\b/i.test(headlines) ? "ai" : "technology")))) :
+    category === "tech" ? (cyberTopic.test(headlines) ? "cyber" : (primary.scienceAdvance && primary.scienceTopic ? primary.scienceTopic : (otherReports.find(report=>report.scienceAdvance && report.scienceTopic)?.scienceTopic || (/\b(?:nasa|spacecraft|spacewalk|satellite|exoplanet|spacex|iss|space station)\b/i.test(headlines) ? "space" : /\b(?:ai|artificial intelligence|openai|chatgpt|anthropic|nvidia|gemini)\b/i.test(headlines) ? "ai" : "technology")))) :
     category === "good" ? (/\b(?:malaria|health|ct scanner|incubator|treatment|medical|radiation)\b/i.test(headlines) ? "health" : /\b(?:wind|solar|water|otter|wildlife|conservation|plastic|river)\b/i.test(headlines) ? "environment" : /\b(?:donat|volunteer|famil|children|students|tuition|community|happiness)\w*\b/i.test(headlines) ? "community" : "achievement") :
-    /\b(?:cyber[- ]?attack|data breach|security breach|hack\w*)\b/i.test(headlines) ? "cyber" :
+    cyberTopic.test(headlines) ? "cyber" :
     e.safety ? "safety" : e.macro ? "economy" : e.internationalImpact ? "international" :
     e.hasPolicy || e.governmentAction ? "politics" : e.majorScience ? "science" : e.landmarkSport ? "sport" : "";
   // Selection can skip repeat angles without claiming they are the same
@@ -322,6 +323,7 @@ function editionEventKeys(story) {
   const articleList = [{title:story.headline,desc:story.summary},...(story.eventArticles||story.sources||[])];
   for (const article of articleList) {
     const h = String(article.title||""), lead=leadText(article.desc), text=h+" | "+lead;
+    for (const key of roundupKeys(breachReport(h))) keys.add(key);
     if (/\b(?:cyclone|tropical storm)\b/i.test(h)) {
       for (const m of text.matchAll(/\b(?:[Cc]yclone|[Tt]ropical [Ss]torm) ([A-Z][a-z]{2,})\b/g)) {
         if (!/^(Warning|Watch|Alert|Season|Threat|Queensland|Australia|Develops|Downgraded)$/i.test(m[1]))

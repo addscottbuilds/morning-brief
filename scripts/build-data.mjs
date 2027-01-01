@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import "../js/edition-health.js";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
+import { feedHeadline, editorialChecks } from "./news-quality.mjs";
 import { newsParser, feedPhotos, attachPhotos } from "./news-images.mjs";
 import {history,rankingBaseline,resolveSection,pooled,stopReason} from "./source-state.mjs";
 const started=Date.now();
@@ -218,7 +219,7 @@ async function buildNews() {
         if (!Number.isFinite(ts) || ts < (f.cat === "good" ? goodCutoff : cutoff) || ts > now + 5 * 60000) continue;
         const item = {
           outlet: f.outlet, lean: f.lean,
-          title: stripHtml(it.title).slice(0, 200),
+          title: feedHeadline(stripHtml(it.title)),
           desc: stripHtml(["specialist", "institutional"].includes(f.lean) ? (it.contentSnippet || it.summary) : (it.contentSnippet || it.content || it.summary)).slice(0, 400),
           link: MBStory.safeURL(it.link), ts, img:null,
         };
@@ -278,6 +279,9 @@ async function buildNews() {
   const record=history(clusters,prev,now,baseline);
   const categories=curateEdition(clusters,CATEGORIES,now);
   const positiveHistory=record(categories);
+  const issues = editorialChecks(categories);
+  console.log("Editorial checks:", issues.length, "flags");
+  for (const issue of issues.slice(0, 8)) console.warn("::warning::Editorial review - " + issue);
   for(const p of providers)p.selected=categories.flatMap(c=>c.stories).filter(s=>s.sources.some(x=>x.outlet===p.name)).length;
 
   let mode = "basic";
