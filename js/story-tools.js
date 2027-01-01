@@ -22,7 +22,11 @@
     const { hostname, pathname, port } = new URL(url);
     if (port || !photoHosts.has(hostname) ||
         /\.(?:gif|svg|mp[34]|webm|m3u8|html?)$/i.test(pathname) ||
-        /(?:^|[\/_-])(?:logo|avatar|pixel|tracking|placeholder|spacer|1x1)(?:[.\/_-]|$)/i.test(pathname)) return "";
+        /(?:^|[\/_-])(?:logo|avatar|placeholder|spacer|1x1)(?:[.\/_-]|$)/i.test(pathname) ||
+        // "Tracking" and "Pixel" can describe the story. Block tracking
+        // paths, pixel files and named beacons without rejecting subjects.
+        /\/(?:tracking|pixel|beacon)(?:[.\/_-]|$)/i.test(pathname) ||
+        /[-_](?:tracking|pixel|beacon)(?:\.|$)|[-_]tracking[-_]pixel\b/i.test(pathname)) return "";
     return url;
   }
   // Use the publishers' own responsive sizes for otherwise large assets.
