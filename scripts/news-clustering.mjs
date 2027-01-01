@@ -257,8 +257,14 @@ export function clusterCategory(items, { includeRouting = false } = {}) {
   const valid = items.filter(isEditorialItem);
   // Deterministic order despite concurrent feed fetches. Every member must
   // match every other member; no seed-linkage or majority chaining.
-  const order = valid.map(item => ({ item, fp: fingerprint(item) }))
-    .sort((a, b) => a.item.ts - b.item.ts || a.item.outlet.localeCompare(b.item.outlet) ||
+  // Establish explicit single-victim disclosures before a less specific
+  // bulletin can split mutually compatible sources into rival clusters.
+  const order = valid.map(item => {
+    const fp = fingerprint(item);
+    const disclosure = fp.kind === "report" && fp.breach?.phase === "exposure" && fp.breach.victims.length === 1;
+    return { item, fp, disclosure };
+  }).sort((a, b) => Number(b.disclosure) - Number(a.disclosure) ||
+      a.item.ts - b.item.ts || a.item.outlet.localeCompare(b.item.outlet) ||
       a.item.link.localeCompare(b.item.link));
   const groups = [];
   for (const entry of order) {

@@ -44,6 +44,25 @@ test("2 January 08:00 and 09:00 disclosures keep three publishers on one card re
   }
 });
 
+test("a partial early bulletin cannot split the five mutually matching disclosure reports",()=>{
+  const reports = [
+    article("Cyberattack latest: Chemist Warehouse shuts website, confirms sensitive customer data stolen in latest cyberbreach","7News","top",1798772431000),
+    article(afr,"AFR","business",1798780210000),
+    article("Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website","Guardian AU Business","business",1798786696000),
+    article(sbs,"SBS News","top",1798789183000),
+    article(mail,"Daily Mail Australia","top",1798791975000)
+  ];
+  // Synthetic bulletin with partial lexical overlap. It should neither
+  // partition an established incident nor count as a confirming source.
+  const early = article("Chemist Warehouse shuts website after thousands of customers affected","Bulletin","top",1798772400000);
+  early.desc = "The website has been replaced with a landing page that includes the message: ‘we’ll be back’.";
+  for (const input of [[early,...reports],[early,...reports].reverse()]) {
+    const output = cards(edition(group(input)));
+    assert.equal(output.length,1);
+    assert.deepEqual(new Set(output[0].sources.map(x=>x.outlet)),new Set(reports.map(x=>x.outlet)));
+  }
+});
+
 test("a matching outlet name cannot merge unrelated victims or later outcomes",()=>{
   const a = article(sbs,"SBS");
   for (const title of [
