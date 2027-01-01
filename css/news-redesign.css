@@ -190,6 +190,12 @@
   grid-row: 1;
 }
 
+#page-news .has-feature .news-article-image {
+  aspect-ratio: 16 / 9;
+  object-position: 50% 25%;
+  border-radius: 9px;
+}
+
 #page-news .news-summary {
   margin-block: 0.7rem 0.45rem;
   min-width: 0;
@@ -528,8 +534,6 @@
   #page-news .has-feature .news-article-image {
     grid-column: 1;
     grid-row: 2;
-    aspect-ratio: 2 / 1;
-    border-radius: 9px;
   }
 
   #page-news .news-article.is-lead .news-summary {
@@ -557,10 +561,6 @@
     grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
     gap: 1.2rem;
     align-items: center;
-  }
-
-  #page-news .has-feature .news-article-image {
-    aspect-ratio: 16 / 9;
   }
 
   :is(#page-news,#releases-section) .news-release-groups {
