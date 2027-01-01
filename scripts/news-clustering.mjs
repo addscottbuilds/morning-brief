@@ -1,4 +1,5 @@
 import "../js/story-tools.js";
+import { breachReport, sameBreach } from "./news-incidents.mjs";
 import { retailOfferHeadline, rankedFeature } from "./news-editorial.mjs";
 const STOP = new Set(["about", "after", "again", "against", "amid", "another", "australia", "australian", "because", "been", "before", "being", "between", "calls", "could", "does", "down", "during", "every", "first", "from", "have", "here", "his", "into", "just", "life", "like", "live", "made", "make", "more", "most", "much", "need", "news", "over", "part", "says", "should", "some", "such", "take", "than", "that", "their", "them", "then", "there", "these", "they", "this", "those", "through", "under", "until", "warns", "week", "were", "what", "when", "where", "which", "while", "will", "with", "without", "would", "year", "years", "your",
   // tabloid glue words — common enough to bridge unrelated stories
@@ -176,10 +177,11 @@ function eventSignature(title, desc) {
 
 function fingerprint(item) {
   const heading = words(item.title);
+  const breach = breachReport(item.title || "", item.ts);
   // Related-story links and newsletter boilerplate commonly appear at
   // the tail of RSS summaries; compare the lead portion only.
   const blurb = words((item.desc || "").split(/(?:continue reading|read more|sign up for)/i)[0].slice(0, 200));
-  return { event: eventSignature(item.title || "", (item.desc || "").split(/(?:continue reading|read more|sign up for)/i)[0].slice(0, 200)), heading, blurb, kind: articleKind(item.title || ""), sequence: sequence(item.title), full: new Set([...heading, ...blurb]),
+  return { breach, event: eventSignature(item.title || "", (item.desc || "").split(/(?:continue reading|read more|sign up for)/i)[0].slice(0, 200)), heading, blurb, kind: articleKind(item.title || ""), sequence: sequence(item.title), full: new Set([...heading, ...blurb]),
     exact: (item.title || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim(),
     link: canonicalLink(item.link) };
 }
@@ -198,6 +200,8 @@ function match(a, b) {
   if (a.link && a.link === b.link) return true;
   if (a.exact === b.exact && a.heading.size >= 3) return true;
   if (a.kind !== b.kind) return false;
+  const incident = sameBreach(a.breach, b.breach);
+  if (incident === false || (incident === true && a.kind === "report")) return incident;
   if (a.event && b.event) {
     if(a.event.kind==="security-event" && b.event.kind==="security-event" &&
       (a.event.actor!==b.event.actor || (a.event.outcome&&b.event.outcome&&a.event.outcome!==b.event.outcome)))return false;
@@ -295,7 +299,7 @@ export function clusterCategory(items, { includeRouting = false } = {}) {
     const routing = includeRouting ? {
       categoryKeys: [...new Set(c.g.flatMap(x => x.categories || []))],
       nativeCategories: [...new Set(c.g.map(x => x.nativeCategory).filter(Boolean))],
-      eventArticles: c.g.map(({ title, desc, link }) => ({ title, desc, link })),
+      eventArticles: c.g.map(({ title, desc, link, ts }) => ({ title, desc, link, ts })),
     } : {};
     return {
       ...routing,

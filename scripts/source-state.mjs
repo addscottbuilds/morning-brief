@@ -39,10 +39,20 @@ export function history(clusters,previous,now,baseline=rankingBaseline(previous,
       if(c.key==="good" && !s.catchUp && prior<=now && now-prior<7*day && !known.has(id)) known.set(id,prior);
     }
   }
+  const owners = new Map();
   for(const s of clusters){
     const links=ids(s);
     const priorReports = links.map(id => baseline.reports[id]).filter(Array.isArray);
-    s.eventId=links.map(id=>earlier.get(id)).find(Boolean)||priorReports[0]?.[0]||links[0];
+    // When several old cards coalesce, prefer the ID of the displayed
+    // lead. Conversely, a split must not give two cards one read state.
+    const lead = links[s.sources?.findIndex(x => x.link === s.leadUrl)];
+    s.eventId=earlier.get(lead)||links.map(id=>earlier.get(id)).find(Boolean)||priorReports[0]?.[0]||links[0];
+    const owner = owners.get(s.eventId);
+    if (owner && !links.some(id => owner.links.includes(id))) {
+      if (links.includes(s.eventId)) owner.story.eventId = owner.links[0];
+      else s.eventId = links[0];
+    }
+    owners.set(s.eventId, {story:s, links});
     if (priorReports.length) {
       const facts = MBStory.facts(s);
       const fingerprint = facts && digest(facts);
