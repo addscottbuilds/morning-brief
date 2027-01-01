@@ -26,11 +26,12 @@ puzzles.forEach((p, i) => {
 // The play order (days from orderStart walk it in sequence): every entry must
 // be a real puzzle, used once, and no two entries may share the same ten
 // words (a transposed grid is the same puzzle with across/down swapped).
-if (bank.order) {
+if (!bank.nextOrder?.length) throw Error("Missing future schedule");
+{
   const wordSet = p => [...p.rows, ...[0, 1, 2, 3, 4].map(c => p.rows.map(r => r[c]).join(""))].sort().join(",");
   const seenIdx = new Set(), seenWords = new Map();
-  if (!Number.isInteger(bank.orderStart)) { failed = true; console.log("order: orderStart missing or not an integer"); }
-  bank.order.forEach((idx, k) => {
+  if (!Number.isInteger(bank.nextStart)) { failed = true; console.log("order: orderStart missing or not an integer"); }
+  bank.nextOrder.forEach((idx, k) => {
     if (!Number.isInteger(idx) || !puzzles[idx]) { failed = true; console.log(`order[${k}]: ${idx} is not a puzzle index`); return; }
     if (seenIdx.has(idx)) { failed = true; console.log(`order[${k}]: puzzle ${idx} scheduled twice`); }
     const ws = wordSet(puzzles[idx]);
@@ -38,11 +39,12 @@ if (bank.order) {
     seenIdx.add(idx); seenWords.set(ws, idx);
   });
   // runway: how many scheduled days are left before the order wraps
-  const epoch = Date.parse("2026-07-09T00:00:00+10:00");
-  const today = Math.floor((Date.now() - epoch) / 86400000);
-  const left = bank.order.length - Math.max(0, today - bank.orderStart);
-  const runsOut = new Date(Date.now() + left * 86400000).toLocaleDateString("en-AU", { timeZone: "Australia/Melbourne" });
-  console.log(`order: ${bank.order.length} scheduled, ${left} days left (repeats start around ${runsOut})`);
+  const epoch = Date.parse("2026-07-09");
+  const today = (Date.parse(new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Melbourne",dateStyle:"short"}).format(Date.now())) - epoch)/86400000;
+  const left = bank.nextOrder.length - Math.max(0, today - bank.nextStart);
+  if(!Number.isInteger(left)||left<=0)throw Error("Crossword schedule exhausted");
+  const runsOut = new Date(epoch + (bank.nextStart+bank.nextOrder.length) * 86400000).toLocaleDateString("en-AU", { timeZone: "Australia/Melbourne" });
+  console.log(`order: ${bank.nextOrder.length} scheduled, ${left} days left (repeats start around ${runsOut})`);
   if (left < 30) console.log("WARNING: under 30 days of crosswords left; run scripts/gen-crosswords.mjs");
 }
 process.exit(failed ? 1 : 0);

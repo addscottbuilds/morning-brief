@@ -27,6 +27,10 @@ for (let i = answers.length - 1; i > 0; i--) {
   [answers[i], answers[j]] = [answers[j], answers[i]];
 }
 
+// Freeze the published prefix, even after a larger dictionary is shuffled.
+const previous=JSON.parse(readFileSync(join(root,"data/words.json"),"utf8")).answers;
+const known=new Set(previous);
+answers.splice(0,answers.length,...previous,...answers.filter(w=>!known.has(w)));
 const allowed = [...new Set([...guesses, ...answers])].sort();
 writeFileSync(join(root, "data/words.json"), JSON.stringify({ answers, allowed }));
 console.log(`answers: ${answers.length}, allowed: ${allowed.length}`);

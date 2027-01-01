@@ -1,5 +1,5 @@
 // Daily Wordle. Answer rotates through a pre-shuffled list by day number;
-// progress for today persists in localStorage.
+// progress for today persists in MBStore.
 (function () {
   "use strict";
   const $ = id => document.getElementById(id);
@@ -8,11 +8,11 @@
   const DAY = window.MB_DAYNUM || 0;
   let answer = "", allowedSet = null;
   let guesses = [], current = "", finished = false;
-  const todayKey = new Date().toDateString();
+  const todayKey = window.MB_DAY_KEY;
 
   // ------- streaks & stats -------
   function statsLoad() {
-    try { return JSON.parse(localStorage.getItem("mb_wordle_stats")) || {}; } catch { return {}; }
+    try { return JSON.parse(MBStore.getItem("mb_wordle_stats")) || {}; } catch { return {}; }
   }
   function recordResult(won) {
     const s = Object.assign(
@@ -30,7 +30,7 @@
     } else {
       s.streak = 0;
     }
-    localStorage.setItem("mb_wordle_stats", JSON.stringify(s));
+    MBStore.setItem("mb_wordle_stats", JSON.stringify(s));
     return s;
   }
   function renderStats() {
@@ -58,16 +58,16 @@
     }
   }
 
-  fetch("data/words.json").then(r => r.json()).then(({ answers, allowed }) => {
+  MBBanks.load("data/words.json", msg).then(({ answers, allowed }) => {
     allowedSet = new Set(allowed);
-    answer = answers[(window.MB_DAYNUM || 0) % answers.length];
+    answer = answers[DAY < 2315 ? DAY : DAY % answers.length];
     restore();
     render();
   }).catch(() => { msg.textContent = "Couldn't load the word list."; });
 
-  function stateLoad() { try { return JSON.parse(localStorage.getItem("mb_wordle")) || null; } catch { return null; } }
+  function stateLoad() { try { return JSON.parse(MBStore.getItem("mb_wordle")) || null; } catch { return null; } }
   function stateSave() {
-    localStorage.setItem("mb_wordle", JSON.stringify({ day: todayKey, guesses }));
+    MBStore.setItem("mb_wordle", JSON.stringify({ day: todayKey, guesses }));
   }
   function restore() {
     const s = stateLoad();
