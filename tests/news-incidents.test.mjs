@@ -94,6 +94,20 @@ test("the safety boost needs harm, disruption, actionable warnings or scale",()=
   assert.equal(cards(edition(group([article(sbs,"SBS")]))).length,1);
 });
 
+test("documented scale and sustained service failures count before a loss estimate is available",()=>{
+  for (const h of [
+    "Google suffers cyberattack as hackers breach system used by 130 million Americans",
+    "Big scientific publisher down for five days due to cybersecurity incident",
+    "Hospital systems unavailable for hours after ransomware attack",
+    "Hackers breach critical infrastructure"
+  ]) assert.ok(editorialEvidence(h).safety,h);
+  for (const h of [
+    "Google adds cybersecurity training to system used by 130 million Americans",
+    "Publisher plans cybersecurity workshops for five days",
+    "Hackers prevented from breaching critical infrastructure"
+  ]) assert.equal(editorialEvidence(h).safety,false,h);
+});
+
 test("normal news titles keep the closing words and oversized input ends cleanly",()=>{
   assert.equal(feedHeadline(mail),mail);
   assert.equal(feedHeadline("x".repeat(500)).length,500);

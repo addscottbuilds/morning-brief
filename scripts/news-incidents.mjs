@@ -12,6 +12,11 @@ export function cyberImpact(h, lead) {
   const text = h + " " + lead;
   if (unconfirmed.test(h)) return false;
   if (/\b(?:offline|locked out|shuts? down|outage|disrupted|disruption|state of emergency|actively exploited|exploited in the wild)\b/i.test(h)) return true;
+  // A prolonged outage or a confirmed intrusion on a widely used
+  // service can be urgent before a customer loss count is known.
+  if (/\b(?:down|unavailable) for (?:\d+|one|two|three|four|five|six|seven|several|many)?\s*(?:hours?|days?|weeks?)\b/i.test(h)) return true;
+  if (/\b(?:breach(?:ed|es)?|compromised|hacked|disrupted)\b/i.test(h) &&
+      /\b(?:critical (?:infrastructure|services|systems)|(?:used by|serving|affecting|impacting) (?:over |more than )?(?:\d+(?:\.\d+)? million|millions of))\b/i.test(h)) return true;
   if (!intrusion.test(text) && !(records.test(h) && loss.test(h) && affected.test(h))) return false;
   if (unconfirmed.test(lead)) return false;
   return (records.test(text) && loss.test(text) && (affected.test(text) || intrusion.test(h))) ||
