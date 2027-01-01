@@ -75,7 +75,7 @@ test("use the leading Atom figure only, respecting the Verge syndication flag", 
 
 test("Good News Network preview lookup is bounded, optional and restricted to the publisher", async () => {
   const origin="https://www.goodnewsnetwork.org/";
-  const stories=["wildlife","unavailable","other","fourth","../foo"].map(slug=>story(origin+slug+"/","Good News Network"));
+  const stories=["wildlife","unavailable","other","fourth","fifth","sixth","seventh","../foo"].map(slug=>story(origin+slug+"/","Good News Network"));
   stories.unshift(story("https://example.org/wildlife/","Good News Network"));
   const image=origin+"wp-content/uploads/2026/12/wildlife.jpg";
   const calls=[];
@@ -85,7 +85,8 @@ test("Good News Network preview lookup is bounded, optional and restricted to th
     const photo=url.includes("other")?host+"foreign.jpg":image;
     return new Response('<head><meta content="'+photo+'" property="og:image"></head>',{headers:{"content-type":"text/html"}});
   });
-  assert.equal(calls.length,3);
+  assert.equal(calls.length,6);
+  assert.ok(!calls.some(([url])=>url.includes("seventh")));
   assert.ok(calls.every(([url,opts])=>url.startsWith(origin) && opts.redirect==="error" && opts.signal));
-  assert.deepEqual(stories.map(s=>s.img),[null,image,null,null,null,null]);
+  assert.deepEqual(stories.map(s=>s.img),[null,image,null,null,null,null,null,null,null]);
 });

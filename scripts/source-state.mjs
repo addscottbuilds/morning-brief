@@ -4,7 +4,30 @@ const day=86400000;
 const localDate=new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Melbourne",year:"numeric",month:"2-digit",day:"2-digit"});
 const digest=s=>createHash("sha256").update(s).digest("hex").slice(0,20);
 const ids=s=>(s.sources||[]).map(x=>digest(canonicalLink(x.link)||x.link));
-export function history(clusters,previous,now) {
+// Freeze the comparison at the start of the Melbourne day. Ranking against
+// the last hourly output would alternate two sets of otherwise equal stories.
+// Only hashes of source links and fact tokens cross into the next build.
+export function rankingBaseline(previous, now) {
+  const date = localDate.format(now);
+  const cached = previous?.news?.rankingBaseline;
+  if (cached?.date === date && cached.reports && cached.asOf <= now && now - cached.asOf < 2 * day) return cached;
+  const prior = Date.parse(previous?.generatedAt);
+  const reports = {};
+  if (!(prior <= now && now - prior < 2 * day)) return {date, asOf: now, reports};
+  for (const category of previous.news?.categories || []) {
+    if (category.key === "good") continue;
+    for (const story of category.stories || []) {
+      const links = ids(story);
+      for (const [i, link] of links.entries()) {
+        const facts = MBStory.facts({headline: story.sources[i].title || story.headline});
+        reports[link] = [story.eventId || links[0], facts ? digest(facts) : ""];
+      }
+    }
+  }
+  return {date, asOf: prior, reports: Object.fromEntries(Object.entries(reports).slice(0, 160))};
+}
+
+export function history(clusters,previous,now,baseline=rankingBaseline(previous,now)) {
   const known=new Map();
   const prior=Date.parse(previous?.generatedAt);
   for (const [id,stamp] of Object.entries(previous?.news?.positiveHistory||{}))
@@ -18,7 +41,17 @@ export function history(clusters,previous,now) {
   }
   for(const s of clusters){
     const links=ids(s);
-    s.eventId=links.map(id=>earlier.get(id)).find(Boolean)||links[0];
+    const priorReports = links.map(id => baseline.reports[id]).filter(Array.isArray);
+    s.eventId=links.map(id=>earlier.get(id)).find(Boolean)||priorReports[0]?.[0]||links[0];
+    if (priorReports.length) {
+      const facts = MBStory.facts(s);
+      const fingerprint = facts && digest(facts);
+      // A different publisher, timestamp or reworded title alone is not
+      // evidence of progress. Only boost a newer lead with changed facts.
+      const updated = s.leadTs > baseline.asOf && facts &&
+        !priorReports.some(([, oldFacts]) => oldFacts === fingerprint);
+      s.continuity = updated ? "developing" : "repeat";
+    }
     if(links.some(id=>known.has(id)&&localDate.format(known.get(id))!==localDate.format(now)))s.seenEarlier=true;
   }
   return categories=>{

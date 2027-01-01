@@ -27,7 +27,7 @@
   function prepare(categories,select) {
     const all=categories.flatMap(c=>c.stories.filter(s=>!s.catchUp).map(s=>({s,topic:c.key,k:MBStory.key(s),facts:MBStory.facts(s)})));
     const changes=baseline.size?all.filter(({s,k,facts})=>!s.directive && !MBStory.directive(s.headline) &&
-      (!baseline.has(k)|| (facts && facts!==baseline.get(k)))).slice(0,3):[];
+      (!baseline.has(k)|| (facts && facts!==MBStory.facts({headline:baseline.get(k)})))).slice(0,3):[];
     const drawer=$("since-last");
     drawer.hidden=!changes.length;
     const links=$("change-list");links.replaceChildren();
@@ -37,7 +37,7 @@
       btn.onclick=()=>select(topic,s.id);links.append(btn);
     }
     if(all.length)MBStore.setItem("mb_last_brief",JSON.stringify(all.map(row=>[row.k,row.facts])));
-    return new Set(all.filter(({k})=>baseline.size && !startSeen.has(k) && !opened.has(k)).map(x=>x.s.id));
+    return new Set(all.filter(({k})=>baseline.size && !baseline.has(k) && !startSeen.has(k) && !opened.has(k)).map(x=>x.s.id));
   }
   $("clear-reading").onclick=()=>{
     for(const name of ["mb_news_seen","mb_last_brief","mb_opened_v2","mb_seen_v2"])MBStore.removeItem(name);

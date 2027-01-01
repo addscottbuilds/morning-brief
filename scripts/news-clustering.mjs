@@ -280,10 +280,13 @@ export function clusterCategory(items, { includeRouting = false } = {}) {
     }
     const srcs = [...byOutlet.values()];
     const leans = new Set(srcs.map(s => s.lean));
+    // Prefer current reporting when an older source is a day behind.
+    // Keep a small preference for local outlets among comparable reports.
     const leadScore = s => (s.lean==="centre"?2:0) +
       (/^(?:ABC|SBS|The Age|AFR)/.test(s.outlet)?1:0) +
       (/\b(?:AUD|A\$|Australian|Australia)\b/i.test(s.title)?1:0) -
-      (["Commentary","Analysis"].includes(MBStory.kind(s))?2:0) -
+      Math.min(5, Math.floor((c.latest - s.ts) / (6 * 3600000))) -
+      (MBStory.kind(s)==="Commentary"?10:MBStory.kind(s)==="Analysis"?2:0) -
       (/\b(?:bombshell|shocking|stuns?|blasts?)\b/i.test(s.title)?2:0);
     const lead = [...srcs].sort((a,b)=>leadScore(b)-leadScore(a)||b.ts-a.ts)[0];
     // Routing belongs to the whole event, including duplicate publisher
