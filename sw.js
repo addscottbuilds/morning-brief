@@ -1,7 +1,7 @@
 // Install a coherent app shell for offline use. The digest checks the network
 // and keeps a readable saved copy if that check fails.
 importScripts("./js/edition-health.js", "./js/banks.js");
-const CACHE = "morning-brief-v18858133623146";
+const CACHE = "morning-brief-v219249261383051";
 const SHELL = [
   "./edition-v34.html",
   "./icons/sunrise-180.png",
@@ -10,19 +10,19 @@ const SHELL = [
   "./js/edition-health.js",
   "./js/edition-theme.js",
   "./css/edition-base.css",
-  "./css/edition.css?v=50",
-  "./css/news-redesign.css?v=53",
+  "./css/edition.css?v=51",
+  "./css/news-redesign.css?v=54",
   "./css/games-redesign.css",
   "./js/banks.js",
   "./js/config.js",
-  "./js/story-tools.js",
+  "./js/story-tools.js?v=2",
   "./js/reading.js",
   "./js/planner.js",
   "./js/preferences.js",
-  "./js/news-redesign.js?v=51",
+  "./js/news-redesign.js?v=52",
   "./js/bbl.js?v=2",
   "./js/sport-dashboard.js?v=2",
-  "./js/edition-app.js?v=52",
+  "./js/edition-app.js?v=53",
   "./js/wordle-edition.js",
   "./js/crossword-edition.js",
   "./js/connections.js",

@@ -27,13 +27,34 @@
   }
 
   const safeURL=MBStory.safeURL;
-  function renderImage(container, value) {
+  // A native lazy image on an adjacent swipe page is still "nearby" on
+  // mobile. Defer the request itself until its page and card are in view.
+  const pending = ".page:not([hidden]):not([inert]) .news-article-image[data-src]";
+  function loadImage(image) {
+    if (!image.isConnected || !image.matches(pending)) return;
+    image.src = image.dataset.src;
+    delete image.dataset.src;
+  }
+  const observer = "IntersectionObserver" in window ? new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      observer.unobserve(entry.target);
+      loadImage(entry.target);
+    }
+  }, {rootMargin: "100px 0px"}) : null;
+
+  function watchImages() {
+    observer?.disconnect();
+    document.querySelectorAll(pending).forEach(image => observer ? observer.observe(image) : loadImage(image));
+  }
+
+  function renderImage(container, story, lead = false) {
     if (!container) return;
-    const url = safeURL(value);
+    const url = MBStory.safeImage(story?.img);
     const previous = container.querySelector(".news-article-image");
-    if (previous?.src === url) return;
+    if (previous && previous.dataset.original === url) return;
     previous?.remove();
     container.classList.toggle("has-image", Boolean(url));
+    container.classList.toggle("has-feature", Boolean(url && lead && (!story.imgWidth || story.imgWidth >= 400)));
     if (!url) return;
 
     const image = make("img", "news-article-image");
@@ -43,14 +64,26 @@
     image.loading = "lazy";
     image.decoding = "async";
     image.referrerPolicy = "no-referrer";
-    image.addEventListener("load", () => image.classList.add("is-loaded"), { once: true });
-    image.addEventListener("error", () => {
+    image.dataset.original = url;
+    image.dataset.src = MBStory.photoSize(url, container.classList.contains("has-feature"));
+    const remove = () => {
       if (image.parentNode !== container) return;
       image.remove();
-      container.classList.remove("has-image");
+      container.classList.remove("has-image", "has-feature");
+    };
+    image.addEventListener("error", () => {
+      if (image.src !== url && image.isConnected && navigator.onLine !== false) image.src = url;
+      else remove();
+    });
+    image.addEventListener("load", () => {
+      if (image.naturalWidth < 80 || image.naturalHeight < 48) return remove();
+      if (image.naturalWidth < 400 || image.naturalHeight > image.naturalWidth) container.classList.remove("has-feature");
+      image.classList.add("is-loaded");
+      const note = container.closest("article")?.querySelector(".news-image-credit");
+      if (note) note.hidden = false;
     }, { once: true });
+    image.addEventListener("click", () => container.querySelector("#today-story-link, .news-headline-button")?.click());
     container.append(image);
-    image.src = url;
   }
 
   function publishedTime(timestamp) {
@@ -140,6 +173,12 @@
       body.append(list);
     }
 
+    if (story.imgVia && MBStory.safeImage(story.img)) {
+      const via = "Image via " + story.imgVia;
+      const note = make("p", "news-coverage-note news-image-credit", story.imgCredit ? via + " · " + story.imgCredit : via);
+      note.hidden = true;
+      body.append(note);
+    }
     details.append(body);
     return details;
   }
@@ -193,7 +232,7 @@
 
     copy.append(headline);
     if (lead && story.summary) copy.append(summaryBlock(story, mode));
-    renderImage(body, story.img);
+    renderImage(body, story, lead);
     body.append(copy);
     card.append(body);
     if (story.directive || MBStory.directive(story.headline)){
@@ -353,6 +392,7 @@
     const releaseSection = releasePanel(releases, openDetails);
     if (releaseSection) content.append(releaseSection);
     list.replaceChildren(content);
+    watchImages();
 
     if (focused) {
       const match = Array.from(list.querySelectorAll("[data-news-focus]")).find(item => item.dataset.newsFocus === focused);
@@ -369,6 +409,7 @@
   function showUnavailable({ list, status }) {
     list.dataset.newsState = "unavailable";
     list.replaceChildren(make("p", "news-empty-state", "The news digest couldn’t load. Try again above."));
+    watchImages();
     if (status) status.textContent = "News unavailable";
   }
 
@@ -385,5 +426,5 @@
     return true;
   }
 
-  window.MorningBriefNews = { render, renderReleaseBoard, showUnavailable, openStory, summaryAttribution, renderImage };
+  window.MorningBriefNews = { render, renderReleaseBoard, showUnavailable, openStory, summaryAttribution, renderImage, watchImages };
 })();

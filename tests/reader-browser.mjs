@@ -23,9 +23,15 @@ for(const width of [390,320,375,430,1024]){
   const denied=width===375;
   const ctx=await browser.newContext({viewport:{width,height:width===320?568:844},colorScheme:width===320||width===430?"dark":"light",
     isMobile:width<500,hasTouch:true,locale:"en-AU",timezoneId:"Australia/Melbourne",reducedMotion:"reduce"});
+  const imageRequests=[];
   await ctx.route("**/*",r=>{
     const url=r.request().url();
     if(url.startsWith(base))return r.continue();
+    if(r.request().resourceType()==="image" && url.includes("/publication/fixture-")){
+      imageRequests.push([url,r.request().headers().referer]);
+      if(url.includes("fixture-missing") || url.includes("imwidth="))return r.fulfill({status:404,body:""});
+      return r.fulfill({contentType:"image/svg+xml",body:'<svg xmlns="http://www.w3.org/2000/svg" width="700" height="400"/>'});
+    }
     if(url.startsWith("https://api.open-meteo.com/") && width!==320){
       const zone="Australia/Melbourne";
       const today=new Intl.DateTimeFormat("en-CA",{timeZone:zone,dateStyle:"short"}).format(new Date());
@@ -74,12 +80,39 @@ for(const width of [390,320,375,430,1024]){
     await click("#save-warning button");
   }
   await shot("today");
+  assert.equal(await page.locator("#news-list .news-article-image[src]").count(),0);
   await click('[data-page="0"]');
   await page.locator("#news-list article").first().waitFor();
   await shot("news");
   await click(".news-headline-button");
   assert.ok(await page.locator("#news-list details[open]").count());
   for (const tab of await page.locator("#news-tabs button").all())await tab.click();
+  if(width===390){
+    // An unavailable thumbnail retries the original once. A failed original
+    // must leave the headline, disclosure and full text width intact.
+    await page.evaluate(()=>{
+      const list=document.querySelector("#news-list");
+      const stories=["available","missing"].map((name,id)=>({
+        id,headline:"Photo "+name,imgVia:"Fixture",imgCredit:"News desk",
+        img:"https://images.7news.com.au/publication/fixture-"+name+".jpg",
+        sources:[{outlet:"Fixture",link:"https://example.org/"+name,title:name}]
+      }));
+      MorningBriefNews.render({list,category:{key:"photos",stories}});
+      list.scrollIntoView({block:"start"});
+    });
+    const photo=page.locator("#news-list .has-feature img.is-loaded");
+    await photo.waitFor();
+    assert.equal(await photo.getAttribute("referrerpolicy"),"no-referrer");
+    assert.ok(await photo.evaluate(e=>e.width>300 && e.getBoundingClientRect().top>e.nextElementSibling.getBoundingClientRect().top));
+    await page.waitForSelector("#news-list article:last-child .news-article-body:not(.has-image)");
+    assert.equal(imageRequests.length,4);
+    assert.ok(imageRequests.every(([,referrer])=>!referrer));
+    await photo.click();
+    await page.locator("#news-list details[open] .news-image-credit").waitFor();
+    await click("#news-list article:last-child .news-headline-button");
+    assert.equal(await page.locator("#news-list details[open]").count(),2);
+    await click("#news-tabs button");
+  }
   await click('[data-page="2"]');
   await shot("games");
   for(const key of ["wordle","xword","conn"]){
