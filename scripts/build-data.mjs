@@ -186,6 +186,7 @@ async function fetchFeed(url) {
 }
 
 // No third-party artwork in the public digest without a display grant.
+const compareFeeds=process.argv.includes("--compare-feeds");
 async function buildNews() {
   const parser = new Parser();
   const items = [];
@@ -195,11 +196,16 @@ async function buildNews() {
   const goodCutoff = now - GOOD_NEWS_LOOKBACK_HOURS * 3600 * 1000;
 
   const providers=[];
-  const hosts=Map.groupBy(FEEDS,f=>new URL(f.url).hostname);
+  const trials=compareFeeds?[
+    {outlet:"TechCrunch AI",cat:"tech",lean:"specialist",url:"https://techcrunch.com/category/artificial-intelligence/feed/"},
+    {outlet:"Optimist Daily",cat:"good",lean:"specialist",url:"https://www.optimistdaily.com/feed/"}
+  ]:[];
+  const hosts=Map.groupBy([...FEEDS,...trials],f=>new URL(f.url).hostname);
   await pooled([...hosts.values()],8,async group=>pooled(group,2,async f=>{
     const prior=prev.news?.providers?.find(p=>p.name===f.outlet);
     const status={name:f.outlet,total:0,dated:0,eligible:0,lastSuccess:prior?.lastSuccess||null};
     providers.push(status);
+    const t0=Date.now();
     let body = "";
     try {
       body = await fetchFeed(f.url);
@@ -228,11 +234,33 @@ async function buildNews() {
       failed.push(f.outlet);
       status.state=stopReason(e);
       console.warn("Feed",f.outlet,status.state);
-    }
+    }finally{status.elapsedMs=Date.now()-t0;}
   }));
 
   // Group the entire feed pool once, then allocate the event to a single
   // tab. Top takes precedence and downstream tabs refill from unused events.
+  if(compareFeeds){
+    const regular=items.filter(x=>!trials.some(t=>t.outlet===x.outlet));
+    const run=pool=>{
+      const groups=clusterCategory(pool,{includeRouting:true});
+      history(groups,prev,now);
+      return curateEdition(groups,CATEGORIES,now).flatMap(c=>c.stories.map(s=>({...s,desk:c.key})));
+    };
+    const control=run(regular);
+    for(const trial of trials){
+      const extra=items.filter(x=>x.outlet===trial.outlet);
+      const variant=run([...regular,...extra]);
+      const same=(a,b)=>a.sources.some(x=>b.sources.some(y=>x.link===y.link));
+      const links=rows=>rows.map(s=>[s.desk,s.leadUrl]);
+      const selected=variant.filter(s=>s.sources.some(x=>x.outlet===trial.outlet));
+      const gained=selected.filter(s=>!control.some(c=>same(s,c)));
+      const lost=control.filter(c=>!variant.some(s=>same(s,c)));
+      const provider=providers.find(x=>x.name===trial.outlet);
+      console.log(JSON.stringify({trial:trial.outlet,state:provider.state,ms:provider.elapsedMs,baseline:control.length,
+        candidates:extra.length,corroborated:selected.length-gained.length,added:links(gained),displaced:links(lost)}));
+    }
+    return;
+  }
   if (process.env.NEWS_REPLAY_FILE) {
     // Opt-in development fixture using the exact already-fetched candidates.
     // The normal scheduled build never archives extra feed data.
@@ -444,6 +472,9 @@ async function enrichWithClaude(stories) {
 }
 
 // -------------------------------------------------------------------- main --
+if(compareFeeds){
+  await buildNews();
+}else{
 const [markets, news, releases, wotd, movers, deals] = await Promise.all([buildMarkets(), buildNews(), buildReleases(), buildWotd(), buildMovers(), buildDeals()]);
 markets.movers=movers.items;
 markets.coverage={checked:movers.checked,total:movers.total,threshold:movers.threshold};
@@ -473,3 +504,4 @@ console.log(`data.json written: ${markets.items.length} quotes, ` +
   news.categories.map(c => `${c.key}:${c.stories.length}`).join(" ") +
   ` (news mode: ${news.mode})`);
 if (news.sourcesFailed.length) console.warn(`::warning::News feeds unavailable (other feeds retained): ${news.sourcesFailed.join(", ")}`);
+}

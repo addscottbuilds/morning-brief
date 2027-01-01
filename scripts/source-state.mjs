@@ -3,7 +3,7 @@ import {canonicalLink} from "./news-clustering.mjs";
 const day=86400000;
 const localDate=new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Melbourne",year:"numeric",month:"2-digit",day:"2-digit"});
 const digest=s=>createHash("sha256").update(s).digest("hex").slice(0,20);
-const ids=s=>s.sources.map(x=>digest(canonicalLink(x.link)||x.link));
+const ids=s=>(s.sources||[]).map(x=>digest(canonicalLink(x.link)||x.link));
 export function history(clusters,previous,now) {
   const known=new Map();
   const prior=Date.parse(previous?.generatedAt);
