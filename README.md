@@ -3,28 +3,13 @@
 A personal daily-brief PWA for the iPhone home screen. Fully standalone — no
 paid services required once deployed to GitHub Pages.
 
-**Sections:** GPS-local weather with rain chart (Open-Meteo) · ASX/FX watchlist
-+ big-mover board (Yahoo Finance) · cross-spectrum news digest with genre tabs
-and narrative-split detection · sport scores, fixtures and ladders (AFL,
-Premier League, cricket, BBL and F1 — ESPN) · word of the day with a definition, example and pronunciation audio ·
-OzBargain deals sheet (pull down) · time-sensitive countdowns · focus
-checklist · daily Wordle, 5×5 mini crossword and Connections.
+Start on Today for Melbourne weather, your priorities, a lead story and the word of the day. Swipe or tap for News and Games. More opens your planner, markets, sport, recent releases, deals, settings and data status.
 
 ## How it works
 
-- The **app** is static (HTML/CSS/JS + service worker). Weather is fetched
-  live on-device using the phone's location.
-- A **GitHub Actions workflow** (`.github/workflows/refresh.yml`) pulls market
-  prices and RSS news, clusters matching stories, and publishes
-  `data/data.json`. It accepts manual dispatch and has a GitHub cron fallback.
-- With an optional `ANTHROPIC_API_KEY` repo secret, Claude writes neutral
-  summaries and flags stories where left/right coverage genuinely diverges
-  (who believes what + common ground). Without it, the digest still works with
-  clustered headlines grouped by outlet lean. The news builder considers all recent
-  editorial stories, groups articles only when event details agree across every
-  member, then curates a readable shortlist by freshness, topic relevance,
-  impact and independent coverage. The reading budget expands on busy news days
-  rather than filling a fixed quota on quiet days.
+- The reader uses static HTML, CSS and JavaScript. Today's edition and the three daily games work offline after a successful install. Open-Meteo receives a rounded location. A device location request and reverse geocoding require an explicit action. Melbourne is the fallback and Settings supports an Australian suburb search.
+- GitHub Actions builds and validates the daily digest. The Pages workflows publish the files selected by `scripts/shell.mjs`. They guard against superseded releases and check the public shell and digest after promotion.
+- News uses source headlines, timestamps and links. Single-source reports can lead. Open a story to compare the actual reports. Optional summaries require all of `ANTHROPIC_API_KEY`, `COMPARISON_MODEL` and a comma-separated `COMPARISON_OUTLETS` allowlist with permission for processing. A rejected or missing summary leaves the original links intact.
 - Puzzles are fully offline: answers rotate daily through a pre-shuffled
   Wordle list, a validated bank of 5×5 word squares (`data/crosswords.json` —
   every row *and* column is a real word), and a Connections bank
@@ -43,10 +28,7 @@ checklist · daily Wordle, 5×5 mini crossword and Connections.
    ```
    gh api repos/{owner}/morning-brief/pages -X POST -f build_type=workflow
    ```
-3. (Optional) Add the `ANTHROPIC_API_KEY` secret for AI news summaries:
-   repo → Settings → Secrets and variables → Actions.
-4. On the iPhone: open `https://<user>.github.io/morning-brief/` in Safari →
-   Share → **Add to Home Screen**. Allow location when asked.
+3. On iPhone open the site in Safari and choose Share → Add to Home Screen. Notification subscription is opt-in. For private enrolment copy the subscription only to its intended secret store. Never put it in a ticket, message or source file.
 
 ## Daily publication checks
 
@@ -98,11 +80,16 @@ available during the trial.
 ## Local development
 
 ```
-npm install
-node scripts/build-data.mjs     # rebuild data/data.json
+npm ci --ignore-scripts
+node --test tests/*.test.mjs .github/morning-brief-timer/worker.test.mjs
 node scripts/validate-puzzles.mjs
-npx serve .                     # then open http://localhost:3000
+node scripts/shell.mjs --write
+node scripts/shell.mjs --pages
+CHROME_PATH="$(command -v google-chrome)" node tests/reader-browser.mjs
+python3 -m http.server --directory _site 3000
 ```
+
+Run `node scripts/build-data.mjs` separately to rebuild the digest. Regenerate and commit `sw.js` whenever shell assets or puzzle banks change. The check without `--write` fails on a stale revision. The browser tests use a loopback server, test weather and intercepted external requests.
 
 The local app uses the checked-in digest. On a phone, swipe between **News**,
 **Today**, and **Games**, or tap their labels. **More** holds Markets, Deals,
@@ -112,17 +99,15 @@ section order. A saved edition includes its original preparation time.
 The Games lobby shows progress from the same daily games. The extra
 Connections challenge is a separate practice board that resets on reload.
 
-The redesigned interface lives in `edition-v34.html`. The root document keeps
-the previous interface available until the new service worker has cached the
-entire new shell. The worker then serves the redesigned edition at the same
-root URL. Test the installed iPhone app and an interrupted upgrade before
-changing this fallback or retiring its assets.
+The root presents a lightweight starter until the offline shell is ready. A direct route remains available if registration stalls. The installed app keeps the newest readable edition across updates. Check the timestamp in More → Data status.
 
-## Customising
+## Personal settings
 
-Everything personal lives in `js/config.js`: fallback city, countdown
-deadlines/targets, and the puzzle epoch. News feeds and market symbols are at
-the top of `scripts/build-data.mjs`.
+Use More → Coming up to add, change or complete a reminder. A device with a previous v57 cache may offer a one-time import or discard option. Saved plans, reading history, progress and settings belong to that browser profile. Clearing website data can remove them. The new default configuration is empty. Existing historical Git commits and previously cached copies remain unchanged.
+
+### Release checklist
+
+See [Release and source checks](docs/edition-operations.md) for deployment boundaries, provider decisions and trial criteria.
 
 ### Market and sports dashboards
 
@@ -136,7 +121,7 @@ remain below the watchlist.
 
 Sports defaults to a compact overview of each league's latest result, live
 match or next fixture, plus today's local-time agenda. Direct league buttons
-switch into full scorecards without scrolling past other leagues. A local-only follow-team selector uses the currently available team names; Sydney Swans is the initial AFL favourite. A league
+switch into full scorecards without scrolling past other leagues. The team selector includes the AFL roster between rounds. Favourites stay on the device. A league
 with no matches remains available as an explicitly empty selection. Existing
 BBL last-two/next-two results remain, with live games separately shown when
 the dedicated source reports them. Match details remain available on tap.
@@ -155,4 +140,4 @@ the fallback. Test the full rotation with `node --test tests/word-of-day.test.mj
 
 The six news tabs are Top, Politics, AI, Tech, Business and Good News. AI covers models and the industry; Tech covers engineering, physical sciences and other technology. Eleven specialist and institutional feeds broaden engineering coverage. Recently Released is a separate Today/More shortcut with films, TV and anime, independent of the news feed. Titles must have a verified premiere date within the last 30 Melbourne calendar days; newest first, up to five per group, without popular backfill. IMDb and AniList user scores are shown independently of TVmaze audience scores (exact IMDb-ID match), with vote counts where provided. Optional repository secret `OMDB_API_KEY` enables additional IMDb, Rotten Tomatoes critic-positive percentage and Metacritic critic Metascore via the OMDb API; no credentials are sent to browsers or data files. Missing ratings never exclude a recent title. TVmaze rating data is selected and reformatted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) with [TVmaze attribution](https://www.tvmaze.com/api); OMDb data is [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for this non-commercial project. See the [AI and engineering coverage audit](docs/science-ai-coverage-2026-12-31.md).
 
-News stories are clustered across all feeds before curation. Top takes priority, then Good News and the best-fit specialist tabs. Each event is shown once, with additional publisher coverage retained within the card. Good News focuses on genuinely uplifting concrete developments and remarkable achievements from regular reporting and three dedicated feeds. Distressing incidents, crime, disaster rescues and celebrity/cast reunions cannot qualify merely because a headline or excerpt contains positive words. A distressing report anywhere in the matched story cluster vetoes Good News without blocking other eligible tabs. Current positive stories are preferred, with a seven-day fallback on quiet days and no negative filler. The main-page sports scores and fixtures are unchanged. The [multi-day curation audit](docs/news-curation-audit-2026-12-30.md) documents the category-specific editorial criteria and replay results; the [December 31 follow-up](docs/news-refinement-2026-12-31.md) records later editorial regression cases and identical-input replay. For a reproducible local comparison, set `NEWS_REPLAY_FILE=/tmp/news-capture.json` for a build and run `node scripts/replay-news.mjs /tmp/news-capture.json` with the same input under each policy.
+Stories are clustered before curation. A bounded record of hashed source links keeps recurring Good News items out of the fresh list for up to seven days. Earlier highlights can appear with a dated label. “Since your last brief” uses only local history. Clear it in Settings.
