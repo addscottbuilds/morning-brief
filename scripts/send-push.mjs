@@ -5,23 +5,22 @@ import { pathToFileURL } from "node:url";
 import { verifyPublication } from "./verify-edition.mjs";
 
 export function payloadFor(data) {
-  const parts = [];
-  const asx = data.markets?.items?.find(i => i.sym === "^AXJO");
-  if (asx && asx.chgPct != null) parts.push(`ASX ${asx.chgPct >= 0 ? "+" : "−"}${Math.abs(asx.chgPct).toFixed(1)}%`);
-  const top = data.news?.categories?.find(c => c.key === "top")?.stories?.[0];
-  if (top?.headline) parts.push(top.headline);
-  return JSON.stringify({
-    title: "Morning Brief is ready ☀",
-    body: parts.join(" · ").slice(0, 170) || "Your daily brief is ready.",
-  });
+  // Keep changing reports, prices and personal details off the lock screen.
+  return JSON.stringify({ title: "Morning Brief", body: "Your daily brief is ready.",
+    edition: data?.generatedAt });
 }
 
 export async function sendMorningPush({ env, webpush, verify = verifyPublication, log = console.log, now = Date.now }) {
   const clock = new Intl.DateTimeFormat("en-AU", {
     timeZone: "Australia/Melbourne", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
   });
-  const eligible = () => { const time = clock.format(now()); return time >= "06:00" && time < "11:30"; };
-  if (!eligible()) {
+  const ttl = () => {
+    const instant = now();
+    const [hour, minute] = clock.format(instant).split(":").map(Number);
+    if (hour < 6) return 0;
+    return Math.max(0, Math.min(14400, (690 - hour*60 - minute)*60 - new Date(instant).getUTCSeconds()));
+  };
+  if (!ttl()) {
     log("Outside morning notification window");
     return "skipped";
   }
@@ -48,9 +47,10 @@ export async function sendMorningPush({ env, webpush, verify = verifyPublication
     log("::error::Notification delayed because the public edition could not be verified.");
     return "retryable";
   }
-  if (!eligible()) return "skipped";
+  const TTL = ttl();
+  if (!TTL) return "skipped";
   try {
-    await webpush.sendNotification(parsed, payloadFor(data), { TTL: 4 * 3600 });
+    await webpush.sendNotification(parsed, payloadFor(data), { TTL });
     log("Push accepted by the push service");
     return "sent";
   } catch (error) {
