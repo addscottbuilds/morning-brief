@@ -22,6 +22,7 @@
       page.hidden = !phoneLayout.matches && i !== index;
       page.inert = i !== index;
     });
+    window.MorningBriefNews?.watchImages();
     for (const link of links) {
       const selected = Number(link.dataset.page) === index;
       if (selected) link.setAttribute("aria-current", "page");
@@ -1182,7 +1183,8 @@
     if (!story && document.activeElement === link) $("today-news-edition").focus();
     $("today-top-story").hidden = !story;
     link.textContent = story?.headline || "";
-    window.MorningBriefNews?.renderImage?.($("today-story-heading"), story?.img);
+    window.MorningBriefNews?.renderImage?.($("today-story-heading"), story);
+    window.MorningBriefNews?.watchImages();
     summary.textContent = typeof story?.summary === "string" ? story.summary.trim() : "";
     summary.hidden = !summary.textContent;
     kind.textContent = summary.hidden ? "" : window.MorningBriefNews?.summaryAttribution?.(story, mode) || "";
